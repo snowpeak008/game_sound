@@ -1,0 +1,33 @@
+{
+  "attemptId": "attempt_prompt_ablation_natural_select",
+  "attemptOrdinal": 1,
+  "benchmarkId": "ui_select_porcelain_v1",
+  "benchmarkRunId": "model_generated_sfx_prompt_ablation_batch87_v1",
+  "contract": "timbre_model_generated_sfx_prompt_ablation_request_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_medium_post_trained",
+    "roundId": "round_b",
+    "taskId": "select",
+    "trialIndex": 3
+  },
+  "modelRevision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+  "modelSha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+  "parameters": {
+    "cfg_scale": 1.0,
+    "duration_seconds": 0.22,
+    "mastering_profile": "general_transparent",
+    "negative_prompt": "",
+    "prompt": "TrackType: SFX, A close, dry recording of a small glazed porcelain button being pressed once, with a crisp click followed by a very short, soft ceramic release.",
+    "seed": 1236338336,
+    "steps": 8
+  },
+  "providerId": "sa3_medium_post_trained",
+  "requestFingerprint": "5b9d25ec0bee62360a135c207bfad6697425da2857a3bb8735d3fdd8da1dc787",
+  "retryAllowed": false,
+  "runtimeClosureSha256": "239dc64551fb3bc1d55e45339f17e12157a5822187c1b16f668c530782be5f34",
+  "scopeId": "ui_system_interaction",
+  "semanticAndQualityNotMachineProven": true,
+  "slotId": "slot_prompt_ablation_natural_select",
+  "soundDesignSpecSha256": "063b4e9052e4317b79b048f4b8c4849a06bbba92555d005f97043e4959745686",
+  "textEncoderSha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3"
+}

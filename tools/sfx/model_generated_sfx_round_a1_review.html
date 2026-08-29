@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Timbre 模型音效 A1 匿名试听</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0b0e13; --panel:#141923; --line:#293245; --ink:#edf2ff; --muted:#9aa7bd; --accent:#77a7ff; --good:#76d49b; --bad:#ff8f8f; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:radial-gradient(circle at 20% 0,#17233a 0,transparent 34rem),var(--bg); color:var(--ink); font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif; }
+    main { width:min(1120px,calc(100% - 28px)); margin:30px auto 100px; }
+    header { padding:24px 26px; border:1px solid var(--line); background:rgba(20,25,35,.94); border-radius:16px; }
+    h1,h2,h3 { margin:0 0 10px; }
+    p { margin:6px 0; }
+    .muted { color:var(--muted); }
+    .status { margin-top:14px; padding:10px 12px; border-radius:9px; background:#0c111b; border:1px solid var(--line); }
+    .status.ok { color:var(--good); }
+    .status.bad { color:var(--bad); }
+    .grid { display:grid; gap:18px; margin-top:18px; }
+    article { border:1px solid var(--line); border-radius:16px; background:rgba(20,25,35,.96); padding:22px; }
+    .badge { display:inline-block; color:#bad1ff; background:#1d2b44; border:1px solid #35517d; border-radius:999px; padding:2px 9px; margin-right:8px; font-size:13px; }
+    .criteria { color:#c7d1e4; margin:12px 0 16px; padding-left:22px; }
+    audio { width:100%; margin:8px 0; }
+    button { border:1px solid #4265a0; border-radius:9px; padding:9px 13px; color:white; background:#244a82; cursor:pointer; font-weight:650; }
+    button.secondary { background:#202a3a; border-color:#3a465b; }
+    button:disabled { opacity:.45; cursor:not-allowed; }
+    .play-row { display:flex; flex-wrap:wrap; gap:9px; align-items:center; margin:10px 0 16px; }
+    .play-state { color:var(--muted); }
+    fieldset { border:0; padding:0; margin:0; }
+    .fields { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:9px 16px; }
+    .bool { display:flex; align-items:center; justify-content:space-between; gap:10px; border-top:1px solid #232b39; padding:9px 0; }
+    .choices { white-space:nowrap; }
+    label { color:#d8e0ef; }
+    select,textarea { width:100%; border:1px solid #39465d; border-radius:8px; background:#0e131c; color:var(--ink); padding:9px; }
+    textarea { min-height:76px; resize:vertical; }
+    .select-row { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:14px; }
+    .notes { margin-top:14px; }
+    footer { position:sticky; bottom:0; margin-top:20px; border:1px solid var(--line); background:rgba(11,14,19,.96); backdrop-filter:blur(12px); border-radius:14px; padding:14px 16px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
+    footer button { min-width:160px; }
+    @media (max-width:650px) { .select-row { grid-template-columns:1fr; } footer { align-items:stretch; flex-direction:column; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="title">Timbre 模型音效 A1 匿名试听</h1>
+    <p id="scope-copy" class="muted"></p>
+    <p class="muted">页面不会显示模型、提示词或 seed。机器只验证了文件和生成链完整，声音是否清楚、好听、可用完全由你判断。</p>
+    <p class="muted">每条先单独播放一次，再运行规定的连续播放。UI 为 8 次，魔法为 3 次。所有文字会原样保存，不会 trim。</p>
+    <div id="load-status" class="status">正在校验匿名包与音频哈希……</div>
+  </header>
+  <section id="items" class="grid"></section>
+  <footer>
+    <div><strong id="progress">尚未加载</strong><div class="muted">提交是 write-once；提交后不能覆盖。</div></div>
+    <button id="submit" disabled>验证并提交本组</button>
+  </footer>
+</main>
+<script type="module">
+const pageStart = performance.now();
+const scopeLabel = location.pathname.split("/").filter(Boolean)[0];
+const allowedScopes = new Set(["ui", "magic"]);
+if (!allowedScopes.has(scopeLabel)) throw new Error("未知试听范围");
+const isUi = scopeLabel === "ui";
+const scopeId = isUi ? "ui_system_interaction" : "game_magic_skill";
+const taskCopy = {
+  select: ["选择", "菜单项刚刚成为选中项，但没有确认或完成更大的操作。"],
+  dismiss: ["关闭临时界面", "临时 UI 层关闭并退去，露出上一层；不是退出应用或登出。"],
+  confirm: ["轻量确认", "轻量操作已被接受；强于选择，但不是保存、完成或奖励。"],
+  error: ["错误", "操作产生错误、没有正常收定；不是拒绝、禁止或警报。"],
+  charge_release_impact: ["奥术蓄力—释放—命中", "连续蓄力，清楚释放，恰好一次命中，尾音来自命中。"],
+  launch_travel_impact: ["火焰弹发射—飞行—命中", "一次发射、连续飞行、恰好一次命中并自然留下余火。"],
+  activation_sustain_collapse: ["能量盾开启—维持—撤去", "护盾明确开启、稳定维持，再撤去并收束；撤去不是撞击。"],
+  summon_materialize_decay: ["石质符文召集—实体化—消散", "能量先召集，随后逐步获得石质重量，完成后余尘消散。"],
+};
+const commonFields = [
+  ["eventClarity", "事件含义清楚"], ["causalCoherence", "因果动作连贯"],
+  ["themeIdentityClear", "主题/材质身份清楚"], ["comfort", "听感舒适"],
+  ["repetitionSuitable", "重复播放适合"], ["productionUsable", "达到可投入制作的程度"],
+];
+const domainFields = isUi ? [
+  ["uiEventLogicClear", "UI 事件逻辑清楚"], ["singleContinuousObject", "听成单一连续对象"],
+  ["endingBoundaryClear", "结束边界清楚"], ["repeatProtocolSuitable", "规定重复次数仍合适"],
+] : [
+  ["phaseOrderClear", "各阶段顺序清楚"], ["energyArcClear", "能量变化清楚"],
+  ["skillIdentityClear", "技能身份清楚"], ["terminalTransitionCoherent", "最终转折/尾音连贯"],
+];
+const state = new Map();
+const encoder = new TextEncoder();
+function bytesToHex(bytes) { return [...new Uint8Array(bytes)].map(value => value.toString(16).padStart(2,"0")).join(""); }
+async function sha256(raw) { return bytesToHex(await crypto.subtle.digest("SHA-256", raw)); }
+async function fetchBound(url, expectedSha) {
+  const response = await fetch(url, {cache:"no-store"});
+  if (!response.ok) throw new Error(`${url} HTTP ${response.status}`);
+  const raw = await response.arrayBuffer();
+  const observed = await sha256(raw);
+  if (observed !== expectedSha) throw new Error(`${url} 哈希不匹配`);
+  return raw;
+}
+function escapeHtml(value) { const node=document.createElement("div"); node.textContent=value; return node.innerHTML; }
+function sleep(ms) { return new Promise(resolve => setTimeout(resolve, ms)); }
+function boolRows(fields, prefix) {
+  return fields.map(([key,label]) => `<div class="bool"><span>${escapeHtml(label)}</span><span class="choices"><label><input required type="radio" name="${prefix}_${key}" value="true"> 是</label>　<label><input required type="radio" name="${prefix}_${key}" value="false"> 否</label></span></div>`).join("");
+}
+function updateProgress() {
+  let complete = 0;
+  for (const entry of state.values()) {
+    const card = entry.card;
+    const fieldsReady = [...card.querySelectorAll("input[type=radio]")].reduce((groups,input) => groups.add(input.name),new Set()).size === [...card.querySelectorAll("input[type=radio]:checked")].length;
+    const selectsReady = [...card.querySelectorAll("select")].every(select => select.value);
+    const notesReady = card.querySelector("textarea").value.length > 0;
+    if (entry.singleOnsetMs !== null && entry.sequenceComplete && fieldsReady && selectsReady && notesReady) complete += 1;
+  }
+  document.querySelector("#progress").textContent = `${complete} / ${state.size} 条已完整填写`;
+  document.querySelector("#submit").disabled = complete !== state.size || state.size === 0;
+}
+async function singlePlay(entry) {
+  if (entry.running) return;
+  entry.audio.pause(); entry.audio.currentTime=0;
+  entry.singleOnsetMs = performance.now() - pageStart;
+  await entry.audio.play();
+  entry.card.querySelector(".play-state").textContent = "单次播放已记录；现在请运行连续播放。";
+  updateProgress();
+}
+async function sequencePlay(entry) {
+  if (entry.running || entry.singleOnsetMs === null) return;
+  entry.running = true;
+  entry.card.querySelectorAll("button").forEach(button => button.disabled=true);
+  const protocol = entry.item.playbackProtocol;
+  const earliest = entry.singleOnsetMs + entry.item.audioDurationMs + 30;
+  await sleep(Math.max(0, earliest - (performance.now() - pageStart)));
+  const initial = performance.now();
+  const onsets = [];
+  try {
+    for (let index=0; index<protocol.requiredRepeatCount; index += 1) {
+      const target = initial + index * protocol.repeatIntervalMs;
+      await sleep(Math.max(0, target-performance.now()));
+      entry.audio.pause(); entry.audio.currentTime=0;
+      const onset = performance.now() - pageStart;
+      onsets.push(onset);
+      await entry.audio.play();
+      entry.card.querySelector(".play-state").textContent = `连续播放 ${index+1}/${protocol.requiredRepeatCount}`;
+    }
+    const withinTolerance = onsets.slice(1).every((onset,index) => Math.abs(onset-onsets[index]-protocol.repeatIntervalMs) <= protocol.onsetToleranceMs);
+    if (!withinTolerance) throw new Error("浏览器调度偏差超过 25 ms，请保持此标签页前台并重试");
+    if (entry.sequenceRuns > 0) entry.extraDiagnosticRounds += 1;
+    entry.sequenceRuns += 1;
+    entry.onsets = onsets;
+    entry.sequenceComplete = true;
+    entry.card.querySelector(".play-state").textContent = `连续播放 ${protocol.requiredRepeatCount} 次已完成。`;
+  } catch (error) {
+    entry.sequenceComplete=false;
+    entry.card.querySelector(".play-state").textContent = error.message;
+  } finally {
+    entry.running=false;
+    entry.card.querySelectorAll("button").forEach(button => button.disabled=false);
+    updateProgress();
+  }
+}
+function reviewValue(card, key) { return card.querySelector(`input[name$="_${key}"]:checked`)?.value === "true"; }
+function buildReview(entry) {
+  const card=entry.card;
+  return {
+    order: entry.item.order, blindItemId: entry.item.blindItemId,
+    servedWavSha256: entry.item.servedWavSha256, scopeId,
+    playbackEvidence: { singleOnsetMs: entry.singleOnsetMs, requiredSequenceOnsetsMs: entry.onsets, requiredSequenceCompleted: entry.sequenceComplete, extraDiagnosticRounds: entry.extraDiagnosticRounds },
+    ...Object.fromEntries(commonFields.map(([key]) => [key,reviewValue(card,key)])),
+    domainFields: { kind:isUi?"ui":"magic", ...Object.fromEntries(domainFields.map(([key]) => [key,reviewValue(card,key)])) },
+    qualityTier: card.querySelector(".quality").value,
+    decisionConfidence: card.querySelector(".confidence").value,
+    notes: card.querySelector("textarea").value,
+  };
+}
+async function boot() {
+  const contextResponse=await fetch(`/api/${scopeLabel}/context`,{cache:"no-store"});
+  if (!contextResponse.ok) throw new Error(`context HTTP ${contextResponse.status}`);
+  const context=await contextResponse.json();
+  const publicRaw=await fetchBound(`/api/${scopeLabel}/public`,context.publicEnvelopeRawSha256);
+  const outerRaw=await fetchBound(`/api/${scopeLabel}/outer`,context.outerPackageRawSha256);
+  const envelope=JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(publicRaw));
+  JSON.parse(new TextDecoder("utf-8",{fatal:true}).decode(outerRaw));
+  if (envelope.scopeId !== scopeId || envelope.items.length !== 8) throw new Error("匿名分母绑定失败");
+  document.querySelector("#title").textContent = isUi ? "UI / 系统交互音效 A1 匿名试听" : "游戏魔法技能音效 A1 匿名试听";
+  document.querySelector("#scope-copy").textContent = isUi ? "4 种 UI 事件 × 2 个匿名候选，共 8 条。两套模型独立评价。" : "4 种魔法阶段结构 × 2 个匿名候选，共 8 条。两套模型独立评价。";
+  const container=document.querySelector("#items");
+  for (const item of envelope.items) {
+    const [taskTitle,taskDescription]=taskCopy[item.taskId];
+    const card=document.createElement("article");
+    card.innerHTML=`<h2><span class="badge">${escapeHtml(item.blindItemId)}</span>${escapeHtml(taskTitle)}</h2><p>${escapeHtml(taskDescription)}</p><ul class="criteria">${item.successCriteria.map(value=>`<li>${escapeHtml(value)}</li>`).join("")}</ul><audio preload="auto" controls></audio><div class="play-row"><button class="single">记录单次播放</button><button class="secondary sequence" disabled>按协议连续播放 ${item.playbackProtocol.requiredRepeatCount} 次</button><span class="play-state">音频校验中</span></div><fieldset><div class="fields"><div>${boolRows(commonFields,item.blindItemId)}</div><div>${boolRows(domainFields,item.blindItemId)}</div></div><div class="select-row"><label>质量等级<select class="quality" required><option value="">请选择</option><option value="reject">reject / 不通过</option><option value="marginal">marginal / 一般</option><option value="solid">solid / 扎实</option><option value="exceptional">exceptional / 出色</option></select></label><label>判断信心<select class="confidence" required><option value="">请选择</option><option value="low">low</option><option value="medium">medium</option><option value="high">high</option></select></label></div><label class="notes">原始评价文字（必填）<textarea maxlength="4000" required></textarea></label></fieldset>`;
+    container.append(card);
+    const audioRaw=await fetchBound(`/audio/${scopeLabel}/${item.blindItemId}.wav`,item.servedWavSha256);
+    const audio=card.querySelector("audio");
+    audio.src=URL.createObjectURL(new Blob([audioRaw],{type:"audio/wav"}));
+    const entry={item,card,audio,singleOnsetMs:null,onsets:[],sequenceComplete:false,sequenceRuns:0,extraDiagnosticRounds:0,running:false};
+    state.set(item.blindItemId,entry);
+    card.querySelector(".single").addEventListener("click",()=>singlePlay(entry));
+    const sequenceButton=card.querySelector(".sequence"); sequenceButton.disabled=false;
+    sequenceButton.addEventListener("click",()=>sequencePlay(entry));
+    card.querySelector(".play-state").textContent="哈希已通过；请先记录单次播放。";
+    card.querySelectorAll("input,select,textarea").forEach(input=>input.addEventListener("input",updateProgress));
+  }
+  window.reviewContext=context;
+  document.querySelector("#load-status").className="status ok";
+  document.querySelector("#load-status").textContent=`匿名包与 8 条音频哈希全部通过。会话：${context.reviewSessionId}`;
+  updateProgress();
+}
+document.querySelector("#submit").addEventListener("click",async()=>{
+  const button=document.querySelector("#submit"); button.disabled=true;
+  try {
+    const context=window.reviewContext;
+    const payload={
+      contract:"timbre_model_generated_sfx_review_human_response_v1",
+      reviewId:`human_a1_${scopeLabel}_batch84_v1`, reviewSessionId:context.reviewSessionId,
+      outerPackageCanonicalSha256:context.outerPackageCanonicalSha256,
+      publicEnvelopeCanonicalSha256:context.publicEnvelopeCanonicalSha256,
+      sealedControlRawCommitmentSha256:context.sealedControlRawCommitmentSha256,
+      reviewer:{kind:"human",reviewerId:"human_reviewer",reviewedAtUtc:new Date().toISOString().replace(/\.\d{3}Z$/,match=>match)},
+      reviewSessionNonce:context.reviewSessionNonce, submittedVia:"local_human_review_page", humanAttestation:true,
+      itemReviews:[...state.values()].map(buildReview), pairDecisions:[], humanReviewComplete:true, writeOnce:true, productionQualificationGranted:false,
+    };
+    const response=await fetch(`/api/${scopeLabel}/submit`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)});
+    const result=await response.json();
+    if (!response.ok) throw new Error(result.error || `HTTP ${response.status}`);
+    document.querySelector("#load-status").className="status ok";
+    document.querySelector("#load-status").textContent=`本组已 write-once 保存。响应 SHA-256：${result.responseRawSha256}`;
+    document.querySelectorAll("input,select,textarea,button").forEach(element=>element.disabled=true);
+  } catch(error) {
+    document.querySelector("#load-status").className="status bad";
+    document.querySelector("#load-status").textContent=`提交失败：${error.message}`;
+    updateProgress();
+  }
+});
+boot().catch(error=>{document.querySelector("#load-status").className="status bad";document.querySelector("#load-status").textContent=`加载失败：${error.message}`;});
+</script>
+</body>
+</html>

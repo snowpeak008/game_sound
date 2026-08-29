@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-candidate-human-review.v1.schema.json",
+  "title": "System Interaction Positive Candidate Human Review V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract", "reviewId", "reviewerId", "packageId", "packageSha256", "slotId",
+    "candidateScoreSha256", "candidateWavSha256", "preflightReceiptSha256",
+    "productionTarget",
+    "eventClarity", "causalCoherence", "comfort", "repetitionSuitable",
+    "productionUsable", "themeCohesive", "qualityTier", "decisionConfidence", "notes"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_system_interaction_candidate_human_review_v1" },
+    "reviewId": { "$ref": "#/$defs/token" },
+    "reviewerId": { "$ref": "#/$defs/token" },
+    "packageId": { "$ref": "#/$defs/token" },
+    "packageSha256": { "$ref": "#/$defs/sha256" },
+    "slotId": { "$ref": "#/$defs/token" },
+    "candidateScoreSha256": { "$ref": "#/$defs/sha256" },
+    "candidateWavSha256": { "$ref": "#/$defs/sha256" },
+    "preflightReceiptSha256": { "$ref": "#/$defs/sha256" },
+    "productionTarget": {
+      "$ref": "https://timbre.local/schemas/sfx/system-interaction-production-cell-target.v1.schema.json"
+    },
+    "eventClarity": { "const": true },
+    "causalCoherence": { "const": true },
+    "comfort": { "const": true },
+    "repetitionSuitable": { "const": true },
+    "productionUsable": { "const": true },
+    "themeCohesive": { "const": true },
+    "qualityTier": { "enum": ["solid", "exceptional"] },
+    "decisionConfidence": { "const": "high" },
+    "notes": {
+      "type": "string",
+      "maxLength": 1000,
+      "pattern": "^[^\\u0000-\\u001F\\u007F-\\u009F]*$"
+    }
+  },
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,95}$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+  }
+}

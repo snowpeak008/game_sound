@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/music-candidate-batch/v1.json",
+  "title": "MusicCandidateBatch v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "batch_id",
+    "job_id",
+    "brief_id",
+    "unity_event_key",
+    "provider_id",
+    "status",
+    "candidate_count",
+    "intent_sha256",
+    "provider_result_sha256",
+    "candidates",
+    "events"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "batch_id": { "type": "string", "pattern": "^music-batch-[a-f0-9]{16}$" },
+    "job_id": { "type": "string", "pattern": "^[a-zA-Z0-9._-]{1,128}$" },
+    "brief_id": { "type": "string", "minLength": 1 },
+    "unity_event_key": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$" },
+    "provider_id": { "type": "string", "minLength": 1 },
+    "status": { "enum": ["needs_review", "has_approved", "all_rejected"] },
+    "candidate_count": { "type": "integer", "minimum": 1, "maximum": 4 },
+    "intent_sha256": { "$ref": "#/$defs/sha256" },
+    "provider_result_sha256": { "$ref": "#/$defs/sha256" },
+    "candidates": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 4,
+      "items": { "$ref": "#/$defs/candidate" }
+    },
+    "events": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/event" }
+    }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "frameRange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start_frame", "end_frame"],
+      "properties": {
+        "start_frame": { "type": "integer", "minimum": 0 },
+        "end_frame": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "segment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["segment_id", "role", "range", "playable_range", "handle_in_frames", "handle_out_frames"],
+      "properties": {
+        "segment_id": { "type": "string", "pattern": "^[a-zA-Z0-9._-]{1,64}$" },
+        "role": { "enum": ["full", "loop", "intro", "outro"] },
+        "range": { "$ref": "#/$defs/frameRange" },
+        "playable_range": { "$ref": "#/$defs/frameRange" },
+        "handle_in_frames": { "type": "integer", "minimum": 0 },
+        "handle_out_frames": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "nullableString": {
+      "anyOf": [
+        { "type": "string" },
+        { "type": "null" }
+      ]
+    },
+    "candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate_id",
+        "provider_candidate_id",
+        "variant_index",
+        "seed",
+        "reason",
+        "descriptor_sha256",
+        "duration_frames",
+        "channels",
+        "bpm",
+        "key",
+        "time_signature",
+        "structure",
+        "segments",
+        "approval",
+        "provenance"
+      ],
+      "properties": {
+        "candidate_id": { "type": "string", "pattern": "^[a-zA-Z0-9._-]{1,128}$" },
+        "provider_candidate_id": { "type": "string", "minLength": 1 },
+        "variant_index": { "type": "integer", "minimum": 1, "maximum": 4 },
+        "seed": { "type": "integer" },
+        "reason": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "descriptor_sha256": { "$ref": "#/$defs/sha256" },
+        "duration_frames": { "type": "integer", "minimum": 1 },
+        "channels": { "const": 2 },
+        "bpm": { "type": "number", "minimum": 1, "maximum": 400 },
+        "key": { "type": "string", "minLength": 1 },
+        "time_signature": { "type": "string", "pattern": "^[1-9][0-9]?/[1248]$" },
+        "structure": { "enum": ["full", "seamless_loop", "intro_loop_outro"] },
+        "segments": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": { "$ref": "#/$defs/segment" }
+        },
+        "approval": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "human_approved", "decided_at", "decided_by", "reason"],
+          "properties": {
+            "status": { "enum": ["candidate", "approved", "rejected"] },
+            "human_approved": { "type": "boolean" },
+            "decided_at": { "$ref": "#/$defs/nullableString" },
+            "decided_by": { "$ref": "#/$defs/nullableString" },
+            "reason": { "$ref": "#/$defs/nullableString" }
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["provider_id", "source_kind", "descriptor_sha256", "intent_sha256", "provider_result_sha256"],
+          "properties": {
+            "provider_id": { "type": "string", "minLength": 1 },
+            "source_kind": { "type": "string", "minLength": 1 },
+            "descriptor_sha256": { "$ref": "#/$defs/sha256" },
+            "intent_sha256": { "$ref": "#/$defs/sha256" },
+            "provider_result_sha256": { "$ref": "#/$defs/sha256" }
+          }
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event_id", "sequence", "event_type", "payload", "created_at"],
+      "properties": {
+        "event_id": { "type": "string", "minLength": 1 },
+        "sequence": { "type": "integer", "minimum": 1 },
+        "event_type": { "const": "generated" },
+        "payload": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "created_at": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

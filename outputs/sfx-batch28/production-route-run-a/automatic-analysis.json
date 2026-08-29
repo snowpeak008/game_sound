@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch28-system-interaction-production-route-acceptance-v1",
+  "purpose": "single_bounded_production_route_human_acceptance",
+  "run_a_index_sha256": "3f3987c5e8359c1c3a41a7fd08b1b16a3dc64834d8697bc18e540cc285bbc608",
+  "run_b_index_sha256": "3f3987c5e8359c1c3a41a7fd08b1b16a3dc64834d8697bc18e540cc285bbc608",
+  "item_count": 4,
+  "items": [
+    {
+      "channels": 2,
+      "event_id": "confirm",
+      "expectation_zh": "两段明确上行音，表达操作成功完成；不能像错误、警告或普通通知。",
+      "expected_onset_count": 2,
+      "item_id": "production-confirm",
+      "label_zh": "确认成功",
+      "production_ready": true,
+      "qualification_payload_sha256": "b99ba13ec1d6cdec0d63cf9f450742aedd74e79ea8bca6c904ee7d7a60f959e1",
+      "raw_dsp_controls_exposed": false,
+      "registry_payload_sha256": "dd736db8174550479e0582182b019254fb51c1ff5284b662fa98005f4b9a2774",
+      "relative_path": "01-confirm.wav",
+      "resolution_engine": "standard_selection",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "style_id": "neutral_clear--balanced",
+      "target_ms": 900,
+      "audio_sha256": "5ea89ecbdd59e8bd45d1b43233ec92bd0000e38d294c3686fe3a86d16495781d",
+      "metrics": {
+        "frames": 43200,
+        "duration_ms": 900.0,
+        "peak_dbfs": -8.0,
+        "whole_file_rms_dbfs": -21.059741,
+        "active_rms_dbfs": -17.6622,
+        "active_sample_count": 39513,
+        "dc_offset_max": 7.017343132584183e-09,
+        "clip_sample_count": 0
+      },
+      "onset_window_rms_dbfs": [
+        -15.278383,
+        -15.593066
+      ],
+      "byte_stable": true,
+      "technical_passed": true
+    },
+    {
+      "channels": 2,
+      "event_id": "error",
+      "expectation_zh": "两段明确下行音，表达操作错误或失败；不能像成功确认。",
+      "expected_onset_count": 2,
+      "item_id": "production-error",
+      "label_zh": "操作错误",
+      "production_ready": true,
+      "qualification_payload_sha256": "b99ba13ec1d6cdec0d63cf9f450742aedd74e79ea8bca6c904ee7d7a60f959e1",
+      "raw_dsp_controls_exposed": false,
+      "registry_payload_sha256": "dd736db8174550479e0582182b019254fb51c1ff5284b662fa98005f4b9a2774",
+      "relative_path": "02-error.wav",
+      "resolution_engine": "standard_selection",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "style_id": "neutral_clear--balanced",
+      "target_ms": 900,
+      "audio_sha256": "d1a9c5705f3fbdbed29d2e97c598b653310a1417755cbf05c8c607537dd8d87b",
+      "metrics": {
+        "frames": 43200,
+        "duration_ms": 900.0,
+        "peak_dbfs": -8.0,
+        "whole_file_rms_dbfs": -21.050323,
+        "active_rms_dbfs": -17.640022,
+        "active_sample_count": 39397,
+        "dc_offset_max": 9.785095850626627e-09,
+        "clip_sample_count": 0
+      },
+      "onset_window_rms_dbfs": [
+        -15.516127,
+        -15.341486
+      ],
+      "byte_stable": true,
+      "technical_passed": true
+    },
+    {
+      "channels": 2,
+      "event_id": "warning",
+      "expectation_zh": "三次节奏均匀的注意提示，表达需要立即关注；不能刺耳或混乱。",
+      "expected_onset_count": 3,
+      "item_id": "production-warning",
+      "label_zh": "系统警告",
+      "production_ready": true,
+      "qualification_payload_sha256": "b99ba13ec1d6cdec0d63cf9f450742aedd74e79ea8bca6c904ee7d7a60f959e1",
+      "raw_dsp_controls_exposed": false,
+      "registry_payload_sha256": "dd736db8174550479e0582182b019254fb51c1ff5284b662fa98005f4b9a2774",
+      "relative_path": "03-warning.wav",
+      "resolution_engine": "standard_selection",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "style_id": "neutral_clear--balanced",
+      "target_ms": 1100,
+      "audio_sha256": "768a04709311259db11b55f5a5f442de47fa0d293b09597cc6c0113e8bf76c20",
+      "metrics": {
+        "frames": 52800,
+        "duration_ms": 1100.0,
+        "peak_dbfs": -8.0,
+        "whole_file_rms_dbfs": -20.405494,
+        "active_rms_dbfs": -17.250545,
+        "active_sample_count": 51068,
+        "dc_offset_max": 8.362712282122987e-09,
+        "clip_sample_count": 0
+      },
+      "onset_window_rms_dbfs": [
+        -15.741507,
+        -15.74205,
+        -15.434725
+      ],
+      "byte_stable": true,
+      "technical_passed": true
+    },
+    {
+      "channels": 2,
+      "event_id": "notification",
+      "expectation_zh": "一次轻量提示，表达有新消息或状态变化；不能像确认成功或严重警告。",
+      "expected_onset_count": 1,
+      "item_id": "production-notification",
+      "label_zh": "普通通知",
+      "production_ready": true,
+      "qualification_payload_sha256": "b99ba13ec1d6cdec0d63cf9f450742aedd74e79ea8bca6c904ee7d7a60f959e1",
+      "raw_dsp_controls_exposed": false,
+      "registry_payload_sha256": "dd736db8174550479e0582182b019254fb51c1ff5284b662fa98005f4b9a2774",
+      "relative_path": "04-notification.wav",
+      "resolution_engine": "standard_selection",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "style_id": "neutral_clear--balanced",
+      "target_ms": 800,
+      "audio_sha256": "b74784058fa64a6f63e91342e068460075efc9c46cc1498bc2e7d204be01095b",
+      "metrics": {
+        "frames": 38400,
+        "duration_ms": 800.0,
+        "peak_dbfs": -8.0,
+        "whole_file_rms_dbfs": -23.533967,
+        "active_rms_dbfs": -18.634689,
+        "active_sample_count": 24854,
+        "dc_offset_max": 6.28642737865448e-09,
+        "clip_sample_count": 0
+      },
+      "onset_window_rms_dbfs": [
+        -15.40893
+      ],
+      "byte_stable": true,
+      "technical_passed": true
+    }
+  ],
+  "summary": {
+    "production_route_binding_pass_count": 4,
+    "byte_stable_count": 4,
+    "pcm24_contract_pass_count": 4,
+    "signal_safety_pass_count": 4,
+    "duration_pass_count": 4,
+    "structure_window_pass_count": 4,
+    "automatic_gate_passed": true
+  },
+  "human_review_complete": false,
+  "qualification_granted": false
+}

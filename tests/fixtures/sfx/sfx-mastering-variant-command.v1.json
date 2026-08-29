@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.0.0",
+  "operationId": "mastering-operation-01",
+  "source": {
+    "kind": "composition",
+    "composition_id": "composition-01",
+    "revision": 1,
+    "composition_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "profile": "impact_heavy"
+}

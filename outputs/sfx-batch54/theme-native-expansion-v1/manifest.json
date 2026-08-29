@@ -1,0 +1,181 @@
+{
+  "contract": "timbre_theme_native_expansion_review_v1",
+  "status": "bounded_two_native_events_ready_pending_human",
+  "vocabulary_contract": "timbre_system_theme_vocabularies_v2",
+  "vocabulary_sha256": "e124b6347149664a1d27b3bb907a64734d826715a094cfb56d74582aa96c3436",
+  "candidate_count": 2,
+  "participating_theme_ids": [
+    "clean_digital",
+    "dry_tactile"
+  ],
+  "paused_theme_ids": [
+    "soft_resonant",
+    "warm_analog"
+  ],
+  "common_event_required": false,
+  "accepted_native_anchors_rejudged": false,
+  "hidden_retry_count": 0,
+  "production_reachable": false,
+  "automatic_quality_qualification_granted": false,
+  "items": [
+    {
+      "order": 1,
+      "item_id": "clean_digital--credential_verified--native-expansion-v1",
+      "theme_id": "clean_digital",
+      "theme_label": "清晰数字",
+      "event_id": "credential_verified",
+      "trigger": "本地凭据或授权令牌校验成功",
+      "event_outcome": "凭据已被接受，受保护操作可以继续",
+      "causal_score": [
+        "credential_mark",
+        "authorization_seal"
+      ],
+      "prominence": "medium-low, informative, non-celebratory",
+      "repetition_frequency": "occasional",
+      "success_criteria": "先听到一次短促凭据标记，随后听到稳定接受；结束明确且没有扫描或装饰尾音",
+      "forbidden_interpretations": [
+        "数据传输仍在进行",
+        "魔法技能",
+        "警报",
+        "游戏拾取",
+        "旋律成功铃"
+      ],
+      "material_palette": [
+        "低调制 FM 核心",
+        "短数字凭据标记",
+        "稳定校验尾部"
+      ],
+      "pollution_boundaries": [
+        "激光",
+        "魔法",
+        "警报",
+        "高频刺痛",
+        "连续扫描",
+        "电子游戏技能"
+      ],
+      "accepted_native_anchor": {
+        "event_id": "data_sync_completed",
+        "wav": "anchor-clean-digital-data-sync-completed.wav",
+        "wav_sha256": "9cd341d9cbb4a56a679c5fe7cef6749299b26e27fe272bfe9fac66f190f062a2",
+        "quality_tier": "exceptional",
+        "decision_confidence": "high",
+        "rejudged": false
+      },
+      "engine_id": "clean_digital_credential_v1",
+      "graph_id": "phase_marked_credential__stable_authorization_seal",
+      "engine_implementation_sha256": "f950c6db2f1a80c2a7291db25f352a4e0ee4c253c99bdbebcd19479b7af5bfe1",
+      "supported_events": [
+        "credential_verified"
+      ],
+      "architectural_gates": {
+        "credential_mark_count": 1,
+        "authorization_seal_count": 1,
+        "scan_layer_count": 0,
+        "melody_phrase_count": 0,
+        "decorative_tail_count": 0,
+        "maximum_modulation_index": 0.34
+      },
+      "wav": "01-clean_digital-credential_verified.wav",
+      "wav_sha256": "a88a96d10fa14a035c13d1dc0f6fd0b0bb73acccfb1ee5bac392d70d492e52c7",
+      "duration_ms": 580,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "sample_width_bits": 24,
+      "byte_stable_source": true,
+      "technical_metrics": {
+        "sample_peak_dbfs": -8.899134672,
+        "rms_dbfs": -21.152427942,
+        "dc_offset": -4.712e-06,
+        "active_duration_ms": 445,
+        "onset_count": 2,
+        "onset_times_ms": [
+          35,
+          175
+        ]
+      },
+      "technical_passed": true,
+      "production_qualified": false
+    },
+    {
+      "order": 2,
+      "item_id": "dry_tactile--toggle_engaged--native-expansion-v1",
+      "theme_id": "dry_tactile",
+      "theme_label": "干爽触感",
+      "event_id": "toggle_engaged",
+      "trigger": "用户将一个双态开关从关闭按到开启",
+      "event_outcome": "开关越过卡点并稳定保持在开启状态",
+      "causal_score": [
+        "control_press",
+        "detent_engage"
+      ],
+      "prominence": "low, close, tactile",
+      "repetition_frequency": "frequent",
+      "success_criteria": "先听到聚合物控件受压，再听到一次清楚的卡点咬合；不能只有孤立的一声蹬，也不能出现松散尾音",
+      "forbidden_interpretations": [
+        "敲鼓",
+        "木块掉落",
+        "抽屉滑动",
+        "金属撞击",
+        "双击",
+        "电子噪声"
+      ],
+      "material_palette": [
+        "阻尼聚合物触点",
+        "短质量体共振",
+        "单次轻闩锁"
+      ],
+      "pollution_boundaries": [
+        "翅膀",
+        "陶瓷",
+        "抽屉摩擦",
+        "枪械",
+        "散落物",
+        "鼓点节奏",
+        "电子杂音"
+      ],
+      "accepted_native_anchor": {
+        "event_id": "item_docked",
+        "wav": "anchor-dry-tactile-item-docked.wav",
+        "wav_sha256": "cf780365b3b37917165556fb9eb75367b261a0202fcf609de053e3917cada44b",
+        "quality_tier": "solid",
+        "decision_confidence": "high",
+        "rejudged": false
+      },
+      "engine_id": "dry_tactile_toggle_v1",
+      "graph_id": "damped_polymer_flex__single_over_center_detent",
+      "engine_implementation_sha256": "b3c25eca7997e6f3193b8157e4bb2fe3626ae50084b8d4ae7565df898692f659",
+      "supported_events": [
+        "toggle_engaged"
+      ],
+      "architectural_gates": {
+        "continuous_press_body_count": 1,
+        "over_center_detent_count": 1,
+        "loose_debris_layer_count": 0,
+        "ringing_metal_mode_count": 0,
+        "electronic_oscillator_count": 0,
+        "maximum_resonant_mode_hz": 780
+      },
+      "wav": "02-dry_tactile-toggle_engaged.wav",
+      "wav_sha256": "df1591ee89e22de136210b09efce5f449c06d73d77096d930d45b8044829afcc",
+      "duration_ms": 500,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "sample_width_bits": 24,
+      "byte_stable_source": true,
+      "technical_metrics": {
+        "sample_peak_dbfs": -5.893678011,
+        "rms_dbfs": -21.618108974,
+        "dc_offset": -3.587e-06,
+        "active_duration_ms": 260,
+        "onset_count": 2,
+        "onset_times_ms": [
+          40,
+          225
+        ]
+      },
+      "technical_passed": true,
+      "production_qualified": false
+    }
+  ],
+  "content_sha256": "1bceee3f6866ceac258b82a3c44bdbe6b7c275d644fd5045ef72636b49fadad0"
+}

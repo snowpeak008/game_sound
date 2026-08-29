@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-template-resolution.v1.schema.json",
+  "title": "System Interaction Template Resolution V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "requestId", "mode", "eventId", "styleId", "resolutionEngine", "registryPayloadSha256", "qualificationPayloadSha256", "eventQualificationPayloadSha256", "eventStyleOverridePayloadSha256", "eventStyleExpansionPayloadSha256", "reviewedAnchorExpansionPayloadSha256", "crossStyleSemanticScopePayloadSha256", "soundExpressionAuthorityPayloadSha256", "sonicFamilyAuthorityPayloadSha256", "productionReady", "suiteStyleStandardGranted", "rawDspControlsExposed"],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "requestId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "mode": { "enum": ["standard", "custom"] },
+    "eventId": { "enum": ["confirm", "error", "warning", "notification", "toggle_on", "toggle_off", "panel_open", "hover", "select", "progress_increment", "workflow_step_advanced", "delete_commit", "panel_close", "denied", "achievement"] },
+    "styleId": {
+      "enum": [
+        "neutral_clear--balanced", "soft_round--balanced", "crystal_tech--balanced", "mechanical_tactile--balanced",
+        "retro_pixel--balanced", "playful_bubble--balanced", "dark_cinematic--balanced", "luxury_glass--balanced",
+        "warm_analog--balanced", "minimal_zen--balanced", "arcade_punch--balanced", "holographic_air--balanced",
+        "industrial_rugged--balanced", "fantasy_rune--balanced", "bio_organic--balanced", "cyber_glitch--balanced"
+      ]
+    },
+    "resolutionEngine": { "enum": ["standard_selection", "deterministic_text_v1", "ai_structured_v1"] },
+    "registryPayloadSha256": { "const": "dd736db8174550479e0582182b019254fb51c1ff5284b662fa98005f4b9a2774" },
+    "qualificationPayloadSha256": { "const": "b99ba13ec1d6cdec0d63cf9f450742aedd74e79ea8bca6c904ee7d7a60f959e1" },
+    "eventQualificationPayloadSha256": { "const": "9a585c4194808f7d75ee6c216c459d1f84b7f569d00a2bed0933d0f6ba2c59b0" },
+    "eventStyleOverridePayloadSha256": { "const": "d7ef910bfa296f237fd92b1abca9f703cc07f548044494a60d1fb92aec2ffa2a" },
+    "eventStyleExpansionPayloadSha256": { "const": "5c96937183554b3db1a8fc5d273f66444814531d0e82cf6d77c17a80d0ba4749" },
+    "reviewedAnchorExpansionPayloadSha256": { "const": "addef019a02a524c28d8f44ba74328ca1301bc583e87c50f2afb88a28567b804" },
+    "crossStyleSemanticScopePayloadSha256": { "const": "7032638759346ab0d09d68043cae60a1c14e4d38e9f67e059b5f1f9a1541e43e" },
+    "soundExpressionAuthorityPayloadSha256": { "const": "d2e9fbfa3b65b46622c7690ff9b21c70e2bd1ce091ccaf5fa52d4c115158e3fb" },
+    "sonicFamilyAuthorityPayloadSha256": { "const": "013f4c8469c8ac7dec056f70167fec6ac42f8fd43243369d62ade02a5b5b4379" },
+    "productionReady": { "const": true },
+    "suiteStyleStandardGranted": { "const": false },
+    "rawDspControlsExposed": { "const": false }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "eventId": { "enum": ["error", "warning", "notification", "toggle_on", "toggle_off", "panel_open", "hover", "select", "progress_increment", "workflow_step_advanced", "delete_commit", "panel_close", "denied", "achievement"] } }, "required": ["eventId"] },
+      "then": { "properties": { "styleId": { "const": "neutral_clear--balanced" } } }
+    }
+  ]
+}

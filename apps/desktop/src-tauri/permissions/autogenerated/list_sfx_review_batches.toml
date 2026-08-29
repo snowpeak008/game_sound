@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-list-sfx-review-batches"
+description = "Enables the list_sfx_review_batches command without any pre-configured scope."
+commands.allow = ["list_sfx_review_batches"]
+
+[[permission]]
+identifier = "deny-list-sfx-review-batches"
+description = "Denies the list_sfx_review_batches command without any pre-configured scope."
+commands.deny = ["list_sfx_review_batches"]

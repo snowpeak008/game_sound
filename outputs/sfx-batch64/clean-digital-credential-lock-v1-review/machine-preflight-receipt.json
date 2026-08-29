@@ -1,0 +1,19 @@
+{
+  "contract": "timbre_system_interaction_candidate_preflight_v1",
+  "theme_id": "clean_digital",
+  "anchor_event_id": "data_sync_completed",
+  "candidate_event_id": "credential_verified",
+  "anchor_score_sha256": "7a83ac3bc6f0c2bdac66e1fb42fa60b395ad9b18715b1db8e812ab29be536ff1",
+  "candidate_score_sha256": "9e19b8be50bf49a16eaa574615a5df8f59279c050e7122f8ab021d2944e491e6",
+  "engine_source_sha256": "6a7a126719b1fad4eaefdbfeadab62a0bf5b02254ac1ef7ff25ac2ef8b81abee",
+  "candidate_wav_sha256": "9fdd86d6232c84e95bff218e23142436c869234079f42ef1d96cde4f77f9cad3",
+  "causal_audibility_registry_sha256": "f30bfdc097d8b2c8ea8d4c4af728dd8480d213a3e298c0b26e17b36d8fa50671",
+  "causal_phase_legibility_passed": true,
+  "causal_radiation_passed": true,
+  "detected_onset_times_ms": [
+    40
+  ],
+  "passed": true,
+  "review_pack_allowed": true,
+  "error_codes": []
+}

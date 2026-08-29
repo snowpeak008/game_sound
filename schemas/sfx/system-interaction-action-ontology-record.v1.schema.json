@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-action-ontology-record.v1.schema.json",
+  "title": "System Interaction Action Ontology Record V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract", "ontologyId", "ontologyVersion", "themeId", "actionId", "definitionSource",
+    "observableTrigger", "precondition", "causalStateTransition", "completedOutcome", "standaloneMeaning",
+    "scheduling", "audibleStructure", "reuseScope", "anchorContrasts", "lineage", "evidenceRequirements"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_system_interaction_action_ontology_record_v1" },
+    "ontologyId": { "type": "string", "pattern": "^action_ontology_[a-z][a-z0-9_]{1,159}_v1$" },
+    "ontologyVersion": { "const": 1 },
+    "themeId": { "$ref": "#/$defs/token" },
+    "actionId": { "$ref": "#/$defs/token" },
+    "definitionSource": { "const": "independent_product_outcome" },
+    "observableTrigger": { "$ref": "#/$defs/text" },
+    "precondition": { "$ref": "#/$defs/text" },
+    "causalStateTransition": { "$ref": "#/$defs/text" },
+    "completedOutcome": { "$ref": "#/$defs/text" },
+    "standaloneMeaning": { "$ref": "#/$defs/text" },
+    "scheduling": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["schedulerOwner", "coherentWithoutParentEvent", "useCases"],
+      "properties": {
+        "schedulerOwner": { "enum": ["application_event", "interaction_state_machine"] },
+        "coherentWithoutParentEvent": { "const": true },
+        "useCases": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": { "$ref": "#/$defs/useCase" }
+        }
+      }
+    },
+    "audibleStructure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["onsetRole", "bodyRole", "closureRole", "completeArcWithoutParentContext"],
+      "properties": {
+        "onsetRole": { "$ref": "#/$defs/text" },
+        "bodyRole": { "$ref": "#/$defs/text" },
+        "closureRole": { "$ref": "#/$defs/text" },
+        "completeArcWithoutParentContext": { "const": true }
+      }
+    },
+    "reuseScope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["allowedEventIds", "forbiddenEventIds"],
+      "properties": {
+        "allowedEventIds": {
+          "type": "array", "minItems": 1, "maxItems": 16, "uniqueItems": true,
+          "items": { "$ref": "#/$defs/token" }
+        },
+        "forbiddenEventIds": {
+          "type": "array", "minItems": 1, "maxItems": 16, "uniqueItems": true,
+          "items": { "$ref": "#/$defs/token" }
+        }
+      }
+    },
+    "anchorContrasts": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": { "$ref": "#/$defs/anchorContrast" }
+    },
+    "lineage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "derivedFromEventPhase", "copiedPhaseParameters", "requiresParentContext",
+        "sourceEventId", "sourcePhaseId", "sourceRendererFunction", "sourceWavSha256"
+      ],
+      "properties": {
+        "derivedFromEventPhase": { "const": false },
+        "copiedPhaseParameters": { "const": false },
+        "requiresParentContext": { "const": false },
+        "sourceEventId": { "type": "null" },
+        "sourcePhaseId": { "type": "null" },
+        "sourceRendererFunction": { "type": "null" },
+        "sourceWavSha256": { "type": "null" }
+      }
+    },
+    "evidenceRequirements": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requiredKinds", "evidenceRefs"],
+      "properties": {
+        "requiredKinds": {
+          "type": "array", "minItems": 1, "maxItems": 4, "uniqueItems": true,
+          "items": { "$ref": "#/$defs/evidenceKind" }
+        },
+        "evidenceRefs": {
+          "type": "array", "minItems": 1, "maxItems": 4,
+          "items": { "$ref": "#/$defs/evidenceRef" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}$" },
+    "functionToken": { "type": "string", "pattern": "^_?[a-z][a-z0-9_]{1,63}$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "text": { "type": "string", "minLength": 8, "maxLength": 240, "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]+$" },
+    "useCase": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["eventId", "triggerMoment", "expectedResult"],
+      "properties": {
+        "eventId": { "$ref": "#/$defs/token" },
+        "triggerMoment": { "$ref": "#/$defs/text" },
+        "expectedResult": { "$ref": "#/$defs/text" }
+      }
+    },
+    "anchorContrast": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["anchorEventId", "anchorScoreSha256", "forbiddenPhaseIds", "distinctionRationale"],
+      "properties": {
+        "anchorEventId": { "$ref": "#/$defs/token" },
+        "anchorScoreSha256": { "$ref": "#/$defs/sha256" },
+        "forbiddenPhaseIds": {
+          "type": "array", "minItems": 1, "maxItems": 3, "uniqueItems": true,
+          "items": { "$ref": "#/$defs/token" }
+        },
+        "distinctionRationale": { "$ref": "#/$defs/text" }
+      }
+    },
+    "evidenceKind": {
+      "enum": [
+        "product_behavior_reference", "scheduling_integration_reference",
+        "material_reference", "accessibility_reference"
+      ]
+    },
+    "evidenceRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "evidenceSha256", "description"],
+      "properties": {
+        "kind": { "$ref": "#/$defs/evidenceKind" },
+        "evidenceSha256": { "$ref": "#/$defs/sha256" },
+        "description": { "$ref": "#/$defs/text" }
+      }
+    }
+  }
+}

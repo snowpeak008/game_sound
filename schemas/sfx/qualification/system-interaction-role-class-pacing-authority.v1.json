@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "authority_id": "system-interaction-role-class-pacing-authority-v1",
+  "batch46_automatic_analysis_sha256": "9eec42097afeba37840e58edd4adff612091bee4958510374185def906ad19ed",
+  "batch46_review_manifest_sha256": "7e98e47bae9f416a7f89ec2ced01738f15c032d34b637530a7407c08bb3479a0",
+  "batch46_human_response_sha256": "535015a96fdf89683e73b0cb91233ca4139db7527f6ce835189e277444acaea8",
+  "global_active_ratio_rule_granted": false,
+  "machine_metrics_can_promote": false,
+  "roles": [
+    {
+      "role_class": "binary_state_change_v1",
+      "event_ids": ["toggle_on", "toggle_off"],
+      "status": "human_anchor_with_strict_direction_mirror",
+      "anchor_event_id": "toggle_on",
+      "active_ratio_permille": 559,
+      "lower_bound_permille": null,
+      "upper_bound_permille": null,
+      "target_activity_regions_ms": [[20, 120], [165, 300]],
+      "production_pacing_allowed": true,
+      "candidate_bindings": [
+        {"event_id": "toggle_on", "audio_sha256": "6d3aaacb06a1812a9a3672fbc2478d249ab04e4158aa881c7f29921993d448e9"},
+        {"event_id": "toggle_off", "audio_sha256": "04157b4ac3dff483935937b710e85ce11ab39a2d1714919afaef6f8b787cf287"}
+      ]
+    },
+    {
+      "role_class": "micro_touch_v1",
+      "event_ids": ["hover"],
+      "status": "human_qualified",
+      "anchor_event_id": "hover",
+      "active_ratio_permille": 555,
+      "lower_bound_permille": null,
+      "upper_bound_permille": null,
+      "target_activity_regions_ms": [[20, 120]],
+      "production_pacing_allowed": true,
+      "candidate_bindings": [
+        {"event_id": "hover", "audio_sha256": "a6f3303b0c2f66319934207f36e321165933ae1c8683121923aade83357c28c8"}
+      ]
+    },
+    {
+      "role_class": "discrete_progress_v1",
+      "event_ids": ["progress_increment"],
+      "status": "blocked_no_direct_anchor",
+      "anchor_event_id": null,
+      "active_ratio_permille": null,
+      "lower_bound_permille": 305,
+      "upper_bound_permille": 583,
+      "target_activity_regions_ms": [],
+      "production_pacing_allowed": false,
+      "candidate_bindings": []
+    },
+    {
+      "role_class": "multi_stage_transition_v1",
+      "event_ids": ["workflow_step_advanced"],
+      "status": "blocked_bounded_only",
+      "anchor_event_id": null,
+      "active_ratio_permille": null,
+      "lower_bound_permille": 340,
+      "upper_bound_permille": 597,
+      "target_activity_regions_ms": [],
+      "production_pacing_allowed": false,
+      "candidate_bindings": []
+    }
+  ],
+  "qualification_granted_for_unlisted_events": false
+}

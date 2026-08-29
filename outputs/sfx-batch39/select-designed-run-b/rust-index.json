@@ -1,0 +1,61 @@
+{
+  "candidate_count": 3,
+  "cuda_used": false,
+  "external_asset_used": false,
+  "generation_backend": "deterministic_rust_dsp",
+  "human_review_complete": false,
+  "items": [
+    {
+      "architecture": "rounded_upward_focus",
+      "architecture_signature": {
+        "ending_behavior": "short_dry_dissolve",
+        "envelope_topology": "slow_soft_attack_single_rounded_lobe",
+        "pitch_topology": "narrow_upward_focus_glide",
+        "source_layer_topology": "single_phase_continuous_carrier_with_quiet_octave_bloom"
+      },
+      "candidate_id": "select-candidate-a",
+      "relative_path": "01-select-candidate-a.wav",
+      "semantic_event_grammar": "one_lightweight_selection_focus_action",
+      "target_ms": 260
+    },
+    {
+      "architecture": "converging_soft_focus",
+      "architecture_signature": {
+        "ending_behavior": "unison_focus_then_soft_stop",
+        "envelope_topology": "overlapped_asymmetric_focus_window",
+        "pitch_topology": "opposed_inward_glides",
+        "source_layer_topology": "two_phase_continuous_carriers_converging_to_unison"
+      },
+      "candidate_id": "select-candidate-b",
+      "relative_path": "02-select-candidate-b.wav",
+      "semantic_event_grammar": "one_lightweight_selection_focus_action",
+      "target_ms": 300
+    },
+    {
+      "architecture": "pressed_release_curve",
+      "architecture_signature": {
+        "ending_behavior": "gentle_return_without_second_onset",
+        "envelope_topology": "soft_press_hold_release_contour",
+        "pitch_topology": "short_downward_press_then_partial_return",
+        "source_layer_topology": "single_folded_triangle_carrier_with_subtle_airless_shimmer"
+      },
+      "candidate_id": "select-candidate-c",
+      "relative_path": "03-select-candidate-c.wav",
+      "semantic_event_grammar": "one_lightweight_selection_focus_action",
+      "target_ms": 320
+    }
+  ],
+  "machine_scores_can_promote": false,
+  "model_generation_used": false,
+  "package_id": "sfx-batch39-select-designed-earcon-reopening-v1",
+  "purpose": "single_bounded_select_designed_earcon_review",
+  "python_renderer_used": false,
+  "qualification_granted": false,
+  "renderer_version": "select-designed-earcon-dsp-v1",
+  "retired_architectures": [
+    "broadband_contact_plus_modal_body",
+    "generic_click_plus_body",
+    "material_foley_hybrid"
+  ],
+  "schema_version": "1.0.0"
+}

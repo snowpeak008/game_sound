@@ -1,0 +1,56 @@
+{
+  "contract": "timbre_theme_blocker_structural_diagnostics_v1",
+  "automatic_quality_qualification": false,
+  "items": [
+    {
+      "file": "01-soft-resonant-material-repair.wav",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_ms": 560.0,
+      "active_start_ms": 40.0,
+      "active_duration_ms": 280.0,
+      "onset_count": 0,
+      "onset_times_ms": [],
+      "sample_peak_dbfs": -5.89,
+      "rms_dbfs": -23.11,
+      "spectral_centroid_hz_median": 646.6,
+      "spectral_rolloff85_hz_median": 650.0,
+      "high_band_ratio_median": 0.0
+    },
+    {
+      "file": "02-clean-digital-anchor-replacement.wav",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_ms": 620.0,
+      "active_start_ms": 30.0,
+      "active_duration_ms": 460.0,
+      "onset_count": 2,
+      "onset_times_ms": [
+        35,
+        130
+      ],
+      "sample_peak_dbfs": -6.85,
+      "rms_dbfs": -21.26,
+      "spectral_centroid_hz_median": 668.9,
+      "spectral_rolloff85_hz_median": 700.0,
+      "high_band_ratio_median": 0.0
+    },
+    {
+      "file": "04-warm-analog-causal-repair.wav",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_ms": 880.0,
+      "active_start_ms": 50.0,
+      "active_duration_ms": 740.0,
+      "onset_count": 1,
+      "onset_times_ms": [
+        555
+      ],
+      "sample_peak_dbfs": -9.77,
+      "rms_dbfs": -21.14,
+      "spectral_centroid_hz_median": 242.3,
+      "spectral_rolloff85_hz_median": 350.0,
+      "high_band_ratio_median": 0.0
+    }
+  ]
+}

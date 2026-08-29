@@ -1,0 +1,280 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/model-generated-sfx-holdout-lifecycle.v1.schema.json",
+  "title": "Timbre model-generated SFX holdout lifecycle v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "lifecycleId",
+    "gateVersion",
+    "state",
+    "custody",
+    "holdouts",
+    "revealPolicy",
+    "authority"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_model_generated_sfx_holdout_lifecycle_v1" },
+    "lifecycleId": { "$ref": "#/$defs/token" },
+    "gateVersion": { "const": "model_generated_sfx_gate_v1" },
+    "state": { "enum": ["planned_uncommitted", "committed_sealed", "revealed_once", "retired"] },
+    "custody": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requiredRole", "assignedCustodianId", "developmentAgentHasHiddenAccess"],
+      "properties": {
+        "requiredRole": { "const": "independent_human_or_external_custodian" },
+        "assignedCustodianId": { "type": ["string", "null"], "pattern": "^[a-z0-9][a-z0-9_.-]{0,127}$" },
+        "developmentAgentHasHiddenAccess": { "const": false }
+      }
+    },
+    "holdouts": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "$ref": "#/$defs/holdout" }
+    },
+    "revealPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "allowedRevealCount",
+        "requiredFrozenInputs",
+        "postRevealDisposition",
+        "amendmentRequiresNewGateVersionAndHoldout"
+      ],
+      "properties": {
+        "allowedRevealCount": { "const": 1 },
+        "requiredFrozenInputs": {
+          "const": [
+            "model_closures",
+            "training_runs",
+            "checkpoints",
+            "prompt_compiler",
+            "delivery_transform",
+            "human_schema",
+            "human_pass_predicate",
+            "gate_thresholds"
+          ]
+        },
+        "postRevealDisposition": { "const": "retire_immediately_after_single_evaluation" },
+        "amendmentRequiresNewGateVersionAndHoldout": { "const": true }
+      }
+    },
+    "authority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "trainingAuthorized",
+        "revealAuthorized",
+        "revealAuthorizationReceiptSha256",
+        "qualificationGranted",
+        "productionReachable"
+      ],
+      "properties": {
+        "trainingAuthorized": { "const": false },
+        "revealAuthorized": { "type": "boolean" },
+        "revealAuthorizationReceiptSha256": {
+          "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/sha256" }]
+        },
+        "qualificationGranted": { "const": false },
+        "productionReachable": { "const": false }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "state": { "const": "planned_uncommitted" } }, "required": ["state"] },
+      "then": {
+        "properties": {
+          "custody": {
+            "type": "object",
+            "properties": { "assignedCustodianId": { "const": null } }
+          },
+          "holdouts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "commitments": { "const": null },
+                "reveal": { "const": null },
+                "retirement": { "const": null }
+              }
+            }
+          },
+          "authority": {
+            "type": "object",
+            "properties": {
+              "revealAuthorized": { "const": false },
+              "revealAuthorizationReceiptSha256": { "const": null }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "state": { "const": "committed_sealed" } }, "required": ["state"] },
+      "then": {
+        "properties": {
+          "holdouts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "commitments": { "$ref": "#/$defs/commitments" },
+                "reveal": { "const": null },
+                "retirement": { "const": null }
+              }
+            }
+          },
+          "authority": {
+            "type": "object",
+            "properties": {
+              "revealAuthorized": { "const": false },
+              "revealAuthorizationReceiptSha256": { "const": null }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "state": { "enum": ["revealed_once", "retired"] } }, "required": ["state"] },
+      "then": {
+        "properties": {
+          "holdouts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "commitments": { "$ref": "#/$defs/commitments" },
+                "reveal": { "$ref": "#/$defs/reveal" }
+              }
+            }
+          },
+          "custody": {
+            "type": "object",
+            "properties": { "assignedCustodianId": { "type": "string" } }
+          },
+          "authority": {
+            "type": "object",
+            "properties": {
+              "revealAuthorized": { "const": true },
+              "revealAuthorizationReceiptSha256": { "$ref": "#/$defs/sha256" }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "state": { "const": "revealed_once" } }, "required": ["state"] },
+      "then": {
+        "properties": {
+          "holdouts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": { "retirement": { "const": null } }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "state": { "const": "retired" } }, "required": ["state"] },
+      "then": {
+        "properties": {
+          "holdouts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": { "retirement": { "$ref": "#/$defs/retirement" } }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_.-]{0,127}$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "holdout": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "holdoutType",
+        "domainIds",
+        "eventsOrClustersPerDomain",
+        "familiesPerEventOrCluster",
+        "providerSeedsPerFamily",
+        "slotCountPerDomain",
+        "mappingShape",
+        "commitments",
+        "reveal",
+        "retirement"
+      ],
+      "properties": {
+        "holdoutType": { "enum": ["datasetFamilyHoldout", "qualificationSpecHoldout"] },
+        "domainIds": { "const": ["ui_system_interaction", "game_magic_skill"] },
+        "eventsOrClustersPerDomain": { "const": 4 },
+        "familiesPerEventOrCluster": { "const": 2 },
+        "providerSeedsPerFamily": { "const": 3 },
+        "slotCountPerDomain": { "const": 24 },
+        "mappingShape": {
+          "const": "holdoutFamilyId_to_soundDesignSpecSha256_to_themeMaterialProfileSha256_to_threeProviderSeeds"
+        },
+        "commitments": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/commitments" }] },
+        "reveal": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/reveal" }] },
+        "retirement": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/retirement" }] }
+      }
+    },
+    "commitments": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "encryptedArchiveSha256",
+        "familyManifestCommitmentSha256",
+        "qualificationSpecSetCommitmentSha256",
+        "fullMappingCommitmentSha256",
+        "committedAtUtc"
+      ],
+      "properties": {
+        "encryptedArchiveSha256": { "$ref": "#/$defs/sha256" },
+        "familyManifestCommitmentSha256": { "$ref": "#/$defs/sha256" },
+        "qualificationSpecSetCommitmentSha256": { "$ref": "#/$defs/sha256" },
+        "fullMappingCommitmentSha256": { "$ref": "#/$defs/sha256" },
+        "committedAtUtc": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\\.[0-9]{1,9})?Z$"
+        }
+      }
+    },
+    "reveal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["revealedAtUtc", "revealedArchiveSha256", "usedSlotCountPerDomain", "commitmentsVerified"],
+      "properties": {
+        "revealedAtUtc": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\\.[0-9]{1,9})?Z$"
+        },
+        "revealedArchiveSha256": { "$ref": "#/$defs/sha256" },
+        "usedSlotCountPerDomain": { "const": 24 },
+        "commitmentsVerified": { "const": true }
+      }
+    },
+    "retirement": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["retiredAtUtc", "reason", "reuseAllowed"],
+      "properties": {
+        "retiredAtUtc": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\\.[0-9]{1,9})?Z$"
+        },
+        "reason": { "const": "single_reveal_consumed" },
+        "reuseAllowed": { "const": false }
+      }
+    }
+  }
+}

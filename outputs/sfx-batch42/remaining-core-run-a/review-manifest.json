@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch42-remaining-system-event-strict-acceptance-v1",
+  "purpose": "single_bounded_remaining_system_event_strict_acceptance",
+  "selection_rule": "all_ten_remaining_public_core_events_once_in_canonical_order_no_extension",
+  "automatic_analysis_sha256": "e695257a56f0ba1a5531839e1221b0088481de231d982177850423dd978d1c1d",
+  "item_count": 10,
+  "items": [
+    {
+      "item_id": "remaining-core-toggle_on",
+      "event_id": "toggle_on",
+      "label_zh": "开关：开启",
+      "purpose_zh": "让用户确认一个二态设置已经从关闭切换为开启。",
+      "trigger_zh": "开关状态真正提交为 ON 的瞬间，只播放一次。",
+      "sound_logic_zh": "轻触起音 → 明确向上或变亮的状态移动 → 短促稳定落位；整体应像开启而不是完成任务。",
+      "must_not_zh": "不能像错误、警告、物体掉落、连续加载或普通确认双音。",
+      "audio_path": "01-toggle_on.wav",
+      "audio_sha256": "8ee8be902aeadb7ef9cd85741907dbd2f9120f3b3f6a8b674034555b7af10d6e",
+      "technical_passed": true
+    },
+    {
+      "item_id": "remaining-core-toggle_off",
+      "event_id": "toggle_off",
+      "label_zh": "开关：关闭",
+      "purpose_zh": "让用户确认一个二态设置已经从开启切换为关闭。",
+      "trigger_zh": "开关状态真正提交为 OFF 的瞬间，只播放一次。",
+      "sound_logic_zh": "轻触起音 → 明确向下或收暗的状态移动 → 短促稳定落位；应与开启形成方向相反但同属一套控件。",
+      "must_not_zh": "不能像操作失败、危险警告、沉重撞击或音频被突然截断。",
+      "audio_path": "02-toggle_off.wav",
+      "audio_sha256": "1537ae91c5a2295a0cb4f885e70a6e37d247d3081804d5d9673b2e598698c6e4",
+      "technical_passed": true
+    },
+    {
+      "item_id": "remaining-core-panel_open",
+      "event_id": "panel_open",
+      "label_zh": "面板：打开",
+      "purpose_zh": "表达抽屉、侧栏、菜单或信息面板已经展开并可操作。",
+      "trigger_zh": "面板开始出现并最终到达展开位置的一次过渡。",
+      "sound_logic_zh": "起始触点 → 一段连续但很短的展开运动 → 柔和落位；需要听出从收拢到展开的单一动作。",
+      "must_not_zh": "不能像木头拟音、物体撞倒、普通消息、两次无关点击或无限循环。",
+      "audio_path": "03-panel_open.wav",
+      "audio_sha256": "bdf8dfec326010434d2406d7e73d5ec165d76f5b5d0728c0aa6973a274f95a32",
+      "technical_passed": true
+    },
+    {
+      "item_id": "remaining-core-panel_close",
+      "event_id": "panel_close",
+      "label_zh": "面板：关闭",
+      "purpose_zh": "表达抽屉、侧栏、菜单或信息面板已经收拢离开。",
+      "trigger_zh": "面板从展开状态退出并到达关闭位置的一次过渡。",
+      "sound_logic_zh": "开始收拢 → 连续向内/向下的短运动 → 干净终止；应与打开方向相反且没有残留尾巴。",
+      "must_not_zh": "不能像错误提示、删除、重物落地、连续三次点击或机械故障。",
+      "audio_path": "04-panel_close.wav",
+      "audio_sha256": "61132a5f03a0264a4fa57ca8e76c906e4ea4b5273cdb55cb0c01cf3043fed1eb",
+      "technical_passed": true
+    },
+    {
+      "item_id": "remaining-core-hover",
+      "event_id": "hover",
+      "label_zh": "悬停反馈",
+      "purpose_zh": "极轻地提示指针当前经过了一个可交互目标。",
+      "trigger_zh": "指针首次进入可交互区域时；快速移动经过多个目标也不应造成强干扰。",
+      "sound_logic_zh": "一次极短、低强度、边缘柔和的微小触点；立即结束，不表达提交、成功或失败。",
+      "must_not_zh": "不能像确认、选择落位、金属弹片、按键重击、消息通知或随机噪点。",
+      "audio_path": "05-hover.wav",
+      "audio_sha256": "7fa68ef164a8d74bb4c323824a43c06b2075ea6d4a28f77186d13d8035223080",
+      "technical_passed": true
+    },
+    {
+      "item_id": "remaining-core-progress_increment",
+      "event_id": "progress_increment",
+      "label_zh": "进度增加一格",
+      "purpose_zh": "提示离散进度增加了一个单位，但任务尚未完成。",
+      "trigger_zh": "进度条、计数器或分步下载每增加一个可见增量时。",
+      "sound_logic_zh": "短小移动 → 轻量落位；可以连续重复而不累积成警报，单次不能带完成庆祝感。",
+      "must_not_zh": "不能像最终完成、成就解锁、持续加载循环、错误或连续杂乱多击。",
+      "audio_path": "06-progress_increment.wav",
+      "audio_sha256": "778cefb3d4efb6e95b254bda9b5c9d8ebced3afa49fe6bffea73b32868ad9d88",
+      "technical_passed": true
+    },
+    {
+      "item_id": "remaining-core-workflow_step_advanced",
+      "event_id": "workflow_step_advanced",
+      "label_zh": "流程进入下一步",
+      "purpose_zh": "提示向导、配置或审批流程成功离开当前步骤并进入下一步骤。",
+      "trigger_zh": "下一步已经被接受并切换页面或阶段时，只播放一次。",
+      "sound_logic_zh": "明确前进运动 → 很短的阶段间隔 → 新位置落位；比进度增加更完整，但不是任务总完成。",
+      "must_not_zh": "不能像返回上一步、普通确认、完成奖励、滚动列表或无规则三连击。",
+      "audio_path": "07-workflow_step_advanced.wav",
+      "audio_sha256": "72e3a374202c662660051b36dcd0c036d4a9df6a10ec4a1fbce4a2165a35fddb",
+      "technical_passed": true
+    },
+    {
+      "item_id": "remaining-core-delete_commit",
+      "event_id": "delete_commit",
+      "label_zh": "删除已提交",
+      "purpose_zh": "表达删除操作已经不可逆地执行完成，而不是仅打开确认框。",
+      "trigger_zh": "用户确认删除且数据真正移除后的瞬间。",
+      "sound_logic_zh": "短促起音 → 内容快速消解/收缩 → 在较低位置干净终止；动作必须单向结束。",
+      "must_not_zh": "不能像严重错误、拒绝执行、面板关闭、玻璃破碎、爆炸或可撤销选择。",
+      "audio_path": "08-delete_commit.wav",
+      "audio_sha256": "4c9db776954138a893d9d3a7dbc13c8f75641bb5dd516f9d2541b43dd950fcae",
+      "technical_passed": true
+    },
+    {
+      "item_id": "remaining-core-denied",
+      "event_id": "denied",
+      "label_zh": "操作被拒绝",
+      "purpose_zh": "明确告诉用户当前操作没有执行，通常因为权限或状态不允许。",
+      "trigger_zh": "系统在执行前拒绝请求的瞬间，不代表程序出错。",
+      "sound_logic_zh": "一次尝试触点 → 明确阻挡/回绝 → 低位短终止；需要像被挡住，而不是系统崩溃。",
+      "must_not_zh": "不能像成功确认、普通错误、危险警报、门锁拟音、沉重拳击或重复责备。",
+      "audio_path": "09-denied.wav",
+      "audio_sha256": "1378ad230182849112b264dabf3a98eff9c530efd41843f908fcb242e4719c20",
+      "technical_passed": true
+    },
+    {
+      "item_id": "remaining-core-achievement",
+      "event_id": "achievement",
+      "label_zh": "成就解锁",
+      "purpose_zh": "表达一个稀有、正向、值得注意的阶段性成就已经获得。",
+      "trigger_zh": "成就条件完成并正式授予时，只播放一次。",
+      "sound_logic_zh": "多段逐步上升 → 能量持续累积 → 在清晰高位完成；应比确认更完整、更有奖励感。",
+      "must_not_zh": "不能像普通确认、消息通知、警告、未完成进度、随机旋律片段或过长音乐。",
+      "audio_path": "10-achievement.wav",
+      "audio_sha256": "448f1e3334ee2c6ca837b633ee93d418e089c6f197e89ca97fb7d59fef43b047",
+      "technical_passed": true
+    }
+  ],
+  "human_review_complete": false,
+  "qualification_granted": false
+}

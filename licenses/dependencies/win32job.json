@@ -1,0 +1,10 @@
+{
+  "component": "win32job 2.0.3",
+  "use": "safe Rust wrapper for Windows Job Objects",
+  "distribution": true,
+  "license_summary": ["MIT", "Apache-2.0"],
+  "evidence_url": "https://github.com/ohadravid/win32job-rs/tree/v2.0.3",
+  "status": "approved_for_development",
+  "release_review_required": true,
+  "security_boundary": "all unsafe Win32 FFI remains inside the audited third-party wrapper"
+}

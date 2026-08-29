@@ -1,0 +1,37 @@
+{
+  "attemptId": "attempt_a2_medium_confirm",
+  "audioBytesObserved": true,
+  "authority": {
+    "generationAuthorized": false,
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false,
+    "trainingAuthorized": false
+  },
+  "benchmarkRunId": "model_generated_sfx_round_a2_batch85_v1",
+  "contract": "timbre_model_generated_sfx_attempt_ledger_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_medium_post_trained",
+    "roundId": "a2",
+    "taskId": "confirm",
+    "trialIndex": 2
+  },
+  "failure": null,
+  "fsyncReceipt": {
+    "directoryFsyncComplete": true,
+    "persistedAtUtc": "2026-08-25T15:33:56.677Z",
+    "receiptId": "fsync_receipt_a2_medium_confirm",
+    "writeAheadRecordRawSha256": "bb3e77a825bb80bff47fa11439b54d2dc7ef2d33fe32ca2641d5c63cf37fce89"
+  },
+  "inferenceStartedDurable": true,
+  "outputDirectoryId": "output_a2_medium_confirm",
+  "overwriteAllowed": false,
+  "predecessorAttemptId": null,
+  "requestClosureSha256": "8cb717da7dc1eaee055d09d6a840dd496ffeb4a05413df7a8bba47ce78b23ab1",
+  "requestFingerprint": "5b3bedea3dc2487df43055f4b1672fce6b91b48d9b2002f581dbb46641357403",
+  "runtimeClosureSha256": "8bf4df8effe20d7ef13bfd3b7e1f0f579b907549b9ff0d0110b17f3846fe9fb0",
+  "scopeId": "ui_system_interaction",
+  "seed": 709246043,
+  "state": "succeeded",
+  "writeOnce": true
+}

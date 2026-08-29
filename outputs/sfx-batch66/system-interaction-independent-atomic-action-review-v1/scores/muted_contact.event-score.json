@@ -1,0 +1,35 @@
+{
+  "contract": "timbre_system_sound_event_score_v1",
+  "theme_id": "dry_tactile",
+  "event_id": "muted_contact",
+  "anchor_event_id": "item_docked",
+  "engine_render_function": "render_muted_contact_action",
+  "engine_source_sha256": "e4f35a7155f37407d6747b4136d11dd4c2d3bec3c786cf30773ea9f1c923de0a",
+  "phase_topology": "continuous_state_transition",
+  "phases": [
+    {
+      "phase_id": "muted_contact",
+      "causal_role": "action",
+      "source_kind": "modal_resonator",
+      "source_role": "primary_causal_body",
+      "entry_behavior": "onset",
+      "material_motion": "compliant_surface_compresses_and_settles",
+      "state_model_id": "muted_contact_state",
+      "start_ms": 30,
+      "duration_ms": 210,
+      "noise_weight_milli": 0,
+      "render_functions": [
+        "_render_muted_contact_action"
+      ]
+    }
+  ],
+  "transitions": [],
+  "declared_topology_change_dimensions": [
+    "phase_count",
+    "phase_topology",
+    "source_mechanism",
+    "energy_transfer",
+    "material_motion"
+  ],
+  "frozen_noise_seed": null
+}

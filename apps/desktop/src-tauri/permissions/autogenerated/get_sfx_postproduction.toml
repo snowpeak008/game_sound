@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-get-sfx-postproduction"
+description = "Enables the get_sfx_postproduction command without any pre-configured scope."
+commands.allow = ["get_sfx_postproduction"]
+
+[[permission]]
+identifier = "deny-get-sfx-postproduction"
+description = "Denies the get_sfx_postproduction command without any pre-configured scope."
+commands.deny = ["get_sfx_postproduction"]

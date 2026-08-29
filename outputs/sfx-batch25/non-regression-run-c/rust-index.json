@@ -1,0 +1,87 @@
+{
+  "external_asset_used": false,
+  "generation_backend": "deterministic_rust_dsp",
+  "human_review_complete": false,
+  "item_count": 8,
+  "items": [
+    {
+      "architecture": "frozen_batch24_baseline",
+      "event_id": "hover",
+      "label_zh": "悬停提示",
+      "pair_id": "hover-non-regression",
+      "relative_path": "01-hover-A.wav",
+      "side": "A",
+      "source_identity": "01-hover-A.wav"
+    },
+    {
+      "architecture": "deterministic_rust_dsp_non_regression_v1",
+      "event_id": "hover",
+      "label_zh": "悬停提示",
+      "pair_id": "hover-non-regression",
+      "relative_path": "02-hover-B.wav",
+      "side": "B",
+      "source_identity": "system-interaction-non-regression-dsp-v2:hover"
+    },
+    {
+      "architecture": "frozen_batch24_baseline",
+      "event_id": "select",
+      "label_zh": "按下选择",
+      "pair_id": "select-non-regression",
+      "relative_path": "03-select-A.wav",
+      "side": "A",
+      "source_identity": "03-select-A.wav"
+    },
+    {
+      "architecture": "deterministic_rust_dsp_non_regression_v1",
+      "event_id": "select",
+      "label_zh": "按下选择",
+      "pair_id": "select-non-regression",
+      "relative_path": "04-select-B.wav",
+      "side": "B",
+      "source_identity": "system-interaction-non-regression-dsp-v2:select"
+    },
+    {
+      "architecture": "frozen_batch24_baseline",
+      "event_id": "progress_increment",
+      "label_zh": "进度增加一格",
+      "pair_id": "progress-increment-non-regression",
+      "relative_path": "05-progress_increment-A.wav",
+      "side": "A",
+      "source_identity": "05-progress_increment-A.wav"
+    },
+    {
+      "architecture": "deterministic_rust_dsp_non_regression_v1",
+      "event_id": "progress_increment",
+      "label_zh": "进度增加一格",
+      "pair_id": "progress-increment-non-regression",
+      "relative_path": "06-progress_increment-B.wav",
+      "side": "B",
+      "source_identity": "system-interaction-non-regression-dsp-v2:progress_increment"
+    },
+    {
+      "architecture": "frozen_batch24_baseline",
+      "event_id": "workflow_step_advanced",
+      "label_zh": "流程进入下一步骤",
+      "pair_id": "workflow-step-non-regression",
+      "relative_path": "07-workflow_step_advanced-A.wav",
+      "side": "A",
+      "source_identity": "07-workflow_step_advanced-A.wav"
+    },
+    {
+      "architecture": "deterministic_rust_dsp_non_regression_v1",
+      "event_id": "workflow_step_advanced",
+      "label_zh": "流程进入下一步骤",
+      "pair_id": "workflow-step-non-regression",
+      "relative_path": "08-workflow_step_advanced-B.wav",
+      "side": "B",
+      "source_identity": "system-interaction-non-regression-dsp-v2:workflow_step_advanced"
+    }
+  ],
+  "model_generation_used": false,
+  "package_id": "sfx-batch25-system-interaction-non-regression-v1",
+  "pair_count": 4,
+  "purpose": "single_bounded_system_interaction_non_regression_review",
+  "qualification_granted": false,
+  "renderer_version": "system-interaction-non-regression-dsp-v2",
+  "schema_version": "1.0.0"
+}

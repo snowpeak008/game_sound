@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "system-interaction-palette-calibration-review-v1",
+  "purpose": "bounded_human_palette_calibration_after_complete_automatic_gate",
+  "review_contract": "palette_calibration_v1",
+  "analysis_file_sha256": "4309618cb09093276edde868f155bbe3cc281627433d34c0b2e4937a2b44c17b",
+  "pair_count": 7,
+  "audio_item_count": 14,
+  "pairs": [
+    {
+      "pair_id": "palette-01-soft_color",
+      "palette_id": "soft_color",
+      "palette_label_zh": "柔化",
+      "palette_definition_zh": "更圆润、更少硬边，保留清晰度",
+      "event_id": "warning",
+      "event_label_zh": "系统警告",
+      "archetype_id": "dark_cinematic",
+      "archetype_label_zh": "暗黑电影",
+      "selection_reason": "highest_automatic_similarity_risk_within_palette",
+      "risk_absolute_correlation": 0.992704562566864,
+      "risk_relative_rms_delta": 0.12427745546927196,
+      "balanced": {
+        "style_id": "dark_cinematic--balanced",
+        "relative_path": "audio/01-soft_color-A-balanced.wav",
+        "sha256": "146ce0d6a98e86ba76529eb1a31bfabcfaef805c376bbe11b243681d10ede696"
+      },
+      "candidate": {
+        "style_id": "dark_cinematic--soft_color",
+        "relative_path": "audio/01-soft_color-B-candidate.wav",
+        "sha256": "1070b60707b65f6ffc735a9617dbb72f0a29bbef229ba08f843a0be8d8f66b99"
+      }
+    },
+    {
+      "pair_id": "palette-02-bright_color",
+      "palette_id": "bright_color",
+      "palette_label_zh": "明亮",
+      "palette_definition_zh": "更明亮、更清脆，但不能刺耳",
+      "event_id": "warning",
+      "event_label_zh": "系统警告",
+      "archetype_id": "industrial_rugged",
+      "archetype_label_zh": "工业硬朗",
+      "selection_reason": "highest_automatic_similarity_risk_within_palette",
+      "risk_absolute_correlation": 0.9997158559953853,
+      "risk_relative_rms_delta": 0.02387201588795219,
+      "balanced": {
+        "style_id": "industrial_rugged--balanced",
+        "relative_path": "audio/02-bright_color-A-balanced.wav",
+        "sha256": "0d0d02abbd10ba847b9716f647a0d6a1c7f82599b2152cf0c0fbbed20f24a590"
+      },
+      "candidate": {
+        "style_id": "industrial_rugged--bright_color",
+        "relative_path": "audio/02-bright_color-B-candidate.wav",
+        "sha256": "28f1be8e34a73ecfd74b961a9df1f01eaff127c4f7958924a1d331b90403d68d"
+      }
+    },
+    {
+      "pair_id": "palette-03-dark_color",
+      "palette_id": "dark_color",
+      "palette_label_zh": "深色",
+      "palette_definition_zh": "更暗、更厚，不能浑浊",
+      "event_id": "warning",
+      "event_label_zh": "系统警告",
+      "archetype_id": "fantasy_rune",
+      "archetype_label_zh": "幻想符文",
+      "selection_reason": "highest_automatic_similarity_risk_within_palette",
+      "risk_absolute_correlation": 0.9984105457470989,
+      "risk_relative_rms_delta": 0.05753156260990564,
+      "balanced": {
+        "style_id": "fantasy_rune--balanced",
+        "relative_path": "audio/03-dark_color-A-balanced.wav",
+        "sha256": "b984fc167d1f738c24425cb5fa4c812556ab166ca60a6ef42782b6170488b944"
+      },
+      "candidate": {
+        "style_id": "fantasy_rune--dark_color",
+        "relative_path": "audio/03-dark_color-B-candidate.wav",
+        "sha256": "17018abacf6aa47306dcf516ecc86b23ce3abebe94d5e0be615f3251e555b74d"
+      }
+    },
+    {
+      "pair_id": "palette-04-compact",
+      "palette_id": "compact",
+      "palette_label_zh": "紧凑",
+      "palette_definition_zh": "更短、更窄、更利落",
+      "event_id": "warning",
+      "event_label_zh": "系统警告",
+      "archetype_id": "retro_pixel",
+      "archetype_label_zh": "复古像素",
+      "selection_reason": "highest_automatic_similarity_risk_within_palette",
+      "risk_absolute_correlation": 0.9968524006916657,
+      "risk_relative_rms_delta": 0.10248715484578404,
+      "balanced": {
+        "style_id": "retro_pixel--balanced",
+        "relative_path": "audio/04-compact-A-balanced.wav",
+        "sha256": "f5dffab7c4290e5959817e8c96b5b3c7e0722d2579d2dd2316f13f4c32df6d5f"
+      },
+      "candidate": {
+        "style_id": "retro_pixel--compact",
+        "relative_path": "audio/04-compact-B-candidate.wav",
+        "sha256": "7cf6bd49de5a6f119bb4562f2a84b6d7e442c3e51b6d78a1f6be0e41e03bd2eb"
+      }
+    },
+    {
+      "pair_id": "palette-05-spacious",
+      "palette_id": "spacious",
+      "palette_label_zh": "宽阔",
+      "palette_definition_zh": "空间更宽、尾部更舒展，事件仍清楚",
+      "event_id": "warning",
+      "event_label_zh": "系统警告",
+      "archetype_id": "soft_round",
+      "archetype_label_zh": "柔和圆润",
+      "selection_reason": "highest_automatic_similarity_risk_within_palette",
+      "risk_absolute_correlation": 0.996462371543538,
+      "risk_relative_rms_delta": 0.10228131579913513,
+      "balanced": {
+        "style_id": "soft_round--balanced",
+        "relative_path": "audio/05-spacious-A-balanced.wav",
+        "sha256": "6fd092c3d2ae6eaf4afe09f592a9260ee3f13dc64a39f32e9802a80847e83cad"
+      },
+      "candidate": {
+        "style_id": "soft_round--spacious",
+        "relative_path": "audio/05-spacious-B-candidate.wav",
+        "sha256": "abddbdecab20242352669740b3710efc451272de4dfa9d3275a10b4e5fbc66d9"
+      }
+    },
+    {
+      "pair_id": "palette-06-restrained",
+      "palette_id": "restrained",
+      "palette_label_zh": "克制",
+      "palette_definition_zh": "更低调、更少纹理与冲击，仍可识别",
+      "event_id": "warning",
+      "event_label_zh": "系统警告",
+      "archetype_id": "minimal_zen",
+      "archetype_label_zh": "极简禅意",
+      "selection_reason": "highest_automatic_similarity_risk_within_palette",
+      "risk_absolute_correlation": 0.9975892071046482,
+      "risk_relative_rms_delta": 0.0878344217144594,
+      "balanced": {
+        "style_id": "minimal_zen--balanced",
+        "relative_path": "audio/06-restrained-A-balanced.wav",
+        "sha256": "7990be5f40256bbb3326d5beb3e2eef14e50d7407b5e6cb38ec8c5f236c9f63f"
+      },
+      "candidate": {
+        "style_id": "minimal_zen--restrained",
+        "relative_path": "audio/06-restrained-B-candidate.wav",
+        "sha256": "e15849b8b48f72689333f15a8646274126ae0b26488c4473c74209cc1c592981"
+      }
+    },
+    {
+      "pair_id": "palette-07-expressive",
+      "palette_id": "expressive",
+      "palette_label_zh": "张扬",
+      "palette_definition_zh": "更鲜明、更有冲击和空间，但不失控",
+      "event_id": "warning",
+      "event_label_zh": "系统警告",
+      "archetype_id": "neutral_clear",
+      "archetype_label_zh": "中性清晰",
+      "selection_reason": "highest_automatic_similarity_risk_within_palette",
+      "risk_absolute_correlation": 0.9997783211122896,
+      "risk_relative_rms_delta": 0.03789215029545985,
+      "balanced": {
+        "style_id": "neutral_clear--balanced",
+        "relative_path": "audio/07-expressive-A-balanced.wav",
+        "sha256": "a834caaba62b8cf038bc37ae3750b468eb49bacf009965f4863d5c7d5f23b350"
+      },
+      "candidate": {
+        "style_id": "neutral_clear--expressive",
+        "relative_path": "audio/07-expressive-B-candidate.wav",
+        "sha256": "867065025e476d86ada7005aba6806eca270b9fe35e41e2f8d17831083786c2c"
+      }
+    }
+  ],
+  "human_review_complete": false,
+  "qualification_granted": false,
+  "machine_scores_can_promote": false
+}

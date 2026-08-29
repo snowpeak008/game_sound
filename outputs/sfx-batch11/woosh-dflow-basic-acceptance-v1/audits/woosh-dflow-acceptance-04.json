@@ -1,0 +1,82 @@
+{
+  "actions": [
+    {
+      "cutoff_hz": 35.0,
+      "type": "dc_remove_and_highpass"
+    },
+    {
+      "cutoff_hz": 16000.0,
+      "type": "lowpass"
+    },
+    {
+      "fade_in_frames": 96,
+      "fade_in_ms": 2.0,
+      "fade_out_frames": 3840,
+      "fade_out_ms": 80.0,
+      "type": "cosine_squared_fade"
+    }
+  ],
+  "audit_type": "woosh_dflow_basic_acceptance_noncommercial",
+  "cfg_milli": 4500,
+  "engine": "sony-woosh-dflow-public",
+  "final_metrics": {
+    "body_ratio": 0.567949772,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 131.47,
+    "harsh_band_ratio": 0.038166795,
+    "harsh_center_hz": 2550.0,
+    "peak_dbfs": -8.22,
+    "presence_ratio": 0.21013543,
+    "rms_dbfs": -30.966,
+    "sub_bass_ratio": 0.170265824
+  },
+  "gpu_peak_allocated_bytes": 1475276288,
+  "gpu_peak_reserved_bytes": 1499463680,
+  "group": "fantasy_scifi_skill",
+  "mastered": {
+    "bytes": 1440044,
+    "channels": 2,
+    "frames": 240000,
+    "path": "mastered/woosh-dflow-acceptance-04.mastered.wav",
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "452a592cc331076a70e19ab79c3ff1909e8d4f9603269bd4a3b79b0a7e04fd4b"
+  },
+  "model_release": "v1.0.0",
+  "prompt_sha256": "3965d6e781d549bcb2eca2d010d758f930a9c9e98102a81aa876b06f5217acaa",
+  "qualification_granted": false,
+  "raw": {
+    "bytes": 1440044,
+    "channels": 2,
+    "frames": 240000,
+    "path": "raw/woosh-dflow-acceptance-04.raw.wav",
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "c72caf0b3353f4aa49f432130fbcffa1f12add08721db6d06c1902be83bcd810"
+  },
+  "raw_metrics": {
+    "body_ratio": 0.558107495,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 131.47,
+    "harsh_band_ratio": 0.037437633,
+    "harsh_center_hz": 2550.0,
+    "peak_dbfs": -7.879,
+    "presence_ratio": 0.206542701,
+    "rms_dbfs": -30.888,
+    "sub_bass_ratio": 0.184321046
+  },
+  "renoise_milli": [
+    0,
+    500,
+    500,
+    300
+  ],
+  "runtime_revision": "f6ff658efc6d63dee9959964cd75c63415910a19",
+  "scenario_id": "charged-attack-release",
+  "schema_version": "1.0.0",
+  "seed": 181081,
+  "steps": 4,
+  "technical_failure_reasons": [],
+  "technical_passed": true,
+  "trial_id": "woosh-dflow-acceptance-04"
+}

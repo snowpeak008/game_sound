@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-render-system-interaction-template-audio"
+description = "Enables the render_system_interaction_template_audio command without any pre-configured scope."
+commands.allow = ["render_system_interaction_template_audio"]
+
+[[permission]]
+identifier = "deny-render-system-interaction-template-audio"
+description = "Denies the render_system_interaction_template_audio command without any pre-configured scope."
+commands.deny = ["render_system_interaction_template_audio"]

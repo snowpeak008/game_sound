@@ -1,0 +1,241 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/provider/tts-provider-result/v1.json",
+  "title": "TtsProviderResult v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "job_id",
+    "line_id",
+    "locale",
+    "provider_id",
+    "adapter_kind",
+    "status",
+    "audio_contract",
+    "resource_contract",
+    "preflight",
+    "provenance",
+    "take"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "job_id": { "type": "string", "pattern": "^[a-zA-Z0-9._-]{1,128}$" },
+    "line_id": { "$ref": "#/$defs/lineId" },
+    "locale": { "$ref": "#/$defs/locale" },
+    "provider_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]+$" },
+    "adapter_kind": { "enum": ["fake", "worker"] },
+    "status": { "const": "succeeded" },
+    "audio_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sample_rate_hz", "format", "channels", "output_mode"],
+      "properties": {
+        "sample_rate_hz": { "const": 48000 },
+        "format": { "const": "wav_pcm24" },
+        "channels": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 1,
+          "items": { "const": 1 }
+        },
+        "output_mode": { "enum": ["descriptor_only", "worker_wav"] }
+      }
+    },
+    "resource_contract": { "$ref": "#/$defs/resourceContract" },
+    "preflight": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "input_text_sha256",
+        "normalized_text_sha256",
+        "normalization_version",
+        "pronunciation_override_count",
+        "oov_blocked"
+      ],
+      "properties": {
+        "kind": { "enum": ["zh-text-normalization", "en-g2p-oov"] },
+        "input_text_sha256": { "$ref": "#/$defs/sha256" },
+        "normalized_text_sha256": { "$ref": "#/$defs/sha256" },
+        "normalization_version": { "type": "string", "minLength": 1 },
+        "pronunciation_override_count": { "type": "integer", "minimum": 0 },
+        "oov_blocked": { "const": false }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "input_sha256",
+        "normalized_input_sha256",
+        "parameters_sha256",
+        "provider_id",
+        "modelpack_ref",
+        "voice_preset_id",
+        "policy_version",
+        "worker_protocol_version",
+        "approval_scope",
+        "manual_gates_remaining"
+      ],
+      "properties": {
+        "input_sha256": { "$ref": "#/$defs/sha256" },
+        "normalized_input_sha256": { "$ref": "#/$defs/sha256" },
+        "parameters_sha256": { "$ref": "#/$defs/sha256" },
+        "provider_id": { "type": "string", "minLength": 1 },
+        "modelpack_ref": {
+          "anyOf": [
+            { "type": "string", "minLength": 1 },
+            { "type": "null" }
+          ]
+        },
+        "voice_preset_id": { "$ref": "#/$defs/stableKey" },
+        "policy_version": { "const": "phase3.tts-provider-result.v1" },
+        "worker_protocol_version": { "type": "string", "minLength": 1 },
+        "approval_scope": { "type": "string", "minLength": 1 },
+        "manual_gates_remaining": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "take": { "$ref": "#/$defs/takeCandidate" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "stableKey": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$"
+    },
+    "lineId": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 128,
+      "pattern": "^dlg\\.[a-z0-9][a-z0-9._-]{0,123}$"
+    },
+    "locale": { "enum": ["zh-CN", "en-US"] },
+    "safeRelativePath": {
+      "type": "string",
+      "pattern": "^(?!/)(?![A-Za-z]:)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9._/-]+$"
+    },
+    "resourceContract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requires_modelpack", "requires_gpu", "estimated_runtime_ms", "estimated_frames", "resources"],
+      "properties": {
+        "requires_modelpack": { "type": "boolean" },
+        "requires_gpu": { "type": "boolean" },
+        "estimated_runtime_ms": { "type": "integer", "minimum": 0 },
+        "estimated_frames": { "type": "integer", "minimum": 1 },
+        "resources": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["cpu_slots", "gpu_slots", "ram_mib", "vram_mib"],
+          "properties": {
+            "cpu_slots": { "type": "integer", "minimum": 0 },
+            "gpu_slots": { "type": "integer", "minimum": 0 },
+            "ram_mib": { "type": "integer", "minimum": 0 },
+            "vram_mib": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "takeCandidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate_take_id",
+        "line_id",
+        "locale",
+        "voice_preset_id",
+        "text_revision",
+        "duration_frames",
+        "sample_rate_hz",
+        "channels",
+        "seed",
+        "source_kind",
+        "output",
+        "approval",
+        "provenance"
+      ],
+      "properties": {
+        "candidate_take_id": { "type": "string", "pattern": "^take\\.[a-z0-9][a-z0-9._-]{0,122}$" },
+        "line_id": { "$ref": "#/$defs/lineId" },
+        "locale": { "$ref": "#/$defs/locale" },
+        "voice_preset_id": { "$ref": "#/$defs/stableKey" },
+        "text_revision": { "type": "integer", "minimum": 1 },
+        "duration_frames": { "type": "integer", "minimum": 1 },
+        "sample_rate_hz": { "const": 48000 },
+        "channels": { "const": 1 },
+        "seed": { "type": "integer" },
+        "source_kind": { "enum": ["fake_descriptor", "worker_wav"] },
+        "output": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["output_mode", "relative_path", "sha256", "format"],
+          "properties": {
+            "output_mode": { "enum": ["descriptor_only", "worker_wav"] },
+            "relative_path": {
+              "anyOf": [
+                { "$ref": "#/$defs/safeRelativePath" },
+                { "type": "null" }
+              ]
+            },
+            "sha256": {
+              "anyOf": [
+                { "$ref": "#/$defs/sha256" },
+                { "type": "null" }
+              ]
+            },
+            "format": { "const": "wav_pcm24" }
+          }
+        },
+        "approval": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "human_approved", "reason"],
+          "properties": {
+            "status": { "const": "candidate" },
+            "human_approved": { "const": false },
+            "reason": { "const": "requires_human_review" }
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "provider_id",
+            "adapter_kind",
+            "source_kind",
+            "algorithm",
+            "seed",
+            "input_sha256",
+            "normalized_input_sha256",
+            "voice_preset_id",
+            "modelpack_ref",
+            "release_status"
+          ],
+          "properties": {
+            "provider_id": { "type": "string", "minLength": 1 },
+            "adapter_kind": { "enum": ["fake", "worker"] },
+            "source_kind": { "enum": ["fake_descriptor", "worker_wav"] },
+            "algorithm": { "type": "string", "minLength": 1 },
+            "seed": { "type": "integer" },
+            "input_sha256": { "$ref": "#/$defs/sha256" },
+            "normalized_input_sha256": { "$ref": "#/$defs/sha256" },
+            "voice_preset_id": { "$ref": "#/$defs/stableKey" },
+            "modelpack_ref": {
+              "anyOf": [
+                { "type": "string", "minLength": 1 },
+                { "type": "null" }
+              ]
+            },
+            "release_status": { "const": "technical_candidate_not_human_approved" }
+          }
+        }
+      }
+    }
+  }
+}

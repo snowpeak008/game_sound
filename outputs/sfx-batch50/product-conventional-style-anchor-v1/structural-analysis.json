@@ -1,0 +1,74 @@
+{
+  "contract": "timbre_product_anchor_structural_diagnostics_v1",
+  "automatic_aesthetic_qualification": false,
+  "items": [
+    {
+      "file": "01-soft_resonant-setting-applied.wav",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_ms": 500.0,
+      "active_start_ms": 25.0,
+      "active_duration_ms": 295.0,
+      "onset_count": 1,
+      "onset_times_ms": [
+        25
+      ],
+      "sample_peak_dbfs": -5.89,
+      "rms_dbfs": -21.73,
+      "spectral_centroid_hz_median": 477.0,
+      "spectral_rolloff85_hz_median": 650.0,
+      "high_band_ratio_median": 0.0
+    },
+    {
+      "file": "02-clean_digital-setting-applied.wav",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_ms": 400.0,
+      "active_start_ms": 20.0,
+      "active_duration_ms": 200.0,
+      "onset_count": 1,
+      "onset_times_ms": [
+        25
+      ],
+      "sample_peak_dbfs": -6.3,
+      "rms_dbfs": -21.32,
+      "spectral_centroid_hz_median": 730.7,
+      "spectral_rolloff85_hz_median": 750.0,
+      "high_band_ratio_median": 0.0
+    },
+    {
+      "file": "03-dry_tactile-setting-applied.wav",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_ms": 340.0,
+      "active_start_ms": 15.0,
+      "active_duration_ms": 220.0,
+      "onset_count": 1,
+      "onset_times_ms": [
+        20
+      ],
+      "sample_peak_dbfs": -5.89,
+      "rms_dbfs": -22.32,
+      "spectral_centroid_hz_median": 276.1,
+      "spectral_rolloff85_hz_median": 300.0,
+      "high_band_ratio_median": 0.0
+    },
+    {
+      "file": "04-warm_analog-setting-applied.wav",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_ms": 540.0,
+      "active_start_ms": 25.0,
+      "active_duration_ms": 320.0,
+      "onset_count": 1,
+      "onset_times_ms": [
+        30
+      ],
+      "sample_peak_dbfs": -7.38,
+      "rms_dbfs": -21.24,
+      "spectral_centroid_hz_median": 350.2,
+      "spectral_rolloff85_hz_median": 500.0,
+      "high_band_ratio_median": 0.0
+    }
+  ]
+}

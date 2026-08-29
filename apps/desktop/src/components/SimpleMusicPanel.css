@@ -1,0 +1,129 @@
+.simple-music-panel {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+  background: color-mix(in srgb, var(--surface-raised) 82%, transparent);
+  border: 1px solid var(--surface-border);
+  border-radius: 12px;
+}
+
+.simple-music-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.simple-music-heading h3,
+.simple-music-heading p {
+  margin: 0;
+}
+
+.simple-music-heading h3 {
+  margin-top: 2px;
+  font-size: 1rem;
+}
+
+.simple-music-heading > div > p:last-child {
+  margin-top: 5px;
+  color: var(--text-secondary);
+  font-size: 0.72rem;
+  line-height: 1.45;
+}
+
+.simple-music-offline-badge {
+  flex: none;
+  padding: 5px 8px;
+  color: var(--status-safe);
+  background: color-mix(in srgb, var(--status-safe) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--status-safe) 34%, transparent);
+  border-radius: 999px;
+  font-size: 0.64rem;
+  font-weight: 750;
+}
+
+.simple-music-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.simple-music-form .form-field select {
+  width: 100%;
+  min-width: 0;
+  padding: 9px 30px 9px 10px;
+  color: var(--text-primary);
+  background: var(--surface-raised);
+  border: 1px solid var(--surface-border);
+  border-radius: 8px;
+}
+
+.simple-music-form .form-field select:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--surface-border) 45%, var(--accent-primary));
+}
+
+.simple-music-form .form-field select:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.simple-music-summary {
+  min-width: 0;
+  display: grid;
+  gap: 3px;
+  align-content: center;
+  color: var(--text-secondary);
+  font-size: 0.68rem;
+}
+
+.simple-music-summary strong {
+  color: var(--text-primary);
+  font-size: 0.76rem;
+}
+
+.simple-music-generate {
+  justify-self: stretch;
+}
+
+.simple-music-message {
+  margin: 0;
+  font-size: 0.72rem;
+}
+
+.simple-music-message[data-status="submitted"] {
+  color: var(--status-safe);
+}
+
+.simple-music-message[data-status="error"] {
+  padding: 9px 10px;
+  display: grid;
+  gap: 4px;
+  color: var(--meter-safe);
+  background: var(--status-error-surface);
+  border: 1px solid var(--status-error-border);
+  border-radius: 8px;
+}
+
+.simple-music-message[data-status="error"] strong {
+  color: var(--status-error-text);
+  font: 750 0.68rem ui-monospace, "Cascadia Mono", monospace;
+}
+
+.simple-music-message[data-status="error"] small {
+  color: var(--text-secondary);
+  font-size: 0.65rem;
+}
+
+@media (max-width: 720px) {
+  .simple-music-form {
+    grid-template-columns: 1fr;
+  }
+
+  .simple-music-heading {
+    display: grid;
+  }
+
+  .simple-music-offline-badge {
+    justify-self: start;
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "contract": "timbre_sa3_single_anchor_codec_human_clarification_v1",
+  "clarificationId": "human_sa3_codec_anchor_batch88_clarification_01",
+  "receivedAtUtc": "2026-08-26T06:03:05.879Z",
+  "receivedVia": "conversation",
+  "sourceHumanResponseRawSha256": "dd909f8103a8eb383b7a6923504a386404830e49898461c782c262966b6bf738",
+  "sourcePostReviewAdjudicationRawSha256": "3dbf69ab2463b1ac90824a618ded92c97a794f08273fe27aee5a000bd3d08c65",
+  "reviewPackageId": "sa3_codec_review_7db7aacb6537df12",
+  "reviewPackageSha256": "7db7aacb6537df1246cc17207a3fca6cccfd136ea5642253c400c20bb06d525b",
+  "diagnosticManifestRawSha256": "6ecbffb541909f733dfb5db0bd509b5c04527324fb1659bce162c58ae09e3538",
+  "humanRawText": "三条几乎没有差别 ，没有新增污染，但是材料是否保留我无法判断，我不知道更改了什么",
+  "clarifiedFields": {
+    "resampleOnlyTransparent": true,
+    "noNewArtifact": true,
+    "materialPreserved": "uncertain"
+  },
+  "inheritedUnchangedResponseFields": {
+    "sourceIdentityPreserved": true,
+    "temporalEnvelopePreserved": true,
+    "comfort": true,
+    "qualityTier": "exceptional",
+    "decisionConfidence": "high",
+    "notes": "几乎与原声无变化"
+  },
+  "originalResponseImmutable": true,
+  "authority": {
+    "codecGateAuthorized": false,
+    "baseCheckpointDownloadAuthorized": false,
+    "trainingAuthorized": false,
+    "qualificationGranted": false,
+    "productionReachable": false,
+    "productionReady": false
+  }
+}

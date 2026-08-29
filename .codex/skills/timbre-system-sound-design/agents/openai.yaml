@@ -1,0 +1,4 @@
+interface:
+  display_name: "Timbre System Sound Design"
+  short_description: "Design and validate independent system sound themes"
+  default_prompt: "Use $timbre-system-sound-design to design and validate an independent system sound theme."

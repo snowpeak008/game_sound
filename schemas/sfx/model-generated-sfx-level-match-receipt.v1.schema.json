@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/model-generated-sfx-level-match-receipt.v1.schema.json",
+  "title": "Model-generated SFX Level-match Receipt V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "receiptId",
+    "blindPairId",
+    "algorithm",
+    "left",
+    "right",
+    "postMatchDeltaDb",
+    "status",
+    "pairDecisionEligible",
+    "productAssetEligible",
+    "authority"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_model_generated_sfx_level_match_receipt_v1" },
+    "receiptId": { "$ref": "#/$defs/token" },
+    "blindPairId": { "$ref": "#/$defs/token" },
+    "algorithm": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["algorithmId", "sourceSha256", "gatedRmsWindowMs", "peakGuardDbfs", "toleranceDb", "maxAttenuationDb", "audibleFloorDbfs", "amplificationAllowed"],
+      "properties": {
+        "algorithmId": { "const": "full_event_gated_rms_peak_attenuation_v1" },
+        "sourceSha256": { "$ref": "#/$defs/sha256" },
+        "gatedRmsWindowMs": { "const": 10 },
+        "peakGuardDbfs": { "const": -3 },
+        "toleranceDb": { "const": 0.5 },
+        "maxAttenuationDb": { "const": 6 },
+        "audibleFloorDbfs": { "const": -42 },
+        "amplificationAllowed": { "const": false }
+      }
+    },
+    "left": { "$ref": "#/$defs/side" },
+    "right": { "$ref": "#/$defs/side" },
+    "postMatchDeltaDb": { "type": "number", "minimum": -120, "maximum": 120 },
+    "status": { "enum": ["resolved", "unresolved_level_mismatch", "unresolved_below_audible_floor"] },
+    "pairDecisionEligible": { "type": "boolean" },
+    "productAssetEligible": { "const": false },
+    "authority": { "$ref": "#/$defs/authority" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "const": "resolved" } }, "required": ["status"] },
+      "then": { "properties": { "pairDecisionEligible": { "const": true } } }
+    },
+    {
+      "if": {
+        "properties": { "status": { "enum": ["unresolved_level_mismatch", "unresolved_below_audible_floor"] } },
+        "required": ["status"]
+      },
+      "then": { "properties": { "pairDecisionEligible": { "const": false } } }
+    }
+  ],
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{2,95}$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "side": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["inputWavSha256", "outputWavSha256", "preRmsDbfs", "postRmsDbfs", "prePeakDbfs", "postPeakDbfs", "attenuationDb"],
+      "properties": {
+        "inputWavSha256": { "$ref": "#/$defs/sha256" },
+        "outputWavSha256": { "$ref": "#/$defs/sha256" },
+        "preRmsDbfs": { "type": "number", "minimum": -120, "maximum": 0 },
+        "postRmsDbfs": { "type": "number", "minimum": -120, "maximum": 0 },
+        "prePeakDbfs": { "type": "number", "minimum": -120, "maximum": 0 },
+        "postPeakDbfs": { "type": "number", "minimum": -120, "maximum": 0 },
+        "attenuationDb": { "type": "number", "minimum": -6, "maximum": 0 }
+      }
+    },
+    "authority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["qualificationGranted", "productionReachable", "productionReady"],
+      "properties": {
+        "qualificationGranted": { "const": false },
+        "productionReachable": { "const": false },
+        "productionReady": { "const": false }
+      }
+    }
+  }
+}

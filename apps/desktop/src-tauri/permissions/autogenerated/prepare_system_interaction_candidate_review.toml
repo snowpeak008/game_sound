@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-prepare-system-interaction-candidate-review"
+description = "Enables the prepare_system_interaction_candidate_review command without any pre-configured scope."
+commands.allow = ["prepare_system_interaction_candidate_review"]
+
+[[permission]]
+identifier = "deny-prepare-system-interaction-candidate-review"
+description = "Denies the prepare_system_interaction_candidate_review command without any pre-configured scope."
+commands.deny = ["prepare_system_interaction_candidate_review"]

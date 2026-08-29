@@ -1,0 +1,53 @@
+{
+  "contract": "timbre_theme_vocabulary_representative_review_v1",
+  "responses": [
+    {
+      "item_id": "soft_resonant--quiet_message_received",
+      "event_clarity": "clear",
+      "causal_coherence": "coherent",
+      "comfort": "uncomfortable",
+      "repetition": "unsuitable",
+      "production_usability": "not_usable",
+      "theme_cohesion": "cohesive",
+      "quality_tier": "reject",
+      "decision_confidence": "high",
+      "notes": "声音有浑浊感，这是风格带来的么？如果是风格带来的，那这个风格就有问题，这种风格不合适"
+    },
+    {
+      "item_id": "clean_digital--data_sync_completed",
+      "event_clarity": "clear",
+      "causal_coherence": "coherent",
+      "comfort": "comfortable",
+      "repetition": "suitable",
+      "production_usability": "usable",
+      "theme_cohesion": "cohesive",
+      "quality_tier": "exceptional",
+      "decision_confidence": "high",
+      "notes": ""
+    },
+    {
+      "item_id": "dry_tactile--item_docked",
+      "event_clarity": "clear",
+      "causal_coherence": "coherent",
+      "comfort": "comfortable",
+      "repetition": "suitable",
+      "production_usability": "usable",
+      "theme_cohesion": "cohesive",
+      "quality_tier": "solid",
+      "decision_confidence": "high",
+      "notes": ""
+    },
+    {
+      "item_id": "warm_analog--session_ready",
+      "event_clarity": "clear",
+      "causal_coherence": "incoherent",
+      "comfort": "comfortable",
+      "repetition": "suitable",
+      "production_usability": "not_usable",
+      "theme_cohesion": "cohesive",
+      "quality_tier": "reject",
+      "decision_confidence": "high",
+      "notes": "内容逻辑错误，声音风格没问题，但是内容逻辑表现有问题，"
+    }
+  ]
+}

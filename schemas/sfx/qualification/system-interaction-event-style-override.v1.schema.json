@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/qualification/system-interaction-event-style-override.v1.schema.json",
+  "title": "System Interaction Event Style Override V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "registry_id", "overrides", "machine_scores_can_promote", "qualification_granted_for_unlisted_cells"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "registry_id": { "const": "system-interaction-event-style-override-v1" },
+    "overrides": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "prefixItems": [{ "$ref": "#/$defs/notificationNeutral" }],
+      "items": false
+    },
+    "machine_scores_can_promote": { "const": false },
+    "qualification_granted_for_unlisted_cells": { "const": false }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "notificationNeutral": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event_id", "style_id", "status", "renderer_version", "reviewed_candidate_sha256", "human_response_sha256", "gain_db_milli"],
+      "properties": {
+        "event_id": { "const": "notification" },
+        "style_id": { "const": "neutral_clear--balanced" },
+        "status": { "const": "production_ready" },
+        "renderer_version": { "const": "notification-crisp-dsp-v1.1" },
+        "reviewed_candidate_sha256": { "const": "7d9fb7cab0038c4bd246636adea028393e5c1c2ed90fc6d417ff5d6869250d4b" },
+        "human_response_sha256": { "const": "7fcb6a5f658dcab89b3a5eaf4db948979e6e11cb104f443bce48de082ea74e95" },
+        "gain_db_milli": { "const": 1500 }
+      }
+    }
+  }
+}

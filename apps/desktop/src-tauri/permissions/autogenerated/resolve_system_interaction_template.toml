@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-resolve-system-interaction-template"
+description = "Enables the resolve_system_interaction_template command without any pre-configured scope."
+commands.allow = ["resolve_system_interaction_template"]
+
+[[permission]]
+identifier = "deny-resolve-system-interaction-template"
+description = "Denies the resolve_system_interaction_template command without any pre-configured scope."
+commands.deny = ["resolve_system_interaction_template"]

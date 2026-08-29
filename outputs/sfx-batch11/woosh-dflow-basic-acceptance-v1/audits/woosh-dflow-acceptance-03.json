@@ -1,0 +1,94 @@
+{
+  "actions": [
+    {
+      "cutoff_hz": 45.0,
+      "type": "dc_remove_and_highpass"
+    },
+    {
+      "cutoff_hz": 60.0,
+      "type": "adaptive_sub_bass_control"
+    },
+    {
+      "cutoff_hz": 75.0,
+      "type": "adaptive_sub_bass_control"
+    },
+    {
+      "cutoff_hz": 90.0,
+      "type": "adaptive_sub_bass_control"
+    },
+    {
+      "cutoff_hz": 14000.0,
+      "type": "lowpass"
+    },
+    {
+      "fade_in_frames": 144,
+      "fade_in_ms": 3.0,
+      "fade_out_frames": 3840,
+      "fade_out_ms": 80.0,
+      "type": "cosine_squared_fade"
+    }
+  ],
+  "audit_type": "woosh_dflow_basic_acceptance_noncommercial",
+  "cfg_milli": 4500,
+  "engine": "sony-woosh-dflow-public",
+  "final_metrics": {
+    "body_ratio": 0.543199182,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 122.681,
+    "harsh_band_ratio": 0.055586915,
+    "harsh_center_hz": 2000.0,
+    "peak_dbfs": -13.209,
+    "presence_ratio": 0.161300182,
+    "rms_dbfs": -32.432,
+    "sub_bass_ratio": 0.198790073
+  },
+  "gpu_peak_allocated_bytes": 1475276288,
+  "gpu_peak_reserved_bytes": 1499463680,
+  "group": "fantasy_scifi_skill",
+  "mastered": {
+    "bytes": 1440044,
+    "channels": 2,
+    "frames": 240000,
+    "path": "mastered/woosh-dflow-acceptance-03.mastered.wav",
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "3cdc2c39448ed9f506a73ba6dca0d6c990de97054959fbcddfda28d9da16b095"
+  },
+  "model_release": "v1.0.0",
+  "prompt_sha256": "ec08b355fc22861c8a75c362ba351e432b1f3c96708aec778e7f7b7ea2f94586",
+  "qualification_granted": false,
+  "raw": {
+    "bytes": 1440044,
+    "channels": 2,
+    "frames": 240000,
+    "path": "raw/woosh-dflow-acceptance-03.raw.wav",
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "50aac77a31e725c16fb309fb3400d1205d075631fada60443d1971d07409db3c"
+  },
+  "raw_metrics": {
+    "body_ratio": 0.194382787,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 112.427,
+    "harsh_band_ratio": 0.019377794,
+    "harsh_center_hz": 2000.0,
+    "peak_dbfs": -10.949,
+    "presence_ratio": 0.056469586,
+    "rms_dbfs": -27.764,
+    "sub_bass_ratio": 0.715194046
+  },
+  "renoise_milli": [
+    0,
+    500,
+    500,
+    300
+  ],
+  "runtime_revision": "f6ff658efc6d63dee9959964cd75c63415910a19",
+  "scenario_id": "teleport-rift",
+  "schema_version": "1.0.0",
+  "seed": 155921,
+  "steps": 4,
+  "technical_failure_reasons": [],
+  "technical_passed": true,
+  "trial_id": "woosh-dflow-acceptance-03"
+}

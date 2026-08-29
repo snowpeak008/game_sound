@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0.0",
+  "report_id": "sfx-model-quality-learning-analysis-v1",
+  "purpose": "calibration_only_not_qualification",
+  "package_sha256": "3731c4e0379235ff955493100f93f2424d78cdcc06ff06bab9c530fa6f639929",
+  "human_review_sha256": "99c64b75b9a439bb3e2c4c9346e9f7a580f88c862f28d0fa31f9525dd3c22d53",
+  "automatic_score_sha256": "72db23faaf87c2961d65f6191c4698d8514bc8e76bd46b6ff57981522cd0a9b2",
+  "sample_count": 8,
+  "human_usable_count": 1,
+  "semantic_identity_pass_count": 2,
+  "event_structure_pass_count": 2,
+  "mean_timbre_comfort": 1.25,
+  "unwanted_content_counts": {
+    "harshness": 1,
+    "noise": 6,
+    "none": 1,
+    "wrong_material": 1
+  },
+  "confusion": {
+    "signal_gate_passed": {
+      "true_positive": 1,
+      "false_positive": 7,
+      "true_negative": 0,
+      "false_negative": 0
+    },
+    "clap_gate_passed": {
+      "true_positive": 1,
+      "false_positive": 0,
+      "true_negative": 7,
+      "false_negative": 0
+    },
+    "audiobox_gate_passed": {
+      "true_positive": 1,
+      "false_positive": 7,
+      "true_negative": 0,
+      "false_negative": 0
+    },
+    "structural_gate_passed": {
+      "true_positive": 1,
+      "false_positive": 1,
+      "true_negative": 6,
+      "false_negative": 0
+    },
+    "automatic_gate_passed": {
+      "true_positive": 1,
+      "false_positive": 0,
+      "true_negative": 7,
+      "false_negative": 0
+    }
+  },
+  "rows": [
+    {
+      "token": "quality-learning-01",
+      "category": "ui",
+      "scenario_id": "ui-confirm-rising-pair",
+      "human_usable": false,
+      "semantic_identity_passed": false,
+      "event_structure_passed": false,
+      "unwanted_content": [
+        "noise"
+      ],
+      "timbre_comfort": 1,
+      "signal_gate_passed": true,
+      "clap_gate_passed": false,
+      "clap_semantic_margin": -0.3553514815866947,
+      "audiobox_gate_passed": true,
+      "audiobox_min_pq_cu": 4.765796079246998,
+      "structural_gate_passed": false,
+      "automatic_gate_passed": false
+    },
+    {
+      "token": "quality-learning-02",
+      "category": "ui",
+      "scenario_id": "ui-error-soft-double",
+      "human_usable": false,
+      "semantic_identity_passed": true,
+      "event_structure_passed": true,
+      "unwanted_content": [
+        "noise",
+        "harshness"
+      ],
+      "timbre_comfort": 1,
+      "signal_gate_passed": true,
+      "clap_gate_passed": false,
+      "clap_semantic_margin": -0.020080730319023132,
+      "audiobox_gate_passed": true,
+      "audiobox_min_pq_cu": 4.412711544023156,
+      "structural_gate_passed": true,
+      "automatic_gate_passed": false
+    },
+    {
+      "token": "quality-learning-03",
+      "category": "impact",
+      "scenario_id": "impact-wooden-crate-drop",
+      "human_usable": false,
+      "semantic_identity_passed": false,
+      "event_structure_passed": false,
+      "unwanted_content": [
+        "noise"
+      ],
+      "timbre_comfort": 1,
+      "signal_gate_passed": true,
+      "clap_gate_passed": false,
+      "clap_semantic_margin": -0.19172047078609467,
+      "audiobox_gate_passed": true,
+      "audiobox_min_pq_cu": 3.4175981605696673,
+      "structural_gate_passed": false,
+      "automatic_gate_passed": false
+    },
+    {
+      "token": "quality-learning-04",
+      "category": "impact",
+      "scenario_id": "impact-stone-block-hit",
+      "human_usable": false,
+      "semantic_identity_passed": false,
+      "event_structure_passed": false,
+      "unwanted_content": [
+        "noise"
+      ],
+      "timbre_comfort": 1,
+      "signal_gate_passed": true,
+      "clap_gate_passed": false,
+      "clap_semantic_margin": -0.3488249145448208,
+      "audiobox_gate_passed": true,
+      "audiobox_min_pq_cu": 3.3712268325185772,
+      "structural_gate_passed": false,
+      "automatic_gate_passed": false
+    },
+    {
+      "token": "quality-learning-05",
+      "category": "foley",
+      "scenario_id": "foley-leather-boot-step",
+      "human_usable": false,
+      "semantic_identity_passed": false,
+      "event_structure_passed": false,
+      "unwanted_content": [
+        "noise"
+      ],
+      "timbre_comfort": 1,
+      "signal_gate_passed": true,
+      "clap_gate_passed": false,
+      "clap_semantic_margin": -0.3193810246884823,
+      "audiobox_gate_passed": true,
+      "audiobox_min_pq_cu": 3.443348514997959,
+      "structural_gate_passed": false,
+      "automatic_gate_passed": false
+    },
+    {
+      "token": "quality-learning-06",
+      "category": "foley",
+      "scenario_id": "foley-cloth-jacket-turn",
+      "human_usable": false,
+      "semantic_identity_passed": false,
+      "event_structure_passed": false,
+      "unwanted_content": [
+        "noise"
+      ],
+      "timbre_comfort": 1,
+      "signal_gate_passed": true,
+      "clap_gate_passed": false,
+      "clap_semantic_margin": -0.3507641926407814,
+      "audiobox_gate_passed": true,
+      "audiobox_min_pq_cu": 3.297063156398534,
+      "structural_gate_passed": false,
+      "automatic_gate_passed": false
+    },
+    {
+      "token": "quality-learning-07",
+      "category": "ambience",
+      "scenario_id": "ambience-forest-light-wind",
+      "human_usable": false,
+      "semantic_identity_passed": false,
+      "event_structure_passed": false,
+      "unwanted_content": [
+        "wrong_material"
+      ],
+      "timbre_comfort": 1,
+      "signal_gate_passed": true,
+      "clap_gate_passed": false,
+      "clap_semantic_margin": -0.28863048553466797,
+      "audiobox_gate_passed": true,
+      "audiobox_min_pq_cu": 4.652586009170413,
+      "structural_gate_passed": false,
+      "automatic_gate_passed": false
+    },
+    {
+      "token": "quality-learning-08",
+      "category": "ambience",
+      "scenario_id": "ambience-machine-room-steady",
+      "human_usable": true,
+      "semantic_identity_passed": true,
+      "event_structure_passed": true,
+      "unwanted_content": [
+        "none"
+      ],
+      "timbre_comfort": 3,
+      "signal_gate_passed": true,
+      "clap_gate_passed": true,
+      "clap_semantic_margin": 0.21366935968399048,
+      "audiobox_gate_passed": true,
+      "audiobox_min_pq_cu": 4.907715953112841,
+      "structural_gate_passed": true,
+      "automatic_gate_passed": true
+    }
+  ],
+  "learned_rules": [
+    "Signal QA and Audiobox aesthetics are necessary technical/comfort checks but cannot establish semantic usability.",
+    "CLAP semantic margin rejected all seven human-unusable middle-seed samples and retained the one usable sample.",
+    "Structural checks catch most malformed discrete events but must be combined with semantic margin for noisy yet structurally plausible audio.",
+    "MOSS v2 is not suitable for short UI, impact, or foley production on this frozen suite; its only usable middle-seed result is steady machine-room ambience.",
+    "Use deterministic synthesis for tightly specified UI gestures; reserve generative providers for open, stationary textures only after category-specific qualification."
+  ],
+  "provider_decision": "do_not_advance_unchanged",
+  "qualification_granted": false,
+  "report_payload_sha256": "3045d5884cf4369bd6368d9c7a26136565a5e16472d5e1a95c1accbfac84ef89"
+}

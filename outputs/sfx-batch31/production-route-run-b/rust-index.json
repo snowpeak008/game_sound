@@ -1,0 +1,32 @@
+{
+  "event_style_expansion_payload_sha256": "5c96937183554b3db1a8fc5d273f66444814531d0e82cf6d77c17a80d0ba4749",
+  "human_response_sha256": "c17f4e8a8e52688e036c24a538f65c3d76b8efb3c94746059e95a9c284f8007a",
+  "item_count": 3,
+  "items": [
+    {
+      "event_id": "toggle_on",
+      "event_style_expansion_payload_sha256": "5c96937183554b3db1a8fc5d273f66444814531d0e82cf6d77c17a80d0ba4749",
+      "production_ready": true,
+      "relative_path": "01-toggle_on.wav",
+      "style_id": "neutral_clear--balanced"
+    },
+    {
+      "event_id": "toggle_off",
+      "event_style_expansion_payload_sha256": "5c96937183554b3db1a8fc5d273f66444814531d0e82cf6d77c17a80d0ba4749",
+      "production_ready": true,
+      "relative_path": "02-toggle_off.wav",
+      "style_id": "neutral_clear--balanced"
+    },
+    {
+      "event_id": "panel_open",
+      "event_style_expansion_payload_sha256": "5c96937183554b3db1a8fc5d273f66444814531d0e82cf6d77c17a80d0ba4749",
+      "production_ready": true,
+      "relative_path": "03-panel_open.wav",
+      "style_id": "neutral_clear--balanced"
+    }
+  ],
+  "machine_scores_can_promote": false,
+  "package_id": "sfx-batch31-toggle-panel-cell-promotion-v1",
+  "purpose": "exact_human_reviewed_cell_production_verification",
+  "schema_version": "1.0.0"
+}

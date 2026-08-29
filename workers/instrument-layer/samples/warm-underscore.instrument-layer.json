@@ -1,0 +1,231 @@
+{
+  "arrangement_policy": {
+    "all_stems_exposed_solo": false,
+    "deterministic_template": true,
+    "ensemble_or_bed_only": true,
+    "no_exposed_solo": true
+  },
+  "bpm": 80,
+  "duration_seconds": 12.0,
+  "engine": "instrument_layer",
+  "key": "C major",
+  "license_gate": {
+    "all_selected_instruments_authorized": true,
+    "catalog": "workers/instrument-render/instrument-map.csv",
+    "inventory": "workers/instrument-render/license-inventory.csv"
+  },
+  "mix": {
+    "final_peak_guard_db": -2.5,
+    "method": "per-stem RMS trim, equal-power pan, mono-safe mid-side width, linear sum, shared algorithmic reverb",
+    "metrics": {
+      "crest_db": 18.719023,
+      "duration_seconds": 12.0,
+      "peak_dbfs": -4.0,
+      "rms_dbfs": -22.719023,
+      "side_to_mid_db": -4.191417
+    },
+    "pre_reverb_peak_guard_db": -1.223714,
+    "reverb": {
+      "algorithm": "FreeVerb-style algorithmic stereo reverb",
+      "external_ir": null,
+      "nominal_tail_seconds": 4.2,
+      "parameters": {
+        "damping": 0.54,
+        "dry_level": 0.76,
+        "freeze_mode": 0.0,
+        "room_size": 0.76,
+        "wet_level": 0.3,
+        "width": 1.0
+      },
+      "pedalboard_version": "0.9.24",
+      "post_reverb_peak_guard_db": -1.192715,
+      "post_reverb_side_limit": {
+        "input_side_to_mid_db": -4.191417,
+        "limit_applied": false,
+        "maximum_side_to_mid_db": -1.723723,
+        "mono_sum_preserved": true,
+        "side_gain_db": 0.0
+      },
+      "preset": "scoring_stage",
+      "processor": "pedalboard.Reverb",
+      "tail_policy": "rendered inside requested duration; final output is frame-exact"
+    }
+  },
+  "output": {
+    "bytes": 3456104,
+    "channels": 2,
+    "frames": 576000,
+    "path": "D:\\WorkWork\\Assist\\music_and_sound\\workers\\instrument-layer\\samples\\warm-underscore.wav",
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "84faf813328ec2a7891760a8d07d50c601fb35e49d28efb4b2da7987167d5572"
+  },
+  "runtime_policy": {
+    "ace_step_access": false,
+    "caller_supplied_instrument_or_path": false,
+    "gpu_access": false,
+    "network_access": false
+  },
+  "schema_version": 1,
+  "seed": 20260808,
+  "stems": [
+    {
+      "arrangement": {
+        "end_tick": 7680,
+        "max_simultaneous_notes": 9,
+        "meter": "4/4",
+        "note_on_count": 36,
+        "tempo_bpm": 80,
+        "velocity_range": [
+          35,
+          65
+        ]
+      },
+      "arrangement_note": "Six-voice transposed chord bed with quiet inner support; no lead line.",
+      "exposed_solo": false,
+      "instrument_family": "keyboard",
+      "instrument_id": "grand-piano-bed",
+      "license_gate": {
+        "instrument_family": "keyboard",
+        "library_name": "Salamander Grand Piano",
+        "license": "CC-BY 3.0",
+        "source": "https://github.com/sfzinstruments/SalamanderGrandPiano"
+      },
+      "metrics": {
+        "crest_db": 25.659495,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -3.0,
+        "rms_dbfs": -28.659495,
+        "side_to_mid_db": -3.418508
+      },
+      "mix": {
+        "pan": -0.08,
+        "peak_guard_db": -5.235199,
+        "rms_trim_db": 20.827761,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 0.807473,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.16
+        },
+        "stereo_width": 1.16,
+        "target_rms_dbfs": -23.0
+      },
+      "render_evidence": {
+        "midi_sha256": "95db8228c0ad86b2b729f163241ebcec5d6a1c5afd4371213e3217d929aa688c",
+        "sfizz_log_sha256": "6a1c323f3f9cbb5d7eb711cc5c47a6b5e765890dd632bb384821eb110271744a",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "harmonic bed"
+    },
+    {
+      "arrangement": {
+        "end_tick": 7680,
+        "max_simultaneous_notes": 6,
+        "meter": "4/4",
+        "note_on_count": 24,
+        "tempo_bpm": 80,
+        "velocity_range": [
+          40,
+          69
+        ]
+      },
+      "arrangement_note": "Continuous six-voice transposed string body with a restrained swell arc.",
+      "exposed_solo": false,
+      "instrument_family": "strings_section",
+      "instrument_id": "strings-section-sustain",
+      "license_gate": {
+        "instrument_family": "strings_section",
+        "library_name": "VSCO2 Community Edition",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VSCO-2-CE/tree/SFZ"
+      },
+      "metrics": {
+        "crest_db": 16.966083,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -7.947424,
+        "rms_dbfs": -24.913507,
+        "side_to_mid_db": -2.991437
+      },
+      "mix": {
+        "pan": 0.1,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 11.170377,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 0.849283,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.34
+        },
+        "stereo_width": 1.34,
+        "target_rms_dbfs": -25.0
+      },
+      "render_evidence": {
+        "midi_sha256": "cea961d1aed141264f2491c8d94a42f8746719a3f1e5c82ab917aa0b218d4ac8",
+        "sfizz_log_sha256": "eea5d08bdca8ce2169464963c49942ff69ce42a5f1ff80aa61a284290de4ef54",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "warm sustained body"
+    },
+    {
+      "arrangement": {
+        "end_tick": 7680,
+        "max_simultaneous_notes": 5,
+        "meter": "4/4",
+        "note_on_count": 20,
+        "tempo_bpm": 80,
+        "velocity_range": [
+          35,
+          43
+        ]
+      },
+      "arrangement_note": "Five-voice transposed clarinet choir remains behind the harmonic bed.",
+      "exposed_solo": false,
+      "instrument_family": "woodwind_layer",
+      "instrument_id": "woodwind-clarinet-layer",
+      "license_gate": {
+        "instrument_family": "woodwind_layer",
+        "library_name": "VSCO2 Community Edition",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VSCO-2-CE/tree/SFZ"
+      },
+      "metrics": {
+        "crest_db": 12.367376,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -16.540202,
+        "rms_dbfs": -28.907578,
+        "side_to_mid_db": -8.583196
+      },
+      "mix": {
+        "pan": 0.24,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 7.643091,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 1.18,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.18
+        },
+        "stereo_width": 1.18,
+        "target_rms_dbfs": -29.0
+      },
+      "render_evidence": {
+        "midi_sha256": "9eabcd90cf137e78c7afe338b6f21620938bfe325f913902c98cef35387da2f5",
+        "sfizz_log_sha256": "793a6c62c34dc2534875a33d7651c6f20db6b86efc3ef02df8d517d94c31533a",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "soft upper-mid glue"
+    }
+  ],
+  "structure": "4",
+  "style_preset": "warm-underscore"
+}

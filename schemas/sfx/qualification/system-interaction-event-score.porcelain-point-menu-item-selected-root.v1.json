@@ -1,0 +1,46 @@
+{
+  "contract": "timbre_system_sound_event_score_v1",
+  "theme_id": "porcelain_point",
+  "event_id": "menu_item_selected",
+  "anchor_event_id": "menu_item_selected",
+  "engine_render_function": "render_porcelain_point_menu_item_selected",
+  "engine_source_sha256": "efc4e41dc36eabf46e540fc62672d6f09e5a05847a2443e15f43aa22bdf5a7dd",
+  "phase_topology": "separated_mark_then_settle",
+  "phases": [
+    {
+      "phase_id": "porcelain_pin_contact",
+      "causal_role": "contact",
+      "source_kind": "impulse_excitation",
+      "source_role": "primary_causal_body",
+      "entry_behavior": "onset",
+      "material_motion": "pin_touches_porcelain_plate",
+      "state_model_id": "porcelain_point_contact_state",
+      "start_ms": 2,
+      "duration_ms": 6,
+      "noise_weight_milli": 0,
+      "render_functions": ["_render_porcelain_pin_contact"]
+    },
+    {
+      "phase_id": "porcelain_plate_settle",
+      "causal_role": "settle",
+      "source_kind": "modal_resonator",
+      "source_role": "closure",
+      "entry_behavior": "continuous_transfer",
+      "material_motion": "plate_energy_damps_in_place",
+      "state_model_id": "porcelain_point_contact_state",
+      "start_ms": 8,
+      "duration_ms": 74,
+      "noise_weight_milli": 0,
+      "render_functions": ["_integrate_porcelain_plate_settle"]
+    }
+  ],
+  "transitions": [
+    {
+      "from": "porcelain_pin_contact",
+      "to": "porcelain_plate_settle",
+      "energy_relation": "continuous_transfer"
+    }
+  ],
+  "declared_topology_change_dimensions": [],
+  "frozen_noise_seed": null
+}

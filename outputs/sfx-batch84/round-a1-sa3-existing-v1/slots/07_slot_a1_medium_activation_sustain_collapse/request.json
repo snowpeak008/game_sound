@@ -1,0 +1,33 @@
+{
+  "attemptId": "attempt_a1_medium_activation_sustain_collapse",
+  "attemptOrdinal": 1,
+  "benchmarkId": "magic_glass_energy_shield_activation_sustain_collapse_v1",
+  "benchmarkRunId": "model_generated_sfx_round_a1_batch84_v1",
+  "contract": "timbre_model_generated_sfx_round_a1_request_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_medium_post_trained",
+    "roundId": "a1",
+    "taskId": "activation_sustain_collapse",
+    "trialIndex": 1
+  },
+  "modelRevision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+  "modelSha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+  "parameters": {
+    "cfg_scale": 1.0,
+    "duration_seconds": 2.6,
+    "mastering_profile": "general_transparent",
+    "negative_prompt": "",
+    "prompt": "TrackType: SFX, single glasslike energy shield. One field forms, holds a stable energetic surface, loses containment, and dissipates without being struck. Focused gameplay field surrounding one object with restrained space. Activation rises quickly, sustain remains stable, collapse removes energy, then a short tail ends.",
+    "seed": 1025702317,
+    "steps": 8
+  },
+  "providerId": "sa3_medium_post_trained",
+  "requestFingerprint": "f7b007950126b336bf3bb953de401a78a6106959932084b78e318c4de974261e",
+  "retryAllowed": false,
+  "runtimeClosureSha256": "a7d5637bd074f0651e435de6d497ce96263a74e6530aa7092f7a3c6a437bf084",
+  "scopeId": "game_magic_skill",
+  "semanticAndQualityNotMachineProven": true,
+  "slotId": "slot_a1_medium_activation_sustain_collapse",
+  "soundDesignSpecSha256": "4092faea6bb936393dbf3c2f28b07b0ae6f9f26a30d44a1fd98934128d93accd",
+  "textEncoderSha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3"
+}

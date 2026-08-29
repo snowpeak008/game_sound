@@ -1,0 +1,50 @@
+{
+  "contract": "timbre_model_generated_sfx_prompt_ablation_blind_delivery_v1",
+  "humanReviewComplete": false,
+  "manualReplayAllowed": true,
+  "minimumCompletedPlayCount": 1,
+  "packageId": "model_generated_sfx_prompt_ablation_blind_delivery_batch87_v1",
+  "productionReachable": false,
+  "qualificationGranted": false,
+  "reviewPageRawSha256": "192d103f0ae08eba5b7e78fbccfdd544a487f1a3f74f105c04e1f4e845bce670",
+  "scheduledRepeatRequirement": false,
+  "scopes": [
+    {
+      "balancePlanRawSha256": "89308b1d0b3a760c738ca30ed12aa3b77addc597a94f3010b4edce64f3f623b3",
+      "manualReplayAllowed": true,
+      "minimumCompletedPlayCount": 1,
+      "outerPackageCanonicalSha256": "e91b1ffa8a1473fd298f9e380f9849368c8c91fb61f786d22f541c5eee1ec6a8",
+      "outerPackageRawSha256": "f50405b7c8c1dad5c03f0570c46d9bc5e9cbba7f6330fcaead9337b2998d41fa",
+      "publicEnvelopeCanonicalSha256": "3a6be0e82c6359ed5f9e9400f31e53686401b3adbe7708010a3aa8784c432fbc",
+      "publicEnvelopeRawSha256": "06a4ca78c6e5a2bcfc6c5ff9669171d666eab490f6633bf6bbc434a396f79ddc",
+      "reviewItemCount": 2,
+      "reviewSessionId": "review_prompt_ablation_ui_batch87_v1",
+      "reviewSessionNonceRawSha256": "2f00530732a0e491897c658b74781feafaca7635e3cfad7c98a31c3b09c83f29",
+      "scheduledRepeatRequirement": false,
+      "scopeId": "ui_system_interaction",
+      "scopeLabel": "ui",
+      "sealedControlRawSha256": "f579327b219624611e0849748c2499970526b07e28c0a73232263ce120060f00",
+      "taskId": "select"
+    },
+    {
+      "balancePlanRawSha256": "a69ddd8c6980b11d1c7bdf6a03140fe216a8dbcb75cc70189c4f83ebc8d07649",
+      "manualReplayAllowed": true,
+      "minimumCompletedPlayCount": 1,
+      "outerPackageCanonicalSha256": "b7c3b5506f0a68a6592b376e508b500139170435aa79638e6c4bcfd96f2acaad",
+      "outerPackageRawSha256": "a55fd1e25f0275ad5bbe5beb891da7e7ea90ca215c341c515f37859347f67c41",
+      "publicEnvelopeCanonicalSha256": "63c00db953eb5763497f47fbbd2ff872f6dbfc721b334c09b37acd944757242a",
+      "publicEnvelopeRawSha256": "9e1b3fd3255dbf07a69356ab6aa398746d402e7d22cd013edfe5171fda391628",
+      "reviewItemCount": 2,
+      "reviewSessionId": "review_prompt_ablation_magic_batch87_v1",
+      "reviewSessionNonceRawSha256": "81ea827102eeddbf119b368519dd8e9ad0844eb62b51d8d9311f4995ca5b1ddb",
+      "scheduledRepeatRequirement": false,
+      "scopeId": "game_magic_skill",
+      "scopeLabel": "magic",
+      "sealedControlRawSha256": "6845d627f26842e2b8d6705b0e5e613632b4fb3776735f658365715cad0e4042",
+      "taskId": "charge_release_impact"
+    }
+  ],
+  "semanticAndQualityNotMachineProven": true,
+  "sourceClosureRawSha256": "ea0e13e9d0ab4380ec4ab5b9e952f2d890e21f89bc2af5ecc5c01b6395c4192a",
+  "trainingAuthorized": false
+}

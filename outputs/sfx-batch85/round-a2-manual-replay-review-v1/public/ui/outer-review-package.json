@@ -1,0 +1,14 @@
+{
+  "benchmarkManifestSha256": "bde9fd8159759eaba961e6ca127df3f2968794d823909bbc6f66352e8c52c6c1",
+  "contract": "timbre_model_generated_sfx_review_outer_package_v1",
+  "itemCount": 4,
+  "outerPackageId": "outer_a2_ui_batch85_manual_replay_v1",
+  "pairCount": 0,
+  "productionReachable": false,
+  "productionReady": false,
+  "publicEnvelopeCanonicalSha256": "8242bf272f88bde9ad1fb3a982ab9150bf4089d99c27e6ed4f4475a0ac02b3a7",
+  "reviewSessionId": "review_a2_ui_batch85_manual_replay_v1",
+  "reviewSessionNonceSha256": "5e42e593ea1e441c6b2691fe4b32162b657721b5e8ea90fdfde5f90f7bc4100a",
+  "sealedControlCanonicalSha256": "d75324fcad6765263ab7be0faeb929bc363c719f7544032fa16b25616450ab21",
+  "sealedControlRawCommitmentSha256": "cc1d21540228580e9b2b247481ad36ec6e7ed79524ac799e949d8cd5f7007b77"
+}

@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0.0",
+  "registry_sha256": "e1c2166453851458a12e292edd9e31fde50ad9e2672bbce19994e0dbe5732a73",
+  "package_id": "kenney-interface-sounds-1.0",
+  "license_id": "CC0-1.0",
+  "archive_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+  "canonicalizer": "pinned-ffmpeg-pcm-s24le-48khz-stereo-v1",
+  "item_count": 12,
+  "items": [
+    {
+      "source_relative_path": "Audio/click_001.ogg",
+      "source_sha256": "ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9",
+      "canonical_relative_path": "click_001.wav",
+      "canonical_sha256": "e3b0f93a6067d271421b6575ce00c6a2868c0d761714d180da5e5278ea02698f",
+      "metrics": {
+        "frames": 4662,
+        "duration_ms": 97.125,
+        "peak_dbfs": -4.440069,
+        "rms_dbfs": -29.409764,
+        "dc_offset_max": 0.000153383590897896,
+        "clip_sample_count": 0,
+        "spectral_centroid_hz": 255.987683,
+        "energy_ratio_above_8khz": 0.0035480923176097047
+      }
+    },
+    {
+      "source_relative_path": "Audio/click_002.ogg",
+      "source_sha256": "adcd1f4adc35f1b41bc1b5bbefeff7aa44f2f3f0d96d3199b544140c7c1e761c",
+      "canonical_relative_path": "click_002.wav",
+      "canonical_sha256": "70aeea7025e1c7cdf815a3764c8b18ff67e58ce755737f4029fd38b9e228ab8b",
+      "metrics": {
+        "frames": 558,
+        "duration_ms": 11.625,
+        "peak_dbfs": -3.854167,
+        "rms_dbfs": -19.175162,
+        "dc_offset_max": 0.0025669797774284116,
+        "clip_sample_count": 0,
+        "spectral_centroid_hz": 697.987209,
+        "energy_ratio_above_8khz": 1.74369990403549e-08
+      }
+    },
+    {
+      "source_relative_path": "Audio/select_001.ogg",
+      "source_sha256": "aec0c31ea934a35936ae0d2ab8fac8123c93aa5647f935853a58dbaf90278b7a",
+      "canonical_relative_path": "select_001.wav",
+      "canonical_sha256": "150bce1019ea1e966f988c35562eaf05e5dfbf010e200260668cf1e65405543b",
+      "metrics": {
+        "frames": 1939,
+        "duration_ms": 40.395833,
+        "peak_dbfs": -1.100406,
+        "rms_dbfs": -17.328442,
+        "dc_offset_max": 0.00010258392798279658,
+        "clip_sample_count": 0,
+        "spectral_centroid_hz": 2355.310961,
+        "energy_ratio_above_8khz": 0.000872400142604346
+      }
+    },
+    {
+      "source_relative_path": "Audio/select_002.ogg",
+      "source_sha256": "4cc6ac5341b9b2c86fef80c347de028e9ab9f2e037586ac7d9fa59a403a1c012",
+      "canonical_relative_path": "select_002.wav",
+      "canonical_sha256": "0d3002f8d0a67b2b76c9362d35f6a06c29c0ebba234ba10202dd1d6f5b0c06da",
+      "metrics": {
+        "frames": 1939,
+        "duration_ms": 40.395833,
+        "peak_dbfs": -0.865046,
+        "rms_dbfs": -15.878751,
+        "dc_offset_max": 0.0010359780944580268,
+        "clip_sample_count": 0,
+        "spectral_centroid_hz": 1178.670568,
+        "energy_ratio_above_8khz": 0.00037506926445106614
+      }
+    },
+    {
+      "source_relative_path": "Audio/select_003.ogg",
+      "source_sha256": "9a612fd2f513d52a296906b41071c990f75defe56be3bee60d2d4e2423b51b8b",
+      "canonical_relative_path": "select_003.wav",
+      "canonical_sha256": "0d9eddfaabdf78012637c75108ec0a1c05e5810d0ed15fcd13e8614ddf4109fd",
+      "metrics": {
+        "frames": 18234,
+        "duration_ms": 379.875,
+        "peak_dbfs": -3.838841,
+        "rms_dbfs": -21.777042,
+        "dc_offset_max": 1.8029368811562693e-05,
+        "clip_sample_count": 0,
+        "spectral_centroid_hz": 4259.915039,
+        "energy_ratio_above_8khz": 0.010153162893715364
+      }
+    },
+    {
+      "source_relative_path": "Audio/select_004.ogg",
+      "source_sha256": "eb6cb435f3f2ab14f85f46a2bdd9073ec511d0f1f8d8c890c6636045703a5fd4",
+      "canonical_relative_path": "select_004.wav",
+      "canonical_sha256": "b0a5015a0ea5eb85b7b36fc9bcd15bdc4041365bccdde528e168c65605bd96c1",
+      "metrics": {
+        "frames": 18234,
+        "duration_ms": 379.875,
+        "peak_dbfs": -3.749035,
+        "rms_dbfs": -22.207572,
+        "dc_offset_max": 9.264380599475161e-07,
+        "clip_sample_count": 0,
+        "spectral_centroid_hz": 2710.961836,
+        "energy_ratio_above_8khz": 0.009237266738749925
+      }
+    },
+    {
+      "source_relative_path": "Audio/tick_001.ogg",
+      "source_sha256": "9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230",
+      "canonical_relative_path": "tick_001.wav",
+      "canonical_sha256": "0133b787d1bba34fed24f72b0c2b9c6af1f8a28a45c123b2aa72c00ba55dc18c",
+      "metrics": {
+        "frames": 2160,
+        "duration_ms": 45.0,
+        "peak_dbfs": -2.47398,
+        "rms_dbfs": -24.77995,
+        "dc_offset_max": 2.7728301507455332e-06,
+        "clip_sample_count": 0,
+        "spectral_centroid_hz": 4718.732771,
+        "energy_ratio_above_8khz": 0.1734174274061683
+      }
+    },
+    {
+      "source_relative_path": "Audio/tick_002.ogg",
+      "source_sha256": "869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b",
+      "canonical_relative_path": "tick_002.wav",
+      "canonical_sha256": "43a078a1f5e351faf1ecccbf172137519599f75b249510c736bf9e22c6cec095",
+      "metrics": {
+        "frames": 976,
+        "duration_ms": 20.333333,
+        "peak_dbfs": -1.919272,
+        "rms_dbfs": -19.863559,
+        "dc_offset_max": 2.4347520265422885e-05,
+        "clip_sample_count": 0,
+        "spectral_centroid_hz": 3838.703867,
+        "energy_ratio_above_8khz": 0.0847768873917161
+      }
+    },
+    {
+      "source_relative_path": "Audio/tick_004.ogg",
+      "source_sha256": "0253d5f7d8d2afbbc370eac2a4539bb844239f0c98343e516d376b137c06d27c",
+      "canonical_relative_path": "tick_004.wav",
+      "canonical_sha256": "fa74952850a352812bcea4b580c189a28eeb03c224996e733e2552b5a4a5570d",
+      "metrics": {
+        "frames": 2648,
+        "duration_ms": 55.166667,
+        "peak_dbfs": -3.815599,
+        "rms_dbfs": -18.862296,
+        "dc_offset_max": 0.00029459766750969553,
+        "clip_sample_count": 0,
+        "spectral_centroid_hz": 3407.660711,
+        "energy_ratio_above_8khz": 0.0010038513745295953
+      }
+    },
+    {
+      "source_relative_path": "Audio/scroll_001.ogg",
+      "source_sha256": "320c6aafb2c7a503eae508dc443b72d7f7c0a317bfd16813157ed400cd04cf16",
+      "canonical_relative_path": "scroll_001.wav",
+      "canonical_sha256": "c4993c2806c2f8eff33e4b61743ab95bebfb1fb07b3d0cb01246dd83d8250b93",
+      "metrics": {
+        "frames": 48002,
+        "duration_ms": 1000.041667,
+        "peak_dbfs": -2.830484,
+        "rms_dbfs": -24.479874,
+        "dc_offset_max": 7.738819132645494e-07,
+        "clip_sample_count": 0,
+        "spectral_centroid_hz": 8936.538112,
+        "energy_ratio_above_8khz": 0.5137308034991328
+      }
+    },
+    {
+      "source_relative_path": "Audio/scroll_002.ogg",
+      "source_sha256": "6fbcda22bc45349c66f1ba4b56d6c211b12264e83667de4b9af1e4ffcef74be5",
+      "canonical_relative_path": "scroll_002.wav",
+      "canonical_sha256": "df4150bebdc26da99416c5fe1bed19645bd8b5e1f047612f068637dd8031f353",
+      "metrics": {
+        "frames": 48002,
+        "duration_ms": 1000.041667,
+        "peak_dbfs": -3.928018,
+        "rms_dbfs": -24.977756,
+        "dc_offset_max": 2.6071060697692943e-05,
+        "clip_sample_count": 0,
+        "spectral_centroid_hz": 526.360331,
+        "energy_ratio_above_8khz": 0.00021360331561631518
+      }
+    },
+    {
+      "source_relative_path": "Audio/scroll_003.ogg",
+      "source_sha256": "c2fecaa6e37c73d7141d0bd303d1c2231428d97c19ce83d50236a56804818643",
+      "canonical_relative_path": "scroll_003.wav",
+      "canonical_sha256": "caafc65cbf27714b3f51531e5dd0e7458c602191b31a8755416c65baee0f93b9",
+      "metrics": {
+        "frames": 48002,
+        "duration_ms": 1000.041667,
+        "peak_dbfs": -3.86134,
+        "rms_dbfs": -24.895752,
+        "dc_offset_max": 1.775472145578046e-05,
+        "clip_sample_count": 0,
+        "spectral_centroid_hz": 1449.775114,
+        "energy_ratio_above_8khz": 0.0016707708024408434
+      }
+    }
+  ],
+  "qualification_granted": false
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/model-generated-sfx-review-post-reveal.v1.schema.json",
+  "title": "Model-generated SFX Post-review Reveal Receipt V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "revealReceiptId",
+    "reviewSessionId",
+    "outerPackageCanonicalSha256",
+    "humanResponseRawSha256",
+    "humanResponseCanonicalSha256",
+    "revealedControlRawSha256",
+    "revealedControlCanonicalSha256",
+    "sealedControlRawCommitmentSha256",
+    "generatedAfterHumanResponse",
+    "itemMappings",
+    "derivedItemOutcomes",
+    "pairAdjudications",
+    "authority"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_model_generated_sfx_review_post_reveal_v1" },
+    "revealReceiptId": { "$ref": "#/$defs/token" },
+    "reviewSessionId": { "$ref": "#/$defs/token" },
+    "outerPackageCanonicalSha256": { "$ref": "#/$defs/sha256" },
+    "humanResponseRawSha256": { "$ref": "#/$defs/sha256" },
+    "humanResponseCanonicalSha256": { "$ref": "#/$defs/sha256" },
+    "revealedControlRawSha256": { "$ref": "#/$defs/sha256" },
+    "revealedControlCanonicalSha256": { "$ref": "#/$defs/sha256" },
+    "sealedControlRawCommitmentSha256": { "$ref": "#/$defs/sha256" },
+    "generatedAfterHumanResponse": { "const": true },
+    "itemMappings": { "type": "array", "minItems": 1, "maxItems": 48, "items": { "$ref": "#/$defs/itemMapping" } },
+    "derivedItemOutcomes": { "type": "array", "minItems": 1, "maxItems": 48, "items": { "$ref": "#/$defs/itemOutcome" } },
+    "pairAdjudications": { "type": "array", "maxItems": 24, "items": { "$ref": "#/$defs/pairAdjudication" } },
+    "authority": { "$ref": "#/$defs/authority" }
+  },
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{2,95}$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "itemMapping": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["blindItemId", "role", "attemptId", "modelIdentitySha256", "adapterSha256"],
+      "properties": {
+        "blindItemId": { "$ref": "#/$defs/token" },
+        "role": { "enum": ["plain", "adapter", "unpaired"] },
+        "attemptId": { "$ref": "#/$defs/token" },
+        "modelIdentitySha256": { "$ref": "#/$defs/sha256" },
+        "adapterSha256": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/sha256" }] }
+      }
+    },
+    "itemOutcome": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["blindItemId", "serverDerivedAllRequiredDomainFields", "humanHighQualityPass", "reasonCodes"],
+      "properties": {
+        "blindItemId": { "$ref": "#/$defs/token" },
+        "serverDerivedAllRequiredDomainFields": { "type": "boolean" },
+        "humanHighQualityPass": { "type": "boolean" },
+        "reasonCodes": { "type": "array", "maxItems": 16, "uniqueItems": true, "items": { "$ref": "#/$defs/token" } }
+      }
+    },
+    "pairAdjudication": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["blindPairId", "blindDecision", "adapterRole", "plainRole", "derivedWinner", "levelMatchStatus"],
+      "properties": {
+        "blindPairId": { "$ref": "#/$defs/token" },
+        "blindDecision": { "enum": ["blind_left", "blind_right", "tie", "both_reject"] },
+        "adapterRole": { "enum": ["left", "right"] },
+        "plainRole": { "enum": ["left", "right"] },
+        "derivedWinner": { "enum": ["adapter", "plain", "tie", "both_reject", "unresolved"] },
+        "levelMatchStatus": { "enum": ["resolved", "unresolved_level_mismatch", "unresolved_below_audible_floor"] }
+      }
+    },
+    "authority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["qualificationGranted", "productionReachable", "productionReady"],
+      "properties": {
+        "qualificationGranted": { "const": false },
+        "productionReachable": { "const": false },
+        "productionReady": { "const": false }
+      }
+    }
+  }
+}

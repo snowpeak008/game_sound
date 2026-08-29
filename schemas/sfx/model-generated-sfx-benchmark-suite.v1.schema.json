@@ -1,0 +1,436 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/model-generated-sfx-benchmark-suite.v1.schema.json",
+  "title": "Model-generated SFX Round A/B Benchmark Suite V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "suiteId",
+    "status",
+    "sourcePlanSha256",
+    "catalogAuthority",
+    "requiredProfileAuthority",
+    "domainPlans",
+    "seedPolicy",
+    "items",
+    "authority"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_model_generated_sfx_benchmark_suite_v1" },
+    "suiteId": { "const": "model_generated_sfx_round_ab_core8_v1" },
+    "status": { "const": "design_facts_frozen_generation_not_authorized" },
+    "sourcePlanSha256": { "$ref": "#/$defs/sha256" },
+    "catalogAuthority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["catalogId", "catalogVersion", "path", "rawSha256", "frozenSlotsSha256"],
+      "properties": {
+        "catalogId": { "const": "system_interaction_default_28" },
+        "catalogVersion": { "const": "1.0.0" },
+        "path": { "$ref": "#/$defs/relativePath" },
+        "rawSha256": { "$ref": "#/$defs/sha256" },
+        "frozenSlotsSha256": { "$ref": "#/$defs/sha256" }
+      }
+    },
+    "requiredProfileAuthority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["profileId", "path", "rawSha256"],
+      "properties": {
+        "profileId": { "const": "flagship_general_system_v1" },
+        "path": { "$ref": "#/$defs/relativePath" },
+        "rawSha256": { "$ref": "#/$defs/sha256" }
+      }
+    },
+    "domainPlans": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["domainPlanId", "path", "rawSha256"],
+        "properties": {
+          "domainPlanId": {
+            "enum": [
+              "model_generated_sfx_ui_core4_v1",
+              "model_generated_sfx_magic_phase_primitives4_v1"
+            ]
+          },
+          "path": { "$ref": "#/$defs/relativePath" },
+          "rawSha256": { "$ref": "#/$defs/sha256" }
+        }
+      }
+    },
+    "seedPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["a1TrialIndices", "a2TrialIndices", "roundBTrialIndices", "providerSpecificMappingStatus", "mappingAuthority"],
+      "properties": {
+        "a1TrialIndices": {
+          "type": "array",
+          "prefixItems": [{ "const": 1 }],
+          "items": false,
+          "minItems": 1,
+          "maxItems": 1
+        },
+        "a2TrialIndices": {
+          "type": "array",
+          "prefixItems": [{ "const": 2 }],
+          "items": false,
+          "minItems": 1,
+          "maxItems": 1
+        },
+        "roundBTrialIndices": {
+          "type": "array",
+          "prefixItems": [{ "const": 3 }, { "const": 4 }, { "const": 5 }],
+          "items": false,
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "providerSpecificMappingStatus": { "const": "deferred_until_exact_closures_and_batch_b_contract" },
+        "mappingAuthority": { "const": false }
+      }
+    },
+    "items": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "prefixItems": [
+        {
+          "allOf": [
+            { "$ref": "#/$defs/item" },
+            {
+              "type": "object",
+              "properties": {
+                "order": { "const": 1 },
+                "benchmarkId": { "const": "ui_select_porcelain_v1" },
+                "domainPlanId": { "const": "model_generated_sfx_ui_core4_v1" },
+                "domainId": { "const": "ui_system_interaction" },
+                "taskId": { "const": "select" }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            { "$ref": "#/$defs/item" },
+            {
+              "type": "object",
+              "properties": {
+                "order": { "const": 2 },
+                "benchmarkId": { "const": "ui_dismiss_porcelain_v1" },
+                "domainPlanId": { "const": "model_generated_sfx_ui_core4_v1" },
+                "domainId": { "const": "ui_system_interaction" },
+                "taskId": { "const": "dismiss" }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            { "$ref": "#/$defs/item" },
+            {
+              "type": "object",
+              "properties": {
+                "order": { "const": 3 },
+                "benchmarkId": { "const": "ui_confirm_light_porcelain_v1" },
+                "domainPlanId": { "const": "model_generated_sfx_ui_core4_v1" },
+                "domainId": { "const": "ui_system_interaction" },
+                "taskId": { "const": "confirm" }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            { "$ref": "#/$defs/item" },
+            {
+              "type": "object",
+              "properties": {
+                "order": { "const": 4 },
+                "benchmarkId": { "const": "ui_error_porcelain_v1" },
+                "domainPlanId": { "const": "model_generated_sfx_ui_core4_v1" },
+                "domainId": { "const": "ui_system_interaction" },
+                "taskId": { "const": "error" }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            { "$ref": "#/$defs/item" },
+            {
+              "type": "object",
+              "properties": {
+                "order": { "const": 5 },
+                "benchmarkId": { "const": "magic_arcane_crystal_charge_release_impact_v1" },
+                "domainPlanId": { "const": "model_generated_sfx_magic_phase_primitives4_v1" },
+                "domainId": { "const": "game_magic_skill" },
+                "taskId": { "const": "charge_release_impact" }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            { "$ref": "#/$defs/item" },
+            {
+              "type": "object",
+              "properties": {
+                "order": { "const": 6 },
+                "benchmarkId": { "const": "magic_firebolt_launch_travel_impact_v1" },
+                "domainPlanId": { "const": "model_generated_sfx_magic_phase_primitives4_v1" },
+                "domainId": { "const": "game_magic_skill" },
+                "taskId": { "const": "launch_travel_impact" }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            { "$ref": "#/$defs/item" },
+            {
+              "type": "object",
+              "properties": {
+                "order": { "const": 7 },
+                "benchmarkId": { "const": "magic_glass_energy_shield_activation_sustain_collapse_v1" },
+                "domainPlanId": { "const": "model_generated_sfx_magic_phase_primitives4_v1" },
+                "domainId": { "const": "game_magic_skill" },
+                "taskId": { "const": "activation_sustain_collapse" }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            { "$ref": "#/$defs/item" },
+            {
+              "type": "object",
+              "properties": {
+                "order": { "const": 8 },
+                "benchmarkId": { "const": "magic_stone_rune_summon_materialize_decay_v1" },
+                "domainPlanId": { "const": "model_generated_sfx_magic_phase_primitives4_v1" },
+                "domainId": { "const": "game_magic_skill" },
+                "taskId": { "const": "summon_materialize_decay" }
+              }
+            }
+          ]
+        }
+      ],
+      "items": false
+    },
+    "authority": { "$ref": "#/$defs/authority" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,95}$" },
+    "safeText": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 360,
+      "pattern": "^(?=.*\\S)(?![A-Za-z]:[\\\\/])(?!/)(?!\\\\\\\\)(?!.*(?:https?:\\/\\/|[;&|`$<>]|(?:^|\\s)\\.\\.[\\\\/]))[^\\u0000-\\u001F\\u007F]+$"
+    },
+    "relativePath": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 300,
+      "pattern": "^(?!/)(?![A-Za-z]:[\\\\/])(?!.*(?:^|/)\\.\\.?/)(?!.*//)[A-Za-z0-9._/-]+$"
+    },
+    "authority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["generationAuthorized", "trainingAuthorized", "qualificationGranted", "productionReachable", "productionReady"],
+      "properties": {
+        "generationAuthorized": { "const": false },
+        "trainingAuthorized": { "const": false },
+        "qualificationGranted": { "const": false },
+        "productionReachable": { "const": false },
+        "productionReady": { "const": false }
+      }
+    },
+    "intent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["contract", "outcome", "trigger", "repetitionFrequency", "prominence", "interruptionPolicy", "legacyCompatibility"],
+      "properties": {
+        "contract": { "const": "timbre_model_generated_sfx_brief_intent_v1" },
+        "outcome": { "$ref": "#/$defs/safeText" },
+        "trigger": { "$ref": "#/$defs/safeText" },
+        "repetitionFrequency": { "enum": ["frequent", "occasional", "rare"] },
+        "prominence": { "enum": ["background", "low", "medium", "foreground"] },
+        "interruptionPolicy": { "enum": ["non_interrupting", "attention_without_blocking", "foreground_action"] },
+        "legacyCompatibility": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["sfxBriefIntentSchemaRawSha256", "generationHintsAuthoritative"],
+          "properties": {
+            "sfxBriefIntentSchemaRawSha256": { "$ref": "#/$defs/sha256" },
+            "generationHintsAuthoritative": { "const": false }
+          }
+        }
+      }
+    },
+    "phase": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["phaseId", "startMs", "endMs", "role", "stateContinuity"],
+      "properties": {
+        "phaseId": { "$ref": "#/$defs/token" },
+        "startMs": { "type": "integer", "minimum": 0, "maximum": 5000 },
+        "endMs": { "type": "integer", "minimum": 1, "maximum": 5000 },
+        "role": { "enum": ["onset", "transition", "sustain", "impact", "closure", "decay"] },
+        "stateContinuity": { "enum": ["same_object", "same_skill", "terminal_transition"] }
+      }
+    },
+    "profileEnvelope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["profileId", "themeId", "identityCues", "dynamics", "perspective", "roomTail", "repetitionRisk"],
+      "properties": {
+        "profileId": { "$ref": "#/$defs/token" },
+        "themeId": { "$ref": "#/$defs/token" },
+        "identityCues": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 8,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/safeText" }
+        },
+        "dynamics": { "$ref": "#/$defs/safeText" },
+        "perspective": { "$ref": "#/$defs/safeText" },
+        "roomTail": { "$ref": "#/$defs/safeText" },
+        "repetitionRisk": { "$ref": "#/$defs/safeText" }
+      }
+    },
+    "spec": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contract",
+        "sourceObject",
+        "materialIds",
+        "motion",
+        "causalPhases",
+        "durationMs",
+        "profileEnvelope",
+        "successCriteria",
+        "forbiddenInterpretations",
+        "forbiddenContent",
+        "legacyCompatibility"
+      ],
+      "properties": {
+        "contract": { "const": "timbre_model_generated_sfx_sound_design_spec_v1" },
+        "sourceObject": { "$ref": "#/$defs/token" },
+        "materialIds": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/token" }
+        },
+        "motion": { "$ref": "#/$defs/safeText" },
+        "causalPhases": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 6,
+          "items": { "$ref": "#/$defs/phase" }
+        },
+        "durationMs": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["minimum", "target", "maximum"],
+          "properties": {
+            "minimum": { "type": "integer", "minimum": 50, "maximum": 5000 },
+            "target": { "type": "integer", "minimum": 50, "maximum": 5000 },
+            "maximum": { "type": "integer", "minimum": 50, "maximum": 5000 }
+          }
+        },
+        "profileEnvelope": { "$ref": "#/$defs/profileEnvelope" },
+        "successCriteria": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 10,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/safeText" }
+        },
+        "forbiddenInterpretations": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 16,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/safeText" }
+        },
+        "forbiddenContent": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 20,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/safeText" }
+        },
+        "legacyCompatibility": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["soundDesignSpecSchemaRawSha256", "transientBodyTailAuthoritative"],
+          "properties": {
+            "soundDesignSpecSchemaRawSha256": { "$ref": "#/$defs/sha256" },
+            "transientBodyTailAuthoritative": { "const": false }
+          }
+        }
+      }
+    },
+    "catalogBinding": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["catalogId", "catalogVersion", "slotId"],
+      "properties": {
+        "catalogId": { "const": "system_interaction_default_28" },
+        "catalogVersion": { "const": "1.0.0" },
+        "slotId": { "enum": ["select", "dismiss", "confirm_light"] }
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "order",
+        "benchmarkId",
+        "domainPlanId",
+        "domainId",
+        "taskId",
+        "sfxBriefIntent",
+        "intentSha256",
+        "soundDesignSpec",
+        "soundDesignSpecSha256",
+        "catalogBinding",
+        "catalogGapCode",
+        "providerNeutral",
+        "authority"
+      ],
+      "properties": {
+        "order": { "type": "integer", "minimum": 1, "maximum": 8 },
+        "benchmarkId": { "$ref": "#/$defs/token" },
+        "domainPlanId": {
+          "enum": [
+            "model_generated_sfx_ui_core4_v1",
+            "model_generated_sfx_magic_phase_primitives4_v1"
+          ]
+        },
+        "domainId": { "enum": ["ui_system_interaction", "game_magic_skill"] },
+        "taskId": { "$ref": "#/$defs/token" },
+        "sfxBriefIntent": { "$ref": "#/$defs/intent" },
+        "intentSha256": { "$ref": "#/$defs/sha256" },
+        "soundDesignSpec": { "$ref": "#/$defs/spec" },
+        "soundDesignSpecSha256": { "$ref": "#/$defs/sha256" },
+        "catalogBinding": { "$ref": "#/$defs/catalogBinding" },
+        "catalogGapCode": {
+          "type": ["string", "null"],
+          "enum": [null, "pure_error_slot_absent", "non_system_skill_domain"]
+        },
+        "providerNeutral": { "const": true },
+        "authority": { "$ref": "#/$defs/authority" }
+      }
+    }
+  }
+}

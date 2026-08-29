@@ -1,0 +1,9 @@
+{
+  "component": "sha2 0.11.0",
+  "use": "SHA-256 verification for ModelPack files and manifests",
+  "distribution": true,
+  "license_summary": ["MIT", "Apache-2.0"],
+  "evidence_url": "https://github.com/RustCrypto/hashes/tree/sha2-v0.11.0",
+  "status": "approved_for_development",
+  "release_review_required": true
+}

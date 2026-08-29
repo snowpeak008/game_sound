@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-11T07:00:00Z",
+  "platform": {
+    "os": "windows",
+    "architecture": "x86_64"
+  },
+  "tools": [
+    {
+      "id": "rust",
+      "name": "Rust",
+      "version": "1.88.0",
+      "source": "https://static.rust-lang.org/",
+      "sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "license_record": "licenses/toolchain/rust-1.88.0.json",
+      "archive_path": "offline-cache/toolchain/rust-1.88.0-x86_64-pc-windows-msvc.exe",
+      "selected_at": "2026-07-11T07:00:00Z",
+      "selected_by": "P0-003"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/music/music-graph-bundle.v1.schema.json",
+  "title": "MusicGraphBundle v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "bundle_id",
+    "created_at",
+    "source_candidate_id",
+    "source_descriptor_sha256",
+    "export_profile",
+    "audio_metadata",
+    "audio_variants",
+    "music_graph",
+    "quality_gate",
+    "runtime_scope",
+    "fingerprint"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "bundle_id": { "type": "string", "pattern": "^music-graph-[a-f0-9]{16}$" },
+    "created_at": { "type": "string", "minLength": 20 },
+    "source_candidate_id": { "type": "string", "minLength": 1 },
+    "source_descriptor_sha256": { "$ref": "#/$defs/sha256" },
+    "export_profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["profile_id", "fingerprint", "content_kind", "unity_import"],
+      "properties": {
+        "profile_id": { "type": "string", "pattern": "^bgm\\.[a-z0-9][a-z0-9._-]{1,96}\\.v[0-9]+$" },
+        "fingerprint": { "$ref": "#/$defs/sha256" },
+        "content_kind": { "const": "bgm" },
+        "unity_import": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["compression_format", "load_type", "loop", "quality"],
+          "properties": {
+            "compression_format": { "enum": ["pcm", "vorbis"] },
+            "load_type": { "enum": ["decompress_on_load", "compressed_in_memory", "streaming"] },
+            "loop": { "type": "boolean" },
+            "quality": { "type": "number", "minimum": 0, "maximum": 1 }
+          }
+        }
+      }
+    },
+    "audio_metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sample_rate_hz",
+        "channels",
+        "frame_count",
+        "metadata_consistent",
+        "pcm_variant_id",
+        "vorbis_variant_id"
+      ],
+      "properties": {
+        "sample_rate_hz": { "const": 48000 },
+        "channels": { "type": "integer", "minimum": 1, "maximum": 2 },
+        "frame_count": { "type": "integer", "minimum": 1 },
+        "metadata_consistent": { "const": true },
+        "pcm_variant_id": { "type": "string", "minLength": 1 },
+        "vorbis_variant_id": { "type": "string", "minLength": 1 }
+      }
+    },
+    "audio_variants": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 8,
+      "items": { "$ref": "#/$defs/audioVariant" }
+    },
+    "music_graph": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "graph_version",
+        "sample_rate_hz",
+        "duration_frames",
+        "bpm",
+        "time_signature",
+        "frames_per_beat",
+        "frames_per_bar",
+        "downbeat_frame",
+        "nodes",
+        "edges",
+        "stems",
+        "loop_metrics_report_id",
+        "stem_alignment_id"
+      ],
+      "properties": {
+        "graph_version": { "const": "p2-019-music-graph-v1" },
+        "sample_rate_hz": { "const": 48000 },
+        "duration_frames": { "type": "integer", "minimum": 1 },
+        "bpm": { "type": "number", "minimum": 1, "maximum": 400 },
+        "time_signature": { "type": "string", "pattern": "^[1-9][0-9]?/[1248]$" },
+        "frames_per_beat": { "type": "integer", "minimum": 1 },
+        "frames_per_bar": { "type": "integer", "minimum": 1 },
+        "downbeat_frame": { "type": "integer", "minimum": 0 },
+        "nodes": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 3,
+          "items": { "$ref": "#/$defs/musicNode" }
+        },
+        "edges": {
+          "type": "array",
+          "maxItems": 4,
+          "items": { "$ref": "#/$defs/musicEdge" }
+        },
+        "stems": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "items": { "$ref": "#/$defs/stemRef" }
+        },
+        "loop_metrics_report_id": { "type": "string", "pattern": "^music-loop-metrics-[a-f0-9]{16}$" },
+        "stem_alignment_id": { "type": "string", "pattern": "^music-stem-align-[a-f0-9]{16}$" }
+      }
+    },
+    "quality_gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "loop_metrics_passed",
+        "stem_alignment_passed",
+        "mg003_required",
+        "human_approved",
+        "can_replace_listening_review"
+      ],
+      "properties": {
+        "loop_metrics_passed": { "const": true },
+        "stem_alignment_passed": { "const": true },
+        "mg003_required": { "const": true },
+        "human_approved": { "const": false },
+        "can_replace_listening_review": { "const": false }
+      }
+    },
+    "runtime_scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["unity_runtime_status", "runtime_phase", "notes"],
+      "properties": {
+        "unity_runtime_status": { "const": "not_implemented" },
+        "runtime_phase": { "const": "phase4_pending" },
+        "notes": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "fingerprint": { "$ref": "#/$defs/sha256" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "frameRange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start_frame", "end_frame"],
+      "properties": {
+        "start_frame": { "type": "integer", "minimum": 0 },
+        "end_frame": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "audioVariant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "variant_id",
+        "format",
+        "relative_path",
+        "sha256",
+        "bytes",
+        "codec",
+        "sample_rate_hz",
+        "channels",
+        "frame_count",
+        "bit_depth",
+        "bitrate_kbps"
+      ],
+      "properties": {
+        "variant_id": { "type": "string", "pattern": "^[a-zA-Z0-9._-]{1,96}$" },
+        "format": { "enum": ["pcm", "vorbis"] },
+        "relative_path": {
+          "type": "string",
+          "pattern": "^(?!/)(?![A-Za-z]:)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9._/-]+$"
+        },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "bytes": { "type": "integer", "minimum": 1 },
+        "codec": { "enum": ["pcm_s24le", "vorbis"] },
+        "sample_rate_hz": { "const": 48000 },
+        "channels": { "type": "integer", "minimum": 1, "maximum": 2 },
+        "frame_count": { "type": "integer", "minimum": 1 },
+        "bit_depth": {
+          "anyOf": [
+            { "type": "integer", "enum": [24] },
+            { "type": "null" }
+          ]
+        },
+        "bitrate_kbps": {
+          "anyOf": [
+            { "type": "integer", "minimum": 1 },
+            { "type": "null" }
+          ]
+        }
+      }
+    },
+    "musicNode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["node_id", "role", "range", "playable_range"],
+      "properties": {
+        "node_id": { "type": "string", "minLength": 1 },
+        "role": { "enum": ["full", "intro", "loop", "outro"] },
+        "range": { "$ref": "#/$defs/frameRange" },
+        "playable_range": { "$ref": "#/$defs/frameRange" }
+      }
+    },
+    "musicEdge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["from", "to", "edge_type"],
+      "properties": {
+        "from": { "type": "string", "minLength": 1 },
+        "to": { "type": "string", "minLength": 1 },
+        "edge_type": { "enum": ["sequence", "loop"] }
+      }
+    },
+    "stemRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["stem_id", "role", "relative_path", "source_audio_sha256"],
+      "properties": {
+        "stem_id": { "type": "string", "minLength": 1 },
+        "role": {
+          "enum": ["full_mix", "drums", "bass", "harmony", "melody", "pad", "fx", "other"]
+        },
+        "relative_path": { "type": "string", "minLength": 1 },
+        "source_audio_sha256": { "$ref": "#/$defs/sha256" }
+      }
+    }
+  }
+}

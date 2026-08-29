@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch26-select-timbre-family-repair-v1",
+  "human_response_sha256": "09bdad9eedbe0268a7dd496b2ef139027d6d553af6221a10bd8d116b6bed5e38",
+  "decision": "failed_no_extension",
+  "baseline": {
+    "semantic_identity": "fail",
+    "event_structure": "pass",
+    "timbre_comfort": 1,
+    "production_usable_reported": true
+  },
+  "candidate": {
+    "semantic_identity": "fail",
+    "event_structure": "pass",
+    "timbre_comfort": 2,
+    "production_usable_reported": true
+  },
+  "preference": "neither",
+  "strict_exit_gate_passed": false,
+  "response_consistency": {
+    "has_semantic_usability_conflict": true,
+    "resolution": "fail_closed_on_semantic_identity_and_pair_preference"
+  },
+  "root_cause": "The family-matched broad-band contact transient improved clarity but remained a percussive micro-foley gesture. Human perception mapped it to a brush striking a drum-like body, not to a soft system selection earcon.",
+  "automation_finding": "Relative CLAP and AudioBox improvement did not predict human semantic identity or softness and cannot grant select qualification.",
+  "qualification_granted": false
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0.0",
+  "policyId": "timbre-sfx-technical-qa-v1",
+  "sampleRateHz": 48000,
+  "sampleWidthBits": 24,
+  "allowedChannels": [1, 2],
+  "durationToleranceMs": 120,
+  "nearSilenceRmsDbfsMilli": -55000,
+  "maximumClippedSampleRatioPpm": 500,
+  "minimumPeakDbfsMilli": -50000,
+  "maximumPeakDbfsMilli": -100,
+  "minimumLoudnessDbfsMilli": -50000,
+  "maximumLoudnessDbfsMilli": -3000,
+  "oneShotTailRmsDbfsMilli": -38000,
+  "loopBoundaryRmsDbfsMilli": -36000,
+  "loopEnergyDriftDbMilli": 6000,
+  "duplicateFingerprintBlocks": 32
+}

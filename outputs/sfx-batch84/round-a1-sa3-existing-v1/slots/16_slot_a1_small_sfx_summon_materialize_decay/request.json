@@ -1,0 +1,33 @@
+{
+  "attemptId": "attempt_a1_small_sfx_summon_materialize_decay",
+  "attemptOrdinal": 1,
+  "benchmarkId": "magic_stone_rune_summon_materialize_decay_v1",
+  "benchmarkRunId": "model_generated_sfx_round_a1_batch84_v1",
+  "contract": "timbre_model_generated_sfx_round_a1_request_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_small_sfx_post_trained",
+    "roundId": "a1",
+    "taskId": "summon_materialize_decay",
+    "trialIndex": 1
+  },
+  "modelRevision": "ae12755283df9d62ca39a9b050a39a0b607b8c20",
+  "modelSha256": "ed9cf1b6172f1a8c2921a9560c21109ff3239524563ced9dce6dcdef41e2f515",
+  "parameters": {
+    "cfg_scale": 1.0,
+    "duration_seconds": 3,
+    "mastering_profile": "general_transparent",
+    "negative_prompt": "",
+    "prompt": "TrackType: SFX, single summoned stone rune. Arcane attraction gathers one object, its stone mass and grit become progressively present, then residual dust settles. Focused gameplay foreground centered on one forming object with restrained space. Gathering energy rises into increasing material weight, then releases into a restrained dust tail.",
+    "seed": 223864571,
+    "steps": 8
+  },
+  "providerId": "sa3_small_sfx_post_trained",
+  "requestFingerprint": "342f7fd65ac352ba1d8bcfe6561b2ada7544437d518ef83780f650cb8e155f85",
+  "retryAllowed": false,
+  "runtimeClosureSha256": "e2dfeffd4c35ea336a5c6b72e2ddcd90bace6b231847e099335baf6205ff4669",
+  "scopeId": "game_magic_skill",
+  "semanticAndQualityNotMachineProven": true,
+  "slotId": "slot_a1_small_sfx_summon_materialize_decay",
+  "soundDesignSpecSha256": "02b1a38f534695cde80fdab83e6d7e197f252f7631b537c0a64695a21e353cf3",
+  "textEncoderSha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3"
+}

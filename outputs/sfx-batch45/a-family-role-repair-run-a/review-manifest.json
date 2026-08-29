@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch45-system-interaction-a-family-role-repair-v1",
+  "purpose": "five_single_candidate_role_repairs_against_batch42_production",
+  "review_contract": "role_repair_v1",
+  "selection_rule": "five_failed_a_cells_one_candidate_each_no_extension",
+  "automatic_analysis_sha256": "43118b6a9b48c8e51641e43d757a4da997c913b34fac639b6b7a370912f4518c",
+  "accepted_a_references": [
+    {
+      "event_id": "panel_open",
+      "audio_path": "accepted-a-reference/01-panel_open.wav",
+      "audio_sha256": "e26da42499228289eed60e0a46e399a159e32baa43db18418882339cea548466"
+    },
+    {
+      "event_id": "panel_close",
+      "audio_path": "accepted-a-reference/02-panel_close.wav",
+      "audio_sha256": "7264d08ccc47655a8a4f8fa1922803b3c0fa806bbc48f6cd27b7d1d778cf1ac6"
+    },
+    {
+      "event_id": "delete_commit",
+      "audio_path": "accepted-a-reference/03-delete_commit.wav",
+      "audio_sha256": "292c6256334da54000940e30aadce37035be3c296e807ee080989646820ae93a"
+    },
+    {
+      "event_id": "denied",
+      "audio_path": "accepted-a-reference/04-denied.wav",
+      "audio_sha256": "4cf6331f2959808c0251a9b0a8b5b7b0dfbf69c56e82992de64a067d9b286530"
+    },
+    {
+      "event_id": "achievement",
+      "audio_path": "accepted-a-reference/05-achievement.wav",
+      "audio_sha256": "6074e7871076467c5efac478383d86d74af5e6f45f6735af4db8cb784b0c8620"
+    }
+  ],
+  "item_count": 5,
+  "items": [
+    {
+      "item_id": "role-repair-toggle_on",
+      "event_id": "toggle_on",
+      "label_zh": "开关：开启",
+      "purpose_zh": "设置已经从关闭切换为开启。",
+      "sound_logic_zh": "接触 → 明确向上移动 → 稳定落位；两段活动，方向为开启。",
+      "repair_goal_zh": "上一轮逻辑可理解但音色很差；本条恢复420 ms production结构并去除嘈杂开关材质。",
+      "must_not_zh": "不能像确认、警告、掉落或两次无关提示。",
+      "audio_path": "01-toggle_on.wav",
+      "audio_sha256": "cf45b32101c14908392f47954b8ec83546c653bc94d1e9a851c130b2c3550789",
+      "technical_passed": true
+    },
+    {
+      "item_id": "role-repair-toggle_off",
+      "event_id": "toggle_off",
+      "label_zh": "开关：关闭",
+      "purpose_zh": "设置已经从开启切换为关闭。",
+      "sound_logic_zh": "接触 → 明确向下移动 → 稳定落位；与开启方向相反。",
+      "repair_goal_zh": "上一轮语义正确但舒适度1；只改善声音材质，不改变关闭逻辑。",
+      "must_not_zh": "不能像失败、危险、重击或突然截断。",
+      "audio_path": "02-toggle_off.wav",
+      "audio_sha256": "e9f6ebc0f42d57322ac9af9ca21df16ce4920319a347e127e671f92780d1eaaf",
+      "technical_passed": true
+    },
+    {
+      "item_id": "role-repair-hover",
+      "event_id": "hover",
+      "label_zh": "悬停反馈",
+      "purpose_zh": "极轻提示指针首次进入可交互目标。",
+      "sound_logic_zh": "180 ms内一次低刺激柔和触点，立即结束。",
+      "repair_goal_zh": "上一轮语义正确但舒适度1；移除空气噪声触点，改用A家族的清洁微控件角色。",
+      "must_not_zh": "不能像确认、消息通知、重击或随机噪点。",
+      "audio_path": "03-hover.wav",
+      "audio_sha256": "ff05154b8d0a8d7e04fd3b2532d62f4f86ad1f4f8adfb1a46dec5ee1aba7c7e5",
+      "technical_passed": true
+    },
+    {
+      "item_id": "role-repair-progress_increment",
+      "event_id": "progress_increment",
+      "label_zh": "进度增加一格",
+      "purpose_zh": "离散进度增加一个单位，但任务尚未完成。",
+      "sound_logic_zh": "一次短移动 → 一次轻落位；可重复且没有庆祝感。",
+      "repair_goal_zh": "上一轮语义正确但听感差；恢复production双活动区并移除噪声式双击。",
+      "must_not_zh": "不能像任务完成、成就、循环加载或错误。",
+      "audio_path": "04-progress_increment.wav",
+      "audio_sha256": "bbc3d0b325849e25b9a9b61481a6822b63014184955070c87296cda229217172",
+      "technical_passed": true
+    },
+    {
+      "item_id": "role-repair-workflow_step_advanced",
+      "event_id": "workflow_step_advanced",
+      "label_zh": "流程进入下一步",
+      "purpose_zh": "流程离开当前步骤，并在下一阶段落位。",
+      "sound_logic_zh": "连续前进运动 → 明确间隔 → 新位置落位；只有两段，不是三段奖励音。",
+      "repair_goal_zh": "上一轮A音色可接受但逻辑错误；本条严格恢复Batch42的110–265/360–450 ms两段结构。",
+      "must_not_zh": "不能像成就、普通确认、三连提示或无规则音阶。",
+      "audio_path": "05-workflow_step_advanced.wav",
+      "audio_sha256": "5419d56212f9a01cee5237078933f93bb8eb7d6d55df3d7af495c16d6d468f33",
+      "technical_passed": true
+    }
+  ],
+  "human_review_complete": false,
+  "qualification_granted": false
+}

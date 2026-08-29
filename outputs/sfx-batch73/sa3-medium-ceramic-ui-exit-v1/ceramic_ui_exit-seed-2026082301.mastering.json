@@ -1,0 +1,76 @@
+{
+  "actions": [
+    {
+      "cutoff_hz": 25.0,
+      "type": "dc_remove_and_highpass"
+    },
+    {
+      "cutoff_hz": 19000.0,
+      "type": "lowpass"
+    },
+    {
+      "fade_in_frames": 96,
+      "fade_in_ms": 2.0,
+      "fade_out_frames": 3840,
+      "fade_out_ms": 80.0,
+      "type": "cosine_squared_fade"
+    },
+    {
+      "linear_gain": 0.889499,
+      "target_dbfs": -5.0,
+      "type": "attenuation_only_peak_cap"
+    }
+  ],
+  "engine": "sfx_provider",
+  "failure_reasons": [],
+  "final_metrics": {
+    "body_ratio": 0.990322709,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 150.0,
+    "harsh_band_ratio": 0.000144224,
+    "harsh_center_hz": 2300.0,
+    "peak_dbfs": -5.0,
+    "presence_ratio": 7.164e-05,
+    "rms_dbfs": -27.783,
+    "sub_bass_ratio": 0.009545296
+  },
+  "mastered_audio": {
+    "bytes": 115244,
+    "channels": 2,
+    "frames": 19200,
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "b7bf08889d618b7e21342e3089fa6099101876a0a0446fe995c85cba0262623b"
+  },
+  "mastered_file_name": "ceramic_ui_exit-seed-2026082301.wav",
+  "mastered_sha256": "b7bf08889d618b7e21342e3089fa6099101876a0a0446fe995c85cba0262623b",
+  "model_revision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+  "passed": true,
+  "policy_version": "timbre-sfx-mastering-v1",
+  "profile": "general_transparent",
+  "profile_fingerprint": "0bf0d02e67fdb5b37777199f26f0fa28f371761c71e7972801d3d50a9ee76af3",
+  "raw_audio": {
+    "bytes": 115244,
+    "channels": 2,
+    "frames": 19200,
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "2f8fac4eeb79ddb21185641ca113711e7205c93523757a0b6e03dc42021d4245"
+  },
+  "raw_file_name": "ceramic_ui_exit-seed-2026082301.raw.wav",
+  "raw_metrics": {
+    "body_ratio": 0.992264628,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 150.0,
+    "harsh_band_ratio": 0.000145344,
+    "harsh_center_hz": 2300.0,
+    "peak_dbfs": -3.554,
+    "presence_ratio": 7.2213e-05,
+    "rms_dbfs": -26.677,
+    "sub_bass_ratio": 0.007601527
+  },
+  "raw_sha256": "2f8fac4eeb79ddb21185641ca113711e7205c93523757a0b6e03dc42021d4245",
+  "request_fingerprint": "6a5818f90f67f8b4d27393998e3b001bb7e2e9052f319f2812d01fc1c5d42e73",
+  "runtime_revision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+  "schema_version": "1.0.0"
+}

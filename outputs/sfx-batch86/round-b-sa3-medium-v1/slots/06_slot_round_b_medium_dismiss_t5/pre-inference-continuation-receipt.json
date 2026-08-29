@@ -1,0 +1,19 @@
+{
+  "attemptId": "attempt_round_b_medium_dismiss_t5",
+  "audioBytesObserved": false,
+  "authority": {
+    "productionReachable": false,
+    "qualificationGranted": false,
+    "trainingAuthorized": false
+  },
+  "continuationRoot": "D:/WorkWork/Assist/music_and_sound/.codex-offload/ca07/outputs/sfx-batch86/round-b-sa3-medium-continuation-v1",
+  "contract": "timbre_model_generated_sfx_pre_inference_continuation_receipt_v1",
+  "failureCode": "storage_exhaustion_before_attempt_prepared",
+  "inferenceStartedDurable": false,
+  "interruptedRequestBytes": 0,
+  "interruptedRequestPath": "D:/WorkWork/Assist/music_and_sound/.codex-offload/ca07/outputs/sfx-batch86/round-b-sa3-medium-v1/slots/06_slot_round_b_medium_dismiss_t5/request.json",
+  "interruptedRequestRawSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "retryAuthorized": true,
+  "sameFrozenSeedRequired": true,
+  "slotId": "slot_round_b_medium_dismiss_t5"
+}

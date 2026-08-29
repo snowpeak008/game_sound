@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-production-cell-target.v1.schema.json",
+  "title": "System Interaction Production Cell Target V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["eventId", "styleId"],
+  "properties": {
+    "eventId": {
+      "enum": [
+        "confirm", "error", "warning", "notification", "toggle_on", "toggle_off",
+        "panel_open", "hover", "select", "progress_increment", "workflow_step_advanced",
+        "delete_commit", "panel_close", "denied", "achievement"
+      ]
+    },
+    "styleId": {
+      "enum": ["crystal_tech--balanced", "mechanical_tactile--balanced"]
+    }
+  }
+}

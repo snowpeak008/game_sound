@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/model-generated-sfx-ui-domain-plan.v1.schema.json",
+  "title": "Model-generated SFX UI Domain Plan V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "domainPlanId",
+    "domainId",
+    "status",
+    "sourcePlanSha256",
+    "taskIds",
+    "durationBoundsMs",
+    "themeEnvelope",
+    "requiredHumanFields",
+    "domainHumanFields",
+    "repeatProtocol",
+    "catalogPolicy",
+    "compilerStatus",
+    "legacyCompatibility",
+    "authority"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_model_generated_sfx_ui_domain_plan_v1" },
+    "domainPlanId": { "const": "model_generated_sfx_ui_core4_v1" },
+    "domainId": { "const": "ui_system_interaction" },
+    "status": { "const": "design_facts_frozen_generation_not_authorized" },
+    "sourcePlanSha256": { "$ref": "#/$defs/sha256" },
+    "taskIds": {
+      "type": "array",
+      "prefixItems": [
+        { "const": "select" },
+        { "const": "dismiss" },
+        { "const": "confirm" },
+        { "const": "error" }
+      ],
+      "items": false,
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "durationBoundsMs": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["minimum", "maximum"],
+      "properties": {
+        "minimum": { "const": 100 },
+        "maximum": { "const": 800 }
+      }
+    },
+    "themeEnvelope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["themeId", "profileId", "sourceObject", "materialIds", "objectCount", "perspective", "roomTail"],
+      "properties": {
+        "themeId": { "const": "damped_porcelain_ui" },
+        "profileId": { "const": "ui_damped_porcelain_microinteraction_v1" },
+        "sourceObject": { "const": "small_damped_glazed_porcelain_ui_tile" },
+        "materialIds": {
+          "type": "array",
+          "prefixItems": [
+            { "const": "glazed_porcelain" },
+            { "const": "internal_felt_damping" }
+          ],
+          "items": false,
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "objectCount": { "const": 1 },
+        "perspective": { "const": "close_centered_stereo_ui" },
+        "roomTail": { "const": "none" }
+      }
+    },
+    "requiredHumanFields": {
+      "type": "array",
+      "prefixItems": [
+        { "const": "eventClarity" },
+        { "const": "causalCoherence" },
+        { "const": "themeIdentityClear" },
+        { "const": "comfort" },
+        { "const": "repetitionSuitable" },
+        { "const": "productionUsable" },
+        { "const": "qualityTier" },
+        { "const": "decisionConfidence" },
+        { "const": "notes" }
+      ],
+      "items": false,
+      "minItems": 9,
+      "maxItems": 9
+    },
+    "domainHumanFields": {
+      "type": "array",
+      "prefixItems": [
+        { "const": "outcomeReadable" },
+        { "const": "singleObjectContinuity" },
+        { "const": "semanticConfusionAbsent" },
+        { "const": "requiredRepeatSequenceCompleted" }
+      ],
+      "items": false,
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "repeatProtocol": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["singlePlayCount", "requiredSequencePlayCount", "onsetIntervalFormula", "extraDiagnosticRoundsMaximum"],
+      "properties": {
+        "singlePlayCount": { "const": 1 },
+        "requiredSequencePlayCount": { "const": 8 },
+        "onsetIntervalFormula": { "const": "max(audioDurationMs + 200, 700)" },
+        "extraDiagnosticRoundsMaximum": { "const": 2 }
+      }
+    },
+    "catalogPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["catalogId", "catalogVersion", "slotCatalogRawSha256", "exactBindings", "pureErrorGapCode"],
+      "properties": {
+        "catalogId": { "const": "system_interaction_default_28" },
+        "catalogVersion": { "const": "1.0.0" },
+        "slotCatalogRawSha256": { "$ref": "#/$defs/sha256" },
+        "exactBindings": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["select", "dismiss", "confirm"],
+          "properties": {
+            "select": { "const": "select" },
+            "dismiss": { "const": "dismiss" },
+            "confirm": { "const": "confirm_light" }
+          }
+        },
+        "pureErrorGapCode": { "const": "pure_error_slot_absent" }
+      }
+    },
+    "compilerStatus": { "const": "not_implemented" },
+    "legacyCompatibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sfxBriefIntentSchemaRawSha256", "soundDesignSpecSchemaRawSha256", "generationHintsAuthoritative", "transientBodyTailAuthoritative"],
+      "properties": {
+        "sfxBriefIntentSchemaRawSha256": { "$ref": "#/$defs/sha256" },
+        "soundDesignSpecSchemaRawSha256": { "$ref": "#/$defs/sha256" },
+        "generationHintsAuthoritative": { "const": false },
+        "transientBodyTailAuthoritative": { "const": false }
+      }
+    },
+    "authority": { "$ref": "#/$defs/authority" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "authority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["generationAuthorized", "trainingAuthorized", "qualificationGranted", "productionReachable", "productionReady"],
+      "properties": {
+        "generationAuthorized": { "const": false },
+        "trainingAuthorized": { "const": false },
+        "qualificationGranted": { "const": false },
+        "productionReachable": { "const": false },
+        "productionReady": { "const": false }
+      }
+    }
+  }
+}

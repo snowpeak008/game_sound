@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0.0",
+  "runner_version": "timbre-sfx-woosh-flow-vs-dflow-six-runner-v1",
+  "status": "generated",
+  "case": {
+    "case_id": "woosh-flow-vs-dflow-01",
+    "scenario_id": "arcane-spell-cast",
+    "prompt_text": "A single isolated arcane magic spell cast: a compact crystalline shimmer gathers, blooms into one bright magical burst, then decays cleanly. Dry studio sound effect, no voice, no speech, no music, no rhythmic loop, no background ambience.",
+    "seed": 104729,
+    "latent_frames": 501,
+    "duration_ms": 5000,
+    "cfg_milli": 4500,
+    "rtol_millionths": 1000,
+    "atol_millionths": 1000,
+    "ode_method": "dopri5",
+    "mastering_profile": "magic_energy",
+    "prompt_sha256": "a706fd12a79f16f8682dd112d06a62668d2e7ce5320f70191d16fb44f50dd941"
+  },
+  "model": {
+    "provider": "sony-woosh-flow-public",
+    "release": "v1.0.0",
+    "source_revision": "f6ff658efc6d63dee9959964cd75c63415910a19",
+    "official_archive": {
+      "bytes": 1253883744,
+      "sha256": "f748c70972798ca09f98fe49e505e700ccfe4d38b3b12b955a06cb89aa0e024c"
+    },
+    "runtime_artifacts": [
+      {
+        "path": "checkpoints/Woosh-Flow/config.yaml",
+        "bytes": 1075,
+        "sha256": "139444a21f3c831688bd81af55f7d9e576d466293d6c6d5dcadca8e976e70d58"
+      },
+      {
+        "path": "checkpoints/Woosh-Flow/weights.safetensors",
+        "bytes": 1348979404,
+        "sha256": "4e2eafa2f9063934859888a2edd25ad4485f82dca4caaa7720f98d832f7ca39b"
+      },
+      {
+        "path": "checkpoints/TextConditionerA/config.yaml",
+        "bytes": 518,
+        "sha256": "dc20d364243f0cb77e4493c1a44b07af3324ca13718ff5d0ec376455c14c9792"
+      },
+      {
+        "path": "checkpoints/TextConditionerA/weights.safetensors",
+        "bytes": 1425689504,
+        "sha256": "9f66e1877efd49e3198068ffac74d00a84df18e53189643373e2e777224856bb"
+      },
+      {
+        "path": "checkpoints/Woosh-AE/config.yaml",
+        "bytes": 577,
+        "sha256": "c859f5765f44dfe15c9af6798123afcd68e80dbb58420c6113ceccfd10867157"
+      },
+      {
+        "path": "checkpoints/Woosh-AE/weights.safetensors",
+        "bytes": 884664420,
+        "sha256": "48e0d864beee90b17d232c74b16e9878dadc73b4ae55e4f6939df3f559c5d88a"
+      }
+    ]
+  },
+  "generation": {
+    "function_evaluations": 62,
+    "generation_seconds": 25.062,
+    "gpu_peak_allocated_bytes": 1452147712,
+    "gpu_peak_reserved_bytes": 1474297856
+  },
+  "raw": {
+    "path": "raw.wav",
+    "sha256": "d2ddde54a068dcede7e39c48f9e693e1e2d12c3489b513c93155d6e5b0d643dc",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "sample_width_bits": 24,
+    "frames": 240000,
+    "bytes": 1440044
+  },
+  "mastered": {
+    "path": "mastered.wav",
+    "sha256": "d1ee2b15a727b81c89be53f13fce973ed52e8cf3f89660de332155977cde6eaa",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "sample_width_bits": 24,
+    "frames": 240000,
+    "bytes": 1440044
+  },
+  "raw_metrics": {
+    "peak_dbfs": 0.0,
+    "rms_dbfs": -13.527,
+    "clip_sample_count": 2,
+    "sub_bass_ratio": 0.000773015,
+    "body_ratio": 0.998852491,
+    "presence_ratio": 0.000164545,
+    "harsh_band_ratio": 0.000194251,
+    "harsh_center_hz": 2240.0,
+    "dominant_frequency_hz": 294.067
+  },
+  "final_metrics": {
+    "peak_dbfs": -3.0,
+    "rms_dbfs": -16.534,
+    "clip_sample_count": 0,
+    "sub_bass_ratio": 0.00072883,
+    "body_ratio": 0.998896539,
+    "presence_ratio": 0.000164539,
+    "harsh_band_ratio": 0.000194322,
+    "harsh_center_hz": 2240.0,
+    "dominant_frequency_hz": 294.067
+  },
+  "actions": [
+    {
+      "type": "dc_remove_and_highpass",
+      "cutoff_hz": 45.0
+    },
+    {
+      "type": "lowpass",
+      "cutoff_hz": 14000.0
+    },
+    {
+      "type": "cosine_squared_fade",
+      "fade_in_frames": 144,
+      "fade_out_frames": 3840,
+      "fade_in_ms": 3.0,
+      "fade_out_ms": 80.0
+    },
+    {
+      "type": "attenuation_only_peak_cap",
+      "target_dbfs": -3.0,
+      "linear_gain": 0.707946
+    }
+  ],
+  "technical_passed": true,
+  "technical_failure_reasons": [],
+  "profile_registry_sha256": "691641fd3f68c8ba10ab13d3a4cc8c832e3c11ed7fbc03076bb8d4bdd5b9153d",
+  "human_quality_reviewed": false,
+  "internal_stable_quality_granted": false,
+  "result_payload_sha256": "79b68748e68e48a2adf84c022284897bc7131d78195cd5bcfa56c667a20a82ef",
+  "source_binding": {
+    "source_plan_id": "sfx-woosh-dflow-basic-acceptance-v1",
+    "source_plan_file_sha256": "c662885f66421da670fbb7faa825aad4aabf09f3b4d8c9619f0f99e442b0555f",
+    "source_plan_payload_sha256": "ce46244a75c2fd440d83a75e34400b7c43e015a803601a52a9258a7fcd5a8c17",
+    "source_ordinal": 1,
+    "source_trial_id": "woosh-dflow-acceptance-01",
+    "group": "fantasy_scifi_skill"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "model_identity": {
+    "engine": "sfx_provider",
+    "model_revision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+    "model_sha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+    "model_variant": "medium",
+    "runtime_revision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+    "text_encoder_sha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3"
+  },
+  "network": "disabled_during_inference",
+  "parameters": {
+    "cfg_scale": 1.0,
+    "duration_seconds": 1.0,
+    "mastering_profile": "general_transparent",
+    "negative_prompt": "",
+    "prompt": "TrackType: SFX, one clear dry porcelain tap for closing a UI screen. Short decay. Length: 1 second.",
+    "seed": 2026082301,
+    "steps": 8
+  },
+  "purpose": "diagnostic_smoke_only_not_qualification",
+  "qualification_granted": false,
+  "scenario": "ceramic_ui_exit_simple",
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,42 @@
+{
+  "contract": "timbre_model_generated_sfx_level_match_receipt_v1",
+  "receiptId": "level_match_01",
+  "blindPairId": "blind_pair_01",
+  "algorithm": {
+    "algorithmId": "full_event_gated_rms_peak_attenuation_v1",
+    "sourceSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "gatedRmsWindowMs": 10,
+    "peakGuardDbfs": -3,
+    "toleranceDb": 0.5,
+    "maxAttenuationDb": 6,
+    "audibleFloorDbfs": -42,
+    "amplificationAllowed": false
+  },
+  "left": {
+    "inputWavSha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "outputWavSha256": "1111111111111111111111111111111111111111111111111111111111111111",
+    "preRmsDbfs": -20,
+    "postRmsDbfs": -20,
+    "prePeakDbfs": -4,
+    "postPeakDbfs": -4,
+    "attenuationDb": 0
+  },
+  "right": {
+    "inputWavSha256": "2222222222222222222222222222222222222222222222222222222222222222",
+    "outputWavSha256": "3333333333333333333333333333333333333333333333333333333333333333",
+    "preRmsDbfs": -18,
+    "postRmsDbfs": -20,
+    "prePeakDbfs": -3,
+    "postPeakDbfs": -5,
+    "attenuationDb": -2
+  },
+  "postMatchDeltaDb": 0,
+  "status": "resolved",
+  "pairDecisionEligible": true,
+  "productAssetEligible": false,
+  "authority": {
+    "qualificationGranted": false,
+    "productionReachable": false,
+    "productionReady": false
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "attemptId": "attempt_round_b_medium_activation_sustain_collapse_t3",
+  "audioBytesObserved": false,
+  "authority": {
+    "generationAuthorized": false,
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false,
+    "trainingAuthorized": false
+  },
+  "benchmarkRunId": "model_generated_sfx_round_b_continuation_batch86_v1",
+  "contract": "timbre_model_generated_sfx_attempt_ledger_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_medium_post_trained",
+    "roundId": "round_b",
+    "taskId": "activation_sustain_collapse",
+    "trialIndex": 3
+  },
+  "failure": null,
+  "fsyncReceipt": null,
+  "inferenceStartedDurable": false,
+  "outputDirectoryId": "output_round_b_medium_activation_sustain_collapse_t3",
+  "overwriteAllowed": false,
+  "predecessorAttemptId": null,
+  "requestClosureSha256": "3eb1c0ad35107801acd5d7812fa4c1dcafb738679fea1ce7f2903b7bd721e7d9",
+  "requestFingerprint": "0127b35ae011334898ca22f5c3d6528dd93d479efd65f81dd3547a2920787b1e",
+  "runtimeClosureSha256": "4ff514fc3cbc921927c8834313dbf30f9431b75dbe1fe0c7934913ae7d5f7815",
+  "scopeId": "game_magic_skill",
+  "seed": 1591631067,
+  "state": "prepared",
+  "writeOnce": true
+}

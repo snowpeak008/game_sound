@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "sfx-procedural-ui-pilot-v1",
+  "renderer_version": "procedural-ui-renderer-v1",
+  "sample_rate_hz": 48000,
+  "channels": 2,
+  "sample_width_bits": 24,
+  "seeds": [104729, 130363, 155921],
+  "expected_trial_count": 6,
+  "allow_seed_extension": false,
+  "human_review_required": false,
+  "qualification_granted": false,
+  "scenarios": [
+    {
+      "scenario_id": "ui-confirm-rising-pair",
+      "target_ms": 900,
+      "evaluation_positive_caption": "A compact interface confirmation sound with one gentle rising two-tone gesture, a warm rounded onset, and a short clean decay.",
+      "confuser_captions": [
+        "A recording dominated by speech.",
+        "A musical phrase or music bed.",
+        "A harsh continuous alarm or siren.",
+        "White noise with no recognizable event.",
+        "A repetitive high-frequency tapping rhythm."
+      ]
+    },
+    {
+      "scenario_id": "ui-error-soft-double",
+      "target_ms": 750,
+      "evaluation_positive_caption": "A compact interface error sound with two restrained descending pulses, a soft clean onset, and a brief dry decay.",
+      "confuser_captions": [
+        "A recording dominated by speech.",
+        "A musical phrase or music bed.",
+        "A piercing continuous alarm or siren.",
+        "White noise with no recognizable event.",
+        "A single impact or explosion."
+      ]
+    }
+  ]
+}
+

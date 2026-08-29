@@ -1,0 +1,777 @@
+{
+  "candidate_count": 16,
+  "generation_backend": "isolated_rust_dsp_style_specific_function_composition",
+  "human_review_complete": false,
+  "items": [
+    {
+      "archetype_id": "soft_round",
+      "candidate_activity_regions_ms": [
+        [
+          45,
+          190
+        ],
+        [
+          260,
+          450
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "柔和压入 → 圆润完成落位。",
+      "content_profile_fingerprint_sha256": "c34b8bda5be1bdeb2a811382aa31f0ee18e7f576e591779f52522f5aabd00918",
+      "content_profile_id": "soft-compress-rounded-settle-v1",
+      "event_id": "save_complete",
+      "event_label_zh": "保存完成",
+      "event_structure_id": "write-then-soft-lock-v1",
+      "expected_onset_count": 2,
+      "frames": 31200,
+      "item_id": "style-function-save_complete--soft_round--balanced",
+      "planned_activity_regions_ms": [
+        [
+          35,
+          190
+        ],
+        [
+          255,
+          450
+        ]
+      ],
+      "pollution_must_not_zh": "不能闷糊、像玩具气泡、带空气杂音或拖出无关尾巴。",
+      "purpose_zh": "当前内容已经成功写入并锁定。",
+      "relative_path": "01-01-save_complete--soft_round.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能像普通通知、警告、应用启动或成就。",
+      "style_id": "soft_round--balanced",
+      "style_intent_zh": "圆润、低刺激、适合高频使用，但动作仍要清楚。",
+      "style_label_zh": "柔和圆润",
+      "target_peak_dbfs": -12.5
+    },
+    {
+      "archetype_id": "crystal_tech",
+      "candidate_activity_regions_ms": [
+        [
+          25,
+          105
+        ],
+        [
+          145,
+          305
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "清晰数据标记 → 晶体锁定。",
+      "content_profile_fingerprint_sha256": "31edc880947c80431bf410ed23194062dfcdb38df1e9a25ebc389a1daa92caff",
+      "content_profile_id": "crystal-data-mark-lock-v1",
+      "event_id": "save_complete",
+      "event_label_zh": "保存完成",
+      "event_structure_id": "data-mark-then-glass-lock-v1",
+      "expected_onset_count": 2,
+      "frames": 24960,
+      "item_id": "style-function-save_complete--crystal_tech--balanced",
+      "planned_activity_regions_ms": [
+        [
+          20,
+          105
+        ],
+        [
+          140,
+          310
+        ]
+      ],
+      "pollution_must_not_zh": "不能像激光、魔法、玻璃破碎，也不能尖锐刺耳。",
+      "purpose_zh": "当前内容已经成功写入并锁定。",
+      "relative_path": "01-02-save_complete--crystal_tech.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能像普通通知、警告、应用启动或成就。",
+      "style_id": "crystal_tech--balanced",
+      "style_intent_zh": "清晰、轻盈、精密，具有干净的数字产品感。",
+      "style_label_zh": "晶体科技",
+      "target_peak_dbfs": -12.0
+    },
+    {
+      "archetype_id": "mechanical_tactile",
+      "candidate_activity_regions_ms": [
+        [
+          20,
+          110
+        ],
+        [
+          150,
+          280
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "实体按键压下 → 锁扣闭合。",
+      "content_profile_fingerprint_sha256": "e934026446f161b8b02e6909038c5c530bc91999bc4169f7d9c523a9576e2c03",
+      "content_profile_id": "mechanical-button-latch-v1",
+      "event_id": "save_complete",
+      "event_label_zh": "保存完成",
+      "event_structure_id": "button-press-then-latch-set-v1",
+      "expected_onset_count": 2,
+      "frames": 28800,
+      "item_id": "style-function-save_complete--mechanical_tactile--balanced",
+      "planned_activity_regions_ms": [
+        [
+          15,
+          110
+        ],
+        [
+          145,
+          280
+        ]
+      ],
+      "pollution_must_not_zh": "不能出现散乱金属、设备故障、工业底噪或多余撞击。",
+      "purpose_zh": "当前内容已经成功写入并锁定。",
+      "relative_path": "01-03-save_complete--mechanical_tactile.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能像普通通知、警告、应用启动或成就。",
+      "style_id": "mechanical_tactile--balanced",
+      "style_intent_zh": "有实体按键、滑动和锁扣触感，但保持整洁克制。",
+      "style_label_zh": "机械触感",
+      "target_peak_dbfs": -11.0
+    },
+    {
+      "archetype_id": "warm_analog",
+      "candidate_activity_regions_ms": [
+        [
+          45,
+          230
+        ],
+        [
+          300,
+          525
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "温暖写入运动 → 谐波稳定收束。",
+      "content_profile_fingerprint_sha256": "283133f470344c75d0b23e5e1eb8dff4c6cb2b64fc86735fa3f74dd4eace4d69",
+      "content_profile_id": "analog-write-warm-resolve-v1",
+      "event_id": "save_complete",
+      "event_label_zh": "保存完成",
+      "event_structure_id": "warm-write-then-resolve-v1",
+      "expected_onset_count": 2,
+      "frames": 36000,
+      "item_id": "style-function-save_complete--warm_analog--balanced",
+      "planned_activity_regions_ms": [
+        [
+          40,
+          230
+        ],
+        [
+          295,
+          525
+        ]
+      ],
+      "pollution_must_not_zh": "不能有唱片噪点、持续嗡声、模糊失真或拖沓残响。",
+      "purpose_zh": "当前内容已经成功写入并锁定。",
+      "relative_path": "01-04-save_complete--warm_analog.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能像普通通知、警告、应用启动或成就。",
+      "style_id": "warm_analog--balanced",
+      "style_intent_zh": "温暖谐波、平滑运动和自然落位，不冷硬。",
+      "style_label_zh": "温暖模拟",
+      "target_peak_dbfs": -12.0
+    },
+    {
+      "archetype_id": "soft_round",
+      "candidate_activity_regions_ms": [
+        [
+          50,
+          270
+        ],
+        [
+          365,
+          530
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "柔和反向弧线 → 缓冲回位。",
+      "content_profile_fingerprint_sha256": "cf490a9dfc33260a820ae561c1d0a900fd5b0508dcf9865fdfb7ddc968214388",
+      "content_profile_id": "soft-rewind-cushion-v1",
+      "event_id": "undo_applied",
+      "event_label_zh": "撤销完成",
+      "event_structure_id": "backward-arc-then-rest-v1",
+      "expected_onset_count": 2,
+      "frames": 33600,
+      "item_id": "style-function-undo_applied--soft_round--balanced",
+      "planned_activity_regions_ms": [
+        [
+          40,
+          270
+        ],
+        [
+          355,
+          530
+        ]
+      ],
+      "pollution_must_not_zh": "不能闷糊、像玩具气泡、带空气杂音或拖出无关尾巴。",
+      "purpose_zh": "最近一次操作已经向后撤销，状态重新稳定。",
+      "relative_path": "02-01-undo_applied--soft_round.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能像删除、失败、返回按钮或物体掉落。",
+      "style_id": "soft_round--balanced",
+      "style_intent_zh": "圆润、低刺激、适合高频使用，但动作仍要清楚。",
+      "style_label_zh": "柔和圆润",
+      "target_peak_dbfs": -13.0
+    },
+    {
+      "archetype_id": "crystal_tech",
+      "candidate_activity_regions_ms": [
+        [
+          30,
+          200
+        ],
+        [
+          285,
+          390
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "精密反向闪动 → 短促归位点。",
+      "content_profile_fingerprint_sha256": "82e967cd4534b61f753595100b85e124d93bf6a8f00d92b93c080d39b69f946c",
+      "content_profile_id": "crystal-reverse-shimmer-tick-v1",
+      "event_id": "undo_applied",
+      "event_label_zh": "撤销完成",
+      "event_structure_id": "reverse-shimmer-then-precise-rest-v1",
+      "expected_onset_count": 2,
+      "frames": 29760,
+      "item_id": "style-function-undo_applied--crystal_tech--balanced",
+      "planned_activity_regions_ms": [
+        [
+          25,
+          205
+        ],
+        [
+          280,
+          390
+        ]
+      ],
+      "pollution_must_not_zh": "不能像激光、魔法、玻璃破碎，也不能尖锐刺耳。",
+      "purpose_zh": "最近一次操作已经向后撤销，状态重新稳定。",
+      "relative_path": "02-02-undo_applied--crystal_tech.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能像删除、失败、返回按钮或物体掉落。",
+      "style_id": "crystal_tech--balanced",
+      "style_intent_zh": "清晰、轻盈、精密，具有干净的数字产品感。",
+      "style_label_zh": "晶体科技",
+      "target_peak_dbfs": -12.5
+    },
+    {
+      "archetype_id": "mechanical_tactile",
+      "candidate_activity_regions_ms": [
+        [
+          25,
+          100
+        ],
+        [
+          145,
+          220
+        ],
+        [
+          275,
+          385
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "两级棘轮后退 → 定位卡止。",
+      "content_profile_fingerprint_sha256": "ff39db342c657b68bb8e473afaaf3140b862daf25c3eda039dff79c305f2ead6",
+      "content_profile_id": "mechanical-ratchet-back-v1",
+      "event_id": "undo_applied",
+      "event_label_zh": "撤销完成",
+      "event_structure_id": "two-ratchets-then-detent-v1",
+      "expected_onset_count": 3,
+      "frames": 31200,
+      "item_id": "style-function-undo_applied--mechanical_tactile--balanced",
+      "planned_activity_regions_ms": [
+        [
+          20,
+          100
+        ],
+        [
+          140,
+          220
+        ],
+        [
+          270,
+          390
+        ]
+      ],
+      "pollution_must_not_zh": "不能出现散乱金属、设备故障、工业底噪或多余撞击。",
+      "purpose_zh": "最近一次操作已经向后撤销，状态重新稳定。",
+      "relative_path": "02-03-undo_applied--mechanical_tactile.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能像删除、失败、返回按钮或物体掉落。",
+      "style_id": "mechanical_tactile--balanced",
+      "style_intent_zh": "有实体按键、滑动和锁扣触感，但保持整洁克制。",
+      "style_label_zh": "机械触感",
+      "target_peak_dbfs": -11.5
+    },
+    {
+      "archetype_id": "warm_analog",
+      "candidate_activity_regions_ms": [
+        [
+          50,
+          295
+        ],
+        [
+          390,
+          575
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "平滑模拟回卷 → 温和回到原位。",
+      "content_profile_fingerprint_sha256": "87fca511869b045cb1f45c55e2d8de9506c10804a207a514ba1c8a4429349c41",
+      "content_profile_id": "analog-rewind-home-v1",
+      "event_id": "undo_applied",
+      "event_label_zh": "撤销完成",
+      "event_structure_id": "warm-rewind-then-home-v1",
+      "expected_onset_count": 2,
+      "frames": 37440,
+      "item_id": "style-function-undo_applied--warm_analog--balanced",
+      "planned_activity_regions_ms": [
+        [
+          45,
+          300
+        ],
+        [
+          385,
+          575
+        ]
+      ],
+      "pollution_must_not_zh": "不能有唱片噪点、持续嗡声、模糊失真或拖沓残响。",
+      "purpose_zh": "最近一次操作已经向后撤销，状态重新稳定。",
+      "relative_path": "02-04-undo_applied--warm_analog.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能像删除、失败、返回按钮或物体掉落。",
+      "style_id": "warm_analog--balanced",
+      "style_intent_zh": "温暖谐波、平滑运动和自然落位，不冷硬。",
+      "style_label_zh": "温暖模拟",
+      "target_peak_dbfs": -12.5
+    },
+    {
+      "archetype_id": "soft_round",
+      "candidate_activity_regions_ms": [
+        [
+          45,
+          140
+        ],
+        [
+          205,
+          325
+        ],
+        [
+          390,
+          585
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "两个柔和端点依次回应 → 合并成立。",
+      "content_profile_fingerprint_sha256": "e727b18cd5d3a089b17e79ef7b999a1e05276d1a68e0f26fdd288ef4904b473e",
+      "content_profile_id": "soft-endpoints-merge-v1",
+      "event_id": "connection_established",
+      "event_label_zh": "连接建立",
+      "event_structure_id": "endpoint-a-b-merge-v1",
+      "expected_onset_count": 3,
+      "frames": 38400,
+      "item_id": "style-function-connection_established--soft_round--balanced",
+      "planned_activity_regions_ms": [
+        [
+          35,
+          140
+        ],
+        [
+          205,
+          325
+        ],
+        [
+          385,
+          585
+        ]
+      ],
+      "pollution_must_not_zh": "不能闷糊、像玩具气泡、带空气杂音或拖出无关尾巴。",
+      "purpose_zh": "两个端点已经接触并成功建立连接。",
+      "relative_path": "03-01-connection_established--soft_round.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能只是两三次无关提示，也不能像来电、警报或断开。",
+      "style_id": "soft_round--balanced",
+      "style_intent_zh": "圆润、低刺激、适合高频使用，但动作仍要清楚。",
+      "style_label_zh": "柔和圆润",
+      "target_peak_dbfs": -12.0
+    },
+    {
+      "archetype_id": "crystal_tech",
+      "candidate_activity_regions_ms": [
+        [
+          25,
+          105
+        ],
+        [
+          145,
+          220
+        ],
+        [
+          270,
+          440
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "两个清脆端点 → 透明连接桥。",
+      "content_profile_fingerprint_sha256": "a523d1080b5095d488d074699a1c6e85196948b3f644c5f28c6d19b459c9c098",
+      "content_profile_id": "crystal-two-points-bridge-v1",
+      "event_id": "connection_established",
+      "event_label_zh": "连接建立",
+      "event_structure_id": "precise-a-b-bridge-v1",
+      "expected_onset_count": 3,
+      "frames": 32640,
+      "item_id": "style-function-connection_established--crystal_tech--balanced",
+      "planned_activity_regions_ms": [
+        [
+          20,
+          105
+        ],
+        [
+          140,
+          220
+        ],
+        [
+          265,
+          445
+        ]
+      ],
+      "pollution_must_not_zh": "不能像激光、魔法、玻璃破碎，也不能尖锐刺耳。",
+      "purpose_zh": "两个端点已经接触并成功建立连接。",
+      "relative_path": "03-02-connection_established--crystal_tech.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能只是两三次无关提示，也不能像来电、警报或断开。",
+      "style_id": "crystal_tech--balanced",
+      "style_intent_zh": "清晰、轻盈、精密，具有干净的数字产品感。",
+      "style_label_zh": "晶体科技",
+      "target_peak_dbfs": -11.5
+    },
+    {
+      "archetype_id": "mechanical_tactile",
+      "candidate_activity_regions_ms": [
+        [
+          20,
+          110
+        ],
+        [
+          145,
+          250
+        ],
+        [
+          300,
+          435
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "插头接触 → 推入到位 → 锁扣。",
+      "content_profile_fingerprint_sha256": "6ed547082d088600f5b0aaa5426ab0f725860b2cf597227a2b9ad42fe8da00e1",
+      "content_profile_id": "mechanical-plug-lock-v1",
+      "event_id": "connection_established",
+      "event_label_zh": "连接建立",
+      "event_structure_id": "contact-seat-lock-v1",
+      "expected_onset_count": 3,
+      "frames": 32640,
+      "item_id": "style-function-connection_established--mechanical_tactile--balanced",
+      "planned_activity_regions_ms": [
+        [
+          15,
+          110
+        ],
+        [
+          140,
+          250
+        ],
+        [
+          295,
+          435
+        ]
+      ],
+      "pollution_must_not_zh": "不能出现散乱金属、设备故障、工业底噪或多余撞击。",
+      "purpose_zh": "两个端点已经接触并成功建立连接。",
+      "relative_path": "03-03-connection_established--mechanical_tactile.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能只是两三次无关提示，也不能像来电、警报或断开。",
+      "style_id": "mechanical_tactile--balanced",
+      "style_intent_zh": "有实体按键、滑动和锁扣触感，但保持整洁克制。",
+      "style_label_zh": "机械触感",
+      "target_peak_dbfs": -10.8
+    },
+    {
+      "archetype_id": "warm_analog",
+      "candidate_activity_regions_ms": [
+        [
+          55,
+          205
+        ],
+        [
+          275,
+          425
+        ],
+        [
+          500,
+          705
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "温暖呼叫 → 回应 → 共同收束。",
+      "content_profile_fingerprint_sha256": "5cc60248682316266ce01a75388fa3e3173494ea3d8e6e2edb4a7cc5b97335c2",
+      "content_profile_id": "analog-call-answer-bind-v1",
+      "event_id": "connection_established",
+      "event_label_zh": "连接建立",
+      "event_structure_id": "warm-call-answer-bind-v1",
+      "expected_onset_count": 3,
+      "frames": 40800,
+      "item_id": "style-function-connection_established--warm_analog--balanced",
+      "planned_activity_regions_ms": [
+        [
+          50,
+          205
+        ],
+        [
+          270,
+          425
+        ],
+        [
+          495,
+          705
+        ]
+      ],
+      "pollution_must_not_zh": "不能有唱片噪点、持续嗡声、模糊失真或拖沓残响。",
+      "purpose_zh": "两个端点已经接触并成功建立连接。",
+      "relative_path": "03-04-connection_established--warm_analog.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能只是两三次无关提示，也不能像来电、警报或断开。",
+      "style_id": "warm_analog--balanced",
+      "style_intent_zh": "温暖谐波、平滑运动和自然落位，不冷硬。",
+      "style_label_zh": "温暖模拟",
+      "target_peak_dbfs": -11.8
+    },
+    {
+      "archetype_id": "soft_round",
+      "candidate_activity_regions_ms": [
+        [
+          40,
+          140
+        ],
+        [
+          225,
+          420
+        ],
+        [
+          520,
+          660
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "轻抬 → 平滑移动 → 软着陆。",
+      "content_profile_fingerprint_sha256": "74d2481b9c5943c47e80df5c9c56775a8dbeb403b7a5e1fe6aa3c24a746f22fa",
+      "content_profile_id": "soft-lift-glide-place-v1",
+      "event_id": "drag_drop_committed",
+      "event_label_zh": "拖放落位",
+      "event_structure_id": "pickup-glide-cushion-land-v1",
+      "expected_onset_count": 3,
+      "frames": 38400,
+      "item_id": "style-function-drag_drop_committed--soft_round--balanced",
+      "planned_activity_regions_ms": [
+        [
+          30,
+          140
+        ],
+        [
+          215,
+          420
+        ],
+        [
+          515,
+          660
+        ]
+      ],
+      "pollution_must_not_zh": "不能闷糊、像玩具气泡、带空气杂音或拖出无关尾巴。",
+      "purpose_zh": "物体被拾取、移动，并在目标位置可靠落下。",
+      "relative_path": "04-01-drag_drop_committed--soft_round.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能只有点击或撞击；不能缺少移动过程，也不能像杂物散落。",
+      "style_id": "soft_round--balanced",
+      "style_intent_zh": "圆润、低刺激、适合高频使用，但动作仍要清楚。",
+      "style_label_zh": "柔和圆润",
+      "target_peak_dbfs": -12.0
+    },
+    {
+      "archetype_id": "crystal_tech",
+      "candidate_activity_regions_ms": [
+        [
+          20,
+          105
+        ],
+        [
+          165,
+          320
+        ],
+        [
+          430,
+          520
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "晶体拾取 → 轻快运动轨迹 → 精确吸附。",
+      "content_profile_fingerprint_sha256": "ed6e63f2cc60159e9f3a1c57582b7a593a8d07c05321ae717157f26f95d009dc",
+      "content_profile_id": "crystal-lift-streak-snap-v1",
+      "event_id": "drag_drop_committed",
+      "event_label_zh": "拖放落位",
+      "event_structure_id": "glass-lift-streak-snap-v1",
+      "expected_onset_count": 3,
+      "frames": 32640,
+      "item_id": "style-function-drag_drop_committed--crystal_tech--balanced",
+      "planned_activity_regions_ms": [
+        [
+          15,
+          105
+        ],
+        [
+          160,
+          325
+        ],
+        [
+          425,
+          520
+        ]
+      ],
+      "pollution_must_not_zh": "不能像激光、魔法、玻璃破碎，也不能尖锐刺耳。",
+      "purpose_zh": "物体被拾取、移动，并在目标位置可靠落下。",
+      "relative_path": "04-02-drag_drop_committed--crystal_tech.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能只有点击或撞击；不能缺少移动过程，也不能像杂物散落。",
+      "style_id": "crystal_tech--balanced",
+      "style_intent_zh": "清晰、轻盈、精密，具有干净的数字产品感。",
+      "style_label_zh": "晶体科技",
+      "target_peak_dbfs": -11.5
+    },
+    {
+      "archetype_id": "mechanical_tactile",
+      "candidate_activity_regions_ms": [
+        [
+          25,
+          125
+        ],
+        [
+          175,
+          345
+        ],
+        [
+          500,
+          645
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "拾取卡点 → 实体滑动 → 底座落位。",
+      "content_profile_fingerprint_sha256": "2b734da3065e49898ca326d7d1b556142d3e8ef3a52bff651cfd13613116d167",
+      "content_profile_id": "mechanical-pick-slide-dock-v1",
+      "event_id": "drag_drop_committed",
+      "event_label_zh": "拖放落位",
+      "event_structure_id": "pickup-slide-dock-thunk-v1",
+      "expected_onset_count": 3,
+      "frames": 36480,
+      "item_id": "style-function-drag_drop_committed--mechanical_tactile--balanced",
+      "planned_activity_regions_ms": [
+        [
+          20,
+          125
+        ],
+        [
+          170,
+          420
+        ],
+        [
+          495,
+          645
+        ]
+      ],
+      "pollution_must_not_zh": "不能出现散乱金属、设备故障、工业底噪或多余撞击。",
+      "purpose_zh": "物体被拾取、移动，并在目标位置可靠落下。",
+      "relative_path": "04-03-drag_drop_committed--mechanical_tactile.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能只有点击或撞击；不能缺少移动过程，也不能像杂物散落。",
+      "style_id": "mechanical_tactile--balanced",
+      "style_intent_zh": "有实体按键、滑动和锁扣触感，但保持整洁克制。",
+      "style_label_zh": "机械触感",
+      "target_peak_dbfs": -10.8
+    },
+    {
+      "archetype_id": "warm_analog",
+      "candidate_activity_regions_ms": [
+        [
+          45,
+          185
+        ],
+        [
+          240,
+          485
+        ],
+        [
+          590,
+          755
+        ]
+      ],
+      "channels": 2,
+      "content_logic_zh": "柔和抬起 → 连续移动 → 温暖落位。",
+      "content_profile_fingerprint_sha256": "3c5893fe43871e9c878b5a23481318d8c9db812f2de723f08a89066dccc87c40",
+      "content_profile_id": "analog-lift-travel-settle-v1",
+      "event_id": "drag_drop_committed",
+      "event_label_zh": "拖放落位",
+      "event_structure_id": "warm-lift-travel-settle-v1",
+      "expected_onset_count": 3,
+      "frames": 43200,
+      "item_id": "style-function-drag_drop_committed--warm_analog--balanced",
+      "planned_activity_regions_ms": [
+        [
+          40,
+          185
+        ],
+        [
+          235,
+          500
+        ],
+        [
+          585,
+          755
+        ]
+      ],
+      "pollution_must_not_zh": "不能有唱片噪点、持续嗡声、模糊失真或拖沓残响。",
+      "purpose_zh": "物体被拾取、移动，并在目标位置可靠落下。",
+      "relative_path": "04-04-drag_drop_committed--warm_analog.wav",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "semantic_must_not_zh": "不能只有点击或撞击；不能缺少移动过程，也不能像杂物散落。",
+      "style_id": "warm_analog--balanced",
+      "style_intent_zh": "温暖谐波、平滑运动和自然落位，不冷硬。",
+      "style_label_zh": "温暖模拟",
+      "target_peak_dbfs": -11.5
+    }
+  ],
+  "new_function_count": 4,
+  "package_id": "sfx-batch48-independent-style-functional-expansion-v1",
+  "production_audio_modified": false,
+  "purpose": "four_independent_styles_by_four_new_system_functions",
+  "random_seed_used": false,
+  "schema_version": "1.0.0",
+  "shared_complete_event_skeleton_used": false,
+  "style_count": 4,
+  "style_function_qualification_granted": false,
+  "style_specific_content_profiles_required": true
+}

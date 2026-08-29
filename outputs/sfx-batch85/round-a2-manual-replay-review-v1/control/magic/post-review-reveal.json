@@ -1,0 +1,104 @@
+{
+  "authority": {
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false
+  },
+  "contract": "timbre_model_generated_sfx_review_post_reveal_v1",
+  "derivedItemOutcomes": [
+    {
+      "blindItemId": "blind_magic_01",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "production_usable",
+        "required_domain_fields"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_magic_02",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_magic_03",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_magic_04",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    }
+  ],
+  "generatedAfterHumanResponse": true,
+  "humanResponseCanonicalSha256": "66271ad789ad6dca16b32ba524aa80bd144b493999f94165b773b132b3ff5cc3",
+  "humanResponseRawSha256": "9ca26f04f7bfc8e8a56f8789566c5804d703a031d2126e95a5c7b7fd2a316d1c",
+  "itemMappings": [
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a2_medium_charge_release_impact",
+      "blindItemId": "blind_magic_01",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a2_medium_launch_travel_impact",
+      "blindItemId": "blind_magic_02",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a2_medium_activation_sustain_collapse",
+      "blindItemId": "blind_magic_03",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a2_medium_summon_materialize_decay",
+      "blindItemId": "blind_magic_04",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    }
+  ],
+  "outerPackageCanonicalSha256": "0c2a1426b75f952d6f8a780e0cee230241dc137ca78196a7402aac2bccd30ec3",
+  "pairAdjudications": [],
+  "revealReceiptId": "post_review_reveal_batch85_magic_manual_replay_v1",
+  "revealedControlCanonicalSha256": "624d7383bc5c23fbaa5cb5a2f578dc9a5bf4b616b5afd26ac20ec39b66e6d94c",
+  "revealedControlRawSha256": "392bdd55e7a81042dd641e6a741aeeb7c3c2eec1e0213934c14312e3c67081ac",
+  "reviewSessionId": "review_a2_magic_batch85_manual_replay_v1",
+  "sealedControlRawCommitmentSha256": "392bdd55e7a81042dd641e6a741aeeb7c3c2eec1e0213934c14312e3c67081ac"
+}

@@ -1,0 +1,87 @@
+{
+  "contract": "timbre_model_generated_sfx_codec_gate_plan_v1",
+  "planId": "model_generated_sfx_codec_gate_batch82_v1",
+  "status": "algorithm_frozen_pairs_blocked_missing_validation_dataset",
+  "sourcePlanSha256": "e92344254e544357aa4ce3cd67dd97e4b6c739f227ff967f65face7fe858cd86",
+  "selectionAlgorithm": {
+    "algorithmId": "codec_validation_family_round_robin_v1",
+    "sourceSplit": "validation",
+    "sealedHoldoutAllowed": false,
+    "taskCount": 4,
+    "familiesPerTask": 2,
+    "pairCount": 8,
+    "familyReuseAllowed": false,
+    "selectionBeforeListening": true,
+    "sourceAndReconstructionOrder": "deterministic_balanced_blind_order_from_plan_sha"
+  },
+  "reviewPredicate": {
+    "requiredBooleanFields": [
+      "sourceIdentityPreserved",
+      "temporalEnvelopePreserved",
+      "materialOrPhasePreserved",
+      "noNewArtifact",
+      "comfort"
+    ],
+    "qualityTiers": [
+      "solid",
+      "exceptional"
+    ],
+    "requiredConfidence": "high",
+    "requiredPassCount": 8
+  },
+  "candidateScopes": [
+    {
+      "providerId": "sa3_medium_post_trained",
+      "scopeId": "ui_core4_v1",
+      "taskIds": [
+        "select",
+        "dismiss",
+        "confirm",
+        "error"
+      ],
+      "selectedPairs": [],
+      "disposition": "blocked_missing_validation_dataset_and_frozen_codec_projection"
+    },
+    {
+      "providerId": "sa3_medium_post_trained",
+      "scopeId": "magic_phase_primitives4_v1",
+      "taskIds": [
+        "charge_release_impact",
+        "launch_travel_impact",
+        "activation_sustain_collapse",
+        "summon_materialize_decay"
+      ],
+      "selectedPairs": [],
+      "disposition": "blocked_missing_validation_dataset_and_frozen_codec_projection"
+    },
+    {
+      "providerId": "sa3_small_sfx_post_trained",
+      "scopeId": "ui_core4_v1",
+      "taskIds": [
+        "select",
+        "dismiss",
+        "confirm",
+        "error"
+      ],
+      "selectedPairs": [],
+      "disposition": "blocked_missing_validation_dataset_and_frozen_codec_projection"
+    },
+    {
+      "providerId": "sa3_small_sfx_post_trained",
+      "scopeId": "magic_phase_primitives4_v1",
+      "taskIds": [
+        "charge_release_impact",
+        "launch_travel_impact",
+        "activation_sustain_collapse",
+        "summon_materialize_decay"
+      ],
+      "selectedPairs": [],
+      "disposition": "blocked_missing_validation_dataset_and_frozen_codec_projection"
+    }
+  ],
+  "authority": {
+    "trainingAuthorized": false,
+    "qualificationGranted": false,
+    "productionReachable": false
+  }
+}

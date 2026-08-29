@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-root-anchor-review-target.v1.schema.json",
+  "title": "System Interaction Root Anchor Review Target V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract", "bindingId", "bindingSha256", "approvalManifestId", "catalogId",
+    "catalogVersion", "requiredProfileId", "slotId", "themeId", "eventId",
+    "scoreSha256", "briefId", "briefSha256", "styleId"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_system_interaction_root_anchor_review_target_v1" },
+    "bindingId": { "$ref": "#/$defs/token" },
+    "bindingSha256": { "$ref": "#/$defs/sha256" },
+    "approvalManifestId": { "const": "system-interaction-standard-stage0-approval-2026-08-23" },
+    "catalogId": { "const": "system_interaction_default_28" },
+    "catalogVersion": { "const": "1.0.0" },
+    "requiredProfileId": { "const": "flagship_general_system_v1" },
+    "slotId": { "const": "select" },
+    "themeId": { "$ref": "#/$defs/token" },
+    "eventId": { "const": "menu_item_selected" },
+    "scoreSha256": { "$ref": "#/$defs/sha256" },
+    "briefId": { "$ref": "#/$defs/token" },
+    "briefSha256": { "$ref": "#/$defs/sha256" },
+    "styleId": { "$ref": "#/$defs/styleId" }
+  },
+  "allOf": [
+    {
+      "oneOf": [
+        { "properties": { "bindingId": { "const": "chip_retro_menu_item_selected_root_to_select_v1" }, "themeId": { "const": "chip_retro" }, "briefId": { "const": "chip_retro_menu_item_selected_root_v1" }, "styleId": { "const": "retro_pixel--balanced" } } },
+        { "properties": { "bindingId": { "const": "polymer_dimple_menu_item_selected_root_to_select_v1" }, "themeId": { "const": "polymer_dimple" }, "briefId": { "const": "polymer_dimple_menu_item_selected_root_v1" }, "styleId": { "const": "soft_round--balanced" } } },
+        { "properties": { "bindingId": { "const": "porcelain_point_menu_item_selected_root_to_select_v1" }, "themeId": { "const": "porcelain_point" }, "briefId": { "const": "porcelain_point_menu_item_selected_root_v1" }, "styleId": { "const": "luxury_glass--balanced" } } },
+        { "properties": { "bindingId": { "const": "raster_logic_menu_item_selected_root_to_select_v1" }, "themeId": { "const": "raster_logic" }, "briefId": { "const": "raster_logic_menu_item_selected_root_v1" }, "styleId": { "const": "retro_pixel--balanced" } } }
+      ]
+    }
+  ],
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,95}$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "styleId": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}--[a-z][a-z0-9_]{1,31}$" }
+  }
+}

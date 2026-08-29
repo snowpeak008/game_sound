@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch31-system-interaction-toggle-panel-repair-v1",
+  "purpose": "single_bounded_toggle_panel_material_repair_review",
+  "manifest_sha256": "fd6d471e9430861c1b7ca79d6a1d67f9533bac46492ae1d9f2ad674ee232b536",
+  "human_response_sha256": "c17f4e8a8e52688e036c24a538f65c3d76b8efb3c94746059e95a9c284f8007a",
+  "pair_count": 3,
+  "pair_results": [
+    {
+      "pair_id": "toggle_on-material-repair",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        }
+      },
+      "preference": "B",
+      "notes": "",
+      "strict_pass": {
+        "A": false,
+        "B": true
+      },
+      "preference_strictness_conflict": false
+    },
+    {
+      "pair_id": "toggle_off-material-repair",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        }
+      },
+      "preference": "B",
+      "notes": "",
+      "strict_pass": {
+        "A": false,
+        "B": true
+      },
+      "preference_strictness_conflict": false
+    },
+    {
+      "pair_id": "panel_open-material-repair",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 3,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        }
+      },
+      "preference": "both",
+      "notes": "",
+      "strict_pass": {
+        "A": false,
+        "B": true
+      },
+      "preference_strictness_conflict": true
+    }
+  ],
+  "all_b_strict_passed": true,
+  "promotable_event_ids": [
+    "toggle_on",
+    "toggle_off",
+    "panel_open"
+  ],
+  "failed_event_ids": [],
+  "decision": "all_three_candidates_passed",
+  "qualification_granted": false
+}

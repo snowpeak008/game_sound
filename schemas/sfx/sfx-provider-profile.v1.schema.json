@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/sfx/sfx-provider-profile/v1.json",
+  "title": "SfxProviderProfileRegistry v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "registry_id", "profiles"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "registry_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "profiles": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/profile" }
+    }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "safeText": { "type": "string", "minLength": 1, "maxLength": 180, "pattern": "^(?=.*\\S)(?![A-Za-z]:[\\\\/])(?!/)(?!\\\\\\\\)(?!.*(?:https?:\\/\\/|[;&|$<>]|(?:^|\\s)\\.\\.[\\\\/]))[^\\u0000-\\u001F\\u007F]+$" },
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["candidate_id", "provider_id", "display_name", "prompt_adapter_id", "declared_capability", "verified_capability", "local_prerequisites", "approval"],
+      "properties": {
+        "candidate_id": { "enum": ["stable-audio-3-small-sfx", "stable-audio-3-medium", "stable-audio-open-1-0", "dasheng-audiogen"] },
+        "provider_id": { "$ref": "#/$defs/id" },
+        "display_name": { "$ref": "#/$defs/safeText" },
+        "prompt_adapter_id": { "$ref": "#/$defs/id" },
+        "declared_capability": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["sfx_text_to_audio", "audio_conditioning", "loop_generation", "human_nonverbal", "notes"],
+          "properties": {
+            "sfx_text_to_audio": { "const": true },
+            "audio_conditioning": { "enum": ["not_planned", "declared_unverified"] },
+            "loop_generation": { "enum": ["not_declared", "declared_unverified"] },
+            "human_nonverbal": { "enum": ["not_declared", "declared_unverified"] },
+            "notes": { "type": "array", "minItems": 1, "maxItems": 6, "items": { "$ref": "#/$defs/safeText" } }
+          }
+        },
+        "verified_capability": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["state", "local_probe_passed", "quality_verified"],
+          "properties": {
+            "state": { "const": "not_verified_no_local_modelpack" },
+            "local_probe_passed": { "const": false },
+            "quality_verified": { "const": false }
+          }
+        },
+        "local_prerequisites": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["local_modelpack", "terms", "hash_closure", "runtime_entrypoint"],
+          "properties": {
+            "local_modelpack": { "const": "required_not_present_or_verified" },
+            "terms": { "const": "required_not_accepted_by_ai" },
+            "hash_closure": { "const": "required_not_verified" },
+            "runtime_entrypoint": { "const": "required_not_declared" }
+          }
+        },
+        "approval": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["provider_green", "source_stage_status"],
+          "properties": {
+            "provider_green": { "const": false },
+            "source_stage_status": { "const": "comparison_planning_only" }
+          }
+        }
+      }
+    }
+  }
+}

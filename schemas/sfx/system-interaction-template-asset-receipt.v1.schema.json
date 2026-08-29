@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-template-asset-receipt.v1.schema.json",
+  "title": "System Interaction Template Asset Receipt V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion", "requestId", "eventId", "styleId", "assetId", "mediaSha256",
+    "bytes", "frameCount", "sampleRateHz", "channels", "sampleWidthBits",
+    "productionCellRegistrySha256", "productionBindingKind", "eventScoreSha256",
+    "projectRevision", "idempotentReplay"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "requestId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "eventId": {
+      "enum": [
+        "confirm", "error", "warning", "notification", "toggle_on", "toggle_off",
+        "panel_open", "hover", "select", "progress_increment", "workflow_step_advanced",
+        "delete_commit", "panel_close", "denied", "achievement"
+      ]
+    },
+    "styleId": {
+      "enum": [
+        "neutral_clear--balanced", "soft_round--balanced", "crystal_tech--balanced", "mechanical_tactile--balanced",
+        "retro_pixel--balanced", "playful_bubble--balanced", "dark_cinematic--balanced", "luxury_glass--balanced",
+        "warm_analog--balanced", "minimal_zen--balanced", "arcade_punch--balanced", "holographic_air--balanced",
+        "industrial_rugged--balanced", "fantasy_rune--balanced", "bio_organic--balanced", "cyber_glitch--balanced"
+      ]
+    },
+    "assetId": { "type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$" },
+    "mediaSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "bytes": { "type": "integer", "minimum": 45, "maximum": 9007199254740991 },
+    "frameCount": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+    "sampleRateHz": { "const": 48000 },
+    "channels": { "const": 2 },
+    "sampleWidthBits": { "const": 24 },
+    "productionCellRegistrySha256": { "const": "29a04b78160837ba25928993271d3589285ea983e4144f1d3e07cd57affb33a0" },
+    "productionBindingKind": { "enum": ["legacy_exact_human_audio", "event_score_v1"] },
+    "eventScoreSha256": { "oneOf": [{ "type": "string", "pattern": "^[0-9a-f]{64}$" }, { "type": "null" }] },
+    "projectRevision": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+    "idempotentReplay": { "type": "boolean" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "productionBindingKind": { "const": "legacy_exact_human_audio" } }, "required": ["productionBindingKind"] },
+      "then": { "properties": { "eventScoreSha256": { "type": "null" } } }
+    },
+    {
+      "if": { "properties": { "productionBindingKind": { "const": "event_score_v1" } }, "required": ["productionBindingKind"] },
+      "then": { "properties": { "eventScoreSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" } } }
+    }
+  ]
+}

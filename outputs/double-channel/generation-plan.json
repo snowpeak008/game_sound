@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "title": "双声道",
+  "intent": "含蓄表现两位朋友性格不同却默契协作，不出现任何具体作品、设定或角色名称。",
+  "duration_seconds": 60,
+  "seed_candidates": [2026080901, 2026080902, 2026080903],
+  "bpm": 94,
+  "keyscale": "D minor",
+  "timesignature": "4",
+  "vocal_language": "zh",
+  "instrumental": false,
+  "lyrics_file": "outputs/double-channel/lyrics.txt",
+  "caption": "High-fidelity 60-second Mandarin alternative R&B and cinematic hip-hop duet titled 双声道. Two distinct young adult male Mandarin voices with natural pronunciation and restrained emotion: the first voice is lower and steady, the second is brighter and agile; trade short lines in the verses and sing the chorus together in tight harmony. Cool, intelligent, understated friendship energy built on wordless coordination, never romantic and never militaristic. 94 BPM in D minor. Tight dry acoustic drums, warm controlled sub bass, muted electric guitar, dark piano, sparse Chinese plucked-string harmonics, subtle cinematic strings, tasteful vinyl texture only in the intro. Intimate rhythmic verses, a memorable melodic chorus that opens wide, strong dynamic arc, clean modern stereo mix, vocals clear and forward. No artist imitation, no game references, no battlefield imagery, no shouting, no muddy reverb, no distorted vocals, no excessive autotune, no cheerful bubblegum pop, no aggressive EDM drop."
+}

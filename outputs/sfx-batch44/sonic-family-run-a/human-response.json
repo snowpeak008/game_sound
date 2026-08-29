@@ -1,0 +1,207 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch44-system-interaction-sonic-family-ab-v1",
+  "purpose": "bounded_two_family_full_suite_human_selection",
+  "reviewer": {
+    "kind": "human",
+    "reviewed_at_utc": "2026-08-22T11:47:21.842Z"
+  },
+  "decisions": [
+    {
+      "pair_id": "sonic-family-toggle_on",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 1,
+          "production_usable": false
+        }
+      },
+      "notes": "听感很差很差不能使用，可以接受逻辑结果，但不能进入真实使用场景，"
+    },
+    {
+      "pair_id": "sonic-family-toggle_off",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 1,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 1,
+          "production_usable": false
+        }
+      },
+      "notes": "音质太差，不能进入真实使用场景，"
+    },
+    {
+      "pair_id": "sonic-family-panel_open",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        }
+      },
+      "notes": "B的听感很差"
+    },
+    {
+      "pair_id": "sonic-family-panel_close",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        }
+      },
+      "notes": "B的听感很差"
+    },
+    {
+      "pair_id": "sonic-family-hover",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 1,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 1,
+          "production_usable": false
+        }
+      },
+      "notes": "听感太差"
+    },
+    {
+      "pair_id": "sonic-family-progress_increment",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 1,
+          "production_usable": false
+        }
+      },
+      "notes": "听感太差"
+    },
+    {
+      "pair_id": "sonic-family-workflow_step_advanced",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        }
+      },
+      "notes": "A的逻辑错误，音色可以，B的逻辑错误，音色很差，"
+    },
+    {
+      "pair_id": "sonic-family-delete_commit",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        }
+      },
+      "notes": "B的音色很差"
+    },
+    {
+      "pair_id": "sonic-family-denied",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        }
+      },
+      "notes": "B的音色很差，有杂音"
+    },
+    {
+      "pair_id": "sonic-family-achievement",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 5,
+          "production_usable": true
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        }
+      },
+      "notes": "B的音色很差"
+    }
+  ],
+  "suite_assessment": {
+    "A": {
+      "style_coherent": true,
+      "event_distinctions_preserved": false,
+      "production_suite_usable": false
+    },
+    "B": {
+      "style_coherent": true,
+      "event_distinctions_preserved": false,
+      "production_suite_usable": false
+    },
+    "preference": "neither",
+    "notes": "部分可以，部分不可以，B的整套大部分都不可用，声音有嘈杂的乱声音问题需要解决，"
+  },
+  "human_review_complete": true,
+  "qualification_granted": false
+}

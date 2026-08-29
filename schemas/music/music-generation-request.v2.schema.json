@@ -1,0 +1,825 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/music-generation-request/v2.json",
+  "title": "MusicGenerationRequest v2",
+  "description": "The destructive v2 music request contract. Persistent keys are snake_case; an IPC or MCP transport must map them explicitly.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "request_id",
+    "project_id",
+    "product_mode",
+    "style_profile_id",
+    "quality_policy",
+    "render_scope",
+    "render_target",
+    "density_profile_id",
+    "intentional_minimal_reason",
+    "vocal_performance",
+    "advanced_controls",
+    "arrangement_contract_version",
+    "duration_frames",
+    "description",
+    "lyrics",
+    "reference_use",
+    "parent_candidate_sha256"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0.0"
+    },
+    "request_id": {
+      "type": "string",
+      "pattern": "^music-request-v2-[a-f0-9]{16}$"
+    },
+    "project_id": {
+      "$ref": "#/$defs/uuid"
+    },
+    "product_mode": {
+      "enum": [
+        "simple",
+        "advanced",
+        "expert"
+      ]
+    },
+    "style_profile_id": {
+      "$ref": "#/$defs/style_profile_id"
+    },
+    "quality_policy": {
+      "enum": [
+        "arrangement_guarded",
+        "candidate_only"
+      ]
+    },
+    "render_scope": {
+      "enum": [
+        "full_song",
+        "section",
+        "layer"
+      ]
+    },
+    "render_target": {
+      "$ref": "#/$defs/render_target"
+    },
+    "density_profile_id": {
+      "enum": [
+        "balanced-v1",
+        "intentional-minimal-v1"
+      ]
+    },
+    "intentional_minimal_reason": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "vocal_performance": {
+      "$ref": "#/$defs/vocal_performance"
+    },
+    "advanced_controls": {
+      "$ref": "#/$defs/advanced_controls"
+    },
+    "arrangement_contract_version": {
+      "const": "1.0.0"
+    },
+    "duration_frames": {
+      "$ref": "#/$defs/safe_positive_integer"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "lyrics": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 12000
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "reference_use": {
+      "$ref": "#/$defs/reference_use"
+    },
+    "parent_candidate_sha256": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/sha256"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "product_mode": {
+            "enum": [
+              "simple",
+              "advanced"
+            ]
+          }
+        },
+        "required": [
+          "product_mode"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "quality_policy": {
+            "const": "arrangement_guarded"
+          },
+          "render_scope": {
+            "const": "full_song"
+          },
+          "density_profile_id": {
+            "const": "balanced-v1"
+          },
+          "intentional_minimal_reason": {
+            "type": "null"
+          }
+        },
+        "required": [
+          "quality_policy",
+          "render_scope",
+          "density_profile_id",
+          "intentional_minimal_reason"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "product_mode": {
+            "enum": [
+              "simple",
+              "expert"
+            ]
+          }
+        },
+        "required": [
+          "product_mode"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "advanced_controls": {
+            "type": "null"
+          }
+        },
+        "required": [
+          "advanced_controls"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "product_mode": {
+            "const": "advanced"
+          }
+        },
+        "required": [
+          "product_mode"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "advanced_controls": {
+            "$ref": "#/$defs/advanced_controls_object"
+          }
+        },
+        "required": [
+          "advanced_controls"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "product_mode": {
+            "const": "advanced"
+          },
+          "vocal_performance": {
+            "type": "object",
+            "properties": {
+              "presence": {
+                "enum": [
+                  "lead_vocal",
+                  "lead_duet"
+                ]
+              }
+            },
+            "required": [
+              "presence"
+            ]
+          }
+        },
+        "required": [
+          "product_mode",
+          "vocal_performance"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "advanced_controls": {
+            "type": "object",
+            "properties": {
+              "lm_thinking": {
+                "const": true
+              }
+            },
+            "required": [
+              "lm_thinking"
+            ]
+          }
+        },
+        "required": [
+          "advanced_controls"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "render_scope": {
+            "const": "full_song"
+          }
+        },
+        "required": [
+          "render_scope"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "render_target": {
+            "type": "null"
+          }
+        },
+        "required": [
+          "render_target"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "render_scope": {
+            "const": "section"
+          }
+        },
+        "required": [
+          "render_scope"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "render_target": {
+            "$ref": "#/$defs/section_render_target"
+          }
+        },
+        "required": [
+          "render_target"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "render_scope": {
+            "const": "layer"
+          }
+        },
+        "required": [
+          "render_scope"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "render_target": {
+            "$ref": "#/$defs/layer_render_target"
+          }
+        },
+        "required": [
+          "render_target"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "product_mode": {
+            "const": "expert"
+          }
+        },
+        "required": [
+          "product_mode"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "quality_policy": {
+                "const": "candidate_only"
+              }
+            },
+            "required": [
+              "quality_policy"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "quality_policy": {
+                "const": "arrangement_guarded"
+              },
+              "render_scope": {
+                "const": "full_song"
+              }
+            },
+            "required": [
+              "quality_policy",
+              "render_scope"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "density_profile_id": {
+            "const": "intentional-minimal-v1"
+          }
+        },
+        "required": [
+          "density_profile_id"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "product_mode": {
+            "const": "expert"
+          },
+          "intentional_minimal_reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          }
+        },
+        "required": [
+          "product_mode",
+          "intentional_minimal_reason"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "density_profile_id": {
+            "const": "balanced-v1"
+          }
+        },
+        "required": [
+          "density_profile_id"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "intentional_minimal_reason": {
+            "type": "null"
+          }
+        },
+        "required": [
+          "intentional_minimal_reason"
+        ]
+      }
+    }
+  ],
+  "$defs": {
+    "safe_positive_integer": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "uuid": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89aAbB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+    },
+    "style_profile_id": {
+      "enum": [
+        "rock-balanced-v1",
+        "rnb-balanced-v1",
+        "folk-balanced-v1",
+        "rap-balanced-v1",
+        "edm-balanced-v1",
+        "mainstream-pop-balanced-v1",
+        "pop-ballad-balanced-v1"
+      ]
+    },
+    "safe_section_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{1,63}$"
+    },
+    "arrangement_role": {
+      "enum": [
+        "rhythm",
+        "bass",
+        "harmony",
+        "motif_countermelody",
+        "texture_space",
+        "transition_fill"
+      ]
+    },
+    "render_target": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/section_render_target"
+        },
+        {
+          "$ref": "#/$defs/layer_render_target"
+        }
+      ]
+    },
+    "section_render_target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "section_id",
+        "role"
+      ],
+      "properties": {
+        "section_id": {
+          "$ref": "#/$defs/safe_section_id"
+        },
+        "role": {
+          "type": "null"
+        }
+      }
+    },
+    "layer_render_target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "section_id",
+        "role"
+      ],
+      "properties": {
+        "section_id": {
+          "$ref": "#/$defs/safe_section_id"
+        },
+        "role": {
+          "$ref": "#/$defs/arrangement_role"
+        }
+      }
+    },
+    "vocal_performance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "presence",
+        "delivery",
+        "foreground_priority"
+      ],
+      "properties": {
+        "presence": {
+          "enum": [
+            "instrumental",
+            "lead_vocal",
+            "lead_duet"
+          ]
+        },
+        "delivery": {
+          "anyOf": [
+            {
+              "enum": [
+                "restrained",
+                "intimate",
+                "breathy",
+                "clear",
+                "powerful",
+                "belting"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "foreground_priority": {
+          "enum": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      },
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "presence": {
+              "const": "instrumental"
+            },
+            "delivery": {
+              "type": "null"
+            },
+            "foreground_priority": {
+              "const": "none"
+            }
+          },
+          "required": [
+            "presence",
+            "delivery",
+            "foreground_priority"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "presence": {
+              "enum": [
+                "lead_vocal",
+                "lead_duet"
+              ]
+            },
+            "delivery": {
+              "enum": [
+                "restrained",
+                "intimate",
+                "breathy",
+                "clear",
+                "powerful",
+                "belting"
+              ]
+            },
+            "foreground_priority": {
+              "enum": [
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "required": [
+            "presence",
+            "delivery",
+            "foreground_priority"
+          ]
+        }
+      ]
+    },
+    "advanced_controls": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/advanced_controls_object"
+        }
+      ]
+    },
+    "advanced_controls_object": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "steps",
+        "guidance_milli",
+        "bpm",
+        "key_signature",
+        "time_signature",
+        "lm_thinking"
+      ],
+      "properties": {
+        "steps": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 200
+        },
+        "guidance_milli": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 30000
+        },
+        "bpm": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 30,
+              "maximum": 300
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "key_signature": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "$ref": "#/$defs/key_signature"
+            }
+          ]
+        },
+        "time_signature": {
+          "$ref": "#/$defs/time_signature"
+        },
+        "lm_thinking": {
+          "type": "boolean"
+        }
+      }
+    },
+    "key_signature": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tonic",
+        "mode"
+      ],
+      "properties": {
+        "tonic": {
+          "enum": [
+            "C",
+            "C#",
+            "Db",
+            "D",
+            "D#",
+            "Eb",
+            "E",
+            "F",
+            "F#",
+            "Gb",
+            "G",
+            "G#",
+            "Ab",
+            "A",
+            "A#",
+            "Bb",
+            "B"
+          ]
+        },
+        "mode": {
+          "enum": [
+            "major",
+            "minor"
+          ]
+        }
+      }
+    },
+    "time_signature": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "numerator",
+        "denominator"
+      ],
+      "properties": {
+        "numerator": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 16
+        },
+        "denominator": {
+          "enum": [
+            2,
+            4,
+            8,
+            16
+          ]
+        }
+      }
+    },
+    "reference_use": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset_id",
+        "scope"
+      ],
+      "properties": {
+        "asset_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/uuid"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scope": {
+          "enum": [
+            "none",
+            "timbre_only",
+            "vocal_character",
+            "groove",
+            "arrangement",
+            "full_acoustic"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "scope": {
+                "const": "none"
+              }
+            },
+            "required": [
+              "scope"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "asset_id": {
+                "type": "null"
+              }
+            },
+            "required": [
+              "asset_id"
+            ]
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "scope": {
+                "enum": [
+                  "timbre_only",
+                  "vocal_character",
+                  "groove",
+                  "arrangement",
+                  "full_acoustic"
+                ]
+              }
+            },
+            "required": [
+              "scope"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "asset_id": {
+                "$ref": "#/$defs/uuid"
+              }
+            },
+            "required": [
+              "asset_id"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

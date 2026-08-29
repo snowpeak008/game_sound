@@ -1,0 +1,21 @@
+{
+  "contract": "timbre_system_interaction_candidate_review_pack_v1",
+  "packageId": "system_review_2c5d6a54a6dcda7a",
+  "packageSha256": "2c5d6a54a6dcda7acf3ea182ef829bd9348812a63c136f47be42356c11c98dfa",
+  "themeId": "clean_digital",
+  "anchorEventId": "data_sync_completed",
+  "productionTarget": {
+    "eventId": "confirm",
+    "styleId": "crystal_tech--balanced"
+  },
+  "productionReachable": false,
+  "items": [
+    {
+      "slotId": "candidate_01",
+      "candidateEventId": "credential_verified",
+      "candidateScoreSha256": "9e19b8be50bf49a16eaa574615a5df8f59279c050e7122f8ab021d2944e491e6",
+      "candidateWavSha256": "9fdd86d6232c84e95bff218e23142436c869234079f42ef1d96cde4f77f9cad3",
+      "preflightReceiptSha256": "0599fe4d876257deae92b4133989d56c2acc8c02ae560381cf8c402279c814fd"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "authority": {
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false
+  },
+  "balancePlan": {
+    "algorithmId": "nonce_sha256_slot_order_v1",
+    "fixedBeforeReview": true,
+    "planSha256": "10eb8ae60c860e61279629f96b64a081b7123d551388d6c023b06b7ad6570536"
+  },
+  "benchmarkManifestSha256": "ea0e13e9d0ab4380ec4ab5b9e952f2d890e21f89bc2af5ecc5c01b6395c4192a",
+  "containsHumanFields": false,
+  "containsOuterPackageBinding": false,
+  "contract": "timbre_model_generated_sfx_review_sealed_control_v1",
+  "fixedDenominator": {
+    "expectedSlotCount": 2,
+    "roundId": "round_b",
+    "slotIds": [
+      "slot_round_b_medium_select_t3",
+      "slot_prompt_ablation_natural_select"
+    ]
+  },
+  "items": [
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_prompt_ablation_natural_select",
+      "blindItemId": "blind_ui_01",
+      "datasetSha256": null,
+      "denominatorPositionSha256": "62f5772a88655d445f3856cf4da70742aebcb0ecf4c0d61172e0f9e63770a397",
+      "finalWavSha256": "7aedc4e2f14dd425167771094b7693aad41478652654cbbf46118027bea09fa1",
+      "inferenceHostSha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "machineReceiptSha256": "e191a7432689f845d8db5e78041a620fb76e88ce7bcdd68dbefc5a5104c91b48",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "promptSha256": "ce8f245c5aff7c67dc096eac40962181ccb5ee3679b199cf8dba0265d879e288",
+      "rawWavSha256": "9a2790018d045036e7a7b40d94bd96ab30b91605d6b68cca0b9b8d1ef58a1c8e",
+      "resultSha256": "e191a7432689f845d8db5e78041a620fb76e88ce7bcdd68dbefc5a5104c91b48",
+      "runtimeSha256": "239dc64551fb3bc1d55e45339f17e12157a5822187c1b16f668c530782be5f34",
+      "seed": 1236338336,
+      "slotId": "slot_prompt_ablation_natural_select",
+      "trainingParentSha256": null,
+      "trainingRunSha256": null
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_round_b_medium_select_t3",
+      "blindItemId": "blind_ui_02",
+      "datasetSha256": null,
+      "denominatorPositionSha256": "62f5772a88655d445f3856cf4da70742aebcb0ecf4c0d61172e0f9e63770a397",
+      "finalWavSha256": "944193fedaba1f6aaec468da66502dba3758b204fc98852b881f406e3db49b4c",
+      "inferenceHostSha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "machineReceiptSha256": "3048893779bd9720afb09901845365a64e97578cfa3bd6030f0d6427d884ebb2",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "promptSha256": "727a0202d2eaf6aa96fa79e1b780e520660b4db037d21fdcaba411b56ac71449",
+      "rawWavSha256": "5492f954d149f2d6902ecadc8041084eb7d5a3e9052a1340d8bd90d2ee551e69",
+      "resultSha256": "3048893779bd9720afb09901845365a64e97578cfa3bd6030f0d6427d884ebb2",
+      "runtimeSha256": "248cd3e32afccb93820138ef4551e232cb4053b65c61b7a41f0319e02e13a9a5",
+      "seed": 1236338336,
+      "slotId": "slot_round_b_medium_select_t3",
+      "trainingParentSha256": null,
+      "trainingRunSha256": null
+    }
+  ],
+  "pairs": [],
+  "reviewSessionId": "review_prompt_ablation_ui_batch87_v1",
+  "sealedControlId": "sealed_prompt_ablation_ui_batch87_v1"
+}

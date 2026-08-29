@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "sfx-system-interaction-formal-event-matrix-v1",
+  "renderer_version": "system-interaction-formal-matrix-renderer-v1",
+  "registry_payload_sha256": "dd736db8174550479e0582182b019254fb51c1ff5284b662fa98005f4b9a2774",
+  "human_observation_file_sha256": "2d0376a3ff34c6bcfe914f89cec87750c2e45bfae4b3ebe45ca064c06d73a2cd",
+  "sample_rate_hz": 48000,
+  "channels": 2,
+  "sample_width_bits": 24,
+  "target_peak_dbfs": -8.0,
+  "style_axis": "balanced",
+  "expected_archetype_count": 16,
+  "expected_event_count": 4,
+  "expected_trial_count": 64,
+  "events": [
+    {
+      "event_id": "confirm",
+      "label_zh": "确认成功",
+      "semantic_pattern": "rising_pair",
+      "target_ms": 900,
+      "pulses": [
+        {"start_ms": 70, "duration_ms": 180, "frequency_start_hz": 523.25, "frequency_end_hz": 523.25, "amplitude_milli": 560},
+        {"start_ms": 300, "duration_ms": 200, "frequency_start_hz": 659.25, "frequency_end_hz": 659.25, "amplitude_milli": 540}
+      ]
+    },
+    {
+      "event_id": "error",
+      "label_zh": "操作错误",
+      "semantic_pattern": "falling_pair",
+      "target_ms": 900,
+      "pulses": [
+        {"start_ms": 65, "duration_ms": 175, "frequency_start_hz": 440.0, "frequency_end_hz": 392.0, "amplitude_milli": 555},
+        {"start_ms": 300, "duration_ms": 205, "frequency_start_hz": 392.0, "frequency_end_hz": 329.63, "amplitude_milli": 575}
+      ]
+    },
+    {
+      "event_id": "warning",
+      "label_zh": "系统警告",
+      "semantic_pattern": "even_triple_warning",
+      "target_ms": 1100,
+      "pulses": [
+        {"start_ms": 60, "duration_ms": 140, "frequency_start_hz": 349.23, "frequency_end_hz": 329.63, "amplitude_milli": 520},
+        {"start_ms": 295, "duration_ms": 140, "frequency_start_hz": 349.23, "frequency_end_hz": 329.63, "amplitude_milli": 520},
+        {"start_ms": 530, "duration_ms": 165, "frequency_start_hz": 349.23, "frequency_end_hz": 293.66, "amplitude_milli": 550}
+      ]
+    },
+    {
+      "event_id": "notification",
+      "label_zh": "普通通知",
+      "semantic_pattern": "single_gentle_chime",
+      "target_ms": 800,
+      "pulses": [
+        {"start_ms": 75, "duration_ms": 300, "frequency_start_hz": 587.33, "frequency_end_hz": 659.25, "amplitude_milli": 540}
+      ]
+    }
+  ],
+  "automatic_cross_event_qualification_complete": false,
+  "balanced_profiles_production_ready": false
+}

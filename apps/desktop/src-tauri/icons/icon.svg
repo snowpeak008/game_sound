@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Timbre">
+  <rect width="512" height="512" rx="112" fill="#0b0e14"/>
+  <path d="M96 256h56l32-112 52 224 44-176 36 128 28-64h72" fill="none" stroke="#65b8ff" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="96" cy="256" r="16" fill="#6ed6a0"/>
+  <circle cx="416" cy="256" r="16" fill="#6ed6a0"/>
+</svg>

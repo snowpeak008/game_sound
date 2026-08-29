@@ -1,0 +1,33 @@
+{
+  "attemptId": "attempt_a1_small_sfx_confirm",
+  "attemptOrdinal": 1,
+  "benchmarkId": "ui_confirm_light_porcelain_v1",
+  "benchmarkRunId": "model_generated_sfx_round_a1_batch84_v1",
+  "contract": "timbre_model_generated_sfx_round_a1_request_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_small_sfx_post_trained",
+    "roundId": "a1",
+    "taskId": "confirm",
+    "trialIndex": 1
+  },
+  "modelRevision": "ae12755283df9d62ca39a9b050a39a0b607b8c20",
+  "modelSha256": "ed9cf1b6172f1a8c2921a9560c21109ff3239524563ced9dce6dcdef41e2f515",
+  "parameters": {
+    "cfg_scale": 1.0,
+    "duration_seconds": 0.32,
+    "mastering_profile": "general_transparent",
+    "negative_prompt": "",
+    "prompt": "TrackType: SFX, small damped glazed porcelain ui tile. One acknowledgement contact seats the same porcelain mechanism with a firmer damped settle than selection. Close, centered, dry stereo UI perspective. Slightly firmer than selection but still lightweight and quickly settled.",
+    "seed": 649390373,
+    "steps": 8
+  },
+  "providerId": "sa3_small_sfx_post_trained",
+  "requestFingerprint": "59ad7130f60025bd95ce721e3acdde4246be8f779bf0e987b5a14f6e03ec0f0e",
+  "retryAllowed": false,
+  "runtimeClosureSha256": "e2dfeffd4c35ea336a5c6b72e2ddcd90bace6b231847e099335baf6205ff4669",
+  "scopeId": "ui_system_interaction",
+  "semanticAndQualityNotMachineProven": true,
+  "slotId": "slot_a1_small_sfx_confirm",
+  "soundDesignSpecSha256": "3212d3362dbb32090e0a3456d2efb95930286d7e3cbf91dbeeae9912b696eb99",
+  "textEncoderSha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3"
+}

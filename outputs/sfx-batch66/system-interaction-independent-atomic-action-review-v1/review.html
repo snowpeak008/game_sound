@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>独立动作原子 · 重新验收</title>
+  <style>
+    :root{color-scheme:dark;font-family:system-ui,sans-serif;background:#0d1117;color:#edf2f7}
+    body{margin:0}.wrap{max-width:980px;margin:auto;padding:28px}.intro,.card{background:#161d27;border:1px solid #344256;border-radius:14px;padding:20px;margin:16px 0}
+    h1{font-size:26px;margin-top:0}h2{font-size:20px}.hint{color:#acb8c8;line-height:1.55}.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;color:#c8d3e0}
+    audio{width:100%;margin:8px 0 14px}.decision{display:flex;gap:18px;flex-wrap:wrap}label{display:block;margin:9px 0}textarea{width:100%;min-height:82px;box-sizing:border-box;border:1px solid #46566d;border-radius:8px;background:#0c121a;color:#fff;padding:10px}
+    button{background:#4e7cff;color:#fff;border:0;border-radius:9px;padding:12px 22px;font-weight:700}.status{margin-left:12px}.guard{color:#ffd58a}@media(max-width:680px){.facts{grid-template-columns:1fr}}
+  </style>
+</head>
+<body><main class="wrap">
+  <section class="intro">
+    <h1>系统音效动作原子 · 独立生成重新验收</h1>
+    <p>这四条不是从旧 WAV 裁出来的片段。每条都有独立事件分数、独立 Rust 渲染入口、独立 WAV 哈希，并通过统一机器预检后才出现在这里。</p>
+    <p class="guard">本轮仍只决定“能否作为主题内参考动作”。不会授权动作组合，不会写入 validated action library，也不代表可直接进入产品。</p>
+  </section>
+  <div id="items"></div>
+  <button id="save">保存到项目</button><span class="status" id="status"></span>
+</main>
+<script type="module">
+const pack=await fetch('./review-pack.json',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('无法读取评审包');return response.json()});
+const root=document.querySelector('#items');
+for(const item of pack.items){
+  const card=document.createElement('section');card.className='card';card.dataset.action=item.actionId;
+  card.innerHTML=`<h2>${item.order}. ${item.actionId}</h2><p><strong>声音目标：</strong>${item.meaning}</p><div class="facts"><span>主题：${item.themeId}</span><span>锚点：${item.anchorEventId}</span><span>独立渲染：是</span><span>源 WAV 裁切：否</span></div><audio controls preload="metadata" src="${item.candidateWav.split('/').at(-1)}"></audio><div class="decision"><label><input required type="radio" name="d-${item.actionId}" value="accepted_for_reference"> 接受为参考原子</label><label><input required type="radio" name="d-${item.actionId}" value="rejected"> 拒绝</label></div><label><input type="checkbox" data-field="meaningRecognizable"> 动作含义可辨认</label><label><input type="checkbox" data-field="materialBelievable"> 材料/声源可信</label><label><input type="checkbox" data-field="unexpectedSourceAbsent"> 没有意外物体、杂音或错误联想</label><label><input type="checkbox" data-field="reusableWithinTheme"> 可在同主题内独立调度和复用</label><label>重复舒适度 <select data-field="repetitionComfortScore"><option value="">请选择</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label><label>文字说明（必填）<textarea data-field="notes" maxlength="1000" placeholder="请写清听到的动作过程、错误联想或通过原因"></textarea></label>`;
+  root.append(card);
+}
+document.querySelector('#save').onclick=async()=>{try{
+  const decisions=pack.items.map(item=>{const card=document.querySelector(`[data-action="${item.actionId}"]`);const chosen=card.querySelector('input[type=radio]:checked');const notes=card.querySelector('[data-field=notes]').value.trim();const score=Number(card.querySelector('[data-field=repetitionComfortScore]').value);if(!chosen||!notes||!score)throw new Error(`${item.actionId} 尚未填完整`);return{actionId:item.actionId,decision:chosen.value,meaningRecognizable:card.querySelector('[data-field=meaningRecognizable]').checked,materialBelievable:card.querySelector('[data-field=materialBelievable]').checked,unexpectedSourceAbsent:card.querySelector('[data-field=unexpectedSourceAbsent]').checked,reusableWithinTheme:card.querySelector('[data-field=reusableWithinTheme]').checked,repetitionComfortScore:score,notes}});
+  const payload={contract:'timbre_system_interaction_atomic_action_review_submission_v1',packageId:pack.packageId,packageContentSha256:pack.contentSha256,reviewer:{kind:'human',reviewedAtUtc:new Date().toISOString()},decisions,humanReviewComplete:true,combinationAuthorizationGranted:false,validatedLibraryWriteAuthorized:false};
+  const response=await fetch('/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const result=await response.json();if(!response.ok)throw new Error(result.message??result.error);document.querySelector('#status').textContent='已保存：'+result.responseFile;
+}catch(error){document.querySelector('#status').textContent='保存失败：'+error.message}}
+</script></body></html>

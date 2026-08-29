@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/modelpack/v1.json",
+  "title": "Offline ModelPack Manifest v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "pack_id", "version", "tasks", "languages", "source", "runtime", "licenses", "minimum_hardware", "files", "known_limitations", "security"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "pack_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$" },
+    "version": { "type": "string", "pattern": "^[0-9A-Za-z][0-9A-Za-z._-]{0,63}$" },
+    "tasks": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "enum": ["brief-planning", "sfx", "music", "tts"] } },
+    "languages": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "pattern": "^[a-z]{2,3}(?:-[A-Z]{2})?$" } },
+    "source": { "type": "string", "minLength": 1 },
+    "runtime": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "version", "entrypoint", "protocol_version"],
+      "properties": {
+        "kind": {
+          "enum": [
+            "python-3.11-worker",
+            "python-3.12-worker",
+            "llama-cpp-worker",
+            "onnx-worker"
+          ]
+        },
+        "version": { "type": "string", "minLength": 1 },
+        "entrypoint": { "$ref": "#/$defs/relativePath" },
+        "protocol_version": { "const": 1 }
+      }
+    },
+    "licenses": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code", "weights", "voices", "dependencies", "outputs"],
+      "properties": {
+        "code": { "$ref": "#/$defs/license" },
+        "weights": { "$ref": "#/$defs/license" },
+        "voices": { "$ref": "#/$defs/license" },
+        "dependencies": { "$ref": "#/$defs/license" },
+        "outputs": { "$ref": "#/$defs/license" }
+      }
+    },
+    "minimum_hardware": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ram_mib", "vram_mib"],
+      "properties": {
+        "ram_mib": { "type": "integer", "minimum": 1 },
+        "vram_mib": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "sha256", "size_bytes", "role"],
+        "properties": {
+          "path": { "$ref": "#/$defs/relativePath" },
+          "sha256": { "type": "string", "pattern": "^[A-Fa-f0-9]{64}$" },
+          "size_bytes": { "type": "integer", "minimum": 0 },
+          "role": { "enum": ["worker-entrypoint", "model", "runtime", "license", "notice", "schema", "voice"] }
+        }
+      }
+    },
+    "known_limitations": { "type": "array", "items": { "type": "string" } },
+    "security": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["network", "install_scripts", "write_scope"],
+      "properties": {
+        "network": { "const": "none" },
+        "install_scripts": { "const": "forbidden" },
+        "write_scope": { "const": "job-staging-only" }
+      }
+    }
+  },
+  "$defs": {
+    "relativePath": {
+      "type": "string",
+      "allOf": [
+        { "pattern": "^(?![A-Za-z]:)(?!/)(?!.*(?:^|/)[.][.](?:/|$)).+$" },
+        { "not": { "pattern": "\\u005c" } }
+      ]
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["identifier", "status", "evidence_path"],
+      "properties": {
+        "identifier": { "type": "string", "minLength": 1 },
+        "status": { "const": "approved" },
+        "evidence_path": { "$ref": "#/$defs/relativePath" }
+      }
+    }
+  }
+}

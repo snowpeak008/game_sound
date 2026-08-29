@@ -1,0 +1,447 @@
+{
+  "a2ProviderScopes": [
+    {
+      "providerId": "sa3_medium_post_trained",
+      "scopeId": "ui_system_interaction"
+    },
+    {
+      "providerId": "sa3_medium_post_trained",
+      "scopeId": "game_magic_skill"
+    }
+  ],
+  "adjudicatedAtUtc": "2026-08-25T15:27:56.587Z",
+  "adjudicationId": "model_generated_sfx_round_a1_batch84_adjudication_v1",
+  "authority": {
+    "a2GenerationLimitedToListedProviderScopes": true,
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false,
+    "trainingAuthorized": false
+  },
+  "contract": "timbre_model_generated_sfx_round_a1_adjudication_v1",
+  "deliveryManifest": {
+    "path": "outputs/sfx-batch84/round-a1-manual-replay-review-v3/control/delivery-manifest.json",
+    "rawSha256": "0c93b540edae463a7f789fe0815880c486a88bbb12c510293b4c22ae28d5992b"
+  },
+  "executionManifest": {
+    "path": "outputs/sfx-batch84/round-a1-sa3-existing-v1/execution-manifest.json",
+    "rawSha256": "9d5a4a7647e2644626bbbbc88f850121a1e69a830c5b80967b91135de839e606"
+  },
+  "globalDisposition": "advance_medium_to_a2_stop_small_sfx_both_scopes",
+  "reviewProtocolId": "manual_single_play_replay_unbounded_v1",
+  "scopeEvidence": [
+    {
+      "humanResponseCanonicalSha256": "16aa432e26e91799c05f255abd1ed3683cf1e600427335562b010b152f71b2a2",
+      "humanResponseRawSha256": "0e5a2648871d641d46a322f538a12551e32ce76ee096c4c2c7857c87768a6a2f",
+      "label": "ui",
+      "outerPackageRawSha256": "b12045ed6abd161cf2dbdc91334b484d5969a31a81fad014a02073d69e8eada0",
+      "postReviewRevealRawSha256": "f715294200e8d7b5281a710ecf05c76869a667ec75130a50dbd704662db38716",
+      "publicEnvelopeRawSha256": "ebbc978dcfe49fd28a7dbc57c59b584619489e71c4ba4a8b41237953271f1606",
+      "reviewSessionId": "review_a1_ui_batch84_manual_replay_v3",
+      "scopeId": "ui_system_interaction",
+      "sealedControlRawSha256": "074af4255130c5926cbb0a66d30257790a5ac907994743c200fde4e5909b3445"
+    },
+    {
+      "humanResponseCanonicalSha256": "7f132318859d1b15a022c388b67338c519c0acea3b6e8db0dd4dba71ace5b9b3",
+      "humanResponseRawSha256": "f51394cc60ff11928e76c175e292885ec28938eadf2428d5f2e5dc3e408c5c7b",
+      "label": "magic",
+      "outerPackageRawSha256": "061b491fd4ac28a4cfcdd9cb6f9b89d2109b02dee5960549ab3298a30913fb35",
+      "postReviewRevealRawSha256": "2a3d5ea570537b406b3595d8c815e1fd7248ada703d5e4aac2e568f4d51287b4",
+      "publicEnvelopeRawSha256": "4363a4f2c52b2ff5eddbe0d8cf6eadf5845cf49c767fb8d4090c3b071cd2870e",
+      "reviewSessionId": "review_a1_magic_batch84_manual_replay_v3",
+      "scopeId": "game_magic_skill",
+      "sealedControlRawSha256": "6611ae9895da28cd4f08a61c3ff3a2b91078d7de720995d6e56d66b9889f58f1"
+    }
+  ],
+  "scopedCandidates": [
+    {
+      "a1Disposition": "advance_to_a2",
+      "humanHighQualityPassCount": 1,
+      "itemResults": [
+        {
+          "blindItemId": "blind_ui_01",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": true,
+          "notes": "声音太小了，音量过小",
+          "qualityTier": "solid",
+          "reasonCodes": [],
+          "servedWavSha256": "e2b750defcf5eaec734c165472c149b9aa5681877ad2e85be413ac0998121997",
+          "slotId": "slot_a1_medium_select",
+          "systematicWrongClass": false,
+          "taskId": "select",
+          "unresolvedRuntimeOrNoSignal": false
+        },
+        {
+          "blindItemId": "blind_ui_04",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": false,
+          "notes": "有很强烈的杂音，音量过小",
+          "qualityTier": "reject",
+          "reasonCodes": [
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "servedWavSha256": "93bb055228e6aec9225379d8be8af39d98ca9737baec67e2969d6c19a69f832d",
+          "slotId": "slot_a1_medium_dismiss",
+          "systematicWrongClass": false,
+          "taskId": "dismiss",
+          "unresolvedRuntimeOrNoSignal": false
+        },
+        {
+          "blindItemId": "blind_ui_05",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": false,
+          "notes": "一次尖锐的音效",
+          "qualityTier": "reject",
+          "reasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "servedWavSha256": "6542a213d733e25336d481c9accdfe5a4d94dbf34968bec3b3b32b96233f0eb8",
+          "slotId": "slot_a1_medium_confirm",
+          "systematicWrongClass": true,
+          "taskId": "confirm",
+          "unresolvedRuntimeOrNoSignal": false
+        },
+        {
+          "blindItemId": "blind_ui_07",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": false,
+          "notes": "快速的一次声音，无任何逻辑内容的表现，只是一次电子音",
+          "qualityTier": "reject",
+          "reasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "servedWavSha256": "0bc9a34f15fadc1ecf4c3e6c032bc479920eeddf201d06101e3edbd92ecea4f5",
+          "slotId": "slot_a1_medium_error",
+          "systematicWrongClass": true,
+          "taskId": "error",
+          "unresolvedRuntimeOrNoSignal": false
+        }
+      ],
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "providerId": "sa3_medium_post_trained",
+      "scopeId": "ui_system_interaction",
+      "stopReason": null,
+      "systematicWrongClassCount": 2,
+      "unresolvedRuntimeOrNoSignalCount": 0
+    },
+    {
+      "a1Disposition": "advance_to_a2",
+      "humanHighQualityPassCount": 0,
+      "itemResults": [
+        {
+          "blindItemId": "blind_magic_02",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": false,
+          "notes": "缺少了最后的命中的声音，蓄力到释放的过程非常舒适，",
+          "qualityTier": "solid",
+          "reasonCodes": [
+            "production_usable",
+            "required_domain_fields"
+          ],
+          "servedWavSha256": "f400ff6801ce3aa83ebd44191e1056fb3e1275642fb8b16f27949f8d98978122",
+          "slotId": "slot_a1_medium_charge_release_impact",
+          "systematicWrongClass": false,
+          "taskId": "charge_release_impact",
+          "unresolvedRuntimeOrNoSignal": false
+        },
+        {
+          "blindItemId": "blind_magic_03",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": false,
+          "notes": "听不出来是火焰弹，更像是一个球发射，飞行的声音很小，命中的声音有的，但不清楚是什么声音",
+          "qualityTier": "solid",
+          "reasonCodes": [
+            "theme_identity_clear",
+            "production_usable",
+            "required_domain_fields"
+          ],
+          "servedWavSha256": "cc8151943bb4aaba4a00296d9ce238adf1c281fbce263718a0ebc61fa3d70bb8",
+          "slotId": "slot_a1_medium_launch_travel_impact",
+          "systematicWrongClass": false,
+          "taskId": "launch_travel_impact",
+          "unresolvedRuntimeOrNoSignal": false
+        },
+        {
+          "blindItemId": "blind_magic_06",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": false,
+          "notes": "全是尖锐的杂音",
+          "qualityTier": "reject",
+          "reasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "servedWavSha256": "73e1a5c6efa9539c8ce778a084d1a7b5c94d0cb42879ddf5ef93bb71f9a5038c",
+          "slotId": "slot_a1_medium_activation_sustain_collapse",
+          "systematicWrongClass": true,
+          "taskId": "activation_sustain_collapse",
+          "unresolvedRuntimeOrNoSignal": false
+        },
+        {
+          "blindItemId": "blind_magic_08",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": false,
+          "notes": "只有一段疑似能量聚集的声音，并且掺杂了杂音",
+          "qualityTier": "reject",
+          "reasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "servedWavSha256": "e29c60652f0b14a838c2d522f6b859979c2b0546f1ab779975310e7f0fa3efc5",
+          "slotId": "slot_a1_medium_summon_materialize_decay",
+          "systematicWrongClass": true,
+          "taskId": "summon_materialize_decay",
+          "unresolvedRuntimeOrNoSignal": false
+        }
+      ],
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "providerId": "sa3_medium_post_trained",
+      "scopeId": "game_magic_skill",
+      "stopReason": null,
+      "systematicWrongClassCount": 2,
+      "unresolvedRuntimeOrNoSignalCount": 0
+    },
+    {
+      "a1Disposition": "stop_scope_after_a1",
+      "humanHighQualityPassCount": 0,
+      "itemResults": [
+        {
+          "blindItemId": "blind_ui_02",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": false,
+          "notes": "全是电子杂音",
+          "qualityTier": "reject",
+          "reasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "servedWavSha256": "b8c235673ae7c1ba0e5e1a4d1882713991aed419c2ae03da216afa7bbfe40943",
+          "slotId": "slot_a1_small_sfx_select",
+          "systematicWrongClass": true,
+          "taskId": "select",
+          "unresolvedRuntimeOrNoSignal": false
+        },
+        {
+          "blindItemId": "blind_ui_03",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": false,
+          "notes": "全是电子杂音",
+          "qualityTier": "reject",
+          "reasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "servedWavSha256": "3cb368b148d9235107bfb03af3c41c57d0f664af97e00a1117d6bf7b5db31eb1",
+          "slotId": "slot_a1_small_sfx_dismiss",
+          "systematicWrongClass": true,
+          "taskId": "dismiss",
+          "unresolvedRuntimeOrNoSignal": false
+        },
+        {
+          "blindItemId": "blind_ui_06",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": false,
+          "notes": "全是电子杂音",
+          "qualityTier": "reject",
+          "reasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "servedWavSha256": "3d9ddeff9daf1f058bd83d03a4c7d9ff94cf02a24798c35c8b6c46c3c12b4786",
+          "slotId": "slot_a1_small_sfx_confirm",
+          "systematicWrongClass": true,
+          "taskId": "confirm",
+          "unresolvedRuntimeOrNoSignal": false
+        },
+        {
+          "blindItemId": "blind_ui_08",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": false,
+          "notes": "全是电子杂音",
+          "qualityTier": "reject",
+          "reasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "servedWavSha256": "b25a969aba13b771fae1811add214d00a7a63d8c23011eb49cfa7f3eed0b9b89",
+          "slotId": "slot_a1_small_sfx_error",
+          "systematicWrongClass": true,
+          "taskId": "error",
+          "unresolvedRuntimeOrNoSignal": false
+        }
+      ],
+      "modelIdentitySha256": "63badb2bf5c93b29e1e3a5f93155b36e68ce11131373de255a150c2520b806e9",
+      "providerId": "sa3_small_sfx_post_trained",
+      "scopeId": "ui_system_interaction",
+      "stopReason": "systematic_wrong_class_3_of_4",
+      "systematicWrongClassCount": 4,
+      "unresolvedRuntimeOrNoSignalCount": 0
+    },
+    {
+      "a1Disposition": "stop_scope_after_a1",
+      "humanHighQualityPassCount": 0,
+      "itemResults": [
+        {
+          "blindItemId": "blind_magic_01",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": false,
+          "notes": "大量杂音，干扰判断",
+          "qualityTier": "reject",
+          "reasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "servedWavSha256": "d54d55cb62b2d4e1d0cf2e572b39a8b438cb16d1eaa6c732291bf6b88e4684f1",
+          "slotId": "slot_a1_small_sfx_charge_release_impact",
+          "systematicWrongClass": true,
+          "taskId": "charge_release_impact",
+          "unresolvedRuntimeOrNoSignal": false
+        },
+        {
+          "blindItemId": "blind_magic_04",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": false,
+          "notes": "全是电子杂音",
+          "qualityTier": "reject",
+          "reasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "servedWavSha256": "29932e38717b2bb7aa72e175b5a3ca34c959a17ad403a595bd7225c6b01585f7",
+          "slotId": "slot_a1_small_sfx_launch_travel_impact",
+          "systematicWrongClass": true,
+          "taskId": "launch_travel_impact",
+          "unresolvedRuntimeOrNoSignal": false
+        },
+        {
+          "blindItemId": "blind_magic_05",
+          "decisionConfidence": "medium",
+          "humanHighQualityPass": false,
+          "notes": "全是电子杂音",
+          "qualityTier": "reject",
+          "reasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier",
+            "decision_confidence"
+          ],
+          "servedWavSha256": "96ecc09d438aeca7f8060719d3424a2ac61bac8001232e4140ce527f17cf9162",
+          "slotId": "slot_a1_small_sfx_activation_sustain_collapse",
+          "systematicWrongClass": false,
+          "taskId": "activation_sustain_collapse",
+          "unresolvedRuntimeOrNoSignal": false
+        },
+        {
+          "blindItemId": "blind_magic_07",
+          "decisionConfidence": "high",
+          "humanHighQualityPass": false,
+          "notes": "只有一段疑似能量聚集的声音，并且掺杂了杂音",
+          "qualityTier": "reject",
+          "reasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "servedWavSha256": "97e54dd16fb675e18c17ca2937c86041693f6c1a9e1e363c8ba89386a36d62a8",
+          "slotId": "slot_a1_small_sfx_summon_materialize_decay",
+          "systematicWrongClass": true,
+          "taskId": "summon_materialize_decay",
+          "unresolvedRuntimeOrNoSignal": false
+        }
+      ],
+      "modelIdentitySha256": "63badb2bf5c93b29e1e3a5f93155b36e68ce11131373de255a150c2520b806e9",
+      "providerId": "sa3_small_sfx_post_trained",
+      "scopeId": "game_magic_skill",
+      "stopReason": "systematic_wrong_class_3_of_4",
+      "systematicWrongClassCount": 3,
+      "unresolvedRuntimeOrNoSignalCount": 0
+    }
+  ],
+  "stoppedProviderScopes": [
+    {
+      "providerId": "sa3_small_sfx_post_trained",
+      "scopeId": "ui_system_interaction"
+    },
+    {
+      "providerId": "sa3_small_sfx_post_trained",
+      "scopeId": "game_magic_skill"
+    }
+  ]
+}

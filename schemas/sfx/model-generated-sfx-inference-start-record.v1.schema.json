@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/model-generated-sfx-inference-start-record.v1.schema.json",
+  "title": "Model-generated SFX Durable Inference-start Record V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "recordId",
+    "attemptId",
+    "benchmarkRunId",
+    "scopeId",
+    "denominatorPosition",
+    "requestFingerprint",
+    "requestClosureSha256",
+    "runtimeClosureSha256",
+    "seed",
+    "outputDirectoryId",
+    "state",
+    "persistedAtUtc",
+    "writeOnce",
+    "overwriteAllowed"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_model_generated_sfx_inference_start_record_v1" },
+    "recordId": { "$ref": "#/$defs/token" },
+    "attemptId": { "$ref": "#/$defs/token" },
+    "benchmarkRunId": { "$ref": "#/$defs/token" },
+    "scopeId": { "enum": ["ui_system_interaction", "game_magic_skill"] },
+    "denominatorPosition": { "$ref": "#/$defs/denominatorPosition" },
+    "requestFingerprint": { "$ref": "#/$defs/sha256" },
+    "requestClosureSha256": { "$ref": "#/$defs/sha256" },
+    "runtimeClosureSha256": { "$ref": "#/$defs/sha256" },
+    "seed": { "type": "integer", "minimum": 0, "maximum": 4294967295 },
+    "outputDirectoryId": { "$ref": "#/$defs/token" },
+    "state": { "const": "inference_started" },
+    "persistedAtUtc": { "$ref": "#/$defs/timestamp" },
+    "writeOnce": { "const": true },
+    "overwriteAllowed": { "const": false }
+  },
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{2,95}$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "timestamp": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12][0-9]|3[01])T(?:[01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9](?:\\.[0-9]{3})?Z$"
+    },
+    "denominatorPosition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["roundId", "taskId", "trialIndex", "modelSlotId"],
+      "properties": {
+        "roundId": { "enum": ["a1", "a2", "round_b", "round_c"] },
+        "taskId": { "$ref": "#/$defs/token" },
+        "trialIndex": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "modelSlotId": { "$ref": "#/$defs/token" }
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch22-system-interaction-v2-final-review-v1",
+  "purpose": "single_terminal_eight_item_system_interaction_v2_review",
+  "reviewer": {
+    "kind": "human",
+    "reviewed_at_utc": "2026-08-21T15:23:28.469Z"
+  },
+  "decisions": [
+    {
+      "pair_id": "pointer-feedback-repair",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 3,
+          "production_usable": true
+        }
+      },
+      "preference": "neither",
+      "notes": "A的含义错误，和之前一样的声音，没有改变，B的声音不太合适，A和B的声音都不够中性，音调偏高"
+    },
+    {
+      "pair_id": "progress-delete-repair",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 3,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 5,
+          "production_usable": true
+        }
+      },
+      "preference": "B",
+      "notes": "A的声音节奏含义有错误，设计上进度步进，不会这么短暂且轻快，时间太短了，"
+    },
+    {
+      "pair_id": "low-comfort-repair",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": true
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        }
+      },
+      "preference": "B",
+      "notes": "A的开启，质量比较低，更偏向于打开开关，开关的开启声音"
+    },
+    {
+      "pair_id": "cross-style-stress",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": true
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        }
+      },
+      "preference": "both",
+      "notes": ""
+    }
+  ],
+  "human_review_complete": true,
+  "qualification_granted": false
+}

@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/sfx/sound-design-spec/v1.json",
+  "title": "SoundDesignSpec v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "spec_id", "origin", "event", "scene", "duration", "design", "constraints", "provenance"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "spec_id": { "$ref": "#/$defs/id" },
+    "origin": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["brief_id", "unity_event_key", "intent_schema_version", "intent_sha256", "normalized_brief_sha256"],
+      "properties": {
+        "brief_id": { "$ref": "#/$defs/id" },
+        "unity_event_key": { "$ref": "#/$defs/id" },
+        "intent_schema_version": { "const": "1.0.0" },
+        "intent_sha256": { "$ref": "#/$defs/sha256" },
+        "normalized_brief_sha256": { "$ref": "#/$defs/sha256" }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["family", "action", "material", "object"],
+      "properties": {
+        "family": { "enum": ["ui", "foley", "impact", "mechanical", "weapon", "magic_scifi", "ambience", "loop", "unknown"] },
+        "action": { "$ref": "#/$defs/safeText" },
+        "material": { "type": "array", "minItems": 1, "maxItems": 8, "uniqueItems": true, "items": { "$ref": "#/$defs/safeText" } },
+        "object": { "$ref": "#/$defs/safeText" }
+      }
+    },
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["use", "spatial_intent", "delivery_channels"],
+      "properties": {
+        "use": { "enum": ["gameplay_one_shot", "gameplay_loop", "ambient_loop", "human_nonverbal"] },
+        "spatial_intent": { "enum": ["mono_positional", "stereo_ui", "stereo_ambience"] },
+        "delivery_channels": { "enum": ["mono", "stereo", "source"] }
+      }
+    },
+    "duration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target_ms", "hard_min_ms", "hard_max_ms", "class", "loop"],
+      "properties": {
+        "target_ms": { "type": "integer", "minimum": 50, "maximum": 120000 },
+        "hard_min_ms": { "type": "integer", "minimum": 0, "maximum": 120000 },
+        "hard_max_ms": { "type": "integer", "minimum": 50, "maximum": 120000 },
+        "class": { "enum": ["micro", "short_one_shot", "medium_one_shot", "long_sustained", "long_ambience_loop"] },
+        "loop": { "enum": ["none", "seamless"] }
+      }
+    },
+    "design": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["transient", "body", "tail", "rhythm", "perspective", "space", "desired_timbre"],
+      "properties": {
+        "transient": { "$ref": "#/$defs/safeText" },
+        "body": { "$ref": "#/$defs/safeText" },
+        "tail": { "$ref": "#/$defs/safeText" },
+        "rhythm": { "$ref": "#/$defs/safeText" },
+        "perspective": { "$ref": "#/$defs/safeText" },
+        "space": { "$ref": "#/$defs/safeText" },
+        "desired_timbre": { "type": "array", "minItems": 1, "maxItems": 12, "uniqueItems": true, "items": { "$ref": "#/$defs/safeText" } }
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["forbidden_artifacts", "human_nonverbal", "design_overrides"],
+      "properties": {
+        "forbidden_artifacts": { "type": "array", "minItems": 1, "maxItems": 12, "uniqueItems": true, "items": { "$ref": "#/$defs/safeText" } },
+        "human_nonverbal": {
+          "anyOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["speech_content", "identity_constraint", "human_review_required"],
+              "properties": {
+                "speech_content": { "const": "none" },
+                "identity_constraint": { "const": "no_specific_person_identity" },
+                "human_review_required": { "const": true }
+              }
+            }
+          ]
+        },
+        "design_overrides": {
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["field", "value", "reason"],
+            "properties": {
+              "field": { "enum": ["transient", "body", "tail", "rhythm", "perspective", "space", "desired_timbre", "forbidden_artifacts", "human_nonverbal"] },
+              "value": { "$ref": "#/$defs/safeText" },
+              "reason": { "$ref": "#/$defs/safeText" }
+            }
+          }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["conversion_algorithm", "source_intent_sha256", "source_intent_schema_version"],
+      "properties": {
+        "conversion_algorithm": { "const": "sound-design-spec-from-sfx-brief-intent-v1" },
+        "source_intent_sha256": { "$ref": "#/$defs/sha256" },
+        "source_intent_schema_version": { "const": "1.0.0" }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "type": "object", "properties": { "duration": { "type": "object", "properties": { "loop": { "const": "seamless" } }, "required": ["loop"] } }, "required": ["duration"] },
+      "then": {
+        "properties": {
+          "scene": { "type": "object", "properties": { "use": { "const": "ambient_loop" } }, "required": ["use"] },
+          "duration": { "type": "object", "properties": { "class": { "const": "long_ambience_loop" } }, "required": ["class"] }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "safeText": { "type": "string", "minLength": 1, "maxLength": 180, "pattern": "^(?=.*\\S)(?![A-Za-z]:[\\\\/])(?!/)(?!\\\\\\\\)(?!.*(?:https?:\\/\\/|[;&|`$<>]|(?:^|\\s)\\.\\.[\\\\/]))[^\\u0000-\\u001F\\u007F]+$" }
+  }
+}

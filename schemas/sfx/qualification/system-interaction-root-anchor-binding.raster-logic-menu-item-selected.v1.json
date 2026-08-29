@@ -1,0 +1,15 @@
+{
+  "contract": "timbre_system_interaction_root_anchor_binding_v1",
+  "bindingId": "raster_logic_menu_item_selected_root_to_select_v1",
+  "approvalManifestId": "system-interaction-standard-stage0-approval-2026-08-23",
+  "catalogId": "system_interaction_default_28",
+  "catalogVersion": "1.0.0",
+  "requiredProfileId": "flagship_general_system_v1",
+  "slotId": "select",
+  "themeId": "raster_logic",
+  "eventId": "menu_item_selected",
+  "scoreSha256": "c10e0a2a8def6a9c9c249f500a5b384491b990c2145f67d26b55f90d0e3b316d",
+  "briefId": "raster_logic_menu_item_selected_root_v1",
+  "briefSha256": "c3882b108fbcf7361ea639f54c77b4bc0bdc11c62654b549879736fbb9c2cf28",
+  "styleId": "retro_pixel--balanced"
+}

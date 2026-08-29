@@ -1,0 +1,31 @@
+{
+  "algorithmId": "benchmark_order_single_candidate_v1",
+  "contract": "timbre_model_generated_sfx_round_a2_balance_plan_v1",
+  "entries": [
+    {
+      "blindItemId": "blind_magic_01",
+      "order": 1,
+      "slotId": "slot_a2_medium_charge_release_impact",
+      "taskId": "charge_release_impact"
+    },
+    {
+      "blindItemId": "blind_magic_02",
+      "order": 2,
+      "slotId": "slot_a2_medium_launch_travel_impact",
+      "taskId": "launch_travel_impact"
+    },
+    {
+      "blindItemId": "blind_magic_03",
+      "order": 3,
+      "slotId": "slot_a2_medium_activation_sustain_collapse",
+      "taskId": "activation_sustain_collapse"
+    },
+    {
+      "blindItemId": "blind_magic_04",
+      "order": 4,
+      "slotId": "slot_a2_medium_summon_materialize_decay",
+      "taskId": "summon_materialize_decay"
+    }
+  ],
+  "reviewSessionId": "review_a2_magic_batch85_manual_replay_v1"
+}

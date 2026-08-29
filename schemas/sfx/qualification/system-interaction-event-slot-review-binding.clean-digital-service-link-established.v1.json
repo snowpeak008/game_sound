@@ -1,0 +1,16 @@
+{
+  "contract": "timbre_system_interaction_event_slot_review_binding_v1",
+  "bindingId": "clean_digital_service_link_established_to_connect_v1",
+  "approvalManifestId": "system-interaction-standard-stage0-approval-2026-08-23",
+  "catalogId": "system_interaction_default_28",
+  "catalogVersion": "1.0.0",
+  "requiredProfileId": "flagship_general_system_v1",
+  "slotId": "connect",
+  "themeId": "clean_digital",
+  "candidateEventId": "service_link_established",
+  "candidateScoreSha256": "4f22f38e5d5026d9712d09042ca84c5ca6e7e34125d4349cff2a8c49b2aec0d3",
+  "actionOntologyId": "action_ontology_clean_digital_service_link_established_v1",
+  "actionOntologySha256": "ddd5ed9cc001ac18a2715df2d78748c994cab48d2ec4de46f2e0e152b9e60a24",
+  "mappingStatus": "machine_approved_pending_human_review",
+  "productionReachable": false
+}

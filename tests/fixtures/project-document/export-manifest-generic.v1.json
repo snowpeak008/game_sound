@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "bundle_id": "export-sfx-parry-success",
+  "project": {
+    "project_id": "ac30e08e-dc91-41ec-a72c-b873b614f9d5",
+    "revision": 0
+  },
+  "source_brief": {
+    "kind": "sfx"
+  },
+  "files": [
+    {
+      "asset_id": "0ef31483-7e9c-4af9-96f8-e078eb7ffcf1",
+      "role": "sfx",
+      "unity_event_key": "audio.event.parry.success",
+      "relative_path": "exports/audio/parry-success.wav",
+      "bytes": 115244,
+      "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "audio": {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "frame_count": 38400
+      },
+      "rights_record_id": "877cfb7d-3f0a-4619-9f33-aa18697f187e"
+    }
+  ]
+}

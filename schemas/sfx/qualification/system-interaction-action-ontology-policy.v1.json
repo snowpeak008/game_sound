@@ -1,0 +1,60 @@
+{
+  "contract": "timbre_system_interaction_action_ontology_policy_v1",
+  "policyId": "system_interaction_action_ontology_policy_v1",
+  "policyVersion": "1.0.0",
+  "registeredThemeIds": ["soft_resonant", "clean_digital", "dry_tactile", "warm_analog"],
+  "evidencePackages": [
+    {
+      "packageId": "system_interaction_atomic_action_review_batch65_v1",
+      "contentSha256": "b30ff79ec2dec69755b8de8c7734d119bc94c40bda473cc9f9fb91495a681bda",
+      "decision": "mixed_human_adjudication_not_standalone_authority"
+    },
+    {
+      "packageId": "system_interaction_atomic_candidate_6551739ffbaf1290",
+      "contentSha256": "6551739ffbaf1290c42209501db0e6a49d3e80ece9e486fa4dcea3ff9dcc47dd",
+      "decision": "human_rejected_perceptual_nonindependence"
+    }
+  ],
+  "forbiddenStandaloneIdentities": [
+    {
+      "themeId": "clean_digital",
+      "actionId": "data_register",
+      "sourceEventId": "data_sync_completed",
+      "sourcePhaseId": "data_register",
+      "disposition": "internal_event_phase_only",
+      "reason": "Human review established that this identity is an internal registration phase, not a standalone action."
+    },
+    {
+      "themeId": "clean_digital",
+      "actionId": "checksum_settle",
+      "sourceEventId": "data_sync_completed",
+      "sourcePhaseId": "checksum_settle",
+      "disposition": "internal_event_phase_only",
+      "reason": "Human review established that this identity is an internal settling phase, not a standalone action."
+    },
+    {
+      "themeId": "dry_tactile",
+      "actionId": "muted_contact",
+      "sourceEventId": "item_docked",
+      "sourcePhaseId": "muted_contact",
+      "disposition": "internal_event_phase_only",
+      "reason": "Human review established that this identity is the contact phase of item docking, not a standalone action."
+    },
+    {
+      "themeId": "dry_tactile",
+      "actionId": "latch_commit",
+      "sourceEventId": "item_docked",
+      "sourcePhaseId": "latch_commit",
+      "disposition": "internal_event_phase_only",
+      "reason": "Human review established that this identity is the latch phase of item docking, not a standalone action."
+    }
+  ],
+  "ontologyRequiredStandaloneIdentities": [
+    {
+      "themeId": "clean_digital",
+      "actionId": "service_link_established",
+      "ontologyId": "action_ontology_clean_digital_service_link_established_v1",
+      "ontologyRecordSha256": "ddd5ed9cc001ac18a2715df2d78748c994cab48d2ec4de46f2e0e152b9e60a24"
+    }
+  ]
+}

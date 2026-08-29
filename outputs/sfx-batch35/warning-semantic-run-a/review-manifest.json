@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch35-warning-semantic-anchor-repair-v1",
+  "purpose": "single_bounded_neutral_warning_semantic_anchor_review",
+  "selection_rule": "exact_three_distinct_warning_grammars_no_extension",
+  "automatic_analysis_sha256": "341b922e30370ae946913013137bf8beb82a022ee27f79616b8f91cb3a569025",
+  "item_count": 3,
+  "items": [
+    {
+      "item_id": "warning-candidate-a",
+      "label_zh": "候选甲",
+      "expectation_zh": "快速三段注意提示：应一听就像需要立即关注的系统警告，不能像确认成功、普通通知或游戏技能音。",
+      "audio_path": "01-warning-candidate-a.wav",
+      "audio_sha256": "d90613f4f273837d1d70d3037de64ea9ed519f729d25713076ff62561393e16f",
+      "technical_passed": true
+    },
+    {
+      "item_id": "warning-candidate-b",
+      "label_zh": "候选乙",
+      "expectation_zh": "高低交替报警提示：应明确表达风险或异常，不能像旋律、来电铃声或严重警报器。",
+      "audio_path": "02-warning-candidate-b.wav",
+      "audio_sha256": "ae0d1b8e6e3eedfd2646903ccc42d2bda2778d23bfadbed62eac791b15890e53",
+      "technical_passed": true
+    },
+    {
+      "item_id": "warning-candidate-c",
+      "label_zh": "候选丙",
+      "expectation_zh": "短、短、长注意节奏：应明确表达请立即注意，不能像操作完成、按键反馈或错误落位。",
+      "audio_path": "03-warning-candidate-c.wav",
+      "audio_sha256": "cd631f86b56c73db4a124ad678eaf4946946434be331c5e12b922cebc07220ea",
+      "technical_passed": true
+    }
+  ],
+  "human_review_complete": false,
+  "qualification_granted": false
+}

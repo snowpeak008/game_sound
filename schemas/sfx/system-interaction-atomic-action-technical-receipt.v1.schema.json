@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-atomic-action-technical-receipt.v1.schema.json",
+  "title": "System Interaction Atomic Action Technical Receipt V1",
+  "type": "object", "additionalProperties": false,
+  "required": [
+    "contract", "actionId", "themeId", "sourceEventId", "sourcePhaseId", "sourceWavSha256",
+    "sourceScoreSha256", "realizationSha256", "excerptWavSha256", "sampleRateHz", "channels",
+    "sampleWidthBits", "sliceStartFrame", "sliceEndFrame", "outputFrameCount", "boundaryFadeFrames",
+    "samplePeakDbfs", "rmsDbfs", "dcOffset", "machinePassed", "humanMeaningQualificationGranted",
+    "validatedLibraryWriteAuthorized"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_system_interaction_atomic_action_technical_receipt_v1" },
+    "actionId": { "$ref": "#/$defs/token" }, "themeId": { "$ref": "#/$defs/token" },
+    "sourceEventId": { "$ref": "#/$defs/token" }, "sourcePhaseId": { "$ref": "#/$defs/token" },
+    "sourceWavSha256": { "$ref": "#/$defs/sha256" }, "sourceScoreSha256": { "$ref": "#/$defs/sha256" },
+    "realizationSha256": { "$ref": "#/$defs/sha256" }, "excerptWavSha256": { "$ref": "#/$defs/sha256" },
+    "sampleRateHz": { "const": 48000 }, "channels": { "const": 2 }, "sampleWidthBits": { "const": 24 },
+    "sliceStartFrame": { "type": "integer", "minimum": 0, "maximum": 2880000 },
+    "sliceEndFrame": { "type": "integer", "minimum": 1, "maximum": 2880000 },
+    "outputFrameCount": { "type": "integer", "minimum": 1, "maximum": 2880000 },
+    "boundaryFadeFrames": { "const": 240 },
+    "samplePeakDbfs": { "type": "number", "minimum": -144, "maximum": 0 },
+    "rmsDbfs": { "type": "number", "minimum": -144, "maximum": 0 },
+    "dcOffset": { "type": "number", "minimum": -0.05, "maximum": 0.05 },
+    "machinePassed": { "const": true },
+    "humanMeaningQualificationGranted": { "const": false },
+    "validatedLibraryWriteAuthorized": { "const": false }
+  },
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+  }
+}

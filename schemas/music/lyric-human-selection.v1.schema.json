@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/lyric-human-selection/v1.json",
+  "title": "LyricHumanSelection v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "pack_sha256", "theme_id", "reviewer", "review_complete", "selected_candidate_id", "reviews"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "pack_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "theme_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{2,80}$" },
+    "reviewer": { "type": "object", "additionalProperties": false, "required": ["kind", "id", "display_name"], "properties": { "kind": { "const": "human" }, "id": { "type": "string", "minLength": 1, "maxLength": 80 }, "display_name": { "type": "string", "minLength": 1, "maxLength": 120 } } },
+    "review_complete": { "type": "boolean" },
+    "selected_candidate_id": { "anyOf": [{ "type": "string", "pattern": "^lyric-[a-z0-9-]{8,100}$" }, { "type": "null" }] },
+    "reviews": { "type": "array", "minItems": 3, "maxItems": 12, "items": { "type": "object", "additionalProperties": false, "required": ["candidate_id", "clarity_0_to_6", "imagery_0_to_6", "narrative_progression_0_to_6", "naturalness_0_to_6", "singability_0_to_6", "keep_lines", "replace_lines", "reason", "reviewed_at"], "properties": { "candidate_id": { "type": "string", "pattern": "^lyric-[a-z0-9-]{8,100}$" }, "clarity_0_to_6": { "anyOf": [{ "type": "integer", "minimum": 0, "maximum": 6 }, { "type": "null" }] }, "imagery_0_to_6": { "anyOf": [{ "type": "integer", "minimum": 0, "maximum": 6 }, { "type": "null" }] }, "narrative_progression_0_to_6": { "anyOf": [{ "type": "integer", "minimum": 0, "maximum": 6 }, { "type": "null" }] }, "naturalness_0_to_6": { "anyOf": [{ "type": "integer", "minimum": 0, "maximum": 6 }, { "type": "null" }] }, "singability_0_to_6": { "anyOf": [{ "type": "integer", "minimum": 0, "maximum": 6 }, { "type": "null" }] }, "keep_lines": { "type": "array", "maxItems": 20, "items": { "type": "string", "minLength": 1, "maxLength": 160 } }, "replace_lines": { "type": "array", "maxItems": 20, "items": { "type": "string", "minLength": 1, "maxLength": 160 } }, "reason": { "type": "string", "maxLength": 1000 }, "reviewed_at": { "anyOf": [{ "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T" }, { "type": "null" }] } } } }
+  }
+}

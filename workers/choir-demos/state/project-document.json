@@ -1,0 +1,367 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "6620b1c6-9fa5-4616-baca-a5b2cc852dc0",
+  "revision": 74,
+  "display_name": "Untitled Project",
+  "saved_at": "2026-08-07T14:26:18.563Z",
+  "audio_settings": {
+    "sample_rate_hz": 48000,
+    "timeline_unit": "sample_frame"
+  },
+  "assets": {
+    "3e9ea541-cd6d-5edb-80c3-933bea89efbd": {
+      "asset_id": "3e9ea541-cd6d-5edb-80c3-933bea89efbd",
+      "kind": "generated",
+      "relative_path": "generated/timbre-19fdc977c93-4.wav",
+      "media_sha256": "e3da9e75e3ba831702663556432cffad7e1a9030a137c872be724e000656ab44",
+      "rights_record_id": "574fb1eb-1451-5eb8-967b-3501d39ca5d0",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "frame_count": 1440000
+    },
+    "50f53e1a-706d-5eb4-b2ee-7ef6cbc8475d": {
+      "asset_id": "50f53e1a-706d-5eb4-b2ee-7ef6cbc8475d",
+      "kind": "generated",
+      "relative_path": "generated/timbre-19fdc6907f5-1.wav",
+      "media_sha256": "ef104cf55b8decf410d49a00ff04b5aed4ee55ecbd068aac3527df16898ba6e7",
+      "rights_record_id": "111309ff-d951-5e73-9303-0009226ab7c4",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "frame_count": 1440000
+    },
+    "6da162a2-896d-5ed5-9333-2e58176cb4ad": {
+      "asset_id": "6da162a2-896d-5ed5-9333-2e58176cb4ad",
+      "kind": "generated",
+      "relative_path": "generated/timbre-19fdc87cb6f-2.wav",
+      "media_sha256": "8d4a52cc28e2aa0106f704693587073094fc948ab82dbfa5e485e41b32ca0950",
+      "rights_record_id": "0af8a800-5051-5ebd-bd8a-fbe4a37e6aec",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "frame_count": 1440000
+    },
+    "76c504f7-eb6d-5eb9-b066-5a7913b25afc": {
+      "asset_id": "76c504f7-eb6d-5eb9-b066-5a7913b25afc",
+      "kind": "generated",
+      "relative_path": "generated/timbre-19fdc7ea663-1.wav",
+      "media_sha256": "04c9de515bd795975a159506f12ce2ffecf384067ba03666d76be8b70e86119b",
+      "rights_record_id": "5a0b4222-7651-5e6e-93d1-487e6fde53bd",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "frame_count": 1440000
+    },
+    "95c8e480-836d-5ed6-a5ba-ed3bd1d1bfc8": {
+      "asset_id": "95c8e480-836d-5ed6-a5ba-ed3bd1d1bfc8",
+      "kind": "generated",
+      "relative_path": "generated/timbre-19fdc8f22fb-3.wav",
+      "media_sha256": "43d21558a0b83161d7ed4fd8f20b7d2c58f1bdd44e72bb5a0acb1513c2035f4c",
+      "rights_record_id": "2dc9bd2c-be51-5ebe-9897-81b3b2c80289",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "frame_count": 1440000
+    },
+    "c9515f81-cc6d-5eba-8dd1-7a298a0c7570": {
+      "asset_id": "c9515f81-cc6d-5eba-8dd1-7a298a0c7570",
+      "kind": "generated",
+      "relative_path": "generated/timbre-19fdc711b73-2.wav",
+      "media_sha256": "d5de5e92ca7661f975942fd078b7d698c5cef8a7c4fe1e40ec371df6284846d1",
+      "rights_record_id": "d8173fa1-f551-5e70-97bb-8e8bfdedf7e9",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "frame_count": 1440000
+    }
+  },
+  "timelines": [],
+  "characters": {},
+  "character_voice_assignments": [],
+  "extensions": {
+    "timbre.generation": {
+      "jobs": {
+        "timbre-19fdc53ff91-1": {
+          "input": {
+            "kind": "music",
+            "params": {
+              "bpm": 72,
+              "durationSeconds": 30.0,
+              "guidance": 7.5,
+              "instrumental": false,
+              "key": "E minor",
+              "lmThinking": true,
+              "lyrics": "[Intro] Ah [Build] Ooh ah [Peak] Ah ah ah [Outro] Ooh",
+              "prompt": "Children's boys choir, multiple young boy voices singing together as a blended unison ensemble, bright innocent tone, wordless Ah and Ooh vowels, natural group blend, spacious hall, gentle cinematic accompaniment.",
+              "seed": 20260807,
+              "steps": 30,
+              "structure": "4"
+            }
+          },
+          "state": {
+            "error": null,
+            "jobId": "timbre-19fdc53ff91-1",
+            "kind": "music",
+            "progress": 0.4,
+            "result": null,
+            "stage": "cancelled",
+            "status": "cancelled"
+          }
+        },
+        "timbre-19fdc6907f5-1": {
+          "input": {
+            "kind": "music",
+            "params": {
+              "bpm": 72,
+              "durationSeconds": 30.0,
+              "guidance": 7.5,
+              "instrumental": false,
+              "key": "E minor",
+              "lmThinking": true,
+              "lyrics": "[Intro] Ah [Build] Ooh ah [Peak] Ah ah ah [Outro] Ooh",
+              "prompt": "Children's boys choir, multiple young boy voices singing together as a blended unison ensemble, bright innocent tone, wordless Ah and Ooh vowels, natural group blend, spacious hall, gentle cinematic accompaniment.",
+              "seed": 20260807,
+              "steps": 30,
+              "structure": "4"
+            }
+          },
+          "state": {
+            "error": null,
+            "jobId": "timbre-19fdc6907f5-1",
+            "kind": "music",
+            "progress": 1.0,
+            "result": {
+              "bytes": 8640044,
+              "channels": 2,
+              "elapsedSeconds": 491.9383906000294,
+              "engine": "acestep",
+              "frames": 1440000,
+              "generationSeconds": 427.2620317999972,
+              "gpuName": "NVIDIA GeForce RTX 3060 Ti",
+              "gpuPeakAllocatedBytes": 13097115136,
+              "gpuPeakReservedBytes": 13300137984,
+              "modelRevision": "19671f406d603126926c1b7e2adc169acbcade22",
+              "runtimeRevision": "dce621408bee8c31b4fcf4811682eb9359e1bc94",
+              "sampleRateHz": 48000,
+              "sampleWidthBits": 24,
+              "sha256": "ef104cf55b8decf410d49a00ff04b5aed4ee55ecbd068aac3527df16898ba6e7",
+              "wavPath": "D:\\WorkWork\\Assist\\music_and_sound\\workers\\choir-demos\\generated\\timbre-19fdc6907f5-1.wav"
+            },
+            "stage": "complete",
+            "status": "succeeded"
+          }
+        },
+        "timbre-19fdc711b73-2": {
+          "input": {
+            "kind": "music",
+            "params": {
+              "bpm": 72,
+              "durationSeconds": 30.0,
+              "guidance": 7.5,
+              "instrumental": false,
+              "key": "E minor",
+              "lmThinking": true,
+              "lyrics": "[Intro] Ah [Build] Ooh ah [Peak] Ah ah ah [Outro] Ooh",
+              "prompt": "Young adult female choir, several young women's voices singing together as a unified ensemble, clear bright soprano-alto blend, wordless Ah and Ooh vowels, smooth layered group sound, spacious hall, restrained cinematic accompaniment.",
+              "seed": 20260807,
+              "steps": 30,
+              "structure": "4"
+            }
+          },
+          "state": {
+            "error": null,
+            "jobId": "timbre-19fdc711b73-2",
+            "kind": "music",
+            "progress": 1.0,
+            "result": {
+              "bytes": 8640044,
+              "channels": 2,
+              "elapsedSeconds": 856.7218321000109,
+              "engine": "acestep",
+              "frames": 1440000,
+              "generationSeconds": 792.1230652999948,
+              "gpuName": "NVIDIA GeForce RTX 3060 Ti",
+              "gpuPeakAllocatedBytes": 13097115136,
+              "gpuPeakReservedBytes": 13298040832,
+              "modelRevision": "19671f406d603126926c1b7e2adc169acbcade22",
+              "runtimeRevision": "dce621408bee8c31b4fcf4811682eb9359e1bc94",
+              "sampleRateHz": 48000,
+              "sampleWidthBits": 24,
+              "sha256": "d5de5e92ca7661f975942fd078b7d698c5cef8a7c4fe1e40ec371df6284846d1",
+              "wavPath": "D:\\WorkWork\\Assist\\music_and_sound\\workers\\choir-demos\\generated\\timbre-19fdc711b73-2.wav"
+            },
+            "stage": "complete",
+            "status": "succeeded"
+          }
+        },
+        "timbre-19fdc7ea663-1": {
+          "input": {
+            "kind": "music",
+            "params": {
+              "bpm": 72,
+              "durationSeconds": 30.0,
+              "guidance": 7.5,
+              "instrumental": false,
+              "key": "E minor",
+              "lmThinking": true,
+              "lyrics": "[Intro] Ah [Build] Ooh ah [Peak] Ah ah ah [Outro] Ooh",
+              "prompt": "Children's girls choir, multiple young girl voices singing together as a pure unison ensemble, sweet light bright tone, wordless Ah and Ooh vowels, smooth group blend, spacious hall, gentle cinematic accompaniment.",
+              "seed": 20260807,
+              "steps": 30,
+              "structure": "4"
+            }
+          },
+          "state": {
+            "error": null,
+            "jobId": "timbre-19fdc7ea663-1",
+            "kind": "music",
+            "progress": 1.0,
+            "result": {
+              "bytes": 8640044,
+              "channels": 2,
+              "elapsedSeconds": 586.9264086000039,
+              "engine": "acestep",
+              "frames": 1440000,
+              "generationSeconds": 525.7092395999935,
+              "gpuName": "NVIDIA GeForce RTX 3060 Ti",
+              "gpuPeakAllocatedBytes": 13097115136,
+              "gpuPeakReservedBytes": 13298040832,
+              "modelRevision": "19671f406d603126926c1b7e2adc169acbcade22",
+              "runtimeRevision": "dce621408bee8c31b4fcf4811682eb9359e1bc94",
+              "sampleRateHz": 48000,
+              "sampleWidthBits": 24,
+              "sha256": "04c9de515bd795975a159506f12ce2ffecf384067ba03666d76be8b70e86119b",
+              "wavPath": "D:\\WorkWork\\Assist\\music_and_sound\\workers\\choir-demos\\generated\\timbre-19fdc7ea663-1.wav"
+            },
+            "stage": "complete",
+            "status": "succeeded"
+          }
+        },
+        "timbre-19fdc87cb6f-2": {
+          "input": {
+            "kind": "music",
+            "params": {
+              "bpm": 72,
+              "durationSeconds": 30.0,
+              "guidance": 7.5,
+              "instrumental": false,
+              "key": "E minor",
+              "lmThinking": true,
+              "lyrics": "[Intro] Ah [Build] Ooh ah [Peak] Ah ah ah [Outro] Ooh",
+              "prompt": "Young adult male choir, several young men's voices singing together as a unified ensemble, warm focused tenor-baritone blend, wordless Ah and Ooh vowels, resonant group sound, spacious hall, restrained cinematic accompaniment.",
+              "seed": 20260807,
+              "steps": 30,
+              "structure": "4"
+            }
+          },
+          "state": {
+            "error": null,
+            "jobId": "timbre-19fdc87cb6f-2",
+            "kind": "music",
+            "progress": 1.0,
+            "result": {
+              "bytes": 8640044,
+              "channels": 2,
+              "elapsedSeconds": 468.3425203000079,
+              "engine": "acestep",
+              "frames": 1440000,
+              "generationSeconds": 414.570492400031,
+              "gpuName": "NVIDIA GeForce RTX 3060 Ti",
+              "gpuPeakAllocatedBytes": 13097115136,
+              "gpuPeakReservedBytes": 13298040832,
+              "modelRevision": "19671f406d603126926c1b7e2adc169acbcade22",
+              "runtimeRevision": "dce621408bee8c31b4fcf4811682eb9359e1bc94",
+              "sampleRateHz": 48000,
+              "sampleWidthBits": 24,
+              "sha256": "8d4a52cc28e2aa0106f704693587073094fc948ab82dbfa5e485e41b32ca0950",
+              "wavPath": "D:\\WorkWork\\Assist\\music_and_sound\\workers\\choir-demos\\generated\\timbre-19fdc87cb6f-2.wav"
+            },
+            "stage": "complete",
+            "status": "succeeded"
+          }
+        },
+        "timbre-19fdc8f22fb-3": {
+          "input": {
+            "kind": "music",
+            "params": {
+              "bpm": 72,
+              "durationSeconds": 30.0,
+              "guidance": 7.5,
+              "instrumental": false,
+              "key": "E minor",
+              "lmThinking": true,
+              "lyrics": "[Intro] Ah [Build] Ooh ah [Peak] Ah ah ah [Outro] Ooh",
+              "prompt": "Mature middle-aged male choir, multiple seasoned weathered men's voices singing together as a grounded unison ensemble, warm low full-bodied blend, wordless Ah and Ooh vowels, resonant group sound, spacious hall, restrained cinematic accompaniment.",
+              "seed": 20260807,
+              "steps": 30,
+              "structure": "4"
+            }
+          },
+          "state": {
+            "error": null,
+            "jobId": "timbre-19fdc8f22fb-3",
+            "kind": "music",
+            "progress": 1.0,
+            "result": {
+              "bytes": 8640044,
+              "channels": 2,
+              "elapsedSeconds": 534.9724122000043,
+              "engine": "acestep",
+              "frames": 1440000,
+              "generationSeconds": 469.643647000019,
+              "gpuName": "NVIDIA GeForce RTX 3060 Ti",
+              "gpuPeakAllocatedBytes": 13097115136,
+              "gpuPeakReservedBytes": 13298040832,
+              "modelRevision": "19671f406d603126926c1b7e2adc169acbcade22",
+              "runtimeRevision": "dce621408bee8c31b4fcf4811682eb9359e1bc94",
+              "sampleRateHz": 48000,
+              "sampleWidthBits": 24,
+              "sha256": "43d21558a0b83161d7ed4fd8f20b7d2c58f1bdd44e72bb5a0acb1513c2035f4c",
+              "wavPath": "D:\\WorkWork\\Assist\\music_and_sound\\workers\\choir-demos\\generated\\timbre-19fdc8f22fb-3.wav"
+            },
+            "stage": "complete",
+            "status": "succeeded"
+          }
+        },
+        "timbre-19fdc977c93-4": {
+          "input": {
+            "kind": "music",
+            "params": {
+              "bpm": 72,
+              "durationSeconds": 30.0,
+              "guidance": 7.5,
+              "instrumental": false,
+              "key": "E minor",
+              "lmThinking": true,
+              "lyrics": "[Intro] Ah [Build] Ooh ah [Peak] Ah ah ah [Outro] Ooh",
+              "prompt": "Mature middle-aged female choir, multiple seasoned women's voices singing together as a rounded unison ensemble, warm rich resonant blend, wordless Ah and Ooh vowels, full group sound, spacious hall, restrained cinematic accompaniment.",
+              "seed": 20260807,
+              "steps": 30,
+              "structure": "4"
+            }
+          },
+          "state": {
+            "error": null,
+            "jobId": "timbre-19fdc977c93-4",
+            "kind": "music",
+            "progress": 1.0,
+            "result": {
+              "bytes": 8640044,
+              "channels": 2,
+              "elapsedSeconds": 422.961481300008,
+              "engine": "acestep",
+              "frames": 1440000,
+              "generationSeconds": 359.9916712999693,
+              "gpuName": "NVIDIA GeForce RTX 3060 Ti",
+              "gpuPeakAllocatedBytes": 13097115136,
+              "gpuPeakReservedBytes": 13298040832,
+              "modelRevision": "19671f406d603126926c1b7e2adc169acbcade22",
+              "runtimeRevision": "dce621408bee8c31b4fcf4811682eb9359e1bc94",
+              "sampleRateHz": 48000,
+              "sampleWidthBits": 24,
+              "sha256": "e3da9e75e3ba831702663556432cffad7e1a9030a137c872be724e000656ab44",
+              "wavPath": "D:\\WorkWork\\Assist\\music_and_sound\\workers\\choir-demos\\generated\\timbre-19fdc977c93-4.wav"
+            },
+            "stage": "complete",
+            "status": "succeeded"
+          }
+        }
+      }
+    }
+  }
+}

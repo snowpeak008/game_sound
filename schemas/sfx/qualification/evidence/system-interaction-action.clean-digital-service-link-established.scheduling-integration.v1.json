@@ -1,0 +1,50 @@
+{
+  "contract": "timbre_system_interaction_action_evidence_v1",
+  "evidenceId": "action_evidence_clean_digital_service_link_established_scheduling_integration_reference_v1",
+  "evidenceVersion": 1,
+  "kind": "scheduling_integration_reference",
+  "themeId": "clean_digital",
+  "actionId": "service_link_established",
+  "capturedDate": "2026-08-23",
+  "sources": [
+    {
+      "sourceType": "project_source",
+      "locator": "crates/ipc/src/lib.rs",
+      "sourceContentSha256": "17ac1b34bfa40da9a5d506d67fedc006abe2224e59a271bc8059895980d1fcf6",
+      "symbol": "test_prompt_provider_response",
+      "observations": [
+        "IPC resolves the selected provider and returns success only after the prompt-writer test passes.",
+        "Missing provider identity, credentials, network failure, or text-contract failure returns an error instead of success."
+      ]
+    },
+    {
+      "sourceType": "project_source",
+      "locator": "apps/desktop/src/ipc/generation.ts",
+      "sourceContentSha256": "ab34f53ab27b67c96586ad334c8ff552a1fcbc63fa248c9ee50a8a0f897f7c03",
+      "symbol": "testPromptProvider",
+      "observations": [
+        "The Desktop command exposes one Promise completion boundary for the explicit provider test.",
+        "A future sound scheduler can consume only the fulfilled result and needs no parent audio event."
+      ]
+    },
+    {
+      "sourceType": "project_source",
+      "locator": "apps/desktop/src/components/ProviderSettings.tsx",
+      "sourceContentSha256": "358a5a610a4f56ca113fa0a3d7345678d9c745bdc55b82a37355e5f79de2ad72",
+      "symbol": "ProviderSettings.testProvider fulfilled Promise branch",
+      "observations": [
+        "The scheduling instant is immediately after testPromptProvider resolves and before the success message is committed.",
+        "The rejected Promise branch is an explicit negative boundary and cannot schedule this positive action."
+      ]
+    }
+  ],
+  "conclusions": [
+    "One exact application event can independently schedule service_link_established after verified command success.",
+    "The action is not chained after data_sync_completed and does not need either of its internal phases.",
+    "Audio integration is intentionally not implemented until ontology, score, renderer, and review gates pass."
+  ],
+  "limitations": [
+    "The existing product currently displays text only; this record identifies a future hook but does not authorize an audio side effect.",
+    "Only the explicit user-triggered provider test is in scope; background health polling is excluded to prevent unsolicited repetition."
+  ]
+}

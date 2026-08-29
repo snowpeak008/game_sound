@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/qualification/system-interaction-cross-style-semantic-scope.v1.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "scope_id", "source_registry_payload_sha256",
+    "batch16_confirm_archetype_human_observation_file_sha256",
+    "batch28_neutral_event_human_response_file_sha256",
+    "batch33_warning_package_rejection_file_sha256",
+    "batch37_warning_human_response_file_sha256",
+    "batch37_warning_human_analysis_file_sha256",
+    "batch37_warning_reviewed_candidate_sha256", "core_events",
+    "qualified_core_cell_count", "qualified_total_cell_count",
+    "machine_scores_can_promote", "unlisted_core_cells_qualified"
+  ],
+  "properties": {
+    "schema_version": {"const":"1.0.0"},
+    "scope_id": {"const":"system-interaction-cross-style-semantic-scope-v1"},
+    "source_registry_payload_sha256": {"const":"dd736db8174550479e0582182b019254fb51c1ff5284b662fa98005f4b9a2774"},
+    "batch16_confirm_archetype_human_observation_file_sha256": {"const":"2d0376a3ff34c6bcfe914f89cec87750c2e45bfae4b3ebe45ca064c06d73a2cd"},
+    "batch28_neutral_event_human_response_file_sha256": {"const":"d65f7ca8f6f879ae9f6cc5ac4e289414f01be505fca861d8579615d53625dfa3"},
+    "batch33_warning_package_rejection_file_sha256": {"const":"c75456b0f568e156d9e1bd412a6f967fd529c0b88f2680a41c7d25d655888c07"},
+    "batch37_warning_human_response_file_sha256": {"const":"36261fb7483b03db8c533ef57f4bdb8ee35cd2bdffa49fe7deea7f56b0960d0e"},
+    "batch37_warning_human_analysis_file_sha256": {"const":"6fd2e6cb2d3adca020657ba569ae7d2ebe89c3f3feb2a6f2b59276df28d349c1"},
+    "batch37_warning_reviewed_candidate_sha256": {"const":"ddad4b42a74822622f12bfd96218d40ad175a23d17babe9c7734d247790f3038"},
+    "core_events": {
+      "type":"array", "minItems":3, "maxItems":3, "items":false,
+      "prefixItems":[
+        {"$ref":"#/$defs/confirm"}, {"$ref":"#/$defs/error"}, {"$ref":"#/$defs/warning"}
+      ]
+    },
+    "qualified_core_cell_count": {"const":18},
+    "qualified_total_cell_count": {"const":30},
+    "machine_scores_can_promote": {"const":false},
+    "unlisted_core_cells_qualified": {"const":false}
+  },
+  "$defs": {
+    "baseEvent": {
+      "type":"object", "additionalProperties":false,
+      "required":["event_id","allowed_style_ids","reason"],
+      "properties": {
+        "event_id": {"enum":["confirm","error","warning"]},
+        "allowed_style_ids": {"type":"array","minItems":0,"maxItems":16,"items":{"type":"string"}},
+        "reason": {"type":"string","minLength":1,"maxLength":96}
+      }
+    },
+    "confirm": {
+      "allOf":[
+        {"$ref":"#/$defs/baseEvent"},
+        {"type":"object","properties":{
+          "event_id":{"const":"confirm"},
+          "allowed_style_ids":{"type":"array","minItems":16,"maxItems":16,"items":false,"prefixItems":[
+            {"const":"neutral_clear--balanced"},{"const":"soft_round--balanced"},{"const":"crystal_tech--balanced"},{"const":"mechanical_tactile--balanced"},
+            {"const":"retro_pixel--balanced"},{"const":"playful_bubble--balanced"},{"const":"dark_cinematic--balanced"},{"const":"luxury_glass--balanced"},
+            {"const":"warm_analog--balanced"},{"const":"minimal_zen--balanced"},{"const":"arcade_punch--balanced"},{"const":"holographic_air--balanced"},
+            {"const":"industrial_rugged--balanced"},{"const":"fantasy_rune--balanced"},{"const":"bio_organic--balanced"},{"const":"cyber_glitch--balanced"}
+          ]},
+          "reason":{"const":"batch16_confirm_archetype_human_calibration"}
+        }}
+      ]
+    },
+    "error": {
+      "allOf":[
+        {"$ref":"#/$defs/baseEvent"},
+        {"type":"object","properties":{
+          "event_id":{"const":"error"},
+          "allowed_style_ids":{"type":"array","minItems":1,"maxItems":1,"items":{"const":"neutral_clear--balanced"}},
+          "reason":{"const":"batch28_neutral_only_human_semantic_approval"}
+        }}
+      ]
+    },
+    "warning": {
+      "allOf":[
+        {"$ref":"#/$defs/baseEvent"},
+        {"type":"object","properties":{
+          "event_id":{"const":"warning"},
+          "allowed_style_ids":{"type":"array","minItems":1,"maxItems":1,"items":{"const":"neutral_clear--balanced"}},
+          "reason":{"const":"batch37_neutral_warning_human_approval"}
+        }}
+      ]
+    }
+  }
+}

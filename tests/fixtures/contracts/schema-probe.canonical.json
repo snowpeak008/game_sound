@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "request_id": "6ff23a28-d8ba-4ca9-b1f4-9f1590b7d46a",
+  "locale": "zh-CN",
+  "frame_range": {
+    "start_frame": 48000,
+    "end_frame": 144000
+  },
+  "tags": ["ui", "confirm"],
+  "note": "两秒确认音效"
+}

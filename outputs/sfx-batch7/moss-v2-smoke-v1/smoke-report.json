@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "sfx_batch7_moss_v2_bounded_smoke",
+  "modelRepository": "OpenMOSS-Team/MOSS-SoundEffect-v2.0",
+  "modelRevision": "e35df4d82fbe87fcd5d14e5d100e349c0c3c076d",
+  "sourceRevision": "58b20a0d5fcc6766658d50967a90a9d890009a46",
+  "artifactHashesVerified": true,
+  "verifiedArtifacts": [
+    {
+      "relativePath": "transformer/diffusion_pytorch_model.safetensors",
+      "bytes": 5664274560,
+      "sha256": "bda86e4d6730ff47cea47851d219880191e9d21d4d264b21a6ffe7cb2db9dfb0"
+    },
+    {
+      "relativePath": "text_encoder/model-00001-of-00002.safetensors",
+      "bytes": 3441185608,
+      "sha256": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5"
+    },
+    {
+      "relativePath": "text_encoder/model-00002-of-00002.safetensors",
+      "bytes": 622329984,
+      "sha256": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9"
+    },
+    {
+      "relativePath": "vae/vae_128d_48k.pth",
+      "bytes": 1486465965,
+      "sha256": "07e6139ff33bd21ba8a7a7f40ed24aab13ac0d100cd686f8a9f3e03dc5251cb1"
+    }
+  ],
+  "gpuName": "NVIDIA GeForce RTX 3060 Ti",
+  "gpuTotalBytes": 8589410304,
+  "dtype": "bfloat16_dit_and_text_encoder_fp32_vae",
+  "cpuOffload": true,
+  "fixedThirtySecondLatent": false,
+  "initializeSeconds": 20.867959499999415,
+  "steps": 30,
+  "cfgScale": 4.0,
+  "sigmaShift": 5.0,
+  "caseCount": 3,
+  "passedCaseCount": 3,
+  "results": [
+    {
+      "caseId": "ui-confirmation-1500ms",
+      "prompt": "A clean, short user-interface confirmation sound: one soft glassy click with a warm rounded chime tail, close and dry, no music, no voice.",
+      "durationSeconds": 1.5,
+      "seed": 2026081501,
+      "maxInferenceSeconds": 2,
+      "outputFile": "ui-confirmation-1500ms.raw.wav",
+      "outputBytes": 216044,
+      "outputSha256": "c0edd790ddd670bae48c486aa053d08e94d255ad5f3550c0e091f19e02fa4571",
+      "sampleRateHz": 48000,
+      "channels": 1,
+      "frames": 72000,
+      "generationSeconds": 21.690279500006,
+      "gpuPeakAllocatedBytes": 3693774848,
+      "gpuPeakReservedBytes": 3732930560,
+      "passed8GiBCeiling": true
+    },
+    {
+      "caseId": "wood-crate-impact-3000ms",
+      "prompt": "A medium wooden crate dropped once onto a hard warehouse floor, a clear wood impact followed by a brief hollow body resonance and small debris, close recording, no music, no voice.",
+      "durationSeconds": 3.0,
+      "seed": 2026081502,
+      "maxInferenceSeconds": 3,
+      "outputFile": "wood-crate-impact-3000ms.raw.wav",
+      "outputBytes": 432044,
+      "outputSha256": "50750c9966f1f0952cb4b54a76103c16a9477639ebc86f66f522dc2e21631523",
+      "sampleRateHz": 48000,
+      "channels": 1,
+      "frames": 144000,
+      "generationSeconds": 9.103335100022377,
+      "gpuPeakAllocatedBytes": 4000629248,
+      "gpuPeakReservedBytes": 4045406208,
+      "passed8GiBCeiling": true
+    },
+    {
+      "caseId": "forest-ambience-10000ms",
+      "prompt": "A natural quiet forest ambience with gentle leaves in a light breeze and sparse distant birds, stable background texture, no footsteps, no speech, no music.",
+      "durationSeconds": 10.0,
+      "seed": 2026081503,
+      "maxInferenceSeconds": 10,
+      "outputFile": "forest-ambience-10000ms.raw.wav",
+      "outputBytes": 1440044,
+      "outputSha256": "729a30882494082516579966710130e92fbebf4d672c7656117c49793af9c1c4",
+      "sampleRateHz": 48000,
+      "channels": 1,
+      "frames": 480000,
+      "generationSeconds": 12.214557800005423,
+      "gpuPeakAllocatedBytes": 3999801344,
+      "gpuPeakReservedBytes": 4055891968,
+      "passed8GiBCeiling": true
+    }
+  ],
+  "qualityQualificationGranted": false,
+  "userListeningRequired": false
+}

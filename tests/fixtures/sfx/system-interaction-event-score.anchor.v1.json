@@ -1,0 +1,42 @@
+{
+  "contract": "timbre_system_sound_event_score_v1",
+  "theme_id": "clean_digital",
+  "event_id": "data_sync_completed",
+  "anchor_event_id": "setting_applied",
+  "engine_render_function": "render_data_sync_completed",
+  "engine_source_sha256": "99545d30571fe6dc936ca8673df3d14f75eb5be9707bb66fb2d7950c6eb4b360",
+  "phase_topology": "separated_mark_then_settle",
+  "phases": [
+    {
+      "phase_id": "data_register",
+      "causal_role": "mark",
+      "source_kind": "fm_operator_graph",
+      "source_role": "primary_causal_body",
+      "entry_behavior": "onset",
+      "material_motion": "brief_registration",
+      "state_model_id": null,
+      "start_ms": 48,
+      "duration_ms": 155,
+      "noise_weight_milli": 0,
+      "render_functions": ["_fm_action"]
+    },
+    {
+      "phase_id": "checksum_settle",
+      "causal_role": "settle",
+      "source_kind": "fm_operator_graph",
+      "source_role": "closure",
+      "entry_behavior": "onset",
+      "material_motion": "stable_decay",
+      "state_model_id": null,
+      "start_ms": 205,
+      "duration_ms": 385,
+      "noise_weight_milli": 0,
+      "render_functions": ["_fm_action"]
+    }
+  ],
+  "transitions": [
+    { "from": "data_register", "to": "checksum_settle", "energy_relation": "independent_reexcitation" }
+  ],
+  "declared_topology_change_dimensions": [],
+  "frozen_noise_seed": null
+}

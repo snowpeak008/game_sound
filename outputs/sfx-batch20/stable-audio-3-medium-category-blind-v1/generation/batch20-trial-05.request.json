@@ -1,0 +1,25 @@
+{
+  "model_identity": {
+    "engine": "sfx_provider",
+    "model_revision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+    "model_sha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+    "model_variant": "medium",
+    "runtime_revision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+    "text_encoder_sha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3"
+  },
+  "network": "disabled_during_inference",
+  "package_id": "sfx-batch20-stable-audio-3-medium-category-blind-v1",
+  "parameters": {
+    "cfg_scale": 1.0,
+    "duration_seconds": 8.0,
+    "mastering_profile": "ambience_natural",
+    "negative_prompt": "",
+    "prompt": "TrackType: SFX, Steady moderate natural wind passes continuously through dense pine needles and flexible evergreen branches, forming a soft broad air hiss with irregular fine needle rustle. Fixed close field recording, stable intensity throughout, no rain, no birds, no voices, no dramatic gust. Length: 8 seconds",
+    "seed": 2026082005,
+    "steps": 8
+  },
+  "qualification_granted": false,
+  "request_fingerprint": "1f6543bd4461260df795d3f810e3eab06d4ac4febab558a45520573eff800deb",
+  "schema_version": "1.0.0",
+  "trial_id": "batch20-trial-05"
+}

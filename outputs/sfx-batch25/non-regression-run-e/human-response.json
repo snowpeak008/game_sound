@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch25-system-interaction-non-regression-v1",
+  "purpose": "single_bounded_system_interaction_non_regression_review",
+  "reviewer": {
+    "kind": "human",
+    "reviewed_at_utc": "2026-08-22T04:24:18.513Z"
+  },
+  "decisions": [
+    {
+      "pair_id": "hover-non-regression",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        }
+      },
+      "preference": "both",
+      "notes": ""
+    },
+    {
+      "pair_id": "select-non-regression",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": true
+        }
+      },
+      "preference": "both",
+      "notes": "合格，但是质量比较低，"
+    },
+    {
+      "pair_id": "progress-increment-non-regression",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 1,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        }
+      },
+      "preference": "B",
+      "notes": ""
+    },
+    {
+      "pair_id": "workflow-step-non-regression",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 1,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 3,
+          "production_usable": true
+        }
+      },
+      "preference": "B",
+      "notes": ""
+    }
+  ],
+  "human_review_complete": true,
+  "qualification_granted": false
+}

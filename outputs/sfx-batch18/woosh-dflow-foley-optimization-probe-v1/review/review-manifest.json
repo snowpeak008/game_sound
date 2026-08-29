@@ -1,0 +1,69 @@
+{
+  "generation_manifest_sha256": "e16b37cce5efc44078ae49989e0f96e2cf2d1ca9e4c1b7683cdfbf0dc5f40f7a",
+  "human_review_complete": false,
+  "package_id": "sfx-woosh-dflow-foley-optimization-probe-v1",
+  "pair_count": 3,
+  "pairs": [
+    {
+      "expectation_zh": "两次金属锁扣释放，随后短促气压泄放、沉重金属箱盖滑开并明确停止；不能像枪声、车辆、音乐或杂乱环境录音。",
+      "label_zh": "重型航空运输箱开启",
+      "pair_id": "cargo-case-opening",
+      "variants": {
+        "A": {
+          "audio_path": "cargo-case-opening-a.wav",
+          "audio_sha256": "75a57c4086d8775fca48be56b5d19fbdc81242ae509e772dba46253faf0abb0a",
+          "technical_passed": true,
+          "token": "cargo-case-opening-a"
+        },
+        "B": {
+          "audio_path": "cargo-case-opening-b.wav",
+          "audio_sha256": "a1cc9c946d76acdd7392b6be370ef2cf44f439dc1a58b68ada5192b7a809ed30",
+          "technical_passed": true,
+          "token": "cargo-case-opening-b"
+        }
+      }
+    },
+    {
+      "expectation_zh": "四次节奏自然的重靴踩压干燥厚雪，每步都有清楚的颗粒挤压和松脆雪声；不能像砂石、雨声或连续噪声。",
+      "label_zh": "雪地战术靴脚步",
+      "pair_id": "snow-footsteps",
+      "variants": {
+        "A": {
+          "audio_path": "snow-footsteps-a.wav",
+          "audio_sha256": "352921a831f29e9a09dcd3f59cb5378809a8af6ad8a88b5c0f69f5d8c93bdd6f",
+          "technical_passed": true,
+          "token": "snow-footsteps-a"
+        },
+        "B": {
+          "audio_path": "snow-footsteps-b.wav",
+          "audio_sha256": "311a7e2612931325545c30acd05f1eeb49a3c7a12f2e950a6573f96ce22b6012",
+          "technical_passed": true,
+          "token": "snow-footsteps-b"
+        }
+      }
+    },
+    {
+      "expectation_zh": "四次重靴踩在空心钢板上，每步有清晰金属冲击和短促低频共振；不能像敲锅、枪声或持续机器噪声。",
+      "label_zh": "空心铁板上的战术靴脚步",
+      "pair_id": "steel-plate-footsteps",
+      "variants": {
+        "A": {
+          "audio_path": "steel-plate-footsteps-a.wav",
+          "audio_sha256": "fcd5137f330b5d3652b4b5ed27ddd51d2d96d7cc85b7631082d6fd9ad4c4cc88",
+          "technical_passed": true,
+          "token": "steel-plate-footsteps-a"
+        },
+        "B": {
+          "audio_path": "steel-plate-footsteps-b.wav",
+          "audio_sha256": "1ca046b4e02ae040b826ce9e7024fc653b0affbde4f53d4d44472fc646ab24e2",
+          "technical_passed": true,
+          "token": "steel-plate-footsteps-b"
+        }
+      }
+    }
+  ],
+  "purpose": "bounded_noncommercial_woosh_dflow_foley_optimization_probe_not_qualification",
+  "qualification_granted": false,
+  "schema_version": "1.0.0",
+  "selection_rule": "three_frozen_prompts_two_predeclared_seeds_each_no_extension"
+}

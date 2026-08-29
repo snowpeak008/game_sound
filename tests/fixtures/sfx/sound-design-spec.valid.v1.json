@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "spec_id": "sound-design-08b6700753bc7b83bf62",
+  "origin": {
+    "brief_id": "05400000-0000-4000-8000-000000000003",
+    "unity_event_key": "sfx.foley.footstep_dirt_walk.01",
+    "intent_schema_version": "1.0.0",
+    "intent_sha256": "11d830c781465674cba760b56b45076a7c81074beeea2f8185861555ff9d79f3",
+    "normalized_brief_sha256": "dc7c5312637cd415325eaf923a1a76959896927abcb8272ccd78bcab6cf17308"
+  },
+  "event": {
+    "family": "foley",
+    "action": "footstep",
+    "material": ["dirt", "leather"],
+    "object": "character"
+  },
+  "scene": {
+    "use": "gameplay_one_shot",
+    "spatial_intent": "mono_positional",
+    "delivery_channels": "mono"
+  },
+  "duration": {
+    "target_ms": 360,
+    "hard_min_ms": 120,
+    "hard_max_ms": 850,
+    "class": "short_one_shot",
+    "loop": "none"
+  },
+  "design": {
+    "transient": "natural restrained attack",
+    "body": "footstep centered character body",
+    "tail": "clean natural decay without abrupt cutoff",
+    "rhythm": "event rhythm follows the action",
+    "perspective": "gameplay distance with clear source focus",
+    "space": "controlled game mix space",
+    "desired_timbre": ["dirt", "leather", "dry", "short", "soft"]
+  },
+  "constraints": {
+    "forbidden_artifacts": ["clipping", "digital crackle", "unintended music", "abrupt cutoff"],
+    "human_nonverbal": null,
+    "design_overrides": []
+  },
+  "provenance": {
+    "conversion_algorithm": "sound-design-spec-from-sfx-brief-intent-v1",
+    "source_intent_sha256": "11d830c781465674cba760b56b45076a7c81074beeea2f8185861555ff9d79f3",
+    "source_intent_schema_version": "1.0.0"
+  }
+}

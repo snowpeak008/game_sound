@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch46-system-interaction-perceptual-pacing-v1",
+  "purpose": "shared_perceptual_pacing_calibration_with_three_human_anchors",
+  "review_contract": "pacing_calibration_v1",
+  "selection_rule": "three_representative_anchors_no_second_speed_tier",
+  "automatic_analysis_sha256": "9eec42097afeba37840e58edd4adff612091bee4958510374185def906ad19ed",
+  "item_count": 3,
+  "items": [
+    {
+      "item_id": "pacing-repair-toggle_on",
+      "event_id": "toggle_on",
+      "label_zh": "开关：开启",
+      "purpose_zh": "设置已经从关闭切换为开启。",
+      "topology_zh": "两段：接触并向上移动 → 稳定落位。",
+      "pacing_goal_zh": "保持420 ms总响应，但让动作本体由125 ms增加到235 ms。",
+      "source_audio_path": "source-reference/01-toggle_on.wav",
+      "candidate_audio_path": "01-toggle_on.wav",
+      "source_active_ratio_permille": 297,
+      "candidate_active_ratio_permille": 559
+    },
+    {
+      "item_id": "pacing-repair-hover",
+      "event_id": "hover",
+      "label_zh": "悬停反馈",
+      "purpose_zh": "极轻提示指针首次进入可交互目标。",
+      "topology_zh": "一次柔和触点，无确认和提交感。",
+      "pacing_goal_zh": "保持180 ms总响应，将可听动作由30 ms增加到100 ms。",
+      "source_audio_path": "source-reference/03-hover.wav",
+      "candidate_audio_path": "03-hover.wav",
+      "source_active_ratio_permille": 166,
+      "candidate_active_ratio_permille": 555
+    },
+    {
+      "item_id": "pacing-repair-workflow_step_advanced",
+      "event_id": "workflow_step_advanced",
+      "label_zh": "流程进入下一步",
+      "purpose_zh": "流程离开当前步骤，并在下一阶段落位。",
+      "topology_zh": "连续前进运动 → 明确间隔 → 新位置落位，仍为两段。",
+      "pacing_goal_zh": "保持720 ms总响应，将可听动作由245 ms增加到430 ms。",
+      "source_audio_path": "source-reference/05-workflow_step_advanced.wav",
+      "candidate_audio_path": "05-workflow_step_advanced.wav",
+      "source_active_ratio_permille": 340,
+      "candidate_active_ratio_permille": 597
+    }
+  ],
+  "human_review_complete": false,
+  "qualification_granted": false
+}

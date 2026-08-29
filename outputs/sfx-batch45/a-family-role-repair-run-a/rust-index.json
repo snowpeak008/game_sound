@@ -1,0 +1,231 @@
+{
+  "candidate_count": 5,
+  "generation_backend": "isolated_rust_dsp_a_family_role_repair",
+  "human_review_complete": false,
+  "items": [
+    {
+      "candidate_activity_regions_ms": [
+        [
+          20,
+          80
+        ],
+        [
+          125,
+          190
+        ]
+      ],
+      "channels": 2,
+      "event_id": "toggle_on",
+      "event_structure_id": "contact-rise-land-v1",
+      "family_fingerprint_sha256": "c83525aec7c55127bd064eeced0f4c82b5f43ea952824ecde1ce984eea42a18d",
+      "family_id": "coherent-clear-resonant-v1",
+      "frames": 20160,
+      "item_id": "role-repair-toggle_on",
+      "label_zh": "开关：开启",
+      "must_not_zh": "不能像确认、警告、掉落或两次无关提示。",
+      "production_activity_regions_ms": [
+        [
+          20,
+          80
+        ],
+        [
+          125,
+          190
+        ]
+      ],
+      "production_audio_sha256": "8ee8be902aeadb7ef9cd85741907dbd2f9120f3b3f6a8b674034555b7af10d6e",
+      "purpose_zh": "设置已经从关闭切换为开启。",
+      "relative_path": "01-toggle_on.wav",
+      "repair_goal_zh": "上一轮逻辑可理解但音色很差；本条恢复420 ms production结构并去除嘈杂开关材质。",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "shared_dimension_ids": [
+        "neutral-harmonic-sine-v1",
+        "rounded-click-v1",
+        "fast-clean-v1",
+        "compact-crossdelay-v1",
+        "short-damped-v1"
+      ],
+      "sound_logic_zh": "接触 → 明确向上移动 → 稳定落位；两段活动，方向为开启。"
+    },
+    {
+      "candidate_activity_regions_ms": [
+        [
+          20,
+          80
+        ],
+        [
+          125,
+          190
+        ]
+      ],
+      "channels": 2,
+      "event_id": "toggle_off",
+      "event_structure_id": "contact-fall-land-v1",
+      "family_fingerprint_sha256": "c83525aec7c55127bd064eeced0f4c82b5f43ea952824ecde1ce984eea42a18d",
+      "family_id": "coherent-clear-resonant-v1",
+      "frames": 20160,
+      "item_id": "role-repair-toggle_off",
+      "label_zh": "开关：关闭",
+      "must_not_zh": "不能像失败、危险、重击或突然截断。",
+      "production_activity_regions_ms": [
+        [
+          20,
+          80
+        ],
+        [
+          125,
+          190
+        ]
+      ],
+      "production_audio_sha256": "1537ae91c5a2295a0cb4f885e70a6e37d247d3081804d5d9673b2e598698c6e4",
+      "purpose_zh": "设置已经从开启切换为关闭。",
+      "relative_path": "02-toggle_off.wav",
+      "repair_goal_zh": "上一轮语义正确但舒适度1；只改善声音材质，不改变关闭逻辑。",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "shared_dimension_ids": [
+        "neutral-harmonic-sine-v1",
+        "rounded-click-v1",
+        "fast-clean-v1",
+        "compact-crossdelay-v1",
+        "short-damped-v1"
+      ],
+      "sound_logic_zh": "接触 → 明确向下移动 → 稳定落位；与开启方向相反。"
+    },
+    {
+      "candidate_activity_regions_ms": [
+        [
+          20,
+          50
+        ]
+      ],
+      "channels": 2,
+      "event_id": "hover",
+      "event_structure_id": "single-soft-touch-v1",
+      "family_fingerprint_sha256": "c83525aec7c55127bd064eeced0f4c82b5f43ea952824ecde1ce984eea42a18d",
+      "family_id": "coherent-clear-resonant-v1",
+      "frames": 8640,
+      "item_id": "role-repair-hover",
+      "label_zh": "悬停反馈",
+      "must_not_zh": "不能像确认、消息通知、重击或随机噪点。",
+      "production_activity_regions_ms": [
+        [
+          20,
+          50
+        ]
+      ],
+      "production_audio_sha256": "7fa68ef164a8d74bb4c323824a43c06b2075ea6d4a28f77186d13d8035223080",
+      "purpose_zh": "极轻提示指针首次进入可交互目标。",
+      "relative_path": "03-hover.wav",
+      "repair_goal_zh": "上一轮语义正确但舒适度1；移除空气噪声触点，改用A家族的清洁微控件角色。",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "shared_dimension_ids": [
+        "neutral-harmonic-sine-v1",
+        "rounded-click-v1",
+        "fast-clean-v1",
+        "compact-crossdelay-v1",
+        "short-damped-v1"
+      ],
+      "sound_logic_zh": "180 ms内一次低刺激柔和触点，立即结束。"
+    },
+    {
+      "candidate_activity_regions_ms": [
+        [
+          45,
+          105
+        ],
+        [
+          165,
+          215
+        ]
+      ],
+      "channels": 2,
+      "event_id": "progress_increment",
+      "event_structure_id": "small-step-land-v1",
+      "family_fingerprint_sha256": "c83525aec7c55127bd064eeced0f4c82b5f43ea952824ecde1ce984eea42a18d",
+      "family_id": "coherent-clear-resonant-v1",
+      "frames": 17280,
+      "item_id": "role-repair-progress_increment",
+      "label_zh": "进度增加一格",
+      "must_not_zh": "不能像任务完成、成就、循环加载或错误。",
+      "production_activity_regions_ms": [
+        [
+          45,
+          105
+        ],
+        [
+          165,
+          215
+        ]
+      ],
+      "production_audio_sha256": "778cefb3d4efb6e95b254bda9b5c9d8ebced3afa49fe6bffea73b32868ad9d88",
+      "purpose_zh": "离散进度增加一个单位，但任务尚未完成。",
+      "relative_path": "04-progress_increment.wav",
+      "repair_goal_zh": "上一轮语义正确但听感差；恢复production双活动区并移除噪声式双击。",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "shared_dimension_ids": [
+        "neutral-harmonic-sine-v1",
+        "rounded-click-v1",
+        "fast-clean-v1",
+        "compact-crossdelay-v1",
+        "short-damped-v1"
+      ],
+      "sound_logic_zh": "一次短移动 → 一次轻落位；可重复且没有庆祝感。"
+    },
+    {
+      "candidate_activity_regions_ms": [
+        [
+          110,
+          265
+        ],
+        [
+          360,
+          450
+        ]
+      ],
+      "channels": 2,
+      "event_id": "workflow_step_advanced",
+      "event_structure_id": "advance-gap-new-position-v1",
+      "family_fingerprint_sha256": "c83525aec7c55127bd064eeced0f4c82b5f43ea952824ecde1ce984eea42a18d",
+      "family_id": "coherent-clear-resonant-v1",
+      "frames": 34560,
+      "item_id": "role-repair-workflow_step_advanced",
+      "label_zh": "流程进入下一步",
+      "must_not_zh": "不能像成就、普通确认、三连提示或无规则音阶。",
+      "production_activity_regions_ms": [
+        [
+          110,
+          265
+        ],
+        [
+          360,
+          450
+        ]
+      ],
+      "production_audio_sha256": "72e3a374202c662660051b36dcd0c036d4a9df6a10ec4a1fbce4a2165a35fddb",
+      "purpose_zh": "流程离开当前步骤，并在下一阶段落位。",
+      "relative_path": "05-workflow_step_advanced.wav",
+      "repair_goal_zh": "上一轮A音色可接受但逻辑错误；本条严格恢复Batch42的110–265/360–450 ms两段结构。",
+      "sample_rate_hz": 48000,
+      "sample_width_bits": 24,
+      "shared_dimension_ids": [
+        "neutral-harmonic-sine-v1",
+        "rounded-click-v1",
+        "fast-clean-v1",
+        "compact-crossdelay-v1",
+        "short-damped-v1"
+      ],
+      "sound_logic_zh": "连续前进运动 → 明确间隔 → 新位置落位；只有两段，不是三段奖励音。"
+    }
+  ],
+  "package_id": "sfx-batch45-system-interaction-a-family-role-repair-v1",
+  "production_audio_modified": false,
+  "purpose": "five_single_candidate_role_repairs_against_batch42_production",
+  "retired_b_family_used": false,
+  "schema_version": "1.0.0",
+  "suite_style_standard_granted": false,
+  "third_family_created": false
+}

@@ -1,0 +1,22 @@
+{
+  "attemptId": "attempt_prompt_ablation_natural_select",
+  "benchmarkRunId": "model_generated_sfx_prompt_ablation_batch87_v1",
+  "contract": "timbre_model_generated_sfx_inference_start_record_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_medium_post_trained",
+    "roundId": "round_b",
+    "taskId": "select",
+    "trialIndex": 3
+  },
+  "outputDirectoryId": "output_prompt_ablation_natural_select",
+  "overwriteAllowed": false,
+  "persistedAtUtc": "2026-08-26T00:04:58.915Z",
+  "recordId": "inference_start_a1_medium_select",
+  "requestClosureSha256": "d7543fc43047f4e01b3dd6ce1538a8c0bd6576165fa7e92e36e4994db7a867c8",
+  "requestFingerprint": "5b9d25ec0bee62360a135c207bfad6697425da2857a3bb8735d3fdd8da1dc787",
+  "runtimeClosureSha256": "239dc64551fb3bc1d55e45339f17e12157a5822187c1b16f668c530782be5f34",
+  "scopeId": "ui_system_interaction",
+  "seed": 1236338336,
+  "state": "inference_started",
+  "writeOnce": true
+}

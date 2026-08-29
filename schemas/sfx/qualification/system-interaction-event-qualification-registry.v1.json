@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "system-interaction-event-qualification-registry-v1",
+  "events": [
+    { "event_id": "confirm", "status": "production_ready", "reason": "batch16_human_approved" },
+    { "event_id": "error", "status": "production_ready", "reason": "batch16_human_approved" },
+    { "event_id": "warning", "status": "production_ready", "reason": "batch16_human_approved" },
+    { "event_id": "notification", "status": "production_revalidation_blocked", "reason": "human_timbre_comfort_below_threshold" },
+    { "event_id": "hover", "status": "experimental_unqualified", "reason": "expanded_event_not_promoted" },
+    { "event_id": "select", "status": "experimental_unqualified", "reason": "human_semantic_unstable" },
+    { "event_id": "toggle_on", "status": "experimental_unqualified", "reason": "expanded_event_not_promoted" },
+    { "event_id": "toggle_off", "status": "experimental_unqualified", "reason": "expanded_event_not_promoted" },
+    { "event_id": "panel_open", "status": "experimental_unqualified", "reason": "expanded_event_not_promoted" },
+    { "event_id": "panel_close", "status": "experimental_unqualified", "reason": "expanded_event_not_promoted" },
+    { "event_id": "progress_tick", "status": "experimental_unqualified", "reason": "expanded_event_not_promoted" },
+    { "event_id": "delete_commit", "status": "experimental_unqualified", "reason": "expanded_event_not_promoted" },
+    { "event_id": "denied", "status": "experimental_unqualified", "reason": "expanded_event_not_promoted" },
+    { "event_id": "achievement", "status": "experimental_unqualified", "reason": "expanded_event_not_promoted" }
+  ],
+  "machine_scores_can_promote": false,
+  "qualification_granted_for_experimental_events": false
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-event-slot-review-binding.v1.schema.json",
+  "title": "System Interaction Event Slot Review Binding V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract", "bindingId", "approvalManifestId", "catalogId", "catalogVersion",
+    "requiredProfileId", "slotId", "themeId", "candidateEventId", "candidateScoreSha256",
+    "actionOntologyId", "actionOntologySha256", "mappingStatus", "productionReachable"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_system_interaction_event_slot_review_binding_v1" },
+    "bindingId": { "const": "clean_digital_service_link_established_to_connect_v1" },
+    "approvalManifestId": { "const": "system-interaction-standard-stage0-approval-2026-08-23" },
+    "catalogId": { "const": "system_interaction_default_28" },
+    "catalogVersion": { "const": "1.0.0" },
+    "requiredProfileId": { "const": "flagship_general_system_v1" },
+    "slotId": { "const": "connect" },
+    "themeId": { "const": "clean_digital" },
+    "candidateEventId": { "const": "service_link_established" },
+    "candidateScoreSha256": { "const": "4f22f38e5d5026d9712d09042ca84c5ca6e7e34125d4349cff2a8c49b2aec0d3" },
+    "actionOntologyId": { "const": "action_ontology_clean_digital_service_link_established_v1" },
+    "actionOntologySha256": { "const": "ddd5ed9cc001ac18a2715df2d78748c994cab48d2ec4de46f2e0e152b9e60a24" },
+    "mappingStatus": { "const": "machine_approved_pending_human_review" },
+    "productionReachable": { "const": false }
+  }
+}

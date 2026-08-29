@@ -1,0 +1,283 @@
+{
+  "arrangement_policy": {
+    "all_stems_exposed_solo": false,
+    "deterministic_template": true,
+    "ensemble_or_bed_only": true,
+    "no_exposed_solo": true
+  },
+  "bpm": 68,
+  "duration_seconds": 12.0,
+  "engine": "instrument_layer",
+  "key": "E minor",
+  "license_gate": {
+    "all_selected_instruments_authorized": true,
+    "catalog": "workers/instrument-render/instrument-map.csv",
+    "inventory": "workers/instrument-render/license-inventory.csv"
+  },
+  "mix": {
+    "final_peak_guard_db": 0.0,
+    "method": "per-stem RMS trim, equal-power pan, mono-safe mid-side width, linear sum, shared algorithmic reverb",
+    "metrics": {
+      "crest_db": 14.648058,
+      "duration_seconds": 12.0,
+      "peak_dbfs": -4.531739,
+      "rms_dbfs": -19.179797,
+      "side_to_mid_db": -1.723723
+    },
+    "pre_reverb_peak_guard_db": 0.0,
+    "reverb": {
+      "algorithm": "FreeVerb-style algorithmic stereo reverb",
+      "external_ir": null,
+      "nominal_tail_seconds": 6.0,
+      "parameters": {
+        "damping": 0.68,
+        "dry_level": 0.68,
+        "freeze_mode": 0.0,
+        "room_size": 0.92,
+        "wet_level": 0.38,
+        "width": 1.0
+      },
+      "pedalboard_version": "0.9.24",
+      "post_reverb_peak_guard_db": 0.0,
+      "post_reverb_side_limit": {
+        "input_side_to_mid_db": -1.451056,
+        "limit_applied": true,
+        "maximum_side_to_mid_db": -1.723723,
+        "mono_sum_preserved": true,
+        "side_gain_db": -0.272667
+      },
+      "preset": "ethereal_hall",
+      "processor": "pedalboard.Reverb",
+      "tail_policy": "rendered inside requested duration; final output is frame-exact"
+    }
+  },
+  "output": {
+    "bytes": 3456104,
+    "channels": 2,
+    "frames": 576000,
+    "path": "D:\\WorkWork\\Assist\\music_and_sound\\workers\\instrument-layer\\samples\\atmospheric-shimmer.wav",
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "8e394c77d4360884842018243bdb70664f1e55badf37f6ff9a7a3382084f93a6"
+  },
+  "runtime_policy": {
+    "ace_step_access": false,
+    "caller_supplied_instrument_or_path": false,
+    "gpu_access": false,
+    "network_access": false
+  },
+  "schema_version": 1,
+  "seed": 20260808,
+  "stems": [
+    {
+      "arrangement": {
+        "end_tick": 6528,
+        "max_simultaneous_notes": 6,
+        "meter": "4/4",
+        "note_on_count": 24,
+        "tempo_bpm": 68,
+        "velocity_range": [
+          32,
+          45
+        ]
+      },
+      "arrangement_note": "Long transposed six-voice string chords form a continuous quiet pad.",
+      "exposed_solo": false,
+      "instrument_family": "strings_section",
+      "instrument_id": "strings-section-sustain",
+      "license_gate": {
+        "instrument_family": "strings_section",
+        "library_name": "VSCO2 Community Edition",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VSCO-2-CE/tree/SFZ"
+      },
+      "metrics": {
+        "crest_db": 15.187033,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -15.047584,
+        "rms_dbfs": -30.234618,
+        "side_to_mid_db": -3.143915
+      },
+      "mix": {
+        "pan": -0.18,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 11.633222,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 0.887966,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.4
+        },
+        "stereo_width": 1.4,
+        "target_rms_dbfs": -30.0
+      },
+      "render_evidence": {
+        "midi_sha256": "036a3c34cc18c64b8cea0267ce49ca435f0a0d6b2abe5b71c1754aa5a8422f5e",
+        "sfizz_log_sha256": "826b52d5362cdc0db2b1d43921d82bb342e8572e28e1535243c8d59173f782fa",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "continuous quiet pad"
+    },
+    {
+      "arrangement": {
+        "end_tick": 6528,
+        "max_simultaneous_notes": 2,
+        "meter": "4/4",
+        "note_on_count": 32,
+        "tempo_bpm": 68,
+        "velocity_range": [
+          36,
+          46
+        ]
+      },
+      "arrangement_note": "Alternating transposed harp rolls provide non-melodic harmonic movement.",
+      "exposed_solo": false,
+      "instrument_family": "harp",
+      "instrument_id": "concert-harp",
+      "license_gate": {
+        "instrument_family": "harp",
+        "library_name": "VCSL",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VCSL/tree/sfz"
+      },
+      "metrics": {
+        "crest_db": 15.786085,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -11.877929,
+        "rms_dbfs": -27.664014,
+        "side_to_mid_db": -3.382062
+      },
+      "mix": {
+        "pan": 0.24,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 21.511087,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 1.290788,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.32
+        },
+        "stereo_width": 1.32,
+        "target_rms_dbfs": -27.0
+      },
+      "render_evidence": {
+        "midi_sha256": "03e67001471b89c3bffc8b6996563f80460f657cc4292a22eb8679c207f16533",
+        "sfizz_log_sha256": "1e23e6cd83b9cd8b007dba5c24dc70b80b3fd6ba105b9e9c5b3e794628391f3d",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "flowing harmonic texture"
+    },
+    {
+      "arrangement": {
+        "end_tick": 6528,
+        "max_simultaneous_notes": 6,
+        "meter": "4/4",
+        "note_on_count": 24,
+        "tempo_bpm": 68,
+        "velocity_range": [
+          34,
+          44
+        ]
+      },
+      "arrangement_note": "Soft-mallet transposed chord clusters overlap the pad as glassy body.",
+      "exposed_solo": false,
+      "instrument_family": "idiophone",
+      "instrument_id": "vibraphone-bed",
+      "license_gate": {
+        "instrument_family": "idiophone",
+        "library_name": "VCSL",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VCSL/tree/sfz"
+      },
+      "metrics": {
+        "crest_db": 14.843926,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -14.412342,
+        "rms_dbfs": -29.256268,
+        "side_to_mid_db": -7.17581
+      },
+      "mix": {
+        "pan": 0.1,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 14.808197,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 1.38,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.38
+        },
+        "stereo_width": 1.38,
+        "target_rms_dbfs": -29.0
+      },
+      "render_evidence": {
+        "midi_sha256": "621b5c93b2846544fdc89a437e991140b4c13be4180bfbcea51db0bd225237cf",
+        "sfizz_log_sha256": "883de461e15ddd100f7edce39d4e62941b6981425289bc2a70507772824230f2",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "soft glassy body"
+    },
+    {
+      "arrangement": {
+        "end_tick": 6528,
+        "max_simultaneous_notes": 4,
+        "meter": "4/4",
+        "note_on_count": 16,
+        "tempo_bpm": 68,
+        "velocity_range": [
+          38,
+          51
+        ]
+      },
+      "arrangement_note": "Sparse transposed high chord sparkles mark sections without forming a melody.",
+      "exposed_solo": false,
+      "instrument_family": "idiophone",
+      "instrument_id": "glockenspiel-accent",
+      "license_gate": {
+        "instrument_family": "idiophone",
+        "library_name": "VCSL",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VCSL/tree/sfz"
+      },
+      "metrics": {
+        "crest_db": 24.23274,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -10.148795,
+        "rms_dbfs": -34.381535,
+        "side_to_mid_db": -3.002768
+      },
+      "mix": {
+        "pan": 0.36,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 18.612993,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 1.46,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.46
+        },
+        "stereo_width": 1.46,
+        "target_rms_dbfs": -35.0
+      },
+      "render_evidence": {
+        "midi_sha256": "31611cfcfb94e7894210fa88f7a4bbb36264e3716be6d0ef5e38ace1fbc5c786",
+        "sfizz_log_sha256": "3d72abebd7d49343970fc2a3a98e147b4805cb080c6391987d3b996f89ddf523",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "sparse phrase-edge sparkle"
+    }
+  ],
+  "structure": "4",
+  "style_preset": "atmospheric-shimmer"
+}

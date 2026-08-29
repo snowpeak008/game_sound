@@ -1,0 +1,348 @@
+{
+  "contract": "timbre_product_sound_reference_measurements_v1",
+  "reference_audio_copied": false,
+  "measurement_purpose": "structural calibration only; not similarity or qualification",
+  "themes": {
+    "kde_ocean": {
+      "items": [
+        {
+          "file": "button-pressed.oga",
+          "sample_rate_hz": 48000,
+          "channels": 2,
+          "duration_ms": 99.7,
+          "active_start_ms": 0.0,
+          "active_duration_ms": 30.0,
+          "onset_count": 0,
+          "onset_times_ms": [],
+          "sample_peak_dbfs": -2.91,
+          "rms_dbfs": -22.41,
+          "spectral_centroid_hz_median": 667.3,
+          "spectral_rolloff85_hz_median": 700.0,
+          "high_band_ratio_median": 0.0127
+        },
+        {
+          "file": "device-added.oga",
+          "sample_rate_hz": 48000,
+          "channels": 2,
+          "duration_ms": 1437.1,
+          "active_start_ms": 60.0,
+          "active_duration_ms": 750.0,
+          "onset_count": 0,
+          "onset_times_ms": [],
+          "sample_peak_dbfs": -3.61,
+          "rms_dbfs": -21.14,
+          "spectral_centroid_hz_median": 460.6,
+          "spectral_rolloff85_hz_median": 600.0,
+          "high_band_ratio_median": 0.0029
+        },
+        {
+          "file": "outcome-success.oga",
+          "sample_rate_hz": 48000,
+          "channels": 2,
+          "duration_ms": 1364.5,
+          "active_start_ms": 55.0,
+          "active_duration_ms": 580.0,
+          "onset_count": 0,
+          "onset_times_ms": [],
+          "sample_peak_dbfs": 0.03,
+          "rms_dbfs": -19.62,
+          "spectral_centroid_hz_median": 313.1,
+          "spectral_rolloff85_hz_median": 450.0,
+          "high_band_ratio_median": 0.0019
+        },
+        {
+          "file": "power-plug.oga",
+          "sample_rate_hz": 48000,
+          "channels": 2,
+          "duration_ms": 1452.8,
+          "active_start_ms": 55.0,
+          "active_duration_ms": 665.0,
+          "onset_count": 1,
+          "onset_times_ms": [
+            55
+          ],
+          "sample_peak_dbfs": -5.41,
+          "rms_dbfs": -22.49,
+          "spectral_centroid_hz_median": 552.7,
+          "spectral_rolloff85_hz_median": 600.0,
+          "high_band_ratio_median": 0.0028
+        }
+      ],
+      "aggregate": {
+        "reference_count": 4,
+        "duration_ms": {
+          "min": 99.7,
+          "median": 1400.8,
+          "max": 1452.8
+        },
+        "active_duration_ms": {
+          "min": 30.0,
+          "median": 622.5,
+          "max": 750.0
+        },
+        "onset_count": {
+          "min": 0.0,
+          "median": 0.0,
+          "max": 1.0
+        },
+        "spectral_centroid_hz_median": {
+          "min": 313.1,
+          "median": 506.65,
+          "max": 667.3
+        },
+        "spectral_rolloff85_hz_median": {
+          "min": 450.0,
+          "median": 600.0,
+          "max": 700.0
+        },
+        "high_band_ratio_median": {
+          "min": 0.002,
+          "median": 0.003,
+          "max": 0.013
+        }
+      }
+    },
+    "ubuntu_yaru": {
+      "items": [
+        {
+          "file": "audio-volume-change.oga",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "duration_ms": 66.5,
+          "active_start_ms": 0.0,
+          "active_duration_ms": 59.9,
+          "onset_count": 0,
+          "onset_times_ms": [],
+          "sample_peak_dbfs": -14.91,
+          "rms_dbfs": -27.21,
+          "spectral_centroid_hz_median": 1131.4,
+          "spectral_rolloff85_hz_median": 1200.0,
+          "high_band_ratio_median": 0.054
+        },
+        {
+          "file": "complete.oga",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "duration_ms": 925.5,
+          "active_start_ms": 5.0,
+          "active_duration_ms": 563.8,
+          "onset_count": 2,
+          "onset_times_ms": [
+            10,
+            310
+          ],
+          "sample_peak_dbfs": -1.43,
+          "rms_dbfs": -19.24,
+          "spectral_centroid_hz_median": 560.5,
+          "spectral_rolloff85_hz_median": 600.0,
+          "high_band_ratio_median": 0.0065
+        },
+        {
+          "file": "device-added.oga",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "duration_ms": 530.1,
+          "active_start_ms": 0.0,
+          "active_duration_ms": 394.1,
+          "onset_count": 2,
+          "onset_times_ms": [
+            65,
+            140
+          ],
+          "sample_peak_dbfs": -5.62,
+          "rms_dbfs": -17.96,
+          "spectral_centroid_hz_median": 558.3,
+          "spectral_rolloff85_hz_median": 600.0,
+          "high_band_ratio_median": 0.001
+        },
+        {
+          "file": "power-plug.oga",
+          "sample_rate_hz": 44100,
+          "channels": 2,
+          "duration_ms": 530.1,
+          "active_start_ms": 0.0,
+          "active_duration_ms": 394.1,
+          "onset_count": 2,
+          "onset_times_ms": [
+            65,
+            140
+          ],
+          "sample_peak_dbfs": -5.62,
+          "rms_dbfs": -17.96,
+          "spectral_centroid_hz_median": 558.3,
+          "spectral_rolloff85_hz_median": 600.0,
+          "high_band_ratio_median": 0.001
+        }
+      ],
+      "aggregate": {
+        "reference_count": 4,
+        "duration_ms": {
+          "min": 66.5,
+          "median": 530.1,
+          "max": 925.5
+        },
+        "active_duration_ms": {
+          "min": 59.9,
+          "median": 394.1,
+          "max": 563.8
+        },
+        "onset_count": {
+          "min": 0.0,
+          "median": 2.0,
+          "max": 2.0
+        },
+        "spectral_centroid_hz_median": {
+          "min": 558.3,
+          "median": 559.4,
+          "max": 1131.4
+        },
+        "spectral_rolloff85_hz_median": {
+          "min": 600.0,
+          "median": 600.0,
+          "max": 1200.0
+        },
+        "high_band_ratio_median": {
+          "min": 0.001,
+          "median": 0.004,
+          "max": 0.054
+        }
+      }
+    },
+    "materia": {
+      "items": [
+        {
+          "file": "navigation_forward-selection-minimal.ogg",
+          "sample_rate_hz": 48000,
+          "channels": 2,
+          "duration_ms": 253.5,
+          "active_start_ms": 5.0,
+          "active_duration_ms": 95.0,
+          "onset_count": 1,
+          "onset_times_ms": [
+            10
+          ],
+          "sample_peak_dbfs": -16.34,
+          "rms_dbfs": -35.23,
+          "spectral_centroid_hz_median": 474.4,
+          "spectral_rolloff85_hz_median": 500.0,
+          "high_band_ratio_median": 0.0037
+        },
+        {
+          "file": "state-change_confirm-up.ogg",
+          "sample_rate_hz": 48000,
+          "channels": 2,
+          "duration_ms": 730.2,
+          "active_start_ms": 0.0,
+          "active_duration_ms": 445.0,
+          "onset_count": 1,
+          "onset_times_ms": [
+            130
+          ],
+          "sample_peak_dbfs": -15.22,
+          "rms_dbfs": -31.99,
+          "spectral_centroid_hz_median": 1576.7,
+          "spectral_rolloff85_hz_median": 1350.0,
+          "high_band_ratio_median": 0.0614
+        },
+        {
+          "file": "ui_tap-variant-01.ogg",
+          "sample_rate_hz": 48000,
+          "channels": 2,
+          "duration_ms": 85.2,
+          "active_start_ms": 0.0,
+          "active_duration_ms": 45.0,
+          "onset_count": 0,
+          "onset_times_ms": [],
+          "sample_peak_dbfs": -18.82,
+          "rms_dbfs": -31.77,
+          "spectral_centroid_hz_median": 313.9,
+          "spectral_rolloff85_hz_median": 300.0,
+          "high_band_ratio_median": 0.0064
+        },
+        {
+          "file": "ui_unlock.ogg",
+          "sample_rate_hz": 48000,
+          "channels": 2,
+          "duration_ms": 169.1,
+          "active_start_ms": 0.0,
+          "active_duration_ms": 95.0,
+          "onset_count": 1,
+          "onset_times_ms": [
+            55
+          ],
+          "sample_peak_dbfs": -22.87,
+          "rms_dbfs": -37.69,
+          "spectral_centroid_hz_median": 4100.1,
+          "spectral_rolloff85_hz_median": 10500.0,
+          "high_band_ratio_median": 0.3402
+        }
+      ],
+      "aggregate": {
+        "reference_count": 4,
+        "duration_ms": {
+          "min": 85.2,
+          "median": 211.3,
+          "max": 730.2
+        },
+        "active_duration_ms": {
+          "min": 45.0,
+          "median": 95.0,
+          "max": 445.0
+        },
+        "onset_count": {
+          "min": 0.0,
+          "median": 1.0,
+          "max": 1.0
+        },
+        "spectral_centroid_hz_median": {
+          "min": 313.9,
+          "median": 1025.55,
+          "max": 4100.1
+        },
+        "spectral_rolloff85_hz_median": {
+          "min": 300.0,
+          "median": 925.0,
+          "max": 10500.0
+        },
+        "high_band_ratio_median": {
+          "min": 0.004,
+          "median": 0.034,
+          "max": 0.34
+        }
+      }
+    }
+  },
+  "overall": {
+    "reference_count": 12,
+    "duration_ms": {
+      "min": 66.5,
+      "median": 530.1,
+      "max": 1452.8
+    },
+    "active_duration_ms": {
+      "min": 30.0,
+      "median": 394.1,
+      "max": 750.0
+    },
+    "onset_count": {
+      "min": 0.0,
+      "median": 1.0,
+      "max": 2.0
+    },
+    "spectral_centroid_hz_median": {
+      "min": 313.1,
+      "median": 558.3,
+      "max": 4100.1
+    },
+    "spectral_rolloff85_hz_median": {
+      "min": 300.0,
+      "median": 600.0,
+      "max": 10500.0
+    },
+    "high_band_ratio_median": {
+      "min": 0.001,
+      "median": 0.005,
+      "max": 0.34
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "contract": "timbre_system_interaction_required_profile_v1",
+  "profileId": "flagship_general_system_v1",
+  "catalogVersion": "1.0.0",
+  "sourceApprovalManifest": "system-interaction-standard-stage0-approval-2026-08-23",
+  "requiredSlots": ["confirm_light", "action_commit", "toggle_on", "toggle_off", "notify", "warning", "error_blocked", "complete", "select", "deselect", "drag_pickup", "drag_drop", "dismiss", "delete_commit", "cancel_abort", "notify_priority", "message_sent", "message_received", "connect", "disconnect"],
+  "minimumAudibleSlots": ["confirm_light", "notify", "warning", "error_blocked", "complete"],
+  "slotClosurePolicy": {
+    "requiredExplicitClosure": true,
+    "allowedBySlot": {
+      "confirm_light": ["native", "reuse"],
+      "action_commit": ["native", "reuse", "silent", "unsupported"],
+      "toggle_on": ["native", "reuse", "silent", "unsupported"],
+      "toggle_off": ["native", "reuse", "silent", "unsupported"],
+      "notify": ["native", "reuse"],
+      "warning": ["native", "reuse"],
+      "error_blocked": ["native", "reuse"],
+      "complete": ["native", "reuse"],
+      "select": ["native", "reuse", "silent", "unsupported"],
+      "deselect": ["native", "reuse", "silent", "unsupported"],
+      "drag_pickup": ["native", "reuse", "silent", "unsupported"],
+      "drag_drop": ["native", "reuse", "silent", "unsupported"],
+      "dismiss": ["native", "reuse", "silent", "unsupported"],
+      "delete_commit": ["native", "reuse", "silent", "unsupported"],
+      "cancel_abort": ["native", "reuse", "silent", "unsupported"],
+      "notify_priority": ["native", "reuse", "silent", "unsupported"],
+      "message_sent": ["native", "reuse", "silent", "unsupported"],
+      "message_received": ["native", "reuse", "silent", "unsupported"],
+      "connect": ["native", "reuse", "silent", "unsupported"],
+      "disconnect": ["native", "reuse", "silent", "unsupported"]
+    }
+  },
+  "reuseTargets": [
+    {
+      "slotId": "complete",
+      "allowedTargetSlotIds": ["confirm_light"],
+      "condition": "exact_cell_reuse_only_when_product_semantics_do_not_require_a_distinct_completion_role"
+    }
+  ],
+  "closureJustifications": {
+    "requiredFor": ["reuse", "silent", "unsupported"],
+    "minimumCharacters": 12,
+    "budgetOnlyReasonForbidden": true
+  },
+  "completenessRule": {
+    "allRequiredSlotsExplicitlyClosed": true,
+    "minimumAudibleSlotCount": 5,
+    "minimumPerceptualRoleCount": 4,
+    "attentionSlotsMayShareOneCell": false
+  }
+}

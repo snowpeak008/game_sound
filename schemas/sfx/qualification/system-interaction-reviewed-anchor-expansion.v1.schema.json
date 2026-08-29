@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/qualification/system-interaction-reviewed-anchor-expansion.v1.schema.json",
+  "title": "System Interaction Reviewed Anchor Expansion V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "registry_id", "cells", "machine_scores_can_promote", "qualification_granted_for_unlisted_cells"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "registry_id": { "const": "system-interaction-reviewed-anchor-expansion-v1" },
+    "cells": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "prefixItems": [
+        { "$ref": "#/$defs/hover" },
+        { "$ref": "#/$defs/progressIncrement" },
+        { "$ref": "#/$defs/workflowStepAdvanced" },
+        { "$ref": "#/$defs/deleteCommit" },
+        { "$ref": "#/$defs/panelClose" },
+        { "$ref": "#/$defs/denied" },
+        { "$ref": "#/$defs/achievement" }
+      ],
+      "items": false
+    },
+    "machine_scores_can_promote": { "const": false },
+    "qualification_granted_for_unlisted_cells": { "const": false }
+  },
+  "$defs": {
+    "hover": { "$ref": "#/$defs/cell", "type": "object", "properties": { "event_id": { "const": "hover" }, "renderer_version": { "const": "system-interaction-non-regression-dsp-v3" }, "reviewed_candidate_sha256": { "const": "7fa68ef164a8d74bb4c323824a43c06b2075ea6d4a28f77186d13d8035223080" }, "human_response_sha256": { "const": "5ca4be1230766bc7b0c30f78ff329d180504be3c39304f35fbe0b8137975d864" } } },
+    "progressIncrement": { "$ref": "#/$defs/cell", "type": "object", "properties": { "event_id": { "const": "progress_increment" }, "renderer_version": { "const": "system-interaction-non-regression-dsp-v3" }, "reviewed_candidate_sha256": { "const": "778cefb3d4efb6e95b254bda9b5c9d8ebced3afa49fe6bffea73b32868ad9d88" }, "human_response_sha256": { "const": "5ca4be1230766bc7b0c30f78ff329d180504be3c39304f35fbe0b8137975d864" } } },
+    "workflowStepAdvanced": { "$ref": "#/$defs/cell", "type": "object", "properties": { "event_id": { "const": "workflow_step_advanced" }, "renderer_version": { "const": "system-interaction-non-regression-dsp-v3" }, "reviewed_candidate_sha256": { "const": "72e3a374202c662660051b36dcd0c036d4a9df6a10ec4a1fbce4a2165a35fddb" }, "human_response_sha256": { "const": "5ca4be1230766bc7b0c30f78ff329d180504be3c39304f35fbe0b8137975d864" } } },
+    "deleteCommit": { "$ref": "#/$defs/cell", "type": "object", "properties": { "event_id": { "const": "delete_commit" }, "renderer_version": { "const": "system-interaction-renderer-v2" }, "reviewed_candidate_sha256": { "const": "4c9db776954138a893d9d3a7dbc13c8f75641bb5dd516f9d2541b43dd950fcae" }, "human_response_sha256": { "const": "e1d73c6622ddd300cb2679eaab3f09e404b731d88ddf639d16c00cb714001a17" } } },
+    "panelClose": { "$ref": "#/$defs/cell", "type": "object", "properties": { "event_id": { "const": "panel_close" }, "renderer_version": { "const": "system-interaction-renderer-v2" }, "reviewed_candidate_sha256": { "const": "61132a5f03a0264a4fa57ca8e76c906e4ea4b5273cdb55cb0c01cf3043fed1eb" }, "human_response_sha256": { "const": "e1d73c6622ddd300cb2679eaab3f09e404b731d88ddf639d16c00cb714001a17" } } },
+    "denied": { "$ref": "#/$defs/cell", "type": "object", "properties": { "event_id": { "const": "denied" }, "renderer_version": { "const": "system-interaction-event-grammar-renderer-v1" }, "reviewed_candidate_sha256": { "const": "1378ad230182849112b264dabf3a98eff9c530efd41843f908fcb242e4719c20" }, "human_response_sha256": { "const": "31a9884d5cbd9c5eeb72faacd239d51e28f0dd9477b170c4bfa709c1c82e7234" } } },
+    "achievement": { "$ref": "#/$defs/cell", "type": "object", "properties": { "event_id": { "const": "achievement" }, "renderer_version": { "const": "system-interaction-event-grammar-renderer-v1" }, "reviewed_candidate_sha256": { "const": "448f1e3334ee2c6ca837b633ee93d418e089c6f197e89ca97fb7d59fef43b047" }, "human_response_sha256": { "const": "31a9884d5cbd9c5eeb72faacd239d51e28f0dd9477b170c4bfa709c1c82e7234" } } },
+    "cell": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event_id", "style_id", "status", "renderer_version", "reviewed_candidate_sha256", "human_response_sha256"],
+      "properties": {
+        "event_id": { "type": "string" },
+        "style_id": { "const": "neutral_clear--balanced" },
+        "status": { "const": "production_ready" },
+        "renderer_version": { "type": "string" },
+        "reviewed_candidate_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "human_response_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    }
+  }
+}

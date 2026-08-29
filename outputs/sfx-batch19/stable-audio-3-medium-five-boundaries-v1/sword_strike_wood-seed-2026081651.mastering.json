@@ -1,0 +1,95 @@
+{
+  "actions": [
+    {
+      "cutoff_hz": 40.0,
+      "type": "dc_remove_and_highpass"
+    },
+    {
+      "center_hz": 4200.0,
+      "gain_db": -1.25,
+      "q": 0.8,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "center_hz": 4200.0,
+      "gain_db": -1.25,
+      "q": 0.8,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "center_hz": 4200.0,
+      "gain_db": -1.25,
+      "q": 0.8,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "center_hz": 4200.0,
+      "gain_db": -1.25,
+      "q": 0.8,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "cutoff_hz": 16000.0,
+      "type": "lowpass"
+    },
+    {
+      "fade_in_frames": 96,
+      "fade_in_ms": 2.0,
+      "fade_out_frames": 2400,
+      "fade_out_ms": 50.0,
+      "type": "cosine_squared_fade"
+    }
+  ],
+  "engine": "sfx_provider",
+  "failure_reasons": [],
+  "final_metrics": {
+    "body_ratio": 0.299451947,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 2117.6,
+    "harsh_band_ratio": 0.161538124,
+    "harsh_center_hz": 2115.0,
+    "peak_dbfs": -6.315,
+    "presence_ratio": 0.454530895,
+    "rms_dbfs": -36.189,
+    "sub_bass_ratio": 0.000103344
+  },
+  "mastered_audio": {
+    "bytes": 720044,
+    "channels": 2,
+    "frames": 120000,
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "f8deb3f1af4da1959ec50ae510f1494471b34d91c9bea9d809fbcd5aaa668f29"
+  },
+  "mastered_file_name": "sword_strike_wood-seed-2026081651.wav",
+  "mastered_sha256": "f8deb3f1af4da1959ec50ae510f1494471b34d91c9bea9d809fbcd5aaa668f29",
+  "model_revision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+  "passed": true,
+  "policy_version": "timbre-sfx-mastering-v1",
+  "profile": "foley_natural",
+  "profile_fingerprint": "6512321df1bd25411a85779cd583dcc9253e38c56fab9fbcec60e941083eb1e8",
+  "raw_audio": {
+    "bytes": 720044,
+    "channels": 2,
+    "frames": 120000,
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "dd4396213ccfc6756f1d4f835f9216a4354a1e129ad2d741d159ca06fb0ef0f4"
+  },
+  "raw_file_name": "sword_strike_wood-seed-2026081651.raw.wav",
+  "raw_metrics": {
+    "body_ratio": 0.212255597,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 2223.6,
+    "harsh_band_ratio": 0.137938231,
+    "harsh_center_hz": 2115.0,
+    "peak_dbfs": -5.002,
+    "presence_ratio": 0.593679845,
+    "rms_dbfs": -33.165,
+    "sub_bass_ratio": 6.9126e-05
+  },
+  "raw_sha256": "dd4396213ccfc6756f1d4f835f9216a4354a1e129ad2d741d159ca06fb0ef0f4",
+  "request_fingerprint": "0728a80235cebfb4ee2239ca8e77cf66c2399fe1b4cdd34e94477aa5771253e5",
+  "runtime_revision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+  "schema_version": "1.0.0"
+}

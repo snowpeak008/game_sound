@@ -1,0 +1,53 @@
+{
+  "contract": "timbre_model_generated_sfx_adapter_manifest_v1",
+  "adapterId": "adapter_fixture_01",
+  "manifestState": "planned_unmaterialized",
+  "status": "provisional_unqualified",
+  "scopeId": "ui_system_interaction",
+  "configId": "lora_config_fixture_01",
+  "trainingSeedId": "training_seed_a",
+  "trainingRunId": "training_run_fixture_01",
+  "trainingRunSha256": "11384de623c5f92afcf052fee35168f5fed66a791672fa745995a473dbc08798",
+  "trainingParent": {
+    "checkpointId": "medium_base_fixture",
+    "revision": "medium_base_revision_fixture",
+    "weightsSha256": "2222222222222222222222222222222222222222222222222222222222222222",
+    "configSha256": "3333333333333333333333333333333333333333333333333333333333333333"
+  },
+  "inferenceHost": {
+    "checkpointId": "medium_post_trained_fixture",
+    "revision": "medium_post_revision_fixture",
+    "weightsSha256": "6666666666666666666666666666666666666666666666666666666666666666",
+    "configSha256": "7777777777777777777777777777777777777777777777777777777777777777"
+  },
+  "runtimeProtocolSha256": "4040404040404040404040404040404040404040404040404040404040404040",
+  "targetModules": [
+    {
+      "name": "transformer.blocks.0.attn.to_q",
+      "shape": [1024, 1024],
+      "dtype": "float16"
+    }
+  ],
+  "loadRecipe": {
+    "recipeId": "load_recipe_fixture_01",
+    "recipeSha256": "5050505050505050505050505050505050505050505050505050505050505050",
+    "adapterScale": 1,
+    "missingTrainableKeys": [],
+    "unexpectedTrainableKeys": []
+  },
+  "datasetManifestSha256": "8888888888888888888888888888888888888888888888888888888888888888",
+  "files": [],
+  "capabilityClaim": {
+    "claimType": "unverified_scoped_capability_claim",
+    "supportedSpecSetSha256": "6060606060606060606060606060606060606060606060606060606060606060",
+    "themeMaterialProfileEnvelopeSha256": "7070707070707070707070707070707070707070707070707070707070707070",
+    "fullDomainQualified": false
+  },
+  "externalQualificationReceiptSha256": null,
+  "authority": {
+    "selfQualificationAllowed": false,
+    "qualificationGranted": false,
+    "productionReachable": false,
+    "productionReady": false
+  }
+}

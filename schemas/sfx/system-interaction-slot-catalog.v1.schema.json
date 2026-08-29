@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-slot-catalog.v1.schema.json",
+  "title": "System Interaction Slot Catalog V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract", "catalogId", "catalogVersion", "sourceApprovalManifest", "frozenSlotsSha256", "directionAxisRegistry", "slots"],
+  "properties": {
+    "contract": { "const": "timbre_system_interaction_slot_catalog_v1" },
+    "catalogId": { "const": "system_interaction_default_28" },
+    "catalogVersion": { "const": "1.0.0" },
+    "sourceApprovalManifest": { "const": "system-interaction-standard-stage0-approval-2026-08-23" },
+    "frozenSlotsSha256": { "$ref": "#/$defs/sha256" },
+    "directionAxisRegistry": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "uniqueItems": true,
+      "prefixItems": [
+        { "$ref": "#/$defs/proximityAxis" }, { "$ref": "#/$defs/apertureAxis" },
+        { "$ref": "#/$defs/activationAxis" }, { "$ref": "#/$defs/selectionAxis" },
+        { "$ref": "#/$defs/engagementAxis" }, { "$ref": "#/$defs/connectivityAxis" },
+        { "$ref": "#/$defs/transferAxis" }, { "$ref": "#/$defs/noneAxis" }
+      ],
+      "items": false
+    },
+    "slots": {
+      "type": "array",
+      "minItems": 28,
+      "maxItems": 28,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/slot" }
+    }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "axis": {
+      "type": "object", "additionalProperties": false,
+      "required": ["axis", "positiveMeaning", "negativeMeaning"],
+      "properties": {
+        "axis": { "enum": ["proximity", "aperture", "activation", "selection", "engagement", "connectivity", "transfer", "none"] },
+        "positiveMeaning": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "negativeMeaning": { "type": "string", "minLength": 1, "maxLength": 120 }
+      }
+    },
+    "proximityAxis": { "allOf": [{ "$ref": "#/$defs/axis" }, { "type": "object", "properties": { "axis": { "const": "proximity" }, "positiveMeaning": { "const": "到达或抵达" }, "negativeMeaning": { "const": "离开或远去" } } }] },
+    "apertureAxis": { "allOf": [{ "$ref": "#/$defs/axis" }, { "type": "object", "properties": { "axis": { "const": "aperture" }, "positiveMeaning": { "const": "开启或展开" }, "negativeMeaning": { "const": "关闭或收合" } } }] },
+    "activationAxis": { "allOf": [{ "$ref": "#/$defs/axis" }, { "type": "object", "properties": { "axis": { "const": "activation" }, "positiveMeaning": { "const": "置于开启态" }, "negativeMeaning": { "const": "置于关闭态" } } }] },
+    "selectionAxis": { "allOf": [{ "$ref": "#/$defs/axis" }, { "type": "object", "properties": { "axis": { "const": "selection" }, "positiveMeaning": { "const": "获得选中" }, "negativeMeaning": { "const": "失去选中" } } }] },
+    "engagementAxis": { "allOf": [{ "$ref": "#/$defs/axis" }, { "type": "object", "properties": { "axis": { "const": "engagement" }, "positiveMeaning": { "const": "拾起或接合" }, "negativeMeaning": { "const": "放下或脱离" } } }] },
+    "connectivityAxis": { "allOf": [{ "$ref": "#/$defs/axis" }, { "type": "object", "properties": { "axis": { "const": "connectivity" }, "positiveMeaning": { "const": "接入" }, "negativeMeaning": { "const": "断开" } } }] },
+    "transferAxis": { "allOf": [{ "$ref": "#/$defs/axis" }, { "type": "object", "properties": { "axis": { "const": "transfer" }, "positiveMeaning": { "const": "移入或纳入" }, "negativeMeaning": { "const": "移出或清除" } } }] },
+    "noneAxis": { "allOf": [{ "$ref": "#/$defs/axis" }, { "type": "object", "properties": { "axis": { "const": "none" }, "positiveMeaning": { "const": "not_applicable" }, "negativeMeaning": { "const": "not_applicable" } } }] },
+    "attributes": {
+      "type": "object", "additionalProperties": false,
+      "required": ["directionAxis", "directionPolarity", "finality", "reversibility", "valence", "playbackLifecycle", "weight", "urgency"],
+      "properties": {
+        "directionAxis": { "enum": ["proximity", "aperture", "activation", "selection", "engagement", "connectivity", "transfer", "none"] },
+        "directionPolarity": { "enum": ["positive", "negative", "not_applicable"] },
+        "finality": { "enum": ["ongoing", "settled", "suspended", "terminated"] },
+        "reversibility": { "enum": ["reversible", "irreversible", "not_applicable"] },
+        "valence": { "enum": ["positive", "neutral", "negative"] },
+        "playbackLifecycle": { "enum": ["one_shot", "loop_with_lifecycle"] },
+        "weight": { "enum": ["w1_feather", "w2_light", "w3_committed", "w4_heavy"] },
+        "urgency": { "enum": ["u0_ambient", "u1_informative", "u2_attention", "u3_immediate"] }
+      },
+      "allOf": [
+        { "if": { "type": "object", "properties": { "directionAxis": { "const": "none" } }, "required": ["directionAxis"] }, "then": { "type": "object", "properties": { "directionPolarity": { "const": "not_applicable" } } } },
+        { "if": { "not": { "type": "object", "properties": { "directionAxis": { "const": "none" } }, "required": ["directionAxis"] } }, "then": { "type": "object", "properties": { "directionPolarity": { "enum": ["positive", "negative"] } } } }
+      ]
+    },
+    "slot": {
+      "type": "object", "additionalProperties": false,
+      "required": ["slotId", "tier", "plainLanguageOutcome", "outcomeClass", "attributes", "triggerFrequency", "defaultProminence", "accessibilityNotes"],
+      "properties": {
+        "slotId": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}$" },
+        "tier": { "enum": ["T0_core", "T1_extended", "T2_scenario"] },
+        "plainLanguageOutcome": { "type": "string", "minLength": 2, "maxLength": 160 },
+        "outcomeClass": { "enum": ["acceptance", "commitment", "state_flip", "information", "caution", "refusal", "cessation", "completion", "presence_change", "summons"] },
+        "attributes": { "$ref": "#/$defs/attributes" },
+        "triggerFrequency": { "enum": ["rare", "occasional", "frequent"] },
+        "defaultProminence": { "enum": ["background", "low", "medium", "high"] },
+        "accessibilityNotes": { "type": "string", "minLength": 1, "maxLength": 240 }
+      }
+    }
+  }
+}

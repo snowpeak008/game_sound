@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch24-system-interaction-hybrid-asset-diagnostic-v1",
+  "purpose": "bounded_hybrid_asset_backed_system_interaction_diagnostic",
+  "source_registry_sha256": "e1c2166453851458a12e292edd9e31fde50ad9e2672bbce19994e0dbe5732a73",
+  "canonical_source_index_sha256": "d7f8ba68befbac3ba0f3e035740c46b700e18b8d8f56e58ea5971ecf20949d68",
+  "run_a_index_sha256": "c71ebc3b1488c45bcd39dd2519c5260a705d5f298152876a79872bae7d5bf008",
+  "run_b_index_sha256": "c71ebc3b1488c45bcd39dd2519c5260a705d5f298152876a79872bae7d5bf008",
+  "pair_count": 4,
+  "item_count": 8,
+  "items": [
+    {
+      "architecture": "tone_first_v2_baseline",
+      "event_id": "hover",
+      "label_zh": "悬停提示",
+      "pair_id": "hover-hybrid",
+      "relative_path": "01-hover-A.wav",
+      "side": "A",
+      "source_identity": "batch22:hover:neutral_clear",
+      "audio_sha256": "db4fc3bd5705978c427a36a69804395f3dacefd7f9ac221db82e325e99855817",
+      "metrics": {
+        "frames": 19200,
+        "duration_ms": 400.0,
+        "peak_dbfs": -13.000002,
+        "rms_dbfs": -29.815851,
+        "dc_offset_max": 7.313986619313558e-09,
+        "clip_sample_count": 0
+      },
+      "byte_stable": true,
+      "technical_passed": true
+    },
+    {
+      "architecture": "asset_backed_hybrid_v1",
+      "event_id": "hover",
+      "label_zh": "悬停提示",
+      "pair_id": "hover-hybrid",
+      "relative_path": "02-hover-B.wav",
+      "side": "B",
+      "source_identity": "kenney:Audio/click_002.ogg",
+      "audio_sha256": "c3735fb03f9b178d5e7f5d7af1630c8fe52c7dc03449a77df7e5e6a7626d70cd",
+      "metrics": {
+        "frames": 11520,
+        "duration_ms": 240.0,
+        "peak_dbfs": -14.999999,
+        "rms_dbfs": -41.604338,
+        "dc_offset_max": 0.00017042104154825212,
+        "clip_sample_count": 0
+      },
+      "byte_stable": true,
+      "technical_passed": true
+    },
+    {
+      "architecture": "tone_first_v2_baseline",
+      "event_id": "select",
+      "label_zh": "按下选择",
+      "pair_id": "select-hybrid",
+      "relative_path": "03-select-A.wav",
+      "side": "A",
+      "source_identity": "batch22:select:neutral_clear",
+      "audio_sha256": "7184304addfc82a571ec7ce4609be97ca012908b2cf573a80e2206c8f5d837f2",
+      "metrics": {
+        "frames": 24000,
+        "duration_ms": 500.0,
+        "peak_dbfs": -9.000001,
+        "rms_dbfs": -24.732018,
+        "dc_offset_max": 1.730521519978841e-08,
+        "clip_sample_count": 0
+      },
+      "byte_stable": true,
+      "technical_passed": true
+    },
+    {
+      "architecture": "asset_backed_hybrid_v1",
+      "event_id": "select",
+      "label_zh": "按下选择",
+      "pair_id": "select-hybrid",
+      "relative_path": "04-select-B.wav",
+      "side": "B",
+      "source_identity": "kenney:Audio/select_002.ogg",
+      "audio_sha256": "21f34978700dcb3d67b171ebb2b7525fa3b27c94081f454a79f563e30bd72af7",
+      "metrics": {
+        "frames": 16800,
+        "duration_ms": 350.0,
+        "peak_dbfs": -11.0,
+        "rms_dbfs": -35.5347,
+        "dc_offset_max": 0.00011319909776960101,
+        "clip_sample_count": 0
+      },
+      "byte_stable": true,
+      "technical_passed": true
+    },
+    {
+      "architecture": "asset_backed_hybrid_v1",
+      "event_id": "progress_increment",
+      "label_zh": "进度增加一格",
+      "pair_id": "progress-increment-source",
+      "relative_path": "05-progress_increment-A.wav",
+      "side": "A",
+      "source_identity": "kenney:Audio/tick_004.ogg",
+      "audio_sha256": "ec904bd8ed7c70441d7de35c794f437e12ac2a282fb43b593f42e13d143775bf",
+      "metrics": {
+        "frames": 12000,
+        "duration_ms": 250.0,
+        "peak_dbfs": -12.0,
+        "rms_dbfs": -33.636191,
+        "dc_offset_max": 3.171384334564209e-06,
+        "clip_sample_count": 0
+      },
+      "byte_stable": true,
+      "technical_passed": true
+    },
+    {
+      "architecture": "asset_backed_hybrid_v1",
+      "event_id": "progress_increment",
+      "label_zh": "进度增加一格",
+      "pair_id": "progress-increment-source",
+      "relative_path": "06-progress_increment-B.wav",
+      "side": "B",
+      "source_identity": "kenney:Audio/click_001.ogg",
+      "audio_sha256": "524e69435f8b7e5483f7f1647ab7a0802eaad26838a2b32ecf669b267bf715d2",
+      "metrics": {
+        "frames": 12000,
+        "duration_ms": 250.0,
+        "peak_dbfs": -12.0,
+        "rms_dbfs": -40.548096,
+        "dc_offset_max": 5.367996295293172e-05,
+        "clip_sample_count": 0
+      },
+      "byte_stable": true,
+      "technical_passed": true
+    },
+    {
+      "architecture": "asset_backed_hybrid_v1",
+      "event_id": "workflow_step_advanced",
+      "label_zh": "流程进入下一步骤",
+      "pair_id": "workflow-step-source",
+      "relative_path": "07-workflow_step_advanced-A.wav",
+      "side": "A",
+      "source_identity": "kenney:Audio/scroll_002.ogg",
+      "audio_sha256": "518e8da3654d57a0fb10ca4a605819e07252586a233d31c363e167478db3cf12",
+      "metrics": {
+        "frames": 52800,
+        "duration_ms": 1100.0,
+        "peak_dbfs": -11.0,
+        "rms_dbfs": -32.603656,
+        "dc_offset_max": 8.371999769499807e-05,
+        "clip_sample_count": 0
+      },
+      "byte_stable": true,
+      "technical_passed": true
+    },
+    {
+      "architecture": "asset_backed_hybrid_v1",
+      "event_id": "workflow_step_advanced",
+      "label_zh": "流程进入下一步骤",
+      "pair_id": "workflow-step-source",
+      "relative_path": "08-workflow_step_advanced-B.wav",
+      "side": "B",
+      "source_identity": "kenney:Audio/scroll_003.ogg",
+      "audio_sha256": "97859c70f5734bf05156db171bf09f8f2bdfbdb2901cffc59aa86ae46cd1190c",
+      "metrics": {
+        "frames": 52800,
+        "duration_ms": 1100.0,
+        "peak_dbfs": -11.0,
+        "rms_dbfs": -31.966041,
+        "dc_offset_max": 5.5382303667790965e-05,
+        "clip_sample_count": 0
+      },
+      "byte_stable": true,
+      "technical_passed": true
+    }
+  ],
+  "summary": {
+    "technical_pass_count": 8,
+    "byte_stable_count": 8,
+    "source_lineage_pass_count": 6,
+    "baseline_binding_pass_count": 2,
+    "unique_audio_count": 8,
+    "automatic_gate_passed": true
+  },
+  "human_review_complete": false,
+  "qualification_granted": false
+}

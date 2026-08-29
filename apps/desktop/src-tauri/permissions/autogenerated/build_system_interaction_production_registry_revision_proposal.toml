@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-build-system-interaction-production-registry-revision-proposal"
+description = "Enables the build_system_interaction_production_registry_revision_proposal command without any pre-configured scope."
+commands.allow = ["build_system_interaction_production_registry_revision_proposal"]
+
+[[permission]]
+identifier = "deny-build-system-interaction-production-registry-revision-proposal"
+description = "Denies the build_system_interaction_production_registry_revision_proposal command without any pre-configured scope."
+commands.deny = ["build_system_interaction_production_registry_revision_proposal"]

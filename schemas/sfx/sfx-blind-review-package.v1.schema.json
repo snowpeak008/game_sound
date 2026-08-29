@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/sfx-blind-review-package.v1.schema.json",
+  "title": "Timbre SFX blind review package v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "packageId", "packageSha256", "policyId", "policySha256", "requestId", "requestFingerprintSha256", "slots", "humanReviewRequired", "qualificationGranted"],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "packageId": { "$ref": "#/$defs/id" },
+    "packageSha256": { "$ref": "#/$defs/sha" },
+    "policyId": { "$ref": "#/$defs/id" },
+    "policySha256": { "$ref": "#/$defs/sha" },
+    "requestId": { "$ref": "#/$defs/id" },
+    "requestFingerprintSha256": { "$ref": "#/$defs/sha" },
+    "slots": { "type": "array", "minItems": 1, "maxItems": 8, "items": { "$ref": "#/$defs/slot" } },
+    "humanReviewRequired": { "const": true },
+    "qualificationGranted": { "const": false }
+  },
+  "$defs": {
+    "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-z0-9][a-z0-9._-]*$" },
+    "token": { "type": "string", "pattern": "^sfx-review-artifact-[0-9a-f]{64}$" },
+    "sha": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "variant": {
+      "type": "object", "additionalProperties": false,
+      "required": ["label", "artifactSha256", "artifactToken"],
+      "properties": {
+        "label": { "enum": ["A", "B"] },
+        "artifactSha256": { "$ref": "#/$defs/sha" },
+        "artifactToken": { "$ref": "#/$defs/token" }
+      }
+    },
+    "slot": {
+      "type": "object", "additionalProperties": false,
+      "required": ["slotId", "loopExpected", "variantA", "variantB", "candidateFingerprintSha256", "technicalAssessmentSha256"],
+      "properties": {
+        "slotId": { "$ref": "#/$defs/id" },
+        "loopExpected": { "type": "boolean" },
+        "variantA": { "allOf": [{ "$ref": "#/$defs/variant" }, { "type": "object", "properties": { "label": { "const": "A" } } }] },
+        "variantB": { "allOf": [{ "$ref": "#/$defs/variant" }, { "type": "object", "properties": { "label": { "const": "B" } } }] },
+        "candidateFingerprintSha256": { "$ref": "#/$defs/sha" },
+        "technicalAssessmentSha256": { "$ref": "#/$defs/sha" }
+      }
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "sfx-system-interaction-event-grammar-expansion-v1",
+  "renderer_version": "system-interaction-event-grammar-renderer-v1",
+  "base_formal_plan_file": "schemas/sfx/qualification/system-interaction-formal-event-matrix.v1.json",
+  "style_id": "neutral_clear--balanced",
+  "sample_rate_hz": 48000,
+  "channels": 2,
+  "sample_width_bits": 24,
+  "target_peak_dbfs": -8.0,
+  "expected_pair_count": 6,
+  "expected_event_count": 12,
+  "pairs": [
+    {
+      "pair_id": "pointer-hover-vs-select",
+      "label_zh": "指针反馈层级",
+      "variants": [
+        {
+          "side": "A",
+          "event_id": "hover",
+          "label_zh": "悬停提示",
+          "expectation_zh": "极轻、极短、低打扰，只表示指针进入可交互区域，不像确认或警报。",
+          "semantic_pattern": "single_light_hover_tick",
+          "render_peak_dbfs": -12.0,
+          "target_ms": 400,
+          "pulses": [
+            {"start_ms": 45, "duration_ms": 70, "frequency_start_hz": 760.0, "frequency_end_hz": 830.0, "amplitude_milli": 360}
+          ]
+        },
+        {
+          "side": "B",
+          "event_id": "select",
+          "label_zh": "按下选择",
+          "expectation_zh": "一次清晰但克制的按下反馈，比悬停更有实体感，只发生一次。",
+          "semantic_pattern": "single_firm_selection_tap",
+          "render_peak_dbfs": -9.0,
+          "target_ms": 500,
+          "pulses": [
+            {"start_ms": 55, "duration_ms": 150, "frequency_start_hz": 493.88, "frequency_end_hz": 466.16, "amplitude_milli": 600}
+          ]
+        }
+      ]
+    },
+    {
+      "pair_id": "toggle-on-vs-off",
+      "label_zh": "开关状态",
+      "variants": [
+        {
+          "side": "A",
+          "event_id": "toggle_on",
+          "label_zh": "开关开启",
+          "expectation_zh": "两段短促上行，明确表示从关闭进入开启，不像完成庆祝。",
+          "semantic_pattern": "compact_rising_toggle_pair",
+          "render_peak_dbfs": -9.5,
+          "target_ms": 700,
+          "pulses": [
+            {"start_ms": 55, "duration_ms": 100, "frequency_start_hz": 440.0, "frequency_end_hz": 493.88, "amplitude_milli": 480},
+            {"start_ms": 235, "duration_ms": 130, "frequency_start_hz": 587.33, "frequency_end_hz": 659.25, "amplitude_milli": 560}
+          ]
+        },
+        {
+          "side": "B",
+          "event_id": "toggle_off",
+          "label_zh": "开关关闭",
+          "expectation_zh": "两段短促下行，明确表示从开启回到关闭，不像错误警报。",
+          "semantic_pattern": "compact_falling_toggle_pair",
+          "render_peak_dbfs": -9.5,
+          "target_ms": 700,
+          "pulses": [
+            {"start_ms": 55, "duration_ms": 100, "frequency_start_hz": 659.25, "frequency_end_hz": 587.33, "amplitude_milli": 520},
+            {"start_ms": 235, "duration_ms": 130, "frequency_start_hz": 493.88, "frequency_end_hz": 440.0, "amplitude_milli": 500}
+          ]
+        }
+      ]
+    },
+    {
+      "pair_id": "panel-open-vs-close",
+      "label_zh": "面板运动",
+      "variants": [
+        {
+          "side": "A",
+          "event_id": "panel_open",
+          "label_zh": "面板打开",
+          "expectation_zh": "三段紧凑上行展开，像界面层级被展开，结尾停稳，不像成就音乐。",
+          "semantic_pattern": "three_step_expansion",
+          "render_peak_dbfs": -9.5,
+          "target_ms": 850,
+          "pulses": [
+            {"start_ms": 50, "duration_ms": 120, "frequency_start_hz": 392.0, "frequency_end_hz": 440.0, "amplitude_milli": 420},
+            {"start_ms": 210, "duration_ms": 140, "frequency_start_hz": 493.88, "frequency_end_hz": 554.37, "amplitude_milli": 480},
+            {"start_ms": 390, "duration_ms": 160, "frequency_start_hz": 587.33, "frequency_end_hz": 659.25, "amplitude_milli": 520}
+          ]
+        },
+        {
+          "side": "B",
+          "event_id": "panel_close",
+          "label_zh": "面板关闭",
+          "expectation_zh": "三段紧凑下行收拢，像界面层级被关闭，结尾干净，不像错误警报。",
+          "semantic_pattern": "three_step_contraction",
+          "render_peak_dbfs": -9.5,
+          "target_ms": 850,
+          "pulses": [
+            {"start_ms": 50, "duration_ms": 120, "frequency_start_hz": 659.25, "frequency_end_hz": 587.33, "amplitude_milli": 500},
+            {"start_ms": 210, "duration_ms": 140, "frequency_start_hz": 554.37, "frequency_end_hz": 493.88, "amplitude_milli": 470},
+            {"start_ms": 390, "duration_ms": 160, "frequency_start_hz": 440.0, "frequency_end_hz": 392.0, "amplitude_milli": 440}
+          ]
+        }
+      ]
+    },
+    {
+      "pair_id": "progress-vs-complete",
+      "label_zh": "流程状态层级",
+      "variants": [
+        {
+          "side": "A",
+          "event_id": "progress_tick",
+          "label_zh": "进度步进",
+          "expectation_zh": "单次轻微步进提示，能重复使用但本样本只响一次，不能像流程已完成。",
+          "semantic_pattern": "single_subtle_progress_tick",
+          "render_peak_dbfs": -13.0,
+          "target_ms": 400,
+          "pulses": [
+            {"start_ms": 55, "duration_ms": 85, "frequency_start_hz": 698.46, "frequency_end_hz": 739.99, "amplitude_milli": 320}
+          ]
+        },
+        {
+          "side": "B",
+          "event_id": "confirm",
+          "label_zh": "完成确认",
+          "expectation_zh": "已通过的上行双音确认锚点，明确表示流程完成，比进度步进更完整。",
+          "semantic_pattern": "rising_pair",
+          "render_peak_dbfs": -8.0,
+          "target_ms": 900,
+          "pulses": [
+            {"start_ms": 70, "duration_ms": 180, "frequency_start_hz": 523.25, "frequency_end_hz": 523.25, "amplitude_milli": 560},
+            {"start_ms": 300, "duration_ms": 200, "frequency_start_hz": 659.25, "frequency_end_hz": 659.25, "amplitude_milli": 540}
+          ]
+        }
+      ]
+    },
+    {
+      "pair_id": "delete-vs-denied",
+      "label_zh": "危险操作反馈",
+      "variants": [
+        {
+          "side": "A",
+          "event_id": "delete_commit",
+          "label_zh": "删除已执行",
+          "expectation_zh": "一次低沉的两阶段收束，表示对象已被移除；坚定但不刺耳，不像失败重试。",
+          "semantic_pattern": "descending_delete_commit",
+          "render_peak_dbfs": -8.0,
+          "target_ms": 750,
+          "pulses": [
+            {"start_ms": 55, "duration_ms": 150, "frequency_start_hz": 392.0, "frequency_end_hz": 329.63, "amplitude_milli": 600},
+            {"start_ms": 260, "duration_ms": 190, "frequency_start_hz": 293.66, "frequency_end_hz": 220.0, "amplitude_milli": 650}
+          ]
+        },
+        {
+          "side": "B",
+          "event_id": "denied",
+          "label_zh": "操作被拒",
+          "expectation_zh": "两次相同的低位阻挡反馈，表示动作未执行；应像被挡回，而不是对象已删除。",
+          "semantic_pattern": "repeated_low_block",
+          "render_peak_dbfs": -8.5,
+          "target_ms": 850,
+          "pulses": [
+            {"start_ms": 55, "duration_ms": 140, "frequency_start_hz": 277.18, "frequency_end_hz": 261.63, "amplitude_milli": 620},
+            {"start_ms": 300, "duration_ms": 140, "frequency_start_hz": 277.18, "frequency_end_hz": 261.63, "amplitude_milli": 620}
+          ]
+        }
+      ]
+    },
+    {
+      "pair_id": "achievement-vs-notification",
+      "label_zh": "信息重要性层级",
+      "variants": [
+        {
+          "side": "A",
+          "event_id": "achievement",
+          "label_zh": "成就解锁",
+          "expectation_zh": "四段逐步上行并在高位结束，表达值得庆祝的解锁，比普通通知更完整但不是背景音乐。",
+          "semantic_pattern": "four_note_achievement_rise",
+          "render_peak_dbfs": -8.0,
+          "target_ms": 1500,
+          "pulses": [
+            {"start_ms": 50, "duration_ms": 180, "frequency_start_hz": 523.25, "frequency_end_hz": 523.25, "amplitude_milli": 420},
+            {"start_ms": 280, "duration_ms": 180, "frequency_start_hz": 659.25, "frequency_end_hz": 659.25, "amplitude_milli": 470},
+            {"start_ms": 510, "duration_ms": 210, "frequency_start_hz": 783.99, "frequency_end_hz": 783.99, "amplitude_milli": 520},
+            {"start_ms": 780, "duration_ms": 320, "frequency_start_hz": 1046.5, "frequency_end_hz": 1046.5, "amplitude_milli": 560}
+          ]
+        },
+        {
+          "side": "B",
+          "event_id": "notification",
+          "label_zh": "普通通知",
+          "expectation_zh": "已通过的单次轻提示锚点，只表达新消息或状态变化，不能像奖励或警报。",
+          "semantic_pattern": "single_gentle_chime",
+          "render_peak_dbfs": -8.0,
+          "target_ms": 800,
+          "pulses": [
+            {"start_ms": 75, "duration_ms": 300, "frequency_start_hz": 587.33, "frequency_end_hz": 659.25, "amplitude_milli": 540}
+          ]
+        }
+      ]
+    }
+  ],
+  "qualification_granted": false
+}

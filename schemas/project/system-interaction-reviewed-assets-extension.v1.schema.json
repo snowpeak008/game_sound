@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/project/system-interaction-reviewed-assets-extension/v1.json",
+  "title": "Timbre System Interaction Reviewed Assets Extension V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "assets"],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "assets": {
+      "type": "object",
+      "maxProperties": 4096,
+      "propertyNames": { "$ref": "#/$defs/uuid" },
+      "additionalProperties": {
+        "$ref": "https://timbre.local/schemas/project/system-interaction-reviewed-candidate-lineage.v1.schema.json"
+      }
+    }
+  },
+  "$defs": {
+    "uuid": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "actions": [
+    {
+      "cutoff_hz": 70.0,
+      "type": "dc_remove_and_highpass"
+    },
+    {
+      "cutoff_hz": 90.0,
+      "type": "adaptive_sub_bass_control"
+    },
+    {
+      "cutoff_hz": 110.0,
+      "type": "adaptive_sub_bass_control"
+    },
+    {
+      "cutoff_hz": 130.0,
+      "type": "adaptive_sub_bass_control"
+    },
+    {
+      "cutoff_hz": 150.0,
+      "type": "adaptive_sub_bass_control"
+    },
+    {
+      "cutoff_hz": 180.0,
+      "type": "adaptive_sub_bass_control"
+    },
+    {
+      "cutoff_hz": 210.0,
+      "type": "adaptive_sub_bass_control"
+    },
+    {
+      "cutoff_hz": 240.0,
+      "type": "adaptive_sub_bass_control"
+    },
+    {
+      "cutoff_hz": 270.0,
+      "type": "adaptive_sub_bass_control"
+    },
+    {
+      "center_hz": 3000.0,
+      "gain_db": -2.0,
+      "q": 0.707,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "center_hz": 3000.0,
+      "gain_db": -2.0,
+      "q": 0.707,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "center_hz": 3000.0,
+      "gain_db": -2.0,
+      "q": 0.707,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "center_hz": 3000.0,
+      "gain_db": -2.0,
+      "q": 0.707,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "center_hz": 3000.0,
+      "gain_db": -2.0,
+      "q": 0.707,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "center_hz": 3000.0,
+      "gain_db": -2.0,
+      "q": 0.707,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "center_hz": 3000.0,
+      "gain_db": -2.0,
+      "q": 0.707,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "cutoff_hz": 7500.0,
+      "type": "lowpass"
+    },
+    {
+      "fade_in_frames": 240,
+      "fade_in_ms": 5.0,
+      "fade_out_frames": 2400,
+      "fade_out_ms": 50.0,
+      "type": "cosine_squared_fade"
+    }
+  ],
+  "audit_type": "moss_v2_qualification_diagnostic_only",
+  "cfg_milli": 4000,
+  "engine": "moss-soundeffect-v2",
+  "final_metrics": {
+    "body_ratio": 0.261732817,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 368.889,
+    "harsh_band_ratio": 0.037123244,
+    "harsh_center_hz": 1650.0,
+    "peak_dbfs": -8.054,
+    "presence_ratio": 0.248326942,
+    "rms_dbfs": -24.862,
+    "sub_bass_ratio": 0.138774499
+  },
+  "gpu_peak_allocated_bytes": 4002504192,
+  "gpu_peak_reserved_bytes": 4043309056,
+  "human_review_required": false,
+  "intent_sha256": "72481b6ffde8456db2b24a8bc867743937ce9f1145ac2e4fa29fd5e198a3bf3e",
+  "mastered": {
+    "bytes": 259244,
+    "channels": 2,
+    "frames": 43200,
+    "path": "mastered/moss-v2-trial-03.mastered.wav",
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "b270097b2f84ac0ec1222aa4b05a841bc7fc05bff6f44dac01b8e505da888ce1"
+  },
+  "model_revision": "e35df4d82fbe87fcd5d14e5d100e349c0c3c076d",
+  "prompt_sha256": "708ef6b3415d5e044682d4c22bd99c0d6bae8dafd2edbb29c580be6d431a18e3",
+  "qualification_granted": false,
+  "raw": {
+    "bytes": 259244,
+    "channels": 2,
+    "frames": 43200,
+    "path": "raw/moss-v2-trial-03.raw.wav",
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "ad22d35940a6625115aaa0cf0bcca1b764686e0bdc85774ae7128dd5beb8e9d9"
+  },
+  "raw_metrics": {
+    "body_ratio": 0.025593726,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 250.0,
+    "harsh_band_ratio": 0.009838551,
+    "harsh_center_hz": 1700.0,
+    "peak_dbfs": -0.114,
+    "presence_ratio": 0.081856899,
+    "rms_dbfs": -10.821,
+    "sub_bass_ratio": 0.789007008
+  },
+  "runtime_revision": "58b20a0d5fcc6766658d50967a90a9d890009a46",
+  "schema_version": "1.0.0",
+  "seed": 155921,
+  "sigma_shift_milli": 5000,
+  "steps": 100,
+  "technical_failure_reasons": [
+    "sub_bass_ratio",
+    "body_ratio",
+    "presence_ratio"
+  ],
+  "technical_passed": false,
+  "trial_id": "moss-v2-trial-03"
+}

@@ -1,0 +1,181 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/sfx/sfx-mastering-calibration/v1.json",
+  "title": "SfxMasteringCalibration v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "calibration_version",
+    "batch_id",
+    "created_at_utc",
+    "purpose",
+    "quality_status",
+    "technical_status",
+    "model",
+    "generation",
+    "mastering",
+    "items",
+    "answer_key",
+    "review_template",
+    "readme",
+    "batch_fingerprint"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "calibration_version": { "const": "timbre-sfx-mastering-calibration-50step-v1" },
+    "batch_id": { "type": "string", "pattern": "^sfx-mastering-calibration-[a-z0-9-]{8,80}$" },
+    "created_at_utc": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z$" },
+    "purpose": { "const": "human_calibration_only" },
+    "quality_status": { "const": "awaiting_human_review" },
+    "technical_status": { "enum": ["all_passed", "contains_rejections"] },
+    "model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["engine", "model_revision", "runtime_revision", "model_sha256", "t5_sha256", "local_hashes_verified"],
+      "properties": {
+        "engine": { "const": "stable_audio_3" },
+        "model_revision": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "runtime_revision": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "model_sha256": { "$ref": "#/$defs/sha256" },
+        "t5_sha256": { "$ref": "#/$defs/sha256" },
+        "local_hashes_verified": { "const": true }
+      }
+    },
+    "generation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["steps", "cfg_scale", "sampler_type", "batch_size", "chunked_decode", "source_sample_rate_hz", "delivery_sample_rate_hz", "delivery_format", "seeds_per_scenario", "scenario_count"],
+      "properties": {
+        "steps": { "const": 50 },
+        "cfg_scale": { "const": 1 },
+        "sampler_type": { "const": "pingpong" },
+        "batch_size": { "const": 1 },
+        "chunked_decode": { "const": true },
+        "source_sample_rate_hz": { "type": "integer", "minimum": 8000, "maximum": 192000 },
+        "delivery_sample_rate_hz": { "const": 48000 },
+        "delivery_format": { "const": "wav_pcm24_stereo" },
+        "seeds_per_scenario": { "type": "integer", "minimum": 1, "maximum": 8 },
+        "scenario_count": { "const": 9 }
+      }
+    },
+    "mastering": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["policy_version", "profile_registry_sha256", "automatic_approval"],
+      "properties": {
+        "policy_version": { "const": "timbre-sfx-mastering-v1" },
+        "profile_registry_sha256": { "$ref": "#/$defs/sha256" },
+        "automatic_approval": { "const": false }
+      }
+    },
+    "items": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 72,
+      "items": { "$ref": "#/$defs/item" }
+    },
+    "answer_key": { "$ref": "#/$defs/jsonArtifact" },
+    "review_template": { "$ref": "#/$defs/jsonArtifact" },
+    "readme": { "$ref": "#/$defs/textArtifact" },
+    "batch_fingerprint": { "$ref": "#/$defs/sha256" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "safePath": { "type": "string", "pattern": "^(?:raw|mastered|audits|blind)/[A-Za-z0-9._-]{1,200}\\.(?:wav|json)$" },
+    "rootJsonPath": { "type": "string", "enum": ["answer-key.json", "review-template.zh.json"] },
+    "audio": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sample_rate_hz", "channels", "sample_width_bits", "frames", "bytes", "sha256"],
+      "properties": {
+        "sample_rate_hz": { "const": 48000 },
+        "channels": { "const": 2 },
+        "sample_width_bits": { "const": 24 },
+        "frames": { "type": "integer", "minimum": 1 },
+        "bytes": { "type": "integer", "minimum": 45 },
+        "sha256": { "$ref": "#/$defs/sha256" }
+      }
+    },
+    "audioArtifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes", "audio"],
+      "properties": {
+        "path": { "$ref": "#/$defs/safePath" },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "bytes": { "type": "integer", "minimum": 45 },
+        "audio": { "$ref": "#/$defs/audio" }
+      }
+    },
+    "jsonArtifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes"],
+      "properties": {
+        "path": { "anyOf": [{ "$ref": "#/$defs/safePath" }, { "$ref": "#/$defs/rootJsonPath" }] },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "bytes": { "type": "integer", "minimum": 3 }
+      }
+    },
+    "textArtifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes"],
+      "properties": {
+        "path": { "const": "README.md" },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "bytes": { "type": "integer", "minimum": 20 }
+      }
+    },
+    "blindPair": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["pair_id", "a", "b"],
+      "properties": {
+        "pair_id": { "type": "string", "pattern": "^[0-9]{2}-[a-z0-9-]{3,100}$" },
+        "a": { "$ref": "#/$defs/audioArtifact" },
+        "b": { "$ref": "#/$defs/audioArtifact" }
+      }
+    },
+    "profile": {
+      "enum": ["general_transparent", "ui_tonal_soft", "magic_energy", "projectile_whoosh", "impact_heavy", "material_bright", "ambience_natural", "foley_natural", "low_frequency_cinematic"]
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["case_id", "scenario_id", "profile", "profile_fingerprint", "prompt", "negative_prompt", "duration_seconds", "seed", "request_fingerprint", "generation_seconds", "raw", "mastered", "audit", "blind_pair", "mastering_action_count", "mastering_passed", "mastering_failure_reasons"],
+      "properties": {
+        "case_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{4,120}$" },
+        "scenario_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{2,80}$" },
+        "profile": { "$ref": "#/$defs/profile" },
+        "profile_fingerprint": { "$ref": "#/$defs/sha256" },
+        "prompt": { "type": "string", "minLength": 20, "maxLength": 1200 },
+        "negative_prompt": { "type": "string", "minLength": 1, "maxLength": 1200 },
+        "duration_seconds": { "type": "number", "minimum": 0.05, "maximum": 30 },
+        "seed": { "type": "integer", "minimum": 1, "maximum": 2147483647 },
+        "request_fingerprint": { "$ref": "#/$defs/sha256" },
+        "generation_seconds": { "type": "number", "minimum": 0, "maximum": 7200 },
+        "raw": { "$ref": "#/$defs/audioArtifact" },
+        "mastered": { "$ref": "#/$defs/audioArtifact" },
+        "audit": { "$ref": "#/$defs/jsonArtifact" },
+        "blind_pair": { "$ref": "#/$defs/blindPair" },
+        "mastering_action_count": { "type": "integer", "minimum": 3, "maximum": 64 },
+        "mastering_passed": { "type": "boolean" },
+        "mastering_failure_reasons": {
+          "type": "array",
+          "maxItems": 8,
+          "uniqueItems": true,
+          "items": { "enum": ["clip_samples", "peak_ceiling", "minimum_rms", "sub_bass_ratio", "body_ratio", "presence_ratio", "harsh_band_ratio", "dominant_frequency"] }
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "mastering_passed": { "const": true } }, "required": ["mastering_passed"] },
+          "then": { "properties": { "mastering_failure_reasons": { "type": "array", "maxItems": 0 } } },
+          "else": { "properties": { "mastering_failure_reasons": { "type": "array", "minItems": 1 } } }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+.expert-music-panel {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+  background: color-mix(in srgb, var(--surface-raised) 82%, transparent);
+  border: 1px solid var(--surface-border);
+  border-radius: 12px;
+}
+
+.expert-music-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.expert-music-heading h3 {
+  margin-top: 2px;
+  font-size: 1rem;
+}
+
+.expert-music-heading > div > p:last-child {
+  margin-top: 5px;
+  color: var(--text-secondary);
+  font-size: 0.72rem;
+  line-height: 1.45;
+}
+
+.compact-button {
+  min-height: 34px;
+  padding: 0 12px;
+  white-space: nowrap;
+}
+
+.expert-music-form {
+  display: grid;
+  gap: 12px;
+}
+
+.expert-music-form textarea {
+  min-height: 180px;
+}
+
+.expert-provider-empty {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: var(--text-secondary);
+  background: var(--surface-raised);
+  border: 1px dashed var(--surface-border);
+  border-radius: 8px;
+  font-size: 0.72rem;
+}
+
+.expert-provider-empty .secondary-button {
+  min-height: 34px;
+  padding: 0 12px;
+  white-space: nowrap;
+}
+
+.expert-music-generate {
+  width: 100%;
+}
+
+.expert-error {
+  display: grid;
+  gap: 4px;
+}
+
+.expert-error strong {
+  font: 750 0.68rem ui-monospace, "Cascadia Mono", monospace;
+}
+
+.expert-error small {
+  color: var(--text-secondary);
+}

@@ -1,0 +1,4567 @@
+{
+  "schema_version": "1.0.0",
+  "manifest_id": "sfx-system-interaction-formal-event-matrix-generation-v1",
+  "renderer_version": "system-interaction-formal-matrix-renderer-v1",
+  "plan_file_sha256": "8693d116b080ac1b23b39138eb4a14f43321947acc0c44a42ef1f2159f4b8e8b",
+  "registry_payload_sha256": "dd736db8174550479e0582182b019254fb51c1ff5284b662fa98005f4b9a2774",
+  "human_observation_file_sha256": "2d0376a3ff34c6bcfe914f89cec87750c2e45bfae4b3ebe45ca064c06d73a2cd",
+  "trial_count": 64,
+  "items": [
+    {
+      "trial_id": "formal-01-01",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "neutral_clear--balanced",
+      "archetype_id": "neutral_clear",
+      "effective_design_fingerprint": "b57ebcb3ea6792ba8318e9b017e3c875bbb7b6bda09525678993240897de4604",
+      "audio": {
+        "path": "audio/confirm--neutral_clear.wav",
+        "sha256": "ccb78d8b218f8a570dce249f5eb2ea65309883e3fdd9841b66e28c87624f0999",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.05974,
+        "dc_offset_max": 4.935168722341014e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.08008234013836142,
+        "stereo_width_ratio": 0.0008680966508708907,
+        "tail_energy_ratio": 0.008517564813493543
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-02",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "soft_round--balanced",
+      "archetype_id": "soft_round",
+      "effective_design_fingerprint": "6a6ebc80c3da321d3565cbd3496e5c3c4f61a13e24aadf95a698d936e96030df",
+      "audio": {
+        "path": "audio/confirm--soft_round.wav",
+        "sha256": "88f5a4835e3cd0a89824c1083475108e9d1425b377a2c1814f3ad0dfc21db660",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.539058,
+        "dc_offset_max": 1.330049913843998e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.08712774675180425,
+        "stereo_width_ratio": 0.022405160203981474,
+        "tail_energy_ratio": 0.10923760989978648
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-03",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "crystal_tech--balanced",
+      "archetype_id": "crystal_tech",
+      "effective_design_fingerprint": "0d6a4d9cceb3195c043f2cfb3a73a35d0074d0b4ef2abcac5b91e6acfc24b0a9",
+      "audio": {
+        "path": "audio/confirm--crystal_tech.wav",
+        "sha256": "0e3801f28b208306deb8ae8848594b5785b671e4276ef999772c8b46bcd8d823",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.488203,
+        "dc_offset_max": 1.7077051644191496e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.08332323743499352,
+        "stereo_width_ratio": 0.04942749517666892,
+        "tail_energy_ratio": 0.033103476191194164
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-04",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "mechanical_tactile--balanced",
+      "archetype_id": "mechanical_tactile",
+      "effective_design_fingerprint": "955d6d7b3b7441d3b85fc81dabd30466290f89b923b010d3b24ace74112d9078",
+      "audio": {
+        "path": "audio/confirm--mechanical_tactile.wav",
+        "sha256": "b098c9a2a33e41c82050fcc22554a835e5272c080e36ac4838eb7081d1200c48",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.947788,
+        "dc_offset_max": 1.0065574515709553e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.3213792098955354,
+        "stereo_width_ratio": 0.014470262239299805,
+        "tail_energy_ratio": 0.0318036428299095
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-05",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "retro_pixel--balanced",
+      "archetype_id": "retro_pixel",
+      "effective_design_fingerprint": "e574545edf7e5b23ee03b2d7b9372ed318ef9918ca6246dba83605265f3961d0",
+      "audio": {
+        "path": "audio/confirm--retro_pixel.wav",
+        "sha256": "ebe073bca9f5b45ac4076e0139dae7f0d3523da092da1d404b7e00090f33061a",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -19.69303,
+        "dc_offset_max": 1.4833944486364652e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.30787314453939635,
+        "stereo_width_ratio": 0.0011172378575936349,
+        "tail_energy_ratio": 0.001808689875421577
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-06",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "playful_bubble--balanced",
+      "archetype_id": "playful_bubble",
+      "effective_design_fingerprint": "963737a20ff8dca243e277fa212a2db78b9e21ac6e67d1c8a4f42b9571240bcf",
+      "audio": {
+        "path": "audio/confirm--playful_bubble.wav",
+        "sha256": "fbc57df8471111144aa67e2b446942dee3675c3cb8eea2385252554627389e7a",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.800517,
+        "dc_offset_max": 5.43912532129814e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.1267721235367636,
+        "stereo_width_ratio": 0.03880391434805178,
+        "tail_energy_ratio": 0.05414452302161956
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-07",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "dark_cinematic--balanced",
+      "archetype_id": "dark_cinematic",
+      "effective_design_fingerprint": "9a3876b690952fbaf87f93de26011180e74c963ad3efc27ab2265abc45f00b30",
+      "audio": {
+        "path": "audio/confirm--dark_cinematic.wav",
+        "sha256": "5f70838e2544a4d626991d516428e1d5324441a26d18e216a68f57075083bb4e",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -19.673518,
+        "dc_offset_max": 1.371914096319019e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.18254814278124892,
+        "stereo_width_ratio": 0.061148646219903076,
+        "tail_energy_ratio": 0.23014675080805902
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-08",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "luxury_glass--balanced",
+      "archetype_id": "luxury_glass",
+      "effective_design_fingerprint": "74457773de46b4af057a8995de5cc0c9a43826ac9521e9e4ef183069a7a2ee89",
+      "audio": {
+        "path": "audio/confirm--luxury_glass.wav",
+        "sha256": "d2092fbde45c0c5f42a2a00c8815708d9c700f0be40b79ddc75a406b07e21d58",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.902858,
+        "dc_offset_max": 4.829349471896968e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.1313583304835763,
+        "stereo_width_ratio": 0.05243946517376695,
+        "tail_energy_ratio": 0.11683533702379731
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-09",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "warm_analog--balanced",
+      "archetype_id": "warm_analog",
+      "effective_design_fingerprint": "c31566d25b81487615911e1ddad0569198de73916854f291c8982cdd94a9ffcd",
+      "audio": {
+        "path": "audio/confirm--warm_analog.wav",
+        "sha256": "3f02f79b32e33d1c4b8216d2a1f069d9cdc87c64e554c4214c8f67ca78369a89",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.83937,
+        "dc_offset_max": 1.0548173998270013e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.11944448934038923,
+        "stereo_width_ratio": 0.021655914514550324,
+        "tail_energy_ratio": 0.06478392066338519
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-10",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "minimal_zen--balanced",
+      "archetype_id": "minimal_zen",
+      "effective_design_fingerprint": "8b4ad65ec438ae524285326edb5e829e5883421a10f981c4efaabe3402af2013",
+      "audio": {
+        "path": "audio/confirm--minimal_zen.wav",
+        "sha256": "53aaae19db8dc19386035ed3a2b9508323faa48607f91ac9ca75fb1c88b95d8d",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -24.555422,
+        "dc_offset_max": 3.3390891640835384e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.0955772840224223,
+        "stereo_width_ratio": 0.008540618935821354,
+        "tail_energy_ratio": 0.0011943071845728242
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-11",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "arcade_punch--balanced",
+      "archetype_id": "arcade_punch",
+      "effective_design_fingerprint": "554cee0cf00b0d40588dbf56f327883e4ef7900b486b56144dfce46b01d15e75",
+      "audio": {
+        "path": "audio/confirm--arcade_punch.wav",
+        "sha256": "0725a35e46851d64ca95e8e3b40ea1d6545f33cbcb6648a047c68ab248a013cb",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.786682,
+        "dc_offset_max": 1.0441204116616667e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.308339542670614,
+        "stereo_width_ratio": 0.030984336860969817,
+        "tail_energy_ratio": 0.003803740452129164
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-12",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "holographic_air--balanced",
+      "archetype_id": "holographic_air",
+      "effective_design_fingerprint": "080b12f1ebd3179c977d6f14d35edcc0bc929f44fd4c1387d684b04cad92c725",
+      "audio": {
+        "path": "audio/confirm--holographic_air.wav",
+        "sha256": "cd6b754247bc3d84606d2b9ac248c6b6d5fbd506dce19407dba22f40f8ca9ad9",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.913392,
+        "dc_offset_max": 1.0709474530208307e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.3547999082216726,
+        "stereo_width_ratio": 0.10308962285753406,
+        "tail_energy_ratio": 0.1558432544400933
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-13",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "industrial_rugged--balanced",
+      "archetype_id": "industrial_rugged",
+      "effective_design_fingerprint": "cac7088b3fa33586880cd6b9906f514a930ab602527a150fb6cdc9293a1410dc",
+      "audio": {
+        "path": "audio/confirm--industrial_rugged.wav",
+        "sha256": "128e776eead14a108c9f2ffc42c203c01799d51dbb21db1545bf04211ad2ed17",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.543767,
+        "dc_offset_max": 3.25929042478734e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.5788931030445476,
+        "stereo_width_ratio": 0.057642888225603484,
+        "tail_energy_ratio": 0.032780612583633406
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-14",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "fantasy_rune--balanced",
+      "archetype_id": "fantasy_rune",
+      "effective_design_fingerprint": "969ae06ff75693231fb2939070a0ff1d94c655e718596eff55145df9dee836d6",
+      "audio": {
+        "path": "audio/confirm--fantasy_rune.wav",
+        "sha256": "f56b92d2dbc377ba5a5b179eb6d5fa88c781702fc898e1e36ff52bff91225323",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.330739,
+        "dc_offset_max": 5.865137388110651e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.10947096418930842,
+        "stereo_width_ratio": 0.06493864932146952,
+        "tail_energy_ratio": 0.17677042344502636
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-15",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "bio_organic--balanced",
+      "archetype_id": "bio_organic",
+      "effective_design_fingerprint": "6e179e5edbbc71008eda3927a5940cd740ebf169b5fdc120e0c2b6595f1cdffc",
+      "audio": {
+        "path": "audio/confirm--bio_organic.wav",
+        "sha256": "802a6af55ce3786d638d2fc9de82533f16cc46f9d64a3cf9ad08f76063fe05dd",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.698643,
+        "dc_offset_max": 1.9571407668166316e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.258651269683881,
+        "stereo_width_ratio": 0.031193041270103944,
+        "tail_energy_ratio": 0.10812564802807155
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-01-16",
+      "event_id": "confirm",
+      "semantic_pattern": "rising_pair",
+      "style_id": "cyber_glitch--balanced",
+      "archetype_id": "cyber_glitch",
+      "effective_design_fingerprint": "a4b28a1eff1ad67f3e7596c66e8c3c2db12d691a30ddd04bfe186b6a7b0ebcee",
+      "audio": {
+        "path": "audio/confirm--cyber_glitch.wav",
+        "sha256": "18d81950d83939a18822ebf4ac77f7a7fc021c7b6ca73d17aa5a7613230c5786",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -23.581488,
+        "dc_offset_max": 6.361496356118717e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.3116804405158246,
+        "stereo_width_ratio": 0.17781624305709512,
+        "tail_energy_ratio": 0.010604321710456725
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-01",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "neutral_clear--balanced",
+      "archetype_id": "neutral_clear",
+      "effective_design_fingerprint": "b57ebcb3ea6792ba8318e9b017e3c875bbb7b6bda09525678993240897de4604",
+      "audio": {
+        "path": "audio/error--neutral_clear.wav",
+        "sha256": "db5c9dc054a7df17bfe5b7262cf0a9e491a0a27c56c810741a7ebe72d0308deb",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.050322,
+        "dc_offset_max": 1.1312266715811006e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.05492845125597295,
+        "stereo_width_ratio": 0.0008807159460733794,
+        "tail_energy_ratio": 0.010279257718842864
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-02",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "soft_round--balanced",
+      "archetype_id": "soft_round",
+      "effective_design_fingerprint": "6a6ebc80c3da321d3565cbd3496e5c3c4f61a13e24aadf95a698d936e96030df",
+      "audio": {
+        "path": "audio/error--soft_round.wav",
+        "sha256": "22631b4824e4ba728d7c2c9e58c79ff141a00513aa6c38c1a9e6b437e4be3c05",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -19.137132,
+        "dc_offset_max": 1.5003937024233357e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.0628789089438796,
+        "stereo_width_ratio": 0.01845127947655162,
+        "tail_energy_ratio": 0.13441258631250394
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-03",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "crystal_tech--balanced",
+      "archetype_id": "crystal_tech",
+      "effective_design_fingerprint": "0d6a4d9cceb3195c043f2cfb3a73a35d0074d0b4ef2abcac5b91e6acfc24b0a9",
+      "audio": {
+        "path": "audio/error--crystal_tech.wav",
+        "sha256": "ff135a94e7b99107701cd49e8defbe76560debd5dc9bf56b13112b0b4b5a4a28",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.669819,
+        "dc_offset_max": 9.058498103659765e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.05678318596138531,
+        "stereo_width_ratio": 0.05151253296500615,
+        "tail_energy_ratio": 0.02766693979499471
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-04",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "mechanical_tactile--balanced",
+      "archetype_id": "mechanical_tactile",
+      "effective_design_fingerprint": "955d6d7b3b7441d3b85fc81dabd30466290f89b923b010d3b24ace74112d9078",
+      "audio": {
+        "path": "audio/error--mechanical_tactile.wav",
+        "sha256": "671d3a3a8fca28e35d3488e84a89e55b0ad69371df5b03577d20b5959c893830",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.62778,
+        "dc_offset_max": 8.216923522131627e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.32109423023629186,
+        "stereo_width_ratio": 0.014224734992006409,
+        "tail_energy_ratio": 0.03979438591181313
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-05",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "retro_pixel--balanced",
+      "archetype_id": "retro_pixel",
+      "effective_design_fingerprint": "e574545edf7e5b23ee03b2d7b9372ed318ef9918ca6246dba83605265f3961d0",
+      "audio": {
+        "path": "audio/error--retro_pixel.wav",
+        "sha256": "59cf0ddf8c6aefe4d0af1ad3bb5060fab277cad444ea761043da05f1535c32bf",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -19.682855,
+        "dc_offset_max": 1.0922179613096385e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.25899240473328017,
+        "stereo_width_ratio": 0.0011344306557442836,
+        "tail_energy_ratio": 0.0026589745370194607
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-06",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "playful_bubble--balanced",
+      "archetype_id": "playful_bubble",
+      "effective_design_fingerprint": "963737a20ff8dca243e277fa212a2db78b9e21ac6e67d1c8a4f42b9571240bcf",
+      "audio": {
+        "path": "audio/error--playful_bubble.wav",
+        "sha256": "5e160d032de5ae6c8fc1077dffdc15b8d6087dfb09e5ad4c007191573cbbe350",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.673854,
+        "dc_offset_max": 1.9500236592738484e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.10919689628454454,
+        "stereo_width_ratio": 0.038714600284365075,
+        "tail_energy_ratio": 0.050705308446566295
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-07",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "dark_cinematic--balanced",
+      "archetype_id": "dark_cinematic",
+      "effective_design_fingerprint": "9a3876b690952fbaf87f93de26011180e74c963ad3efc27ab2265abc45f00b30",
+      "audio": {
+        "path": "audio/error--dark_cinematic.wav",
+        "sha256": "75f4244833b3be27bd0465b3baa0405f8d6fc575e5d85b007f5cfcacc4932054",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -18.932117,
+        "dc_offset_max": 1.0055607483338934e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.18264270966069937,
+        "stereo_width_ratio": 0.06663977090667327,
+        "tail_energy_ratio": 0.3004038595226799
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-08",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "luxury_glass--balanced",
+      "archetype_id": "luxury_glass",
+      "effective_design_fingerprint": "74457773de46b4af057a8995de5cc0c9a43826ac9521e9e4ef183069a7a2ee89",
+      "audio": {
+        "path": "audio/error--luxury_glass.wav",
+        "sha256": "8a8eb05965029fbb33f1682455a0ef910b2b61fcee4b1889c0673e1e6ef649b2",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.193235,
+        "dc_offset_max": 1.7698921422538304e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.08631200567688624,
+        "stereo_width_ratio": 0.04737105033887861,
+        "tail_energy_ratio": 0.16174065647514618
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-09",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "warm_analog--balanced",
+      "archetype_id": "warm_analog",
+      "effective_design_fingerprint": "c31566d25b81487615911e1ddad0569198de73916854f291c8982cdd94a9ffcd",
+      "audio": {
+        "path": "audio/error--warm_analog.wav",
+        "sha256": "669f6eb4b1c2c4581c8f2b94a2bdddd61a4fdfbf3c3ca714582ea6e1247fb6c8",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -19.873239,
+        "dc_offset_max": 9.52738004802057e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.09087827546935014,
+        "stereo_width_ratio": 0.019142886641996888,
+        "tail_energy_ratio": 0.06690933359439766
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-10",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "minimal_zen--balanced",
+      "archetype_id": "minimal_zen",
+      "effective_design_fingerprint": "8b4ad65ec438ae524285326edb5e829e5883421a10f981c4efaabe3402af2013",
+      "audio": {
+        "path": "audio/error--minimal_zen.wav",
+        "sha256": "b8680203912cfda232a13b808aedc5aad63bddeea4a70632712c9311e104b647",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -24.488879,
+        "dc_offset_max": 4.939442445278188e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.08072311135600335,
+        "stereo_width_ratio": 0.00742608326848024,
+        "tail_energy_ratio": 0.0016181753014226758
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-11",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "arcade_punch--balanced",
+      "archetype_id": "arcade_punch",
+      "effective_design_fingerprint": "554cee0cf00b0d40588dbf56f327883e4ef7900b486b56144dfce46b01d15e75",
+      "audio": {
+        "path": "audio/error--arcade_punch.wav",
+        "sha256": "221f39290d65fe9c21cb775cb5eb15d816f46d88703d1b8364ba881908a27201",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.541762,
+        "dc_offset_max": 7.623311160449758e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.24940039285022567,
+        "stereo_width_ratio": 0.030703318900048383,
+        "tail_energy_ratio": 0.00394350542536012
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-12",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "holographic_air--balanced",
+      "archetype_id": "holographic_air",
+      "effective_design_fingerprint": "080b12f1ebd3179c977d6f14d35edcc0bc929f44fd4c1387d684b04cad92c725",
+      "audio": {
+        "path": "audio/error--holographic_air.wav",
+        "sha256": "23e038410b8a8c948f94a795b22b48a75fa72996f84b171d82f01259c3863299",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -22.356145,
+        "dc_offset_max": 1.1530752213410402e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.3398630378565967,
+        "stereo_width_ratio": 0.10045798206621748,
+        "tail_energy_ratio": 0.16517141075303918
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-13",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "industrial_rugged--balanced",
+      "archetype_id": "industrial_rugged",
+      "effective_design_fingerprint": "cac7088b3fa33586880cd6b9906f514a930ab602527a150fb6cdc9293a1410dc",
+      "audio": {
+        "path": "audio/error--industrial_rugged.wav",
+        "sha256": "77835bd8e9ce11b9b76d2670da6cd7096afd5e3dccd14291b6e0472108067095",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.278076,
+        "dc_offset_max": 9.120415875104545e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.5888750824324699,
+        "stereo_width_ratio": 0.05691330950641572,
+        "tail_energy_ratio": 0.0379422900683371
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-14",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "fantasy_rune--balanced",
+      "archetype_id": "fantasy_rune",
+      "effective_design_fingerprint": "969ae06ff75693231fb2939070a0ff1d94c655e718596eff55145df9dee836d6",
+      "audio": {
+        "path": "audio/error--fantasy_rune.wav",
+        "sha256": "1e5fb1ad6e7741e585074a5dd4d0e8a07a8c1a37fc03dbd3b84676e9eff0e9f0",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.560874,
+        "dc_offset_max": 1.0621136285253603e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.07404894464257246,
+        "stereo_width_ratio": 0.07881882498763837,
+        "tail_energy_ratio": 0.12729398186361243
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-15",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "bio_organic--balanced",
+      "archetype_id": "bio_organic",
+      "effective_design_fingerprint": "6e179e5edbbc71008eda3927a5940cd740ebf169b5fdc120e0c2b6595f1cdffc",
+      "audio": {
+        "path": "audio/error--bio_organic.wav",
+        "sha256": "ed8c3688efe2df0d78010cbfc67306c7ddcce45534ff34a9b25e989ba602e5f1",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.435526,
+        "dc_offset_max": 1.452974408738244e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.259314673190034,
+        "stereo_width_ratio": 0.03649139024606444,
+        "tail_energy_ratio": 0.14040248177885406
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-02-16",
+      "event_id": "error",
+      "semantic_pattern": "falling_pair",
+      "style_id": "cyber_glitch--balanced",
+      "archetype_id": "cyber_glitch",
+      "effective_design_fingerprint": "a4b28a1eff1ad67f3e7596c66e8c3c2db12d691a30ddd04bfe186b6a7b0ebcee",
+      "audio": {
+        "path": "audio/error--cyber_glitch.wav",
+        "sha256": "bf1b9d1ef214a22dd815ccd0c0d6473a681f609f36b7fff0cc68eb48b1e7c320",
+        "frames": 43200,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -23.552276,
+        "dc_offset_max": 6.719312977149893e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.3080701136545004,
+        "stereo_width_ratio": 0.18025182868286088,
+        "tail_energy_ratio": 0.010078107017461438
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-01",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "neutral_clear--balanced",
+      "archetype_id": "neutral_clear",
+      "effective_design_fingerprint": "b57ebcb3ea6792ba8318e9b017e3c875bbb7b6bda09525678993240897de4604",
+      "audio": {
+        "path": "audio/warning--neutral_clear.wav",
+        "sha256": "161816be1f8e9b7da1877bf7e3782a60a859a573a08ad71db0b592b228bfcdcc",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.405493,
+        "dc_offset_max": 1.2503993618195703e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.046207640243926915,
+        "stereo_width_ratio": 0.0008713418453953144,
+        "tail_energy_ratio": 0.8158317723894771
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-02",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "soft_round--balanced",
+      "archetype_id": "soft_round",
+      "effective_design_fingerprint": "6a6ebc80c3da321d3565cbd3496e5c3c4f61a13e24aadf95a698d936e96030df",
+      "audio": {
+        "path": "audio/warning--soft_round.wav",
+        "sha256": "9c8c71f0fb3abe2c79d2a108e7f2512a3ee6da721c79123a8641976f34a2eddc",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -18.879092,
+        "dc_offset_max": 1.9662638944919e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.05806166438944692,
+        "stereo_width_ratio": 0.020033428879469076,
+        "tail_energy_ratio": 0.8633181931940815
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-03",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "crystal_tech--balanced",
+      "archetype_id": "crystal_tech",
+      "effective_design_fingerprint": "0d6a4d9cceb3195c043f2cfb3a73a35d0074d0b4ef2abcac5b91e6acfc24b0a9",
+      "audio": {
+        "path": "audio/warning--crystal_tech.wav",
+        "sha256": "b5a54b994719c68664556beb5a200a4028ae89e4b920ac8a12cb88bdaa1f5892",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.078455,
+        "dc_offset_max": 6.587567111632727e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.04809300103463816,
+        "stereo_width_ratio": 0.050309695909581204,
+        "tail_energy_ratio": 0.8052490129186124
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-04",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "mechanical_tactile--balanced",
+      "archetype_id": "mechanical_tactile",
+      "effective_design_fingerprint": "955d6d7b3b7441d3b85fc81dabd30466290f89b923b010d3b24ace74112d9078",
+      "audio": {
+        "path": "audio/warning--mechanical_tactile.wav",
+        "sha256": "72005c9e08c8a3cbd854dd093da8d15428859a769e8ea2cd76f44922fdf08ffc",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.088347,
+        "dc_offset_max": 5.773871146040077e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.32425129047920975,
+        "stereo_width_ratio": 0.014538282528700638,
+        "tail_energy_ratio": 0.8241056551334904
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-05",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "retro_pixel--balanced",
+      "archetype_id": "retro_pixel",
+      "effective_design_fingerprint": "e574545edf7e5b23ee03b2d7b9372ed318ef9918ca6246dba83605265f3961d0",
+      "audio": {
+        "path": "audio/warning--retro_pixel.wav",
+        "sha256": "90eac26d50bb65c0900b757ef83438e9174264f32cffd5de94c55b9cd295c99d",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -18.94911,
+        "dc_offset_max": 1.2352918428960422e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.2337886697596727,
+        "stereo_width_ratio": 0.0011189905291144032,
+        "tail_energy_ratio": 0.809488539666813
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-06",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "playful_bubble--balanced",
+      "archetype_id": "playful_bubble",
+      "effective_design_fingerprint": "963737a20ff8dca243e277fa212a2db78b9e21ac6e67d1c8a4f42b9571240bcf",
+      "audio": {
+        "path": "audio/warning--playful_bubble.wav",
+        "sha256": "626d7606ea6cb6599a3297446d418ef7182a5066d7d67f4be5d0d322862c9895",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.117838,
+        "dc_offset_max": 1.398579768332059e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.10815610975536132,
+        "stereo_width_ratio": 0.03867780288016261,
+        "tail_energy_ratio": 0.8324442834661743
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-07",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "dark_cinematic--balanced",
+      "archetype_id": "dark_cinematic",
+      "effective_design_fingerprint": "9a3876b690952fbaf87f93de26011180e74c963ad3efc27ab2265abc45f00b30",
+      "audio": {
+        "path": "audio/warning--dark_cinematic.wav",
+        "sha256": "52ee98ce1d198eab2e82cb6303f6d53c24a9d3f8cd0245b71b3820c4e6c0e18b",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -18.433739,
+        "dc_offset_max": 2.983500826853046e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.1748569729025558,
+        "stereo_width_ratio": 0.059403405724319125,
+        "tail_energy_ratio": 0.7979214279387752
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-08",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "luxury_glass--balanced",
+      "archetype_id": "luxury_glass",
+      "effective_design_fingerprint": "74457773de46b4af057a8995de5cc0c9a43826ac9521e9e4ef183069a7a2ee89",
+      "audio": {
+        "path": "audio/warning--luxury_glass.wav",
+        "sha256": "b70a802f6f733ca2d198fe681bc6c1357e90d9da6c31802eb1ded08230705208",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.698624,
+        "dc_offset_max": 2.1737861173931066e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.07515480411109306,
+        "stereo_width_ratio": 0.05039101562649243,
+        "tail_energy_ratio": 0.8422737989173726
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-09",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "warm_analog--balanced",
+      "archetype_id": "warm_analog",
+      "effective_design_fingerprint": "c31566d25b81487615911e1ddad0569198de73916854f291c8982cdd94a9ffcd",
+      "audio": {
+        "path": "audio/warning--warm_analog.wav",
+        "sha256": "e95d096a32d5ac1b8745f3e399a5ff767fa98d8124259cc7176c4ad341a655a7",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -19.322504,
+        "dc_offset_max": 1.396579456612669e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.08552410208869515,
+        "stereo_width_ratio": 0.020284911670394035,
+        "tail_energy_ratio": 0.8510398100626537
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-10",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "minimal_zen--balanced",
+      "archetype_id": "minimal_zen",
+      "effective_design_fingerprint": "8b4ad65ec438ae524285326edb5e829e5883421a10f981c4efaabe3402af2013",
+      "audio": {
+        "path": "audio/warning--minimal_zen.wav",
+        "sha256": "c2f98bac005d77d63daccb4a7e08a4b78c586f6450207f9b05f9e787ee319a68",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -24.044972,
+        "dc_offset_max": 4.943222726188799e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.07628057732999818,
+        "stereo_width_ratio": 0.007070598479002261,
+        "tail_energy_ratio": 0.8277537689622697
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-11",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "arcade_punch--balanced",
+      "archetype_id": "arcade_punch",
+      "effective_design_fingerprint": "554cee0cf00b0d40588dbf56f327883e4ef7900b486b56144dfce46b01d15e75",
+      "audio": {
+        "path": "audio/warning--arcade_punch.wav",
+        "sha256": "3832a2b86b8975729954ea3f3c215754e370bb76ee677f83d629cd2e35f962d5",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.034196,
+        "dc_offset_max": 8.473659942323502e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.22666592256518742,
+        "stereo_width_ratio": 0.030718303309633203,
+        "tail_energy_ratio": 0.8106421829434245
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-12",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "holographic_air--balanced",
+      "archetype_id": "holographic_air",
+      "effective_design_fingerprint": "080b12f1ebd3179c977d6f14d35edcc0bc929f44fd4c1387d684b04cad92c725",
+      "audio": {
+        "path": "audio/warning--holographic_air.wav",
+        "sha256": "31d9b82d486dc8f4ed76081d43d4144976be9ddfbfbd36b66f5620426819ec9d",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.135827,
+        "dc_offset_max": 1.0954988487701727e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.3467591479359149,
+        "stereo_width_ratio": 0.08885963199555838,
+        "tail_energy_ratio": 0.8354130727860061
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-13",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "industrial_rugged--balanced",
+      "archetype_id": "industrial_rugged",
+      "effective_design_fingerprint": "cac7088b3fa33586880cd6b9906f514a930ab602527a150fb6cdc9293a1410dc",
+      "audio": {
+        "path": "audio/warning--industrial_rugged.wav",
+        "sha256": "b9fbf1f2fdd83a60dd1f5d3154db18305259abf0d3df2b2c23679cf3ed42a144",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.859692,
+        "dc_offset_max": 1.1504363271513662e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.5804412572034631,
+        "stereo_width_ratio": 0.05782335427584375,
+        "tail_energy_ratio": 0.8260904234082235
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-14",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "fantasy_rune--balanced",
+      "archetype_id": "fantasy_rune",
+      "effective_design_fingerprint": "969ae06ff75693231fb2939070a0ff1d94c655e718596eff55145df9dee836d6",
+      "audio": {
+        "path": "audio/warning--fantasy_rune.wav",
+        "sha256": "5ee52485ea0bc5a1caa9bf526f01afb3050c8936cb68bf68f7eb0f582dc8742e",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.496228,
+        "dc_offset_max": 1.9879682006706924e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.06278688961932645,
+        "stereo_width_ratio": 0.06400374024188399,
+        "tail_energy_ratio": 0.7906984532252191
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-15",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "bio_organic--balanced",
+      "archetype_id": "bio_organic",
+      "effective_design_fingerprint": "6e179e5edbbc71008eda3927a5940cd740ebf169b5fdc120e0c2b6595f1cdffc",
+      "audio": {
+        "path": "audio/warning--bio_organic.wav",
+        "sha256": "3c421cc25b89d9b82e9c25c309d693d30ba653c48d6dd673f8b4a3205ef1dd71",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.279555,
+        "dc_offset_max": 1.933118099899877e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.25868938162634675,
+        "stereo_width_ratio": 0.03334891981360532,
+        "tail_energy_ratio": 0.8170368903985867
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-03-16",
+      "event_id": "warning",
+      "semantic_pattern": "even_triple_warning",
+      "style_id": "cyber_glitch--balanced",
+      "archetype_id": "cyber_glitch",
+      "effective_design_fingerprint": "a4b28a1eff1ad67f3e7596c66e8c3c2db12d691a30ddd04bfe186b6a7b0ebcee",
+      "audio": {
+        "path": "audio/warning--cyber_glitch.wav",
+        "sha256": "c3221157cb00d7e54fe51987210d7049306b7f858a6ad2c987547a02b18fa259",
+        "frames": 52800,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -22.570906,
+        "dc_offset_max": 2.562383983628727e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.292261496741571,
+        "stereo_width_ratio": 0.16373509020341404,
+        "tail_energy_ratio": 0.8433871096858815
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-01",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "neutral_clear--balanced",
+      "archetype_id": "neutral_clear",
+      "effective_design_fingerprint": "b57ebcb3ea6792ba8318e9b017e3c875bbb7b6bda09525678993240897de4604",
+      "audio": {
+        "path": "audio/notification--neutral_clear.wav",
+        "sha256": "c11a6712105fd46290733994df35e55ab53d4c996bfb052b3bd565ab0f583351",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -23.533966,
+        "dc_offset_max": 4.2203767097497155e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.08055350757771725,
+        "stereo_width_ratio": 0.0008688686716137813,
+        "tail_energy_ratio": 0.0009515967150020266
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-02",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "soft_round--balanced",
+      "archetype_id": "soft_round",
+      "effective_design_fingerprint": "6a6ebc80c3da321d3565cbd3496e5c3c4f61a13e24aadf95a698d936e96030df",
+      "audio": {
+        "path": "audio/notification--soft_round.wav",
+        "sha256": "6394e1ecaaf1abf0407df98411977f841d95c2ba6f9a2e9d803e69b5ca484a00",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -21.565691,
+        "dc_offset_max": 8.955352232191315e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.08565425520413698,
+        "stereo_width_ratio": 0.017216365957180336,
+        "tail_energy_ratio": 0.006659490693082093
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-03",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "crystal_tech--balanced",
+      "archetype_id": "crystal_tech",
+      "effective_design_fingerprint": "0d6a4d9cceb3195c043f2cfb3a73a35d0074d0b4ef2abcac5b91e6acfc24b0a9",
+      "audio": {
+        "path": "audio/notification--crystal_tech.wav",
+        "sha256": "721a6fcabb08cc6ad0d1d411d91549fb74d32bfb82a3f66afb6f960710d72f2c",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -23.114339,
+        "dc_offset_max": 7.972441663731358e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.0839991558808147,
+        "stereo_width_ratio": 0.05137484665491495,
+        "tail_energy_ratio": 0.0010587511630825597
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-04",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "mechanical_tactile--balanced",
+      "archetype_id": "mechanical_tactile",
+      "effective_design_fingerprint": "955d6d7b3b7441d3b85fc81dabd30466290f89b923b010d3b24ace74112d9078",
+      "audio": {
+        "path": "audio/notification--mechanical_tactile.wav",
+        "sha256": "3d4bc6fb4dc640a5c237e2a31a484cd4aaa68834b02bc26c3e3d4a15e05ef3e3",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -24.631198,
+        "dc_offset_max": 6.816952519987582e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.3437516072857456,
+        "stereo_width_ratio": 0.014068355919375157,
+        "tail_energy_ratio": 0.0007659684558297716
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-05",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "retro_pixel--balanced",
+      "archetype_id": "retro_pixel",
+      "effective_design_fingerprint": "e574545edf7e5b23ee03b2d7b9372ed318ef9918ca6246dba83605265f3961d0",
+      "audio": {
+        "path": "audio/notification--retro_pixel.wav",
+        "sha256": "adc54292427d234f4e4766719bc67cf3a821921208a306ca3a8af004934b06a7",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -22.240126,
+        "dc_offset_max": 9.569321574065703e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.30810876335979115,
+        "stereo_width_ratio": 0.00111459931109817,
+        "tail_energy_ratio": 0.0009621170271058947
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-06",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "playful_bubble--balanced",
+      "archetype_id": "playful_bubble",
+      "effective_design_fingerprint": "963737a20ff8dca243e277fa212a2db78b9e21ac6e67d1c8a4f42b9571240bcf",
+      "audio": {
+        "path": "audio/notification--playful_bubble.wav",
+        "sha256": "21ecc8747ffd7a6a96da979fd0ac285d5feed3a59526682bff23effd8ed2d0d1",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -22.714801,
+        "dc_offset_max": 1.0592684038641382e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.1234438839921721,
+        "stereo_width_ratio": 0.03697036018943251,
+        "tail_energy_ratio": 0.0015039001898600292
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-07",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "dark_cinematic--balanced",
+      "archetype_id": "dark_cinematic",
+      "effective_design_fingerprint": "9a3876b690952fbaf87f93de26011180e74c963ad3efc27ab2265abc45f00b30",
+      "audio": {
+        "path": "audio/notification--dark_cinematic.wav",
+        "sha256": "717ceb81413ed3348055ef893ba7feb9c74bb9c0f9e4c7feb6a118e6feee1ba0",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.671782,
+        "dc_offset_max": 1.4204764693895033e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.18731308314812878,
+        "stereo_width_ratio": 0.06214053080936061,
+        "tail_energy_ratio": 0.03964054172290425
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-08",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "luxury_glass--balanced",
+      "archetype_id": "luxury_glass",
+      "effective_design_fingerprint": "74457773de46b4af057a8995de5cc0c9a43826ac9521e9e4ef183069a7a2ee89",
+      "audio": {
+        "path": "audio/notification--luxury_glass.wav",
+        "sha256": "2f22da5a281f2dea62a157a1a22dbfad826384704b2989338111a3d44f935405",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -23.783301,
+        "dc_offset_max": 1.107237272217094e-18,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.13310466106887522,
+        "stereo_width_ratio": 0.04622959477687429,
+        "tail_energy_ratio": 0.012449691219763765
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-09",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "warm_analog--balanced",
+      "archetype_id": "warm_analog",
+      "effective_design_fingerprint": "c31566d25b81487615911e1ddad0569198de73916854f291c8982cdd94a9ffcd",
+      "audio": {
+        "path": "audio/notification--warm_analog.wav",
+        "sha256": "92ad44ee2aab69c4afed2ad047e66cc2907675bb4ec7c235a30f818e7ea086ef",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -22.56803,
+        "dc_offset_max": 4.399826053996554e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.110075833576576,
+        "stereo_width_ratio": 0.0184266738655165,
+        "tail_energy_ratio": 0.0023951830011616606
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-10",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "minimal_zen--balanced",
+      "archetype_id": "minimal_zen",
+      "effective_design_fingerprint": "8b4ad65ec438ae524285326edb5e829e5883421a10f981c4efaabe3402af2013",
+      "audio": {
+        "path": "audio/notification--minimal_zen.wav",
+        "sha256": "2160966868fb092e5669e58b4beb33510817cc70e5eb481d0caabe1d53bb684f",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -26.725717,
+        "dc_offset_max": 3.5815789672867627e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.09810890856735717,
+        "stereo_width_ratio": 0.006679984022921466,
+        "tail_energy_ratio": 0.00011046693156954498
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-11",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "arcade_punch--balanced",
+      "archetype_id": "arcade_punch",
+      "effective_design_fingerprint": "554cee0cf00b0d40588dbf56f327883e4ef7900b486b56144dfce46b01d15e75",
+      "audio": {
+        "path": "audio/notification--arcade_punch.wav",
+        "sha256": "0339bdb539d52159486c2346fdc2075e1fb4238add582ac7a1cae9020bf4ad4b",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -24.427268,
+        "dc_offset_max": 4.226515269635906e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.31171713019306035,
+        "stereo_width_ratio": 0.03139430857124247,
+        "tail_energy_ratio": 8.843666365274545e-05
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-12",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "holographic_air--balanced",
+      "archetype_id": "holographic_air",
+      "effective_design_fingerprint": "080b12f1ebd3179c977d6f14d35edcc0bc929f44fd4c1387d684b04cad92c725",
+      "audio": {
+        "path": "audio/notification--holographic_air.wav",
+        "sha256": "39ea768f549c55c54223cd230f51b961622fcfad9186f568935fe42cfdfa3976",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -23.455554,
+        "dc_offset_max": 9.288351976700723e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.35143195283863077,
+        "stereo_width_ratio": 0.035714968496286456,
+        "tail_energy_ratio": 0.01771707519168525
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-13",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "industrial_rugged--balanced",
+      "archetype_id": "industrial_rugged",
+      "effective_design_fingerprint": "cac7088b3fa33586880cd6b9906f514a930ab602527a150fb6cdc9293a1410dc",
+      "audio": {
+        "path": "audio/notification--industrial_rugged.wav",
+        "sha256": "3e93e044b059ef92dc576feccbc3defe146ca4b77bdd7ccddebc73a704a4c235",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -23.995249,
+        "dc_offset_max": 2.9947286246110047e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.5805249357118624,
+        "stereo_width_ratio": 0.056330485127596676,
+        "tail_energy_ratio": 0.000378840334776103
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-14",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "fantasy_rune--balanced",
+      "archetype_id": "fantasy_rune",
+      "effective_design_fingerprint": "969ae06ff75693231fb2939070a0ff1d94c655e718596eff55145df9dee836d6",
+      "audio": {
+        "path": "audio/notification--fantasy_rune.wav",
+        "sha256": "b772054e3ae0589cf145a4140a8a452eaefb869efe68a9ecdf359695bc0def08",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -22.739671,
+        "dc_offset_max": 2.281326706391704e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.11029724888838825,
+        "stereo_width_ratio": 0.029038494716334524,
+        "tail_energy_ratio": 0.024830594376054168
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-15",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "bio_organic--balanced",
+      "archetype_id": "bio_organic",
+      "effective_design_fingerprint": "6e179e5edbbc71008eda3927a5940cd740ebf169b5fdc120e0c2b6595f1cdffc",
+      "audio": {
+        "path": "audio/notification--bio_organic.wav",
+        "sha256": "af9ee737d535f370ebe598855a107cc0de03586c8a0b24ca1b2cab811a5d18f7",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -22.792468,
+        "dc_offset_max": 9.873897440667709e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.2601224103525954,
+        "stereo_width_ratio": 0.03276248178935964,
+        "tail_energy_ratio": 0.007951545998206418
+      },
+      "technical_passed": true
+    },
+    {
+      "trial_id": "formal-04-16",
+      "event_id": "notification",
+      "semantic_pattern": "single_gentle_chime",
+      "style_id": "cyber_glitch--balanced",
+      "archetype_id": "cyber_glitch",
+      "effective_design_fingerprint": "a4b28a1eff1ad67f3e7596c66e8c3c2db12d691a30ddd04bfe186b6a7b0ebcee",
+      "audio": {
+        "path": "audio/notification--cyber_glitch.wav",
+        "sha256": "3adbfd5472102deacf885d248280b2ce572a0ff809272576faec3970fb269914",
+        "frames": 38400,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -25.251969,
+        "dc_offset_max": 4.922411075351963e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.3047614075059325,
+        "stereo_width_ratio": 0.13344029159808554,
+        "tail_energy_ratio": 0.002520504039534793
+      },
+      "technical_passed": true
+    }
+  ],
+  "automatic_evaluation": {
+    "technical_pass_count": 64,
+    "unique_audio_count": 64,
+    "maximum_absolute_cross_style_correlation": 0.9447124704529476,
+    "cross_style_correlations": [
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "soft_round",
+        "correlation": 0.8685867670787809
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "crystal_tech",
+        "correlation": 0.7895567276753975
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "mechanical_tactile",
+        "correlation": 0.8835135387257372
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.8846930698961125
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.034181067882234475
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.704185961196621
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.8093017079922598
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "warm_analog",
+        "correlation": 0.9251659918004029
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.9412231247729425
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.8122882986018969
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "holographic_air",
+        "correlation": 0.26301675310490463
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.6611331562681783
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.8417400841765635
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "bio_organic",
+        "correlation": 0.21454818736134898
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.4448398830422638
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "soft_round",
+        "right_archetype": "crystal_tech",
+        "correlation": 0.7539352919897299
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "soft_round",
+        "right_archetype": "mechanical_tactile",
+        "correlation": 0.8215759082296462
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "soft_round",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.7104391820798646
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "soft_round",
+        "right_archetype": "playful_bubble",
+        "correlation": 0.044491572098812354
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "soft_round",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.8966147053163559
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "soft_round",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.8224417834033271
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "soft_round",
+        "right_archetype": "warm_analog",
+        "correlation": 0.8755842817176597
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "soft_round",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.7376577062554158
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "soft_round",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6591473458237435
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "soft_round",
+        "right_archetype": "holographic_air",
+        "correlation": 0.27793424207896883
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "soft_round",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.6122311398858874
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "soft_round",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.8711019660757447
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "soft_round",
+        "right_archetype": "bio_organic",
+        "correlation": 0.08936109824498593
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "soft_round",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.3778876558971544
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "mechanical_tactile",
+        "correlation": 0.70825006901879
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.6711409693211347
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.008020264322016519
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.6262849263275311
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.6736343959362346
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "warm_analog",
+        "correlation": 0.7618417750343853
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.6899047851621206
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.613382708247637
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "holographic_air",
+        "correlation": 0.22605974110279423
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5391894951601544
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7274041055140659
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "bio_organic",
+        "correlation": 0.12104600775794692
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.36345364613878406
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.7728897966998014
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.016506214708399906
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.684283446630612
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.7544352141979239
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "warm_analog",
+        "correlation": 0.8080879493610164
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.8076686394388356
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.7244591700044459
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "holographic_air",
+        "correlation": 0.21858174710489942
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.6040737464037153
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7532343645213739
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "bio_organic",
+        "correlation": 0.17377248517140156
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.41451702210543123
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.027401986830778564
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.5646320493935998
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.6802440328191954
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "warm_analog",
+        "correlation": 0.7716985596622951
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.8540991681578078
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.9194671283517667
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "holographic_air",
+        "correlation": 0.2112657563842147
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5965247437583319
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.6903519865365886
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "bio_organic",
+        "correlation": 0.2256063541201472
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.4083008109677314
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.00989143288209003
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "luxury_glass",
+        "correlation": -0.01294538477612488
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "warm_analog",
+        "correlation": -0.018258765636123594
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "minimal_zen",
+        "correlation": -0.06395687046310226
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "arcade_punch",
+        "correlation": -0.025875813886178742
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "holographic_air",
+        "correlation": 0.08891593587300099
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "industrial_rugged",
+        "correlation": -0.006245581922476757
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "fantasy_rune",
+        "correlation": -0.006984397818762232
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "bio_organic",
+        "correlation": 0.05273072540193014
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.14408988166723086
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.702620194361093
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "warm_analog",
+        "correlation": 0.6990259751276117
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.5803624761309711
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.5194362163432543
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "holographic_air",
+        "correlation": 0.23368238567039862
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5089404352631279
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7258887742480309
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "bio_organic",
+        "correlation": 0.11856900787868199
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.3445793879963822
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "warm_analog",
+        "correlation": 0.7820762257954234
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.7216791367530532
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6366032319634187
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "holographic_air",
+        "correlation": 0.21153344068261745
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.557808696391988
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7634471968325518
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "bio_organic",
+        "correlation": 0.11097924683948722
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.3556705291443838
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "warm_analog",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.8283306659946759
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "warm_analog",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6936431381529036
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "warm_analog",
+        "right_archetype": "holographic_air",
+        "correlation": 0.308429663759329
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "warm_analog",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.6070193585309027
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "warm_analog",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.9055514578640006
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "warm_analog",
+        "right_archetype": "bio_organic",
+        "correlation": 0.1319094289452213
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "warm_analog",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.4236952971461813
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.7888701894077361
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "holographic_air",
+        "correlation": 0.2098788565506837
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.6138196799072065
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.708628874259955
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "bio_organic",
+        "correlation": 0.33497155788844907
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.43362879456368064
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "holographic_air",
+        "correlation": 0.17789184412278522
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5448981386886224
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.6180303486128353
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "bio_organic",
+        "correlation": 0.20648902869424887
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.37908780227271055
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "holographic_air",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.14746417218096006
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "holographic_air",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.3048249753966756
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "holographic_air",
+        "right_archetype": "bio_organic",
+        "correlation": 0.07738892788788976
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "holographic_air",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.1001665209129155
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "industrial_rugged",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.549331924990732
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "industrial_rugged",
+        "right_archetype": "bio_organic",
+        "correlation": 0.14737904932580403
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "industrial_rugged",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.3054478554636389
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "fantasy_rune",
+        "right_archetype": "bio_organic",
+        "correlation": 0.046612976656047134
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "fantasy_rune",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.3541305750245339
+      },
+      {
+        "event_id": "confirm",
+        "left_archetype": "bio_organic",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.3057556830048548
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "soft_round",
+        "correlation": 0.8274024094763565
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "crystal_tech",
+        "correlation": 0.7877467841911713
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "mechanical_tactile",
+        "correlation": 0.8744347332048762
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.8805787868670333
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.031646656283872754
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.6782875438726851
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.806715741060332
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "warm_analog",
+        "correlation": 0.9025634934476058
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.9447124704529476
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.8160873597043706
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "holographic_air",
+        "correlation": 0.2897971877414673
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.6623339842038642
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.8365142113190659
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "bio_organic",
+        "correlation": 0.4292447093242719
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.5479732090713837
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "soft_round",
+        "right_archetype": "crystal_tech",
+        "correlation": 0.7328734918712959
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "soft_round",
+        "right_archetype": "mechanical_tactile",
+        "correlation": 0.7763864310213313
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "soft_round",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.6529960101814671
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "soft_round",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.050354431442633595
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "soft_round",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.8817846203320416
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "soft_round",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.8263285446793173
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "soft_round",
+        "right_archetype": "warm_analog",
+        "correlation": 0.913075054300491
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "soft_round",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.6837617583219439
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "soft_round",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6192845528938687
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "soft_round",
+        "right_archetype": "holographic_air",
+        "correlation": 0.3053427430673029
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "soft_round",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.599034935215069
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "soft_round",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.8412656206147577
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "soft_round",
+        "right_archetype": "bio_organic",
+        "correlation": 0.2951321778016116
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "soft_round",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.4548881086185415
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "mechanical_tactile",
+        "correlation": 0.6885233994792703
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.666131952240339
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.005541615674096721
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.6008951361419577
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.6738004280342834
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "warm_analog",
+        "correlation": 0.7659879057070883
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.6960451278611426
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6191042349577316
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "holographic_air",
+        "correlation": 0.25524521837456576
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5317688735725217
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7254407398132148
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "bio_organic",
+        "correlation": 0.31936341230846543
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.43668327908781607
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.7629212564269735
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "playful_bubble",
+        "correlation": 0.0026167387979273075
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.6428109599119228
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.7473062662687437
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "warm_analog",
+        "correlation": 0.7988409452607229
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.8133712140591599
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.7217707907104972
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "holographic_air",
+        "correlation": 0.24302314670027103
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5967205900638716
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7394365081293017
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "bio_organic",
+        "correlation": 0.3641026762536945
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.5078157875964674
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.009845888099133348
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.5352942939055129
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.6634728579845862
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "warm_analog",
+        "correlation": 0.7220585949847403
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.85189312542059
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.917890874391039
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "holographic_air",
+        "correlation": 0.21969713328725549
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5834997558875014
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.6873520360163214
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "bio_organic",
+        "correlation": 0.39016048894823147
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.5022151101592481
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "dark_cinematic",
+        "correlation": -0.04765877396908367
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "luxury_glass",
+        "correlation": -0.051246782678447005
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "warm_analog",
+        "correlation": -0.06833775583536847
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "minimal_zen",
+        "correlation": -0.0663736969869635
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "arcade_punch",
+        "correlation": -0.006095018409158715
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "holographic_air",
+        "correlation": 0.10993352991438955
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.015760870635961457
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "fantasy_rune",
+        "correlation": -0.03796617347185734
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "bio_organic",
+        "correlation": -0.142338099885983
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "cyber_glitch",
+        "correlation": -0.13639402473707987
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.7230192909009437
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "warm_analog",
+        "correlation": 0.762391904923256
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.5580680423093344
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.5004112570485746
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "holographic_air",
+        "correlation": 0.26779138772894717
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5050826421796399
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.6974140600982882
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "bio_organic",
+        "correlation": 0.2845194855531489
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.40053803673098237
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "warm_analog",
+        "correlation": 0.815760388617798
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.7114663960154757
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6336184227048199
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "holographic_air",
+        "correlation": 0.2570759093836336
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5810458423674277
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7441063068271663
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "bio_organic",
+        "correlation": 0.3457694653218717
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.4576254095110155
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "warm_analog",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.7745406981740938
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "warm_analog",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6633118652215164
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "warm_analog",
+        "right_archetype": "holographic_air",
+        "correlation": 0.3533199000130175
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "warm_analog",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.6156861764037258
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "warm_analog",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.8938057205099579
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "warm_analog",
+        "right_archetype": "bio_organic",
+        "correlation": 0.3549305620779659
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "warm_analog",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.5216801686320418
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.7946524594932396
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "holographic_air",
+        "correlation": 0.2268978624261328
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.6106741391219636
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7114232742613895
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "bio_organic",
+        "correlation": 0.4494442132986239
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.5099926440028765
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "holographic_air",
+        "correlation": 0.1881467788552781
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5424417086879246
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.6232923157483429
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "bio_organic",
+        "correlation": 0.3661891838697804
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.47346388890545515
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "holographic_air",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.19285853644534542
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "holographic_air",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.35067318093842953
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "holographic_air",
+        "right_archetype": "bio_organic",
+        "correlation": 0.17603646415972438
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "holographic_air",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.1281632221575769
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "industrial_rugged",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.5522570848634374
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "industrial_rugged",
+        "right_archetype": "bio_organic",
+        "correlation": 0.2869743318214413
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "industrial_rugged",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.37863836224560105
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "fantasy_rune",
+        "right_archetype": "bio_organic",
+        "correlation": 0.30386159723012424
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "fantasy_rune",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.44377924216029796
+      },
+      {
+        "event_id": "error",
+        "left_archetype": "bio_organic",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.42604694735152493
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "soft_round",
+        "correlation": 0.8410876449700561
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "crystal_tech",
+        "correlation": 0.7927551302251258
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "mechanical_tactile",
+        "correlation": 0.8638353592183471
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.8835011566234804
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.062673514890475
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.6645982786685735
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.8032939483700602
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "warm_analog",
+        "correlation": 0.8995279253785012
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.9404575814499945
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.811961353703569
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "holographic_air",
+        "correlation": 0.29297047668884374
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.6538004785520686
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.856832516990469
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "bio_organic",
+        "correlation": 0.5968084283349039
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.6328273087993268
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "soft_round",
+        "right_archetype": "crystal_tech",
+        "correlation": 0.7358833738011703
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "soft_round",
+        "right_archetype": "mechanical_tactile",
+        "correlation": 0.7893242621047326
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "soft_round",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.6793751009957961
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "soft_round",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.12766552740214887
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "soft_round",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.8639074254116417
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "soft_round",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.8272191132612348
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "soft_round",
+        "right_archetype": "warm_analog",
+        "correlation": 0.9129292532542099
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "soft_round",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.6993801368705024
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "soft_round",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6394861143255484
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "soft_round",
+        "right_archetype": "holographic_air",
+        "correlation": 0.30630028100575474
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "soft_round",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5986643702001039
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "soft_round",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.8478948426180158
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "soft_round",
+        "right_archetype": "bio_organic",
+        "correlation": 0.49122333031831544
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "soft_round",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.5106774724687847
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "mechanical_tactile",
+        "correlation": 0.6878475742765301
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.6763379703162363
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.02920697738216157
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.5903030834468308
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.667488854352098
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "warm_analog",
+        "correlation": 0.7603965668215238
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.6928713550014391
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.619046730613484
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "holographic_air",
+        "correlation": 0.26219045235495964
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5176414807915559
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7466635724274873
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "bio_organic",
+        "correlation": 0.4617481789987661
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.5070225769149014
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.7538008820508714
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.03709731323683596
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.6455409923058817
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.7374370035703097
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "warm_analog",
+        "correlation": 0.7918252442808984
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.7973488536296963
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.7100678963897482
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "holographic_air",
+        "correlation": 0.25367597227818456
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5906291355335439
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7452475769375196
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "bio_organic",
+        "correlation": 0.5019388619892008
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.5561477348182307
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.050202874404133575
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.5298526926612838
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.6704675758799775
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "warm_analog",
+        "correlation": 0.731354342767652
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.8514560862382724
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.9184769911186697
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "holographic_air",
+        "correlation": 0.2296314706565985
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5754114489482762
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7227786445006738
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "bio_organic",
+        "correlation": 0.5303895947293055
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.587472028632745
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "dark_cinematic",
+        "correlation": -0.1387925089112936
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "luxury_glass",
+        "correlation": -0.12242726039482052
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "warm_analog",
+        "correlation": -0.14928369378792833
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "minimal_zen",
+        "correlation": -0.14830826776867403
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "arcade_punch",
+        "correlation": -0.04390029429897672
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "holographic_air",
+        "correlation": 0.05642448267509763
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "industrial_rugged",
+        "correlation": -0.05471019655624111
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "fantasy_rune",
+        "correlation": -0.031248742309734786
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "bio_organic",
+        "correlation": -0.26476172979334817
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "cyber_glitch",
+        "correlation": -0.01274472540744599
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.6772152425975906
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "warm_analog",
+        "correlation": 0.7272972652013817
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.5421334794647751
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.4942141691231274
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "holographic_air",
+        "correlation": 0.2568320115021541
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.47317765002119083
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.6879278269233055
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "bio_organic",
+        "correlation": 0.41623555956180763
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.4040193160116313
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "warm_analog",
+        "correlation": 0.8119025604111934
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.7185314802629968
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6326502202857138
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "holographic_air",
+        "correlation": 0.2534098179323428
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.564638800510279
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7473025457473265
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "bio_organic",
+        "correlation": 0.5209755173937544
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.5088692617527736
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "warm_analog",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.7794108336214358
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "warm_analog",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6661132891686141
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "warm_analog",
+        "right_archetype": "holographic_air",
+        "correlation": 0.35415930434953624
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "warm_analog",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.6081946114427196
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "warm_analog",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.9005446826906055
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "warm_analog",
+        "right_archetype": "bio_organic",
+        "correlation": 0.5489137610355252
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "warm_analog",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.5810930110826552
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.7864759963642669
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "holographic_air",
+        "correlation": 0.2231534324888939
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.6056453775663692
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7205033047467165
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "bio_organic",
+        "correlation": 0.6043477486806983
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.6129020190495177
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "holographic_air",
+        "correlation": 0.19335022626550288
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5327510586689286
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.6531869914094727
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "bio_organic",
+        "correlation": 0.49349363965521026
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.5452279322107729
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "holographic_air",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.1830110262352343
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "holographic_air",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.3503382467843102
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "holographic_air",
+        "right_archetype": "bio_organic",
+        "correlation": 0.17091080188125385
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "holographic_air",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.1589186335402245
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "industrial_rugged",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.5592886859067979
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "industrial_rugged",
+        "right_archetype": "bio_organic",
+        "correlation": 0.3926946852159272
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "industrial_rugged",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.4146898422683293
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "fantasy_rune",
+        "right_archetype": "bio_organic",
+        "correlation": 0.504895342015794
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "fantasy_rune",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.5234454170964655
+      },
+      {
+        "event_id": "warning",
+        "left_archetype": "bio_organic",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.4987094735525423
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "soft_round",
+        "correlation": 0.8451676563924753
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "crystal_tech",
+        "correlation": 0.7943956176809938
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "mechanical_tactile",
+        "correlation": 0.8582037507217375
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.8840221063401603
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.1170133079282009
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.6663237503575828
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.7876514220912519
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "warm_analog",
+        "correlation": 0.9253364334327769
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.9376948248864128
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.8032657939364978
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "holographic_air",
+        "correlation": 0.28286199793373223
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.6416788672252234
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.8350850325267569
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "bio_organic",
+        "correlation": 0.241090268243332
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "neutral_clear",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.4352809229267837
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "soft_round",
+        "right_archetype": "crystal_tech",
+        "correlation": 0.7499035784658655
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "soft_round",
+        "right_archetype": "mechanical_tactile",
+        "correlation": 0.7755541064835696
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "soft_round",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.6793544230703351
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "soft_round",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.1227361445164059
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "soft_round",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.84943901857398
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "soft_round",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.8075481215815894
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "soft_round",
+        "right_archetype": "warm_analog",
+        "correlation": 0.8923366223308675
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "soft_round",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.6946385316778539
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "soft_round",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6219785493053896
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "soft_round",
+        "right_archetype": "holographic_air",
+        "correlation": 0.28776984560820534
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "soft_round",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5983944526196223
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "soft_round",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.8695320152270408
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "soft_round",
+        "right_archetype": "bio_organic",
+        "correlation": 0.0481348654396849
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "soft_round",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.3430737746724171
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "mechanical_tactile",
+        "correlation": 0.7007978996916382
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.6839779687332255
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.10767914360857254
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.5905556651825055
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.6715380498598853
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "warm_analog",
+        "correlation": 0.777815035918055
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.6938205158682385
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6147696138513464
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "holographic_air",
+        "correlation": 0.24879620888090226
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5298165487015611
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7324013866167386
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "bio_organic",
+        "correlation": 0.14513398133554628
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "crystal_tech",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.3636288790791295
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "retro_pixel",
+        "correlation": 0.7467942970760104
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.12040164668591839
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.6396040601092802
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.7367934081728329
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "warm_analog",
+        "correlation": 0.7877484759048667
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.7902915775531698
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6900169436644149
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "holographic_air",
+        "correlation": 0.24105532961633083
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5751337054635681
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.721080234906861
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "bio_organic",
+        "correlation": 0.21774604837152464
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "mechanical_tactile",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.38780104409035226
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "playful_bubble",
+        "correlation": -0.06501482114424037
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "dark_cinematic",
+        "correlation": 0.5229874582282036
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.6436448710652395
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "warm_analog",
+        "correlation": 0.7660261217092026
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.8535898709676286
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.9150612699107553
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "holographic_air",
+        "correlation": 0.23046857973170642
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5578851862505859
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.6722476473391138
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "bio_organic",
+        "correlation": 0.24027017825707928
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "retro_pixel",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.41644406664139483
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "dark_cinematic",
+        "correlation": -0.12944219511880953
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "luxury_glass",
+        "correlation": -0.14097464649212188
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "warm_analog",
+        "correlation": -0.13381231203857147
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "minimal_zen",
+        "correlation": -0.11230144990718458
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "arcade_punch",
+        "correlation": -0.0675359798456131
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "holographic_air",
+        "correlation": 0.050023373885939415
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "industrial_rugged",
+        "correlation": -0.09784500778802835
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "fantasy_rune",
+        "correlation": -0.12755037054192125
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "bio_organic",
+        "correlation": -0.013710240216558095
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "playful_bubble",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.13606717484508687
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "luxury_glass",
+        "correlation": 0.7193658237064687
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "warm_analog",
+        "correlation": 0.6843285572591044
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.5438643337802004
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.48211741221689414
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "holographic_air",
+        "correlation": 0.2476043839716921
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.48966760870122433
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.6864577934635575
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "bio_organic",
+        "correlation": 0.1455218312726271
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "dark_cinematic",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.29526482530742487
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "warm_analog",
+        "correlation": 0.7553450244881287
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.6855938763741489
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6056756281859355
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "holographic_air",
+        "correlation": 0.24489208855504244
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5429303443167617
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.7325827147124098
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "bio_organic",
+        "correlation": 0.20833578248423534
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "luxury_glass",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.35038783997821193
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "warm_analog",
+        "right_archetype": "minimal_zen",
+        "correlation": 0.8111277674310362
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "warm_analog",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.6804384133928904
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "warm_analog",
+        "right_archetype": "holographic_air",
+        "correlation": 0.31466393253442065
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "warm_analog",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.596952122283456
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "warm_analog",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.9008709071401391
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "warm_analog",
+        "right_archetype": "bio_organic",
+        "correlation": 0.11175467896304504
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "warm_analog",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.40672379985907914
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "arcade_punch",
+        "correlation": 0.7806316709454841
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "holographic_air",
+        "correlation": 0.22289832920100283
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5834448124128011
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.6901448194327006
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "bio_organic",
+        "correlation": 0.32836186209492185
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "minimal_zen",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.37551847735311283
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "holographic_air",
+        "correlation": 0.19379604962053598
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.5126567195679539
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.5930312481070691
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "bio_organic",
+        "correlation": 0.23432463851344973
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "arcade_punch",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.38553679123923656
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "holographic_air",
+        "right_archetype": "industrial_rugged",
+        "correlation": 0.1602458660345436
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "holographic_air",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.3396240042117225
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "holographic_air",
+        "right_archetype": "bio_organic",
+        "correlation": 0.11166977530997774
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "holographic_air",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.0639618433337218
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "industrial_rugged",
+        "right_archetype": "fantasy_rune",
+        "correlation": 0.5403438834737149
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "industrial_rugged",
+        "right_archetype": "bio_organic",
+        "correlation": 0.11954621342931969
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "industrial_rugged",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.28458794329919407
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "fantasy_rune",
+        "right_archetype": "bio_organic",
+        "correlation": 0.09612323281259631
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "fantasy_rune",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.32803552743221376
+      },
+      {
+        "event_id": "notification",
+        "left_archetype": "bio_organic",
+        "right_archetype": "cyber_glitch",
+        "correlation": 0.2915562996191731
+      }
+    ],
+    "automatic_cross_event_qualification_passed": true
+  },
+  "balanced_profiles_production_ready": true,
+  "production_ready_profile_count": 16,
+  "full_128_profile_standard_granted": false,
+  "manifest_payload_sha256": "a0742e4280b06a0cd224429ddcbcd0ca896cbe0945cb1fd41f913c65b0c88249"
+}

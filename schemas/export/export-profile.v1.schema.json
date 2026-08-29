@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/export/export-profile/v1.json",
+  "title": "Timbre ExportProfile v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "profile_id",
+    "display_name",
+    "content_kind",
+    "target",
+    "audio",
+    "loudness",
+    "unity_import",
+    "render_invalidation"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "profile_id": {
+      "type": "string",
+      "pattern": "^(sfx|bgm|dialogue)\\.[a-z0-9][a-z0-9._-]{1,96}\\.v[0-9]+$"
+    },
+    "display_name": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "content_kind": { "enum": ["sfx", "bgm", "dialogue"] },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["engine", "platform", "relative_root"],
+      "properties": {
+        "engine": { "const": "unity" },
+        "platform": { "enum": ["windows", "cross_platform"] },
+        "relative_root": { "$ref": "#/$defs/relative_path" }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["codec", "sample_rate_hz", "bit_depth", "channels", "dither"],
+      "properties": {
+        "codec": { "const": "pcm_s24le" },
+        "sample_rate_hz": { "const": 48000 },
+        "bit_depth": { "const": 24 },
+        "channels": { "enum": ["mono", "stereo", "source"] },
+        "dither": { "enum": ["none", "triangular_pdf"] }
+      }
+    },
+    "loudness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "integrated_lufs", "true_peak_db", "loudness_range"],
+      "properties": {
+        "mode": { "enum": ["peak_guard", "integrated_lufs", "dialogue_integrated_lufs"] },
+        "integrated_lufs": { "type": ["number", "null"], "minimum": -40, "maximum": 0 },
+        "true_peak_db": { "type": "number", "minimum": -12, "maximum": 0 },
+        "loudness_range": { "type": ["number", "null"], "minimum": 0, "maximum": 30 }
+      }
+    },
+    "unity_import": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "load_type",
+        "compression_format",
+        "quality",
+        "preload_audio_data",
+        "force_to_mono",
+        "loop",
+        "mixer_group"
+      ],
+      "properties": {
+        "load_type": { "enum": ["decompress_on_load", "compressed_in_memory", "streaming"] },
+        "compression_format": { "enum": ["pcm", "vorbis"] },
+        "quality": { "type": "number", "minimum": 0, "maximum": 1 },
+        "preload_audio_data": { "type": "boolean" },
+        "force_to_mono": { "type": "boolean" },
+        "loop": { "type": "boolean" },
+        "mixer_group": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9 ._/-]{0,119}$"
+        }
+      }
+    },
+    "render_invalidation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fingerprint_algorithm", "rerender_fields"],
+      "properties": {
+        "fingerprint_algorithm": { "const": "export-profile-sha256-v1" },
+        "rerender_fields": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "schema_version",
+              "content_kind",
+              "target",
+              "audio",
+              "loudness",
+              "unity_import.loop",
+              "render_invalidation"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "relative_path": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024,
+      "pattern": "^(?![A-Za-z]:)(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*[\\\\<>:\"|?*]).+$"
+    }
+  }
+}

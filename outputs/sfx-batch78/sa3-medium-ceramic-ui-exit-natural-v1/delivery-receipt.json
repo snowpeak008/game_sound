@@ -1,0 +1,8 @@
+{
+  "contract": "timbre_model_generated_sfx_delivery_receipt_v1",
+  "humanReviewTargetSha256": "f48ed4100248c84a2d425ec188aa2e1025ca0d02b97c79d91c37e36d20a699a8",
+  "manifestSha256": "cc2b41213c4c9a0367379e76a9640f72d17c4c0cd53fdcd099666f7a5002cdb8",
+  "pageSha256": "a2fb1af389be31fe56117e7d2ba306cb0910e998fdae963f284cc625bf240535",
+  "productionReachable": false,
+  "scenario": "ceramic_ui_exit_natural"
+}

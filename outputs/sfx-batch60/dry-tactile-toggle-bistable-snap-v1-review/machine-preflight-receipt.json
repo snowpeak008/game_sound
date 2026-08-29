@@ -1,0 +1,16 @@
+{
+  "contract": "timbre_system_interaction_candidate_preflight_v1",
+  "theme_id": "dry_tactile",
+  "anchor_event_id": "item_docked",
+  "candidate_event_id": "toggle_engaged",
+  "anchor_score_sha256": "4b2393987951a5f58dc47dac8371c0edc04a95be41bcfcbbd4b0dce154b2e28d",
+  "candidate_score_sha256": "55adff8d3eda134db1840f0e70945cafb217d01c861db32a812cb5b0d16b07c2",
+  "engine_source_sha256": "aeecd57f3f2dcfdc66a93b976bd2fced7c51f530e0508ab31017acf26517bbd8",
+  "candidate_wav_sha256": "c45b69d1c7f5399711a63a8c13f8bb74846e063acfcadf6f99cd526ee1c73570",
+  "detected_onset_times_ms": [
+    35
+  ],
+  "passed": true,
+  "review_pack_allowed": true,
+  "error_codes": []
+}

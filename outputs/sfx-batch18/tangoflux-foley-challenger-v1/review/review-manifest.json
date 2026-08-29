@@ -1,0 +1,69 @@
+{
+  "generation_manifest_sha256": "2872a6c9781634cd2d9e3856a556f67693300fff6bafecb67387c3cec11eb56a",
+  "human_review_complete": false,
+  "package_id": "sfx-tangoflux-foley-challenger-v1",
+  "pair_count": 3,
+  "pairs": [
+    {
+      "expectation_zh": "两次金属锁扣释放，随后短促气压泄放、沉重金属箱盖滑开并明确停止；不能像枪声、车辆、音乐或杂乱环境录音。",
+      "label_zh": "重型航空运输箱开启",
+      "pair_id": "cargo-case-opening",
+      "variants": {
+        "A": {
+          "audio_path": "cargo-case-opening-a.wav",
+          "audio_sha256": "a255f698a95cc09743c895c87677b26776f26ed6b00e056401e1f26e4661b3e3",
+          "technical_passed": true,
+          "token": "cargo-case-opening-a"
+        },
+        "B": {
+          "audio_path": "cargo-case-opening-b.wav",
+          "audio_sha256": "740389f832bde7a77a828f4c63912afacdd295c57844591f5e4366a00a1e35fc",
+          "technical_passed": true,
+          "token": "cargo-case-opening-b"
+        }
+      }
+    },
+    {
+      "expectation_zh": "四次节奏自然的重靴踏压干燥厚雪，每步都有清晰颗粒挤压和松脆雪声；不能像砂石、雨声或连续噪声。",
+      "label_zh": "雪地战术靴脚步",
+      "pair_id": "snow-footsteps",
+      "variants": {
+        "A": {
+          "audio_path": "snow-footsteps-a.wav",
+          "audio_sha256": "e9b948cc053ac7952b9006abd89a272da238945a3bfa805b2be727e7b51a7fac",
+          "technical_passed": true,
+          "token": "snow-footsteps-a"
+        },
+        "B": {
+          "audio_path": "snow-footsteps-b.wav",
+          "audio_sha256": "7652b9c8c72c2a8c7714d392c1839e5f0c26e70a10844cb601c0a897dc55271d",
+          "technical_passed": true,
+          "token": "snow-footsteps-b"
+        }
+      }
+    },
+    {
+      "expectation_zh": "四次重靴踏在空心钢板上，每步有清晰金属冲击和短促低频共振；不能像敲锅、枪声或持续机器噪声。",
+      "label_zh": "空心铁板上的战术靴脚步",
+      "pair_id": "steel-plate-footsteps",
+      "variants": {
+        "A": {
+          "audio_path": "steel-plate-footsteps-a.wav",
+          "audio_sha256": "dd7a4c1ab8c157fe5afd21a212d9111b1ddbf58cb1729476971f2d9ed68b9cac",
+          "technical_passed": true,
+          "token": "steel-plate-footsteps-a"
+        },
+        "B": {
+          "audio_path": "steel-plate-footsteps-b.wav",
+          "audio_sha256": "5fc7f4d447453108360914bafba8b6a77b3f95b9e34a8d91a4707de86df48aa5",
+          "technical_passed": true,
+          "token": "steel-plate-footsteps-b"
+        }
+      }
+    }
+  ],
+  "purpose": "bounded_noncommercial_tangoflux_foley_challenger_not_qualification",
+  "qualification_granted": false,
+  "schema_version": "1.0.0",
+  "selection_rule": "same_three_frozen_prompts_and_six_seeds_as_woosh_dflow_probe"
+}

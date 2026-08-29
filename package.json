@@ -1,0 +1,25 @@
+{
+  "name": "timbre-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "license": "LicenseRef-Proprietary",
+  "packageManager": "npm@11.16.0",
+  "engines": {
+    "node": "24.18.0",
+    "npm": "11.16.0"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "check:workspace": "node tools/ci/check-js-workspace.mjs",
+    "generate:schema": "node tools/schema/generate-contracts.mjs",
+    "test:schema": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File tools/schema/Test-SchemaRoundTrip.ps1",
+    "test": "node --test tests/js/*.test.mjs",
+    "ci": "npm run check:workspace && npm test"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0"
+  }
+}

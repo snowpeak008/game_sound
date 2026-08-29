@@ -1,0 +1,69 @@
+{
+  "generation_manifest_sha256": "b521f2dbf2ddec43c204c45253de4ea5e391dbda37f908b91fd2ce6a89cef17c",
+  "human_review_complete": false,
+  "package_id": "sfx-tangoflux-category-strength-probe-v1",
+  "pair_count": 3,
+  "pairs": [
+    {
+      "expectation_zh": "四次普通鞋底踩在干燥水泥地面的独立脚步，节奏自然、没有雪地或金属材质；不能有人声、枪声、音乐或持续环境噪声。",
+      "label_zh": "室内水泥地脚步",
+      "pair_id": "concrete-footsteps",
+      "variants": {
+        "A": {
+          "audio_path": "concrete-footsteps-a.wav",
+          "audio_sha256": "3e72acb3632b953ccf3e476d12e92011cca67b70fe976eb5280d760d328d6ecb",
+          "technical_passed": true,
+          "token": "concrete-footsteps-a"
+        },
+        "B": {
+          "audio_path": "concrete-footsteps-b.wav",
+          "audio_sha256": "34282b7eaf85f3473be6e42c3204be3edc4436baf7ea89d067baac762e16bf17",
+          "technical_passed": true,
+          "token": "concrete-footsteps-b"
+        }
+      }
+    },
+    {
+      "expectation_zh": "稳定连续的木柴火焰、细密噼啪和偶尔轻微爆裂，整体自然连贯；不能有音乐、人声、风暴或突兀机械声。",
+      "label_zh": "持续木柴燃烧",
+      "pair_id": "wood-fire-continuous",
+      "variants": {
+        "A": {
+          "audio_path": "wood-fire-continuous-a.wav",
+          "audio_sha256": "05ddd5668ad731462209eea8c6b854eea3a830fbc460dcc1a0a21eddb47c6ff1",
+          "technical_passed": true,
+          "token": "wood-fire-continuous-a"
+        },
+        "B": {
+          "audio_path": "wood-fire-continuous-b.wav",
+          "audio_sha256": "5f57d1752dd00c23c2c73c93843229ca4c05cb226247d3ed3f4c2867116c8d1f",
+          "technical_passed": true,
+          "token": "wood-fire-continuous-b"
+        }
+      }
+    },
+    {
+      "expectation_zh": "连续、统一的魔法能量纹理，包含低沉脉动、细密闪烁与空间涌动，能作为技能蓄力或区域效果底层；不能出现旋律、说话或现实车辆。",
+      "label_zh": "持续奥术能量场",
+      "pair_id": "arcane-energy-field",
+      "variants": {
+        "A": {
+          "audio_path": "arcane-energy-field-a.wav",
+          "audio_sha256": "8e5c0bd489a5ea222b0f3755a4a7d0f8c91b2a5b62f825636d4acd9a94de4b75",
+          "technical_passed": true,
+          "token": "arcane-energy-field-a"
+        },
+        "B": {
+          "audio_path": "arcane-energy-field-b.wav",
+          "audio_sha256": "ec48e3e0d97d5c592430ba3e37d1006e5a43036f8805e8e053cf9aa0b573e832",
+          "technical_passed": true,
+          "token": "arcane-energy-field-b"
+        }
+      }
+    }
+  ],
+  "purpose": "bounded_noncommercial_tangoflux_category_strength_probe_not_qualification",
+  "qualification_granted": false,
+  "schema_version": "1.0.0",
+  "selection_rule": "three_predeclared_scenarios_two_frozen_seeds_each_no_extension"
+}

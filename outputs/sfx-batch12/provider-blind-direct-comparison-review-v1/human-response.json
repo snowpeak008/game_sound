@@ -1,0 +1,127 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch12-provider-blind-direct-comparison-v1",
+  "purpose": "bounded_same_input_provider_blind_direct_comparison",
+  "reviewer": {
+    "kind": "human",
+    "reviewed_at_utc": "2026-08-16T05:21:02.380Z"
+  },
+  "decisions": [
+    {
+      "pair_id": "pair-01",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 1,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": false
+        }
+      },
+      "preference": "neither",
+      "notes": ""
+    },
+    {
+      "pair_id": "pair-02",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 5,
+          "production_usable": true
+        },
+        "B": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 1,
+          "production_usable": false
+        }
+      },
+      "preference": "A",
+      "notes": ""
+    },
+    {
+      "pair_id": "pair-03",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 1,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 1,
+          "production_usable": false
+        }
+      },
+      "preference": "neither",
+      "notes": ""
+    },
+    {
+      "pair_id": "pair-04",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 1,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 1,
+          "production_usable": false
+        }
+      },
+      "preference": "neither",
+      "notes": ""
+    },
+    {
+      "pair_id": "pair-05",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 1,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        }
+      },
+      "preference": "B",
+      "notes": ""
+    },
+    {
+      "pair_id": "pair-06",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        },
+        "B": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 1,
+          "production_usable": false
+        }
+      },
+      "preference": "A",
+      "notes": ""
+    }
+  ],
+  "human_review_complete": true,
+  "qualification_granted": false
+}

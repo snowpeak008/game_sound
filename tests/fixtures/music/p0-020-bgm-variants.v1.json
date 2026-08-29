@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "fixture_id": "p0-020-bgm-variants",
+  "source_evidence": "licenses/runtime/P0-020_FINDINGS.md",
+  "status": "quality_yellow_best_direction_identified_not_approved",
+  "variants": [
+    {
+      "id": "clear-pluck-marimba",
+      "seed": 20260714,
+      "rank": 3,
+      "caption": "clean marimba ostinato and muted plucked synth, simple bass, soft tight kick and shaker",
+      "duration_seconds": 60,
+      "bpm": 120,
+      "key": "D minor",
+      "time_signature": "4/4",
+      "normalized_master": {
+        "path": ".project-evidence/tests/P0-020/variants/clear-pluck-marimba/postprocess/normalized-24bit.wav",
+        "sha256": "1c4bf23de8533f61de8c0cb89754c674d7ef50870de37b4f38e724c448a2a961"
+      },
+      "loop_crossfade": {
+        "path": ".project-evidence/tests/P0-020/variants/clear-pluck-marimba/loop-assets/loop-crossfade.wav",
+        "sha256": "0815022c73d4e56c5c81dd6698cc7ebd5dfeaedcd9c833da18a852727bedb83e"
+      }
+    },
+    {
+      "id": "clear-bell-synth",
+      "seed": 20260715,
+      "rank": 2,
+      "caption": "crisp bell synth arpeggio, clean short pluck lead, simple analog bass, minimal electronic drums",
+      "duration_seconds": 60,
+      "bpm": 120,
+      "key": "D minor",
+      "time_signature": "4/4",
+      "normalized_master": {
+        "path": ".project-evidence/tests/P0-020/variants/clear-bell-synth/postprocess/normalized-24bit.wav",
+        "sha256": "fec8bb4dbea98e559a5dbfd997aded42423041bb70855c7ba5928815660eae09"
+      },
+      "loop_crossfade": {
+        "path": ".project-evidence/tests/P0-020/variants/clear-bell-synth/loop-assets/loop-crossfade.wav",
+        "sha256": "43dc4df1d6408057590ba7f76a0bc308d6d47d5a81011bc80ff1d97eb2e9024e"
+      }
+    },
+    {
+      "id": "clear-piano-pizzicato",
+      "seed": 20260716,
+      "rank": 1,
+      "caption": "clean staccato piano, pizzicato strings, warm upright bass, light hand percussion",
+      "duration_seconds": 60,
+      "bpm": 120,
+      "key": "D minor",
+      "time_signature": "4/4",
+      "normalized_master": {
+        "path": ".project-evidence/tests/P0-020/variants/clear-piano-pizzicato/postprocess/normalized-24bit.wav",
+        "sha256": "126ee9a99b90bdf437fb34e9d122b8ec4adc50f2fea411bef7c9a46e27e43010"
+      },
+      "loop_crossfade": {
+        "path": ".project-evidence/tests/P0-020/variants/clear-piano-pizzicato/loop-assets/loop-crossfade.wav",
+        "sha256": "0cb568858db0b100af45c267eab0b2ba670da27a94282f7e214959eb9fc840d9"
+      }
+    }
+  ]
+}

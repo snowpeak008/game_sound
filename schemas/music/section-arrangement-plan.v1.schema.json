@@ -1,0 +1,406 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/section-arrangement-plan/v1.json",
+  "title": "SectionArrangementPlan v1",
+  "description": "A local, role-explicit section arrangement plan. Frame ordering and plan-wide continuity remain semantic validator responsibilities.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "plan_id",
+    "arrangement_intent_ref",
+    "compiler_version",
+    "sample_rate_hz",
+    "sections"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "plan_id": {
+      "type": "string",
+      "pattern": "^section-arrangement-plan-[a-f0-9]{16}$"
+    },
+    "arrangement_intent_ref": {
+      "$ref": "#/$defs/arrangement_intent_ref"
+    },
+    "compiler_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "sample_rate_hz": {
+      "const": 48000
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": {
+        "$ref": "#/$defs/section"
+      }
+    }
+  },
+  "$defs": {
+    "safe_non_negative_integer": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "arrangement_intent_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "intent_id",
+        "canonical_sha256"
+      ],
+      "properties": {
+        "intent_id": {
+          "type": "string",
+          "pattern": "^arrangement-intent-[a-f0-9]{16}$"
+        },
+        "canonical_sha256": {
+          "$ref": "#/$defs/sha256"
+        }
+      }
+    },
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "section_id",
+        "section_function",
+        "start_frame",
+        "end_frame",
+        "density_band",
+        "active_role_floor",
+        "active_role_ceiling",
+        "contrast_from_previous",
+        "roles",
+        "vocal_space_budget",
+        "transition_windows",
+        "motif_refs",
+        "expected_observable_evidence"
+      ],
+      "properties": {
+        "section_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{1,63}$"
+        },
+        "section_function": {
+          "enum": [
+            "intro",
+            "verse",
+            "pre_chorus",
+            "chorus",
+            "final_chorus",
+            "bridge",
+            "breakdown",
+            "outro",
+            "transition"
+          ]
+        },
+        "start_frame": {
+          "$ref": "#/$defs/safe_non_negative_integer"
+        },
+        "end_frame": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "density_band": {
+          "enum": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "peak"
+          ]
+        },
+        "active_role_floor": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "active_role_ceiling": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "contrast_from_previous": {
+          "enum": [
+            "opening_statement",
+            "role_entry",
+            "role_exit",
+            "rhythm_subdivision_change",
+            "harmony_expansion",
+            "motif_variation",
+            "texture_change",
+            "space_change",
+            "transition_fill_change",
+            "breakdown",
+            "return_lift"
+          ]
+        },
+        "roles": {
+          "$ref": "#/$defs/roles"
+        },
+        "vocal_space_budget": {
+          "$ref": "#/$defs/vocal_space_budget"
+        },
+        "transition_windows": {
+          "type": "array",
+          "maxItems": 16,
+          "items": {
+            "$ref": "#/$defs/transition_window"
+          }
+        },
+        "motif_refs": {
+          "type": "array",
+          "maxItems": 32,
+          "items": {
+            "$ref": "#/$defs/motif_ref"
+          }
+        },
+        "expected_observable_evidence": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 24,
+          "items": {
+            "$ref": "#/$defs/observable_evidence"
+          }
+        }
+      }
+    },
+    "roles": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rhythm",
+        "bass",
+        "harmony",
+        "motif_countermelody",
+        "texture_space",
+        "transition_fill"
+      ],
+      "properties": {
+        "rhythm": {
+          "$ref": "#/$defs/role_contract"
+        },
+        "bass": {
+          "$ref": "#/$defs/role_contract"
+        },
+        "harmony": {
+          "$ref": "#/$defs/role_contract"
+        },
+        "motif_countermelody": {
+          "$ref": "#/$defs/role_contract"
+        },
+        "texture_space": {
+          "$ref": "#/$defs/role_contract"
+        },
+        "transition_fill": {
+          "$ref": "#/$defs/role_contract"
+        }
+      }
+    },
+    "role_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "presence",
+        "activity",
+        "register",
+        "foreground_role",
+        "entry_method",
+        "exit_method"
+      ],
+      "properties": {
+        "presence": {
+          "enum": [
+            "absent",
+            "enter",
+            "continue",
+            "thin",
+            "exit"
+          ]
+        },
+        "activity": {
+          "enum": [
+            "none",
+            "sparse",
+            "supporting",
+            "active",
+            "featured"
+          ]
+        },
+        "register": {
+          "enum": [
+            "sub",
+            "low",
+            "low_mid",
+            "mid",
+            "high_mid",
+            "high",
+            "full"
+          ]
+        },
+        "foreground_role": {
+          "enum": [
+            "none",
+            "background",
+            "support",
+            "counterpoint",
+            "lead"
+          ]
+        },
+        "entry_method": {
+          "enum": [
+            "none",
+            "cut",
+            "pickup",
+            "fade_in",
+            "filter_open",
+            "layer_in",
+            "fill_in"
+          ]
+        },
+        "exit_method": {
+          "enum": [
+            "none",
+            "cut",
+            "fade_out",
+            "filter_close",
+            "layer_out",
+            "tail",
+            "fill_out"
+          ]
+        }
+      }
+    },
+    "vocal_space_budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lead_vocal_present",
+        "center_image_reserved",
+        "midrange_occupancy",
+        "max_foreground_roles"
+      ],
+      "properties": {
+        "lead_vocal_present": {
+          "type": "boolean"
+        },
+        "center_image_reserved": {
+          "type": "boolean"
+        },
+        "midrange_occupancy": {
+          "enum": [
+            "minimal",
+            "guarded",
+            "moderate"
+          ]
+        },
+        "max_foreground_roles": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        }
+      }
+    },
+    "transition_window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "start_frame",
+        "end_frame"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "fill",
+            "drop",
+            "pickup",
+            "tail"
+          ]
+        },
+        "start_frame": {
+          "$ref": "#/$defs/safe_non_negative_integer"
+        },
+        "end_frame": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "motif_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "motif_id",
+        "relationship"
+      ],
+      "properties": {
+        "motif_id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{1,63}$"
+        },
+        "relationship": {
+          "enum": [
+            "introduced",
+            "restated",
+            "varied",
+            "answered"
+          ]
+        }
+      }
+    },
+    "observable_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "evidence_type",
+        "status",
+        "detail"
+      ],
+      "properties": {
+        "role": {
+          "enum": [
+            "rhythm",
+            "bass",
+            "harmony",
+            "motif_countermelody",
+            "texture_space",
+            "transition_fill"
+          ]
+        },
+        "evidence_type": {
+          "enum": [
+            "worker_event_manifest",
+            "audio_proxy",
+            "manual_review_required"
+          ]
+        },
+        "status": {
+          "enum": [
+            "planned",
+            "observable",
+            "unknown"
+          ]
+        },
+        "detail": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        }
+      }
+    }
+  }
+}

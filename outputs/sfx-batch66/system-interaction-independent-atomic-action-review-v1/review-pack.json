@@ -1,0 +1,95 @@
+{
+  "combinationAuthorizationGranted": false,
+  "contentSha256": "6551739ffbaf1290c42209501db0e6a49d3e80ece9e486fa4dcea3ff9dcc47dd",
+  "contract": "timbre_system_interaction_atomic_action_candidate_review_pack_v1",
+  "engineSourceSha256": "e4f35a7155f37407d6747b4136d11dd4c2d3bec3c786cf30773ea9f1c923de0a",
+  "items": [
+    {
+      "actionId": "data_register",
+      "anchorEventId": "data_sync_completed",
+      "candidateEventId": "data_register",
+      "candidateWav": "outputs/sfx-batch66/system-interaction-independent-atomic-action-review-v1/01-data-register.wav",
+      "candidateWavSha256": "002cf0826a3e08a7708ccf792cd78bcdedf49ea7570273db4ffb56f9fe876982",
+      "eventScore": "outputs/sfx-batch66/system-interaction-independent-atomic-action-review-v1/scores/data_register.event-score.json",
+      "eventScoreSha256": "79fc744631dceca767b0b16d77a5e6c544d0a71455f9256ab819ccde3418a624",
+      "independentRender": true,
+      "machinePreflightReceipt": "outputs/sfx-batch66/system-interaction-independent-atomic-action-review-v1/audits/data_register.machine-preflight.json",
+      "machinePreflightReceiptSha256": "6c4f98bda64c202dde1dc9d3f73c38c1b8e923da3c9c89788985091812e25a94",
+      "meaning": "一个离散数据单元被清晰登记；短促明确，不像警报、扫描或成功铃声。",
+      "order": 1,
+      "rustReviewPackSha256": "60a59ff555cfe7566488d086a40243d983265ff0eecb19dd9373ce813cc0579c",
+      "sourceWavSlicingUsed": false,
+      "themeId": "clean_digital"
+    },
+    {
+      "actionId": "checksum_settle",
+      "anchorEventId": "data_sync_completed",
+      "candidateEventId": "checksum_settle",
+      "candidateWav": "outputs/sfx-batch66/system-interaction-independent-atomic-action-review-v1/02-checksum-settle.wav",
+      "candidateWavSha256": "0ab03a8f40f275807ddb94ce13e77f19c976a385077ae0db633afe4682bb5737",
+      "eventScore": "outputs/sfx-batch66/system-interaction-independent-atomic-action-review-v1/scores/checksum_settle.event-score.json",
+      "eventScoreSha256": "4cc06d450d47f464580def17964a07cf1c150f287693ffbc14d8e8476c243324",
+      "independentRender": true,
+      "machinePreflightReceipt": "outputs/sfx-batch66/system-interaction-independent-atomic-action-review-v1/audits/checksum_settle.machine-preflight.json",
+      "machinePreflightReceiptSha256": "4cc39bc1236e1a9d6eed3e7ab42b1d148b58a45337a338c4ceebc6375aa4757e",
+      "meaning": "一次数字校验已经完成并稳定落定；是收束，不是施法、飞行或新的第二件事。",
+      "order": 2,
+      "rustReviewPackSha256": "60a59ff555cfe7566488d086a40243d983265ff0eecb19dd9373ce813cc0579c",
+      "sourceWavSlicingUsed": false,
+      "themeId": "clean_digital"
+    },
+    {
+      "actionId": "muted_contact",
+      "anchorEventId": "item_docked",
+      "candidateEventId": "muted_contact",
+      "candidateWav": "outputs/sfx-batch66/system-interaction-independent-atomic-action-review-v1/03-muted-contact.wav",
+      "candidateWavSha256": "2181c563afe94f14922a9d4125480d18c6f06b95aa16ecb274c7dc0757c894bb",
+      "eventScore": "outputs/sfx-batch66/system-interaction-independent-atomic-action-review-v1/scores/muted_contact.event-score.json",
+      "eventScoreSha256": "ea1c036fad9f92fe576cc6141c544361bbd7ecb0d9c7052acef966c319939a68",
+      "independentRender": true,
+      "machinePreflightReceipt": "outputs/sfx-batch66/system-interaction-independent-atomic-action-review-v1/audits/muted_contact.machine-preflight.json",
+      "machinePreflightReceiptSha256": "feabda8473ba0ac02873a181dacb474061c7fdc2324f2617917a05c1f8395f11",
+      "meaning": "一个带轻微质量的物体接触柔顺槽面、发生压缩并阻尼停稳；不是掉落或孤立撞击。",
+      "order": 3,
+      "rustReviewPackSha256": "e15115fffa2973c53e095a6642ac28ab859a42f21006a65cd8d78952cc95236f",
+      "sourceWavSlicingUsed": false,
+      "themeId": "dry_tactile"
+    },
+    {
+      "actionId": "latch_commit",
+      "anchorEventId": "item_docked",
+      "candidateEventId": "latch_commit",
+      "candidateWav": "outputs/sfx-batch66/system-interaction-independent-atomic-action-review-v1/04-latch-commit.wav",
+      "candidateWavSha256": "b9047486436ee32788ad5a9f9d42d28382913f0868fe4e69e8839ef273c01083",
+      "eventScore": "outputs/sfx-batch66/system-interaction-independent-atomic-action-review-v1/scores/latch_commit.event-score.json",
+      "eventScoreSha256": "1a9bfe78bb21d4397f57ab571677199040cd218027f29a1d31a28b3f0d378365",
+      "independentRender": true,
+      "machinePreflightReceipt": "outputs/sfx-batch66/system-interaction-independent-atomic-action-review-v1/audits/latch_commit.machine-preflight.json",
+      "machinePreflightReceiptSha256": "cea63204d117b07128e82a50c37da67ca4bd4bb6111d228b69db2d93a123d70f",
+      "meaning": "小型聚合物闩锁经历短预行程、越过卡点并一次就位；不得像摇晃、散落或两次动作。",
+      "order": 4,
+      "rustReviewPackSha256": "e15115fffa2973c53e095a6642ac28ab859a42f21006a65cd8d78952cc95236f",
+      "sourceWavSlicingUsed": false,
+      "themeId": "dry_tactile"
+    }
+  ],
+  "packageId": "system_interaction_atomic_candidate_6551739ffbaf1290",
+  "productionReachable": false,
+  "rustReviewPacks": [
+    {
+      "manifest": "outputs/sfx-batch66/system-interaction-independent-atomic-action-review-v1/rust-review-packs/clean-digital.json",
+      "packageId": "system_review_60a59ff555cfe756",
+      "packageSha256": "60a59ff555cfe7566488d086a40243d983265ff0eecb19dd9373ce813cc0579c",
+      "themeId": "clean_digital"
+    },
+    {
+      "manifest": "outputs/sfx-batch66/system-interaction-independent-atomic-action-review-v1/rust-review-packs/dry-tactile.json",
+      "packageId": "system_review_e15115fffa2973c5",
+      "packageSha256": "e15115fffa2973c53e095a6642ac28ab859a42f21006a65cd8d78952cc95236f",
+      "themeId": "dry_tactile"
+    }
+  ],
+  "status": "pending_human_atomic_review",
+  "supersedesPackageId": "system_interaction_atomic_action_review_batch65_v1",
+  "validatedLibraryWriteAuthorized": false
+}

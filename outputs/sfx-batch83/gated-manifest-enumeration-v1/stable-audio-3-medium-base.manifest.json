@@ -1,0 +1,276 @@
+{
+  "contract": "timbre_model_generated_sfx_gated_repository_manifest_v1",
+  "repositoryId": "stabilityai/stable-audio-3-medium-base",
+  "remoteUrl": "https://huggingface.co/stabilityai/stable-audio-3-medium-base",
+  "revision": "b32993f73c3bdc3864043a72d8032606bba737c8",
+  "refName": "main",
+  "enumeratedAtUtc": "2026-08-25T04:14:30Z",
+  "metadataAccess": {
+    "method": "bare_depth1_partial_clone_then_read_git_lfs_pointers",
+    "partialCloneBlobFilter": "blob:none",
+    "gitLfsSkipSmudge": true,
+    "maxFetchedGitBlobBytes": 2097152,
+    "gitObjectBytesAfter": 48041,
+    "lfsObjectFileCountAfter": 0,
+    "credentialsSerialized": false,
+    "weightContentDownloaded": false
+  },
+  "files": [
+    {
+      "order": 1,
+      "path": ".gitattributes",
+      "mode": "100644",
+      "gitBlobSha1": "38a79c2b79c0ba5adab5e03bbc774c5cba762c50",
+      "gitBlobBytes": 1716,
+      "gitBlobRawSha256": "ad05eef8ec7bef9177cb5c4fca74241860ee9d5355a845608490d6d0af4e5628",
+      "storageKind": "git_blob",
+      "contentSha256": "ad05eef8ec7bef9177cb5c4fca74241860ee9d5355a845608490d6d0af4e5628",
+      "contentBytes": 1716,
+      "lfsPointer": null
+    },
+    {
+      "order": 2,
+      "path": "LICENSE.md",
+      "mode": "100644",
+      "gitBlobSha1": "1d9ce2ee1067327543544de197291726e4fc57a4",
+      "gitBlobBytes": 11852,
+      "gitBlobRawSha256": "d6f6b1a4dce5c852bd6d7d9482d002baf0ccdb71e662250b73be9eec8764ee8d",
+      "storageKind": "git_blob",
+      "contentSha256": "d6f6b1a4dce5c852bd6d7d9482d002baf0ccdb71e662250b73be9eec8764ee8d",
+      "contentBytes": 11852,
+      "lfsPointer": null
+    },
+    {
+      "order": 3,
+      "path": "LICENSE_GEMMA.md",
+      "mode": "100644",
+      "gitBlobSha1": "d483de1f58e5de355d8d184f6a7bf42f05875b63",
+      "gitBlobBytes": 10541,
+      "gitBlobRawSha256": "e77acc0d3163bb7534675045c584b4d04b387b529239fc4b3647da0a01ba4745",
+      "storageKind": "git_blob",
+      "contentSha256": "e77acc0d3163bb7534675045c584b4d04b387b529239fc4b3647da0a01ba4745",
+      "contentBytes": 10541,
+      "lfsPointer": null
+    },
+    {
+      "order": 4,
+      "path": "NOTICE",
+      "mode": "100644",
+      "gitBlobSha1": "27fe1d325f98f3f4643f3ba5735584cffd2553dd",
+      "gitBlobBytes": 97,
+      "gitBlobRawSha256": "66f856d7da72797f528fca46b7c80634ab481f917bfe020960e123d84b19f75f",
+      "storageKind": "git_blob",
+      "contentSha256": "66f856d7da72797f528fca46b7c80634ab481f917bfe020960e123d84b19f75f",
+      "contentBytes": 97,
+      "lfsPointer": null
+    },
+    {
+      "order": 5,
+      "path": "README.md",
+      "mode": "100644",
+      "gitBlobSha1": "bdcb4cd3c14fe4369647e0f67d7a3c22c2eb5933",
+      "gitBlobBytes": 5240,
+      "gitBlobRawSha256": "f46e841635ce2c1278dddb67e12d83d4094a5c4ec99d04d47feb026435f3e665",
+      "storageKind": "git_blob",
+      "contentSha256": "f46e841635ce2c1278dddb67e12d83d4094a5c4ec99d04d47feb026435f3e665",
+      "contentBytes": 5240,
+      "lfsPointer": null
+    },
+    {
+      "order": 6,
+      "path": "Stable_Audio_3.0_Thumbnail_1x1.png",
+      "mode": "100644",
+      "gitBlobSha1": "fe08bbbd3e0b0d07e26866718c1454b86f3a0b49",
+      "gitBlobBytes": 132,
+      "gitBlobRawSha256": "aa50ef47ac5b4dfb90a1a62d3a6d6343523bc1ff92f655530afa944e3fad22e3",
+      "storageKind": "git_lfs_pointer_v1",
+      "contentSha256": "a9834815023e381f367ed5e63a4cf6276a75b876b6fd6076f633e3135b786512",
+      "contentBytes": 1462873,
+      "lfsPointer": {
+        "version": "https://git-lfs.github.com/spec/v1",
+        "oid": "a9834815023e381f367ed5e63a4cf6276a75b876b6fd6076f633e3135b786512",
+        "size": 1462873
+      }
+    },
+    {
+      "order": 7,
+      "path": "model.safetensors",
+      "mode": "100644",
+      "gitBlobSha1": "465098e3678f2951db6ae553351540ebc89d6fcf",
+      "gitBlobBytes": 135,
+      "gitBlobRawSha256": "2784ab1efd75b872a996eba5ce2d25bcc09e17a38057379942b22b91a8922d59",
+      "storageKind": "git_lfs_pointer_v1",
+      "contentSha256": "c443fcc4d491475064cd0ff3eb92459b1e5f5060e86d96d016f048e528e24195",
+      "contentBytes": 9222116660,
+      "lfsPointer": {
+        "version": "https://git-lfs.github.com/spec/v1",
+        "oid": "c443fcc4d491475064cd0ff3eb92459b1e5f5060e86d96d016f048e528e24195",
+        "size": 9222116660
+      }
+    },
+    {
+      "order": 8,
+      "path": "model_config.json",
+      "mode": "100644",
+      "gitBlobSha1": "262107d92fe0bdfd09db75d696fc6ce2357ccaed",
+      "gitBlobBytes": 7842,
+      "gitBlobRawSha256": "27e2a299f0bda6ff742d3387398f929299575642f2c6a4d4c4f94830928fd0d5",
+      "storageKind": "git_blob",
+      "contentSha256": "27e2a299f0bda6ff742d3387398f929299575642f2c6a4d4c4f94830928fd0d5",
+      "contentBytes": 7842,
+      "lfsPointer": null
+    },
+    {
+      "order": 9,
+      "path": "svd_bases.pt",
+      "mode": "100644",
+      "gitBlobSha1": "61ae8990dbd755c4df2a604f29332767c2c40d3a",
+      "gitBlobBytes": 135,
+      "gitBlobRawSha256": "2897892ace2e890100eb9ce800cbd7a7862fe4c476d48bc85bdd5f0a195f42be",
+      "storageKind": "git_lfs_pointer_v1",
+      "contentSha256": "d62c8d3855998fea824fb651885d220f216d2d6a86d14b19224f806ddb125692",
+      "contentBytes": 3842356410,
+      "lfsPointer": {
+        "version": "https://git-lfs.github.com/spec/v1",
+        "oid": "d62c8d3855998fea824fb651885d220f216d2d6a86d14b19224f806ddb125692",
+        "size": 3842356410
+      }
+    },
+    {
+      "order": 10,
+      "path": "t5gemma-b-b-ul2/.gitattributes",
+      "mode": "100644",
+      "gitBlobSha1": "52373fe24473b1aa44333d318f578ae6bf04b49b",
+      "gitBlobBytes": 1570,
+      "gitBlobRawSha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+      "storageKind": "git_blob",
+      "contentSha256": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+      "contentBytes": 1570,
+      "lfsPointer": null
+    },
+    {
+      "order": 11,
+      "path": "t5gemma-b-b-ul2/README.md",
+      "mode": "100644",
+      "gitBlobSha1": "f6b3f4cceb1de813f835e1618a5625e47552eeec",
+      "gitBlobBytes": 18296,
+      "gitBlobRawSha256": "6a96748c87d323d6080d037191346e68c3eda39c34c0530cb4f7f3bd8cc20319",
+      "storageKind": "git_blob",
+      "contentSha256": "6a96748c87d323d6080d037191346e68c3eda39c34c0530cb4f7f3bd8cc20319",
+      "contentBytes": 18296,
+      "lfsPointer": null
+    },
+    {
+      "order": 12,
+      "path": "t5gemma-b-b-ul2/config.json",
+      "mode": "100644",
+      "gitBlobSha1": "f5282e2a2964d231e0f19cb2a23f39e08de83128",
+      "gitBlobBytes": 2540,
+      "gitBlobRawSha256": "575334409716886ac2952f5a275ed92868deef8a0ea560258d9970a431c6fb3a",
+      "storageKind": "git_blob",
+      "contentSha256": "575334409716886ac2952f5a275ed92868deef8a0ea560258d9970a431c6fb3a",
+      "contentBytes": 2540,
+      "lfsPointer": null
+    },
+    {
+      "order": 13,
+      "path": "t5gemma-b-b-ul2/generation_config.json",
+      "mode": "100644",
+      "gitBlobSha1": "a1afbdafc25667679ab591fc9aca56d4a0b91c3d",
+      "gitBlobBytes": 156,
+      "gitBlobRawSha256": "1068b94599a94ceea097dd3936819f108c2e70806d7c6cc5ec425610af347625",
+      "storageKind": "git_blob",
+      "contentSha256": "1068b94599a94ceea097dd3936819f108c2e70806d7c6cc5ec425610af347625",
+      "contentBytes": 156,
+      "lfsPointer": null
+    },
+    {
+      "order": 14,
+      "path": "t5gemma-b-b-ul2/model.safetensors",
+      "mode": "100644",
+      "gitBlobSha1": "aeda74048154ca8cf4d76a13591eea664e3062b2",
+      "gitBlobBytes": 135,
+      "gitBlobRawSha256": "fa625348ee12dfc4a887dee2dd1aafd0a21d9731fd455687d05cab3ec48fb4e7",
+      "storageKind": "git_lfs_pointer_v1",
+      "contentSha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3",
+      "contentBytes": 1183022944,
+      "lfsPointer": {
+        "version": "https://git-lfs.github.com/spec/v1",
+        "oid": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3",
+        "size": 1183022944
+      }
+    },
+    {
+      "order": 15,
+      "path": "t5gemma-b-b-ul2/special_tokens_map.json",
+      "mode": "100644",
+      "gitBlobSha1": "8d6368f7e735fbe4781bf6e956b7c6ad0586df80",
+      "gitBlobBytes": 636,
+      "gitBlobRawSha256": "baec30ea10906f16adb8c18af7a34023002c1746542612b8b41c9f09e1351351",
+      "storageKind": "git_blob",
+      "contentSha256": "baec30ea10906f16adb8c18af7a34023002c1746542612b8b41c9f09e1351351",
+      "contentBytes": 636,
+      "lfsPointer": null
+    },
+    {
+      "order": 16,
+      "path": "t5gemma-b-b-ul2/tokenizer.json",
+      "mode": "100644",
+      "gitBlobSha1": "55fbda7411a5eb9973350fb98651bf5b8e037bfc",
+      "gitBlobBytes": 133,
+      "gitBlobRawSha256": "72da7380ab8a819d6bc891ec424ecc4c43b1b76ab63119816947fa7ad4c0e0a4",
+      "storageKind": "git_lfs_pointer_v1",
+      "contentSha256": "7794135caa3ea73918949c902a781cc61dab674a4b59c17d85931c77c1114cbd",
+      "contentBytes": 34362429,
+      "lfsPointer": {
+        "version": "https://git-lfs.github.com/spec/v1",
+        "oid": "7794135caa3ea73918949c902a781cc61dab674a4b59c17d85931c77c1114cbd",
+        "size": 34362429
+      }
+    },
+    {
+      "order": 17,
+      "path": "t5gemma-b-b-ul2/tokenizer.model",
+      "mode": "100644",
+      "gitBlobSha1": "796efe9ab515c15e146ce7588e6d7b9b8134dbf8",
+      "gitBlobBytes": 132,
+      "gitBlobRawSha256": "57567d3462a18a5b62c8d113c76f49bf877f924fe714b7badc944d4c1bdb3a5d",
+      "storageKind": "git_lfs_pointer_v1",
+      "contentSha256": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2",
+      "contentBytes": 4241003,
+      "lfsPointer": {
+        "version": "https://git-lfs.github.com/spec/v1",
+        "oid": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2",
+        "size": 4241003
+      }
+    },
+    {
+      "order": 18,
+      "path": "t5gemma-b-b-ul2/tokenizer_config.json",
+      "mode": "100644",
+      "gitBlobSha1": "4d625a54ce31c6629f25dadcc7d878e771b40ef7",
+      "gitBlobBytes": 46437,
+      "gitBlobRawSha256": "9546baec0dfefec0e29873edea9488ecde153f846e18c06ea48cb44587bf408f",
+      "storageKind": "git_blob",
+      "contentSha256": "9546baec0dfefec0e29873edea9488ecde153f846e18c06ea48cb44587bf408f",
+      "contentBytes": 46437,
+      "lfsPointer": null
+    }
+  ],
+  "totals": {
+    "fileCount": 18,
+    "lfsFileCount": 6,
+    "gitBlobFileCount": 12,
+    "repositoryContentBytes": 14287669242,
+    "lfsContentBytes": 14287562319,
+    "inlineContentBytes": 106923
+  },
+  "authority": {
+    "metadataEnumerationAuthorized": true,
+    "weightDownloadAuthorized": false,
+    "inferenceAuthorized": false,
+    "trainingAuthorized": false,
+    "qualificationGranted": false,
+    "productionReachable": false
+  }
+}

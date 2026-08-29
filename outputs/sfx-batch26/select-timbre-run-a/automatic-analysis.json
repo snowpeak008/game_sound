@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch26-select-timbre-family-repair-v1",
+  "purpose": "single_bounded_select_timbre_non_regression_review",
+  "protocol_sha256": "ccd5167461f1c02d7c984ae49902342bf17564135617066d88c1796988386059",
+  "run_a_index_sha256": "1a45ec9590d49abc1387b1eb9cd1af0c17a4b8a665d24723866e17b6240c828e",
+  "run_b_index_sha256": "1a45ec9590d49abc1387b1eb9cd1af0c17a4b8a665d24723866e17b6240c828e",
+  "perceptual_comparison_sha256": "de32fab3b0c321b42760bac3a3e3884081c470e182818a9ac134e00be697611e",
+  "pair_count": 1,
+  "item_count": 2,
+  "items": [
+    {
+      "architecture": "batch25_select_low_comfort_anchor",
+      "event_id": "select",
+      "pair_id": "select-timbre-repair",
+      "relative_path": "01-select-A.wav",
+      "side": "A",
+      "source_identity": "batch25:select:dsp-v3",
+      "audio_sha256": "452f708cb913d94a55871056e9a2303bc406762746cf822d316f1348573a4a9e",
+      "metrics": {
+        "frames": 13440,
+        "duration_ms": 280.0,
+        "peak_dbfs": -10.000003,
+        "whole_file_rms_dbfs": -25.578857,
+        "active_rms_dbfs": -21.216738,
+        "active_sample_count": 9844,
+        "dc_offset_max": 1.9237576496033442e-07,
+        "clip_sample_count": 0
+      },
+      "byte_stable": true,
+      "technical_passed": true
+    },
+    {
+      "architecture": "family_matched_soft_press_v1",
+      "event_id": "select",
+      "pair_id": "select-timbre-repair",
+      "relative_path": "02-select-B.wav",
+      "side": "B",
+      "source_identity": "select-family-matched-dsp-v1:select",
+      "audio_sha256": "31d62f60386f0122a6cb0c21b7cd67482e99d5226d0bd3c97c826b3657b21e58",
+      "metrics": {
+        "frames": 11520,
+        "duration_ms": 240.0,
+        "peak_dbfs": -10.500002,
+        "whole_file_rms_dbfs": -26.926639,
+        "active_rms_dbfs": -20.592316,
+        "active_sample_count": 5358,
+        "dc_offset_max": 2.3699055115381877e-07,
+        "clip_sample_count": 0
+      },
+      "byte_stable": true,
+      "technical_passed": true
+    }
+  ],
+  "summary": {
+    "technical_pass_count": 2,
+    "byte_stable_count": 2,
+    "baseline_binding_pass_count": 1,
+    "accepted_anchor_binding_pass_count": 3,
+    "candidate_active_loudness_pass_count": 1,
+    "candidate_structural_pass_count": 1,
+    "candidate_clap_margin_improved": true,
+    "candidate_audiobox_pq_not_lower": true,
+    "candidate_audiobox_cu_drop_within_tolerance": true,
+    "internal_prefilter_passed": true,
+    "perceptual_quality_gate_passed": false,
+    "single_human_review_ready": true
+  },
+  "human_review_complete": false,
+  "qualification_granted": false
+}

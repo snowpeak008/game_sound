@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "brief_id": "11111111-1111-4111-8111-111111111111",
+  "kind": "sfx",
+  "locale": "zh-CN",
+  "user_intent": {
+    "prompt_text": "清晰、短促、有金属质感的 UI 确认音效，适合点击按钮后立即反馈。",
+    "purpose": "桌面编辑器按钮确认反馈",
+    "negative_prompt": ["浑浊", "拖尾过长", "刺耳高频"]
+  },
+  "duration": {
+    "target_ms": 420,
+    "hard_min_ms": 160,
+    "hard_max_ms": 900
+  },
+  "loop": "none",
+  "spatial_intent": "stereo_ui",
+  "content": {
+    "sfx": {
+      "action": "confirm",
+      "object": "ui button",
+      "materials": ["brass", "glass"],
+      "style_tags": ["crisp", "short", "polished"],
+      "intensity": 0.42
+    },
+    "bgm": null,
+    "dialogue": null
+  },
+  "constraints": {
+    "offline_required": true,
+    "commercial_release": true,
+    "no_cloud_fallback": true,
+    "disallow_voice_cloning": true,
+    "disallow_living_artist_imitation": true,
+    "requires_human_approval": true
+  },
+  "delivery": {
+    "sample_rate_hz": 48000,
+    "format": "wav_pcm24",
+    "channels": "stereo",
+    "unity_event_key": "ui.confirm.01"
+  },
+  "extensions": {}
+}

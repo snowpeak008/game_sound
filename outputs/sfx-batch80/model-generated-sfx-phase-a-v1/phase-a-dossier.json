@@ -1,0 +1,2656 @@
+{
+  "contract": "timbre_model_generated_sfx_phase_a_dossier_v1",
+  "dossierId": "model_generated_sfx_phase_a_batch80_v1",
+  "batchId": "batch80",
+  "phase": "A",
+  "sourcePlan": {
+    "path": "plan/sfx-production-platform/MODEL-GENERATED-SFX-QUALITY-ADAPTATION-DEVELOPMENT-PLAN-v1.md",
+    "rawSha256": "e92344254e544357aa4ce3cd67dd97e4b6c739f227ff967f65face7fe858cd86"
+  },
+  "observedAtUtc": "2026-08-24T16:52:20Z",
+  "hostSnapshot": {
+    "os": "Microsoft Windows 11 Pro 10.0.22631",
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700F",
+    "physicalRamBytes": 16984236032,
+    "pagefiles": [
+      {
+        "volume": "C:",
+        "allocatedMiB": 16509
+      },
+      {
+        "volume": "D:",
+        "allocatedMiB": 32768
+      }
+    ],
+    "gpu": {
+      "name": "NVIDIA GeForce RTX 3060 Ti",
+      "vramMiB": 8192,
+      "computeCapability": "8.6",
+      "driverVersion": "595.79",
+      "freeMiBAtObservation": 6859
+    },
+    "volumes": [
+      {
+        "volume": "C:",
+        "freeBytesAtObservation": 30878658560
+      },
+      {
+        "volume": "D:",
+        "freeBytesAtObservation": 95580954624
+      }
+    ],
+    "trainingFeasibilityGranted": false
+  },
+  "runtimeInventory": [
+    {
+      "runtimeId": "sa3_shared_runtime_d",
+      "physicalState": "verified_present",
+      "observedPath": "D:\\WorkWork\\Assist\\music_and_sound\\offline-cache\\staging\\stable-audio-3-runtime",
+      "revision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+      "pythonVersion": "3.11.15",
+      "packages": {
+        "stable_audio_3": "0.1.0",
+        "torch": "2.7.1+cu128",
+        "torchaudio": "2.7.1+cu128",
+        "transformers": "5.8.0",
+        "pytorch_lightning": null,
+        "dill": null
+      },
+      "cudaAvailable": true,
+      "trainingReady": false,
+      "blockers": [
+        "medium_base_checkpoint_missing",
+        "small_sfx_base_checkpoint_missing",
+        "pytorch_lightning_missing",
+        "dill_missing",
+        "forward_backward_save_load_preflight_not_run"
+      ]
+    },
+    {
+      "runtimeId": "portable_modelpack_admission",
+      "physicalState": "missing",
+      "observedPath": null,
+      "revision": null,
+      "pythonVersion": null,
+      "packages": {},
+      "cudaAvailable": null,
+      "trainingReady": false,
+      "blockers": [
+        "portable_modelpacks_root_missing",
+        "TIMBRE_MODEL_PACK_DIRECTORY_unset",
+        "approved_manifest_missing",
+        "current_c_worktree_has_no_offline_cache"
+      ]
+    }
+  ],
+  "modelInventory": [
+    {
+      "modelId": "sa3_medium_post_trained",
+      "checkpointRole": "post_trained",
+      "physicalState": "verified_present",
+      "observedPath": "D:\\WorkWork\\Assist\\music_and_sound\\offline-cache\\staging\\stable-audio-3-medium",
+      "identity": {
+        "modelRevision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+        "sourceRevision": null,
+        "runtimeRevision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+        "declaredModelSha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+        "observedModelSha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+        "modelBytes": 9222116660,
+        "textEncoderSha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3",
+        "closureComplete": false,
+        "closureEvidence": {
+          "path": "outputs/sfx-batch19/stable-audio-3-medium-smoke-v1/skill-seed-2026081601.result.json",
+          "rawSha256": "a2ab886192ed64969ce07361f87c3bbf1bbc15ae070d8b0accdc29995bff0cf2"
+        },
+        "artifactArrayPointer": null,
+        "mechanicallyCarriesArtifacts": false,
+        "closureLevel": "core_weights_only",
+        "artifacts": [
+          {
+            "role": "model_weights",
+            "path": "model.safetensors",
+            "bytes": 9222116660,
+            "sha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5"
+          },
+          {
+            "role": "text_encoder_weights",
+            "path": "t5gemma-b-b-ul2/model.safetensors",
+            "bytes": 1183022944,
+            "sha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3"
+          }
+        ]
+      },
+      "admissionStatus": "available_unapproved",
+      "trainingStatus": "not_applicable",
+      "trainingBlockers": [
+        "post_trained_checkpoint_is_inference_host_not_training_parent"
+      ],
+      "qualificationStatus": "false",
+      "scopedDispositions": [
+        "continuous_natural_ambience_narrow_legacy_signal_only",
+        "ui_and_magic_unqualified"
+      ],
+      "evidencePaths": [
+        "plan/sfx-production-platform/BATCH19-stable-audio-3-medium-integration-report.md",
+        "outputs/sfx-batch20/stable-audio-3-medium-category-blind-v1/human-analysis.json"
+      ],
+      "runnableAssetsPresent": true
+    },
+    {
+      "modelId": "sa3_medium_base",
+      "checkpointRole": "base",
+      "physicalState": "missing",
+      "observedPath": null,
+      "identity": {
+        "modelRevision": null,
+        "sourceRevision": null,
+        "runtimeRevision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+        "declaredModelSha256": null,
+        "observedModelSha256": null,
+        "modelBytes": null,
+        "textEncoderSha256": null,
+        "closureComplete": false,
+        "closureEvidence": null,
+        "artifactArrayPointer": null,
+        "mechanicallyCarriesArtifacts": false,
+        "artifacts": [],
+        "closureLevel": "none"
+      },
+      "admissionStatus": "missing",
+      "trainingStatus": "blocked",
+      "trainingBlockers": [
+        "base_checkpoint_missing",
+        "lora_dependencies_missing",
+        "training_preflight_not_run"
+      ],
+      "qualificationStatus": "missing",
+      "scopedDispositions": [
+        "no_human_evidence",
+        "post_trained_evidence_not_transferable"
+      ],
+      "evidencePaths": [
+        "plan/sfx-production-platform/MODEL-GENERATED-SFX-QUALITY-ADAPTATION-DEVELOPMENT-PLAN-v1.md"
+      ],
+      "runnableAssetsPresent": false
+    },
+    {
+      "modelId": "sa3_small_sfx_post_trained",
+      "checkpointRole": "post_trained",
+      "physicalState": "verified_present",
+      "observedPath": "D:\\WorkWork\\Assist\\music_and_sound\\offline-cache\\staging\\stable-audio-3-small-sfx",
+      "identity": {
+        "modelRevision": "ae12755283df9d62ca39a9b050a39a0b607b8c20",
+        "sourceRevision": null,
+        "runtimeRevision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+        "declaredModelSha256": "ed9cf1b6172f1a8c2921a9560c21109ff3239524563ced9dce6dcdef41e2f515",
+        "observedModelSha256": "ed9cf1b6172f1a8c2921a9560c21109ff3239524563ced9dce6dcdef41e2f515",
+        "modelBytes": 2270384940,
+        "textEncoderSha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3",
+        "closureComplete": false,
+        "closureEvidence": {
+          "path": "outputs/sfx-stage-a/batch6b-stage-a-v1/generation-manifest.json",
+          "rawSha256": "0982f578a93a151986180dc096d678d39f5c97978da6f45bbad9c925259695c3"
+        },
+        "artifactArrayPointer": null,
+        "mechanicallyCarriesArtifacts": false,
+        "closureLevel": "core_weights_only",
+        "artifacts": [
+          {
+            "role": "model_weights",
+            "path": "model.safetensors",
+            "bytes": 2270384940,
+            "sha256": "ed9cf1b6172f1a8c2921a9560c21109ff3239524563ced9dce6dcdef41e2f515"
+          },
+          {
+            "role": "text_encoder_weights",
+            "path": "t5gemma-b-b-ul2/model.safetensors",
+            "bytes": 1183022944,
+            "sha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3"
+          }
+        ]
+      },
+      "admissionStatus": "legacy_source_development_only",
+      "trainingStatus": "not_applicable",
+      "trainingBlockers": [
+        "post_trained_checkpoint_is_inference_host_not_training_parent"
+      ],
+      "qualificationStatus": "false",
+      "scopedDispositions": [
+        "ui_do_not_advance",
+        "impact_do_not_advance",
+        "foley_do_not_advance",
+        "ambience_do_not_advance"
+      ],
+      "evidencePaths": [
+        "schemas/sfx/profiles/stable-audio-3-small-sfx-planning-profile.v1.json",
+        "plan/sfx-production-platform/BATCH6B-local-model-qualification-execution-report.md"
+      ],
+      "runnableAssetsPresent": true
+    },
+    {
+      "modelId": "sa3_small_sfx_base",
+      "checkpointRole": "base",
+      "physicalState": "missing",
+      "observedPath": null,
+      "identity": {
+        "modelRevision": null,
+        "sourceRevision": null,
+        "runtimeRevision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+        "declaredModelSha256": null,
+        "observedModelSha256": null,
+        "modelBytes": null,
+        "textEncoderSha256": null,
+        "closureComplete": false,
+        "closureEvidence": null,
+        "artifactArrayPointer": null,
+        "mechanicallyCarriesArtifacts": false,
+        "artifacts": [],
+        "closureLevel": "none"
+      },
+      "admissionStatus": "missing",
+      "trainingStatus": "blocked",
+      "trainingBlockers": [
+        "base_checkpoint_missing",
+        "lora_dependencies_missing",
+        "training_preflight_not_run"
+      ],
+      "qualificationStatus": "missing",
+      "scopedDispositions": [
+        "no_human_evidence",
+        "post_trained_evidence_not_transferable"
+      ],
+      "evidencePaths": [
+        "plan/sfx-production-platform/MODEL-GENERATED-SFX-QUALITY-ADAPTATION-DEVELOPMENT-PLAN-v1.md"
+      ],
+      "runnableAssetsPresent": false
+    },
+    {
+      "modelId": "moss_soundeffect_v2_historical",
+      "checkpointRole": "historical_inference",
+      "physicalState": "incomplete_ref_only",
+      "observedPath": "C:\\Users\\admin\\.cache\\huggingface\\hub\\models--OpenMOSS-Team--MOSS-SoundEffect-v2.0\\refs\\main",
+      "identity": {
+        "modelRevision": "e35df4d82fbe87fcd5d14e5d100e349c0c3c076d",
+        "sourceRevision": "58b20a0d5fcc6766658d50967a90a9d890009a46",
+        "runtimeRevision": null,
+        "declaredModelSha256": null,
+        "observedModelSha256": null,
+        "modelBytes": null,
+        "textEncoderSha256": null,
+        "closureComplete": true,
+        "closureEvidence": {
+          "path": "outputs/sfx-batch7/moss-v2-smoke-v1/smoke-report.json",
+          "rawSha256": "8e807e503e24ce140d55ac22790371dbb06507a8b68a76cbabd81f370318ab0f"
+        },
+        "artifactArrayPointer": "/verifiedArtifacts",
+        "mechanicallyCarriesArtifacts": true,
+        "closureLevel": "runtime_artifact_closure",
+        "artifacts": [
+          {
+            "role": "transformer_weights",
+            "path": "transformer/diffusion_pytorch_model.safetensors",
+            "bytes": 5664274560,
+            "sha256": "bda86e4d6730ff47cea47851d219880191e9d21d4d264b21a6ffe7cb2db9dfb0"
+          },
+          {
+            "role": "text_encoder_shard_1_of_2",
+            "path": "text_encoder/model-00001-of-00002.safetensors",
+            "bytes": 3441185608,
+            "sha256": "169ad53ec313c3a34b06c0809216e4fc072cce444a5d4ff2b59690d064130ed5"
+          },
+          {
+            "role": "text_encoder_shard_2_of_2",
+            "path": "text_encoder/model-00002-of-00002.safetensors",
+            "bytes": 622329984,
+            "sha256": "912becff8d60672aa8628ef08c05898d9adf17c2ad4ae3caf99b065622fdeff9"
+          },
+          {
+            "role": "vae_weights",
+            "path": "vae/vae_128d_48k.pth",
+            "bytes": 1486465965,
+            "sha256": "07e6139ff33bd21ba8a7a7f40ed24aab13ac0d100cd686f8a9f3e03dc5251cb1"
+          }
+        ]
+      },
+      "admissionStatus": "incomplete_ref_only",
+      "trainingStatus": "not_applicable",
+      "trainingBlockers": [
+        "only_hf_revision_ref_remains_no_weights",
+        "same_runtime_closure_do_not_requalify"
+      ],
+      "qualificationStatus": "false",
+      "scopedDispositions": [
+        "do_not_advance"
+      ],
+      "evidencePaths": [
+        "outputs/sfx-batch7/moss-v2-smoke-v1/smoke-report.json",
+        "outputs/sfx-batch12/moss-v2-vs-woosh-direct-comparison-analysis-v1.json",
+        "plan/sfx-production-platform/MODEL-RUNTIME-STAGING-cleanup-report.md"
+      ],
+      "runnableAssetsPresent": false
+    },
+    {
+      "modelId": "woosh_flow_public_v1_historical",
+      "checkpointRole": "historical_inference",
+      "physicalState": "removed",
+      "observedPath": null,
+      "identity": {
+        "modelRevision": "v1.0.0",
+        "sourceRevision": "f6ff658efc6d63dee9959964cd75c63415910a19",
+        "runtimeRevision": null,
+        "declaredModelSha256": "4e2eafa2f9063934859888a2edd25ad4485f82dca4caaa7720f98d832f7ca39b",
+        "observedModelSha256": null,
+        "modelBytes": null,
+        "textEncoderSha256": "9f66e1877efd49e3198068ffac74d00a84df18e53189643373e2e777224856bb",
+        "closureComplete": true,
+        "closureEvidence": {
+          "path": "outputs/sfx-batch13/woosh-flow-vs-dflow-six-generation-v1/generation-manifest.json",
+          "rawSha256": "767923fe8c17b0d60b8b5639a065262f8efe6630b671cf03db352de711e9a39a"
+        },
+        "artifactArrayPointer": "/model/runtime_artifacts",
+        "mechanicallyCarriesArtifacts": true,
+        "closureLevel": "runtime_artifact_closure",
+        "artifacts": [
+          {
+            "role": "woosh_flow_config",
+            "path": "checkpoints/Woosh-Flow/config.yaml",
+            "bytes": 1075,
+            "sha256": "139444a21f3c831688bd81af55f7d9e576d466293d6c6d5dcadca8e976e70d58"
+          },
+          {
+            "role": "woosh_flow_weights",
+            "path": "checkpoints/Woosh-Flow/weights.safetensors",
+            "bytes": 1348979404,
+            "sha256": "4e2eafa2f9063934859888a2edd25ad4485f82dca4caaa7720f98d832f7ca39b"
+          },
+          {
+            "role": "text_conditioner_config",
+            "path": "checkpoints/TextConditionerA/config.yaml",
+            "bytes": 518,
+            "sha256": "dc20d364243f0cb77e4493c1a44b07af3324ca13718ff5d0ec376455c14c9792"
+          },
+          {
+            "role": "text_conditioner_weights",
+            "path": "checkpoints/TextConditionerA/weights.safetensors",
+            "bytes": 1425689504,
+            "sha256": "9f66e1877efd49e3198068ffac74d00a84df18e53189643373e2e777224856bb"
+          },
+          {
+            "role": "woosh_ae_config",
+            "path": "checkpoints/Woosh-AE/config.yaml",
+            "bytes": 577,
+            "sha256": "c859f5765f44dfe15c9af6798123afcd68e80dbb58420c6113ceccfd10867157"
+          },
+          {
+            "role": "woosh_ae_weights",
+            "path": "checkpoints/Woosh-AE/weights.safetensors",
+            "bytes": 884664420,
+            "sha256": "48e0d864beee90b17d232c74b16e9878dadc73b4ae55e4f6939df3f559c5d88a"
+          }
+        ]
+      },
+      "admissionStatus": "removed",
+      "trainingStatus": "not_applicable",
+      "trainingBlockers": [
+        "physical_assets_removed",
+        "frozen_historical_control_do_not_expand"
+      ],
+      "qualificationStatus": "false",
+      "scopedDispositions": [
+        "do_not_expand_flow_and_move_to_next_model_candidate"
+      ],
+      "evidencePaths": [
+        "outputs/sfx-batch13/woosh-flow-vs-dflow-six-generation-v1/generation-manifest.json",
+        "plan/sfx-production-platform/BATCH13-woosh-flow-vs-dflow-blind-review-analysis-report.md"
+      ],
+      "runnableAssetsPresent": false
+    },
+    {
+      "modelId": "woosh_dflow_public_v1_historical",
+      "checkpointRole": "historical_inference",
+      "physicalState": "removed",
+      "observedPath": null,
+      "identity": {
+        "modelRevision": "v1.0.0",
+        "sourceRevision": "f6ff658efc6d63dee9959964cd75c63415910a19",
+        "runtimeRevision": null,
+        "declaredModelSha256": "c9fc4a2220fa4ba54e01611afe58e061854a58ad559eb56de2cca39112f7c8ef",
+        "observedModelSha256": null,
+        "modelBytes": null,
+        "textEncoderSha256": "9f66e1877efd49e3198068ffac74d00a84df18e53189643373e2e777224856bb",
+        "closureComplete": true,
+        "closureEvidence": {
+          "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-v1/generation-manifest.json",
+          "rawSha256": "6ee17e03241366268ae6afd8eb2eb74d052d9bfda0e2ab26d76b28c10955444c"
+        },
+        "artifactArrayPointer": "/runtime_artifacts",
+        "mechanicallyCarriesArtifacts": true,
+        "closureLevel": "runtime_artifact_closure",
+        "artifacts": [
+          {
+            "role": "woosh_dflow_config",
+            "path": "checkpoints/Woosh-DFlow/config.yaml",
+            "bytes": 1223,
+            "sha256": "23bdcfb39fd6912ad39211343f2ad6bb30486c2db71532e19cb40623bef5bad5"
+          },
+          {
+            "role": "woosh_dflow_weights",
+            "path": "checkpoints/Woosh-DFlow/weights.safetensors",
+            "bytes": 1378890620,
+            "sha256": "c9fc4a2220fa4ba54e01611afe58e061854a58ad559eb56de2cca39112f7c8ef"
+          },
+          {
+            "role": "text_conditioner_config",
+            "path": "checkpoints/TextConditionerA/config.yaml",
+            "bytes": 518,
+            "sha256": "dc20d364243f0cb77e4493c1a44b07af3324ca13718ff5d0ec376455c14c9792"
+          },
+          {
+            "role": "text_conditioner_weights",
+            "path": "checkpoints/TextConditionerA/weights.safetensors",
+            "bytes": 1425689504,
+            "sha256": "9f66e1877efd49e3198068ffac74d00a84df18e53189643373e2e777224856bb"
+          },
+          {
+            "role": "woosh_ae_config",
+            "path": "checkpoints/Woosh-AE/config.yaml",
+            "bytes": 577,
+            "sha256": "c859f5765f44dfe15c9af6798123afcd68e80dbb58420c6113ceccfd10867157"
+          },
+          {
+            "role": "woosh_ae_weights",
+            "path": "checkpoints/Woosh-AE/weights.safetensors",
+            "bytes": 884664420,
+            "sha256": "48e0d864beee90b17d232c74b16e9878dadc73b4ae55e4f6939df3f559c5d88a"
+          }
+        ]
+      },
+      "admissionStatus": "removed",
+      "trainingStatus": "not_applicable",
+      "trainingBlockers": [
+        "physical_assets_removed",
+        "historical_scope_dispositions_frozen"
+      ],
+      "qualificationStatus": "false",
+      "scopedDispositions": [
+        "ui_do_not_advance",
+        "magic_below_advance_threshold",
+        "sustained_soundscape_research_only"
+      ],
+      "evidencePaths": [
+        "outputs/sfx-batch11/woosh-dflow-basic-acceptance-v1/generation-manifest.json",
+        "outputs/sfx-batch11/woosh-dflow-basic-acceptance-analysis-v1.json",
+        "plan/sfx-production-platform/MODEL-RUNTIME-STAGING-cleanup-report.md"
+      ],
+      "runnableAssetsPresent": false
+    },
+    {
+      "modelId": "tangoflux_historical",
+      "checkpointRole": "historical_inference",
+      "physicalState": "removed",
+      "observedPath": null,
+      "identity": {
+        "modelRevision": "367005e963cb3a9fb2e03a46104d7de23e34ceea",
+        "sourceRevision": "164420faa2b3f8a28bb013ccde7006422a616fc7",
+        "runtimeRevision": null,
+        "declaredModelSha256": "720ae39607a6aa95c2c8f6a49457268b0ce2a5cd4ef0b34d2eea756553cdb588",
+        "observedModelSha256": null,
+        "modelBytes": null,
+        "textEncoderSha256": "a9dd06ce490f139af36e9eb77dd3758b4fd07a08a73d5a1abe5ff2591e2d388e",
+        "closureComplete": true,
+        "closureEvidence": {
+          "path": "outputs/sfx-batch18/tangoflux-category-strength-probe-v1/generation-manifest.json",
+          "rawSha256": "b521f2dbf2ddec43c204c45253de4ea5e391dbda37f908b91fd2ce6a89cef17c"
+        },
+        "artifactArrayPointer": "/runtime_artifacts",
+        "mechanicallyCarriesArtifacts": true,
+        "closureLevel": "runtime_artifact_closure",
+        "artifacts": [
+          {
+            "role": "tangoflux_config",
+            "path": "models/TangoFlux/config.json",
+            "bytes": 252,
+            "sha256": "78cd6ee6a99d8e94dbc2b6d3bedd7e5046fcef1b7bbb062b06d43802a6bdbc4a"
+          },
+          {
+            "role": "tangoflux_weights",
+            "path": "models/TangoFlux/tangoflux.safetensors",
+            "bytes": 3437051960,
+            "sha256": "720ae39607a6aa95c2c8f6a49457268b0ce2a5cd4ef0b34d2eea756553cdb588"
+          },
+          {
+            "role": "vae_weights",
+            "path": "models/TangoFlux/vae.safetensors",
+            "bytes": 624490208,
+            "sha256": "d73619a1d1e1dc48e606632931ffce440b4959ce2a4ed5a3522c3bb573b103be"
+          },
+          {
+            "role": "text_encoder_config",
+            "path": "models/flan-t5-large/config.json",
+            "bytes": 662,
+            "sha256": "bfa5beeb5a4630a97f043f071b9b5d858c842604cff5db874680f33b56090c8c"
+          },
+          {
+            "role": "text_encoder_generation_config",
+            "path": "models/flan-t5-large/generation_config.json",
+            "bytes": 147,
+            "sha256": "f5a1c7e2be8092018d8835128987edf0111637dd98e90599cc80310fef75d95a"
+          },
+          {
+            "role": "text_encoder_weights",
+            "path": "models/flan-t5-large/model.safetensors",
+            "bytes": 3132668804,
+            "sha256": "a9dd06ce490f139af36e9eb77dd3758b4fd07a08a73d5a1abe5ff2591e2d388e"
+          },
+          {
+            "role": "text_encoder_special_tokens",
+            "path": "models/flan-t5-large/special_tokens_map.json",
+            "bytes": 2201,
+            "sha256": "5c87151ef0f72a99d1f766a4c418bd2a1f90aaa30a8e22fe5eca9641daebb64f"
+          },
+          {
+            "role": "text_encoder_sentencepiece",
+            "path": "models/flan-t5-large/spiece.model",
+            "bytes": 791656,
+            "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+          },
+          {
+            "role": "text_encoder_tokenizer",
+            "path": "models/flan-t5-large/tokenizer.json",
+            "bytes": 2424064,
+            "sha256": "fe2ebbbbde2985be723e0ce18217853e4020c5e9d35bd07be2c27ab9d3ead57a"
+          },
+          {
+            "role": "text_encoder_tokenizer_config",
+            "path": "models/flan-t5-large/tokenizer_config.json",
+            "bytes": 2539,
+            "sha256": "5d19985330a9123285cc583fc60616d083aa9df7435812b5d8bb3e749f435d56"
+          }
+        ]
+      },
+      "admissionStatus": "removed",
+      "trainingStatus": "not_applicable",
+      "trainingBlockers": [
+        "physical_assets_removed",
+        "historical_exact_scenarios_do_not_requalify"
+      ],
+      "qualificationStatus": "false",
+      "scopedDispositions": [
+        "not_a_stable_finished_sfx_generator",
+        "occasional_footstep_source_layer_only"
+      ],
+      "evidencePaths": [
+        "outputs/sfx-batch18/tangoflux-category-strength-probe-v1/generation-manifest.json",
+        "plan/sfx-production-platform/BATCH18-tangoflux-foley-challenger-analysis-report.md",
+        "plan/sfx-production-platform/MODEL-RUNTIME-STAGING-cleanup-report.md"
+      ],
+      "runnableAssetsPresent": false
+    },
+    {
+      "modelId": "stable_audio_open_1_0",
+      "checkpointRole": "technical_probe",
+      "physicalState": "missing",
+      "observedPath": null,
+      "identity": {
+        "modelRevision": null,
+        "sourceRevision": null,
+        "runtimeRevision": null,
+        "declaredModelSha256": null,
+        "observedModelSha256": null,
+        "modelBytes": null,
+        "textEncoderSha256": null,
+        "closureComplete": false,
+        "closureEvidence": null,
+        "artifactArrayPointer": null,
+        "mechanicallyCarriesArtifacts": false,
+        "artifacts": [],
+        "closureLevel": "none"
+      },
+      "admissionStatus": "not_verified_no_modelpack",
+      "trainingStatus": "not_preflighted",
+      "trainingBlockers": [
+        "model_assets_missing",
+        "exact_closure_missing",
+        "eight_gib_inference_preflight_not_run"
+      ],
+      "qualificationStatus": "missing",
+      "scopedDispositions": [
+        "technical_probe_only_if_future_intake_authorized",
+        "no_local_human_evidence"
+      ],
+      "evidencePaths": [
+        "plan/sfx-production-platform/MODEL-GENERATED-SFX-QUALITY-ADAPTATION-DEVELOPMENT-PLAN-v1.md"
+      ],
+      "runnableAssetsPresent": false
+    },
+    {
+      "modelId": "audioldm_s_full_v2",
+      "checkpointRole": "technical_probe",
+      "physicalState": "missing",
+      "observedPath": null,
+      "identity": {
+        "modelRevision": null,
+        "sourceRevision": null,
+        "runtimeRevision": null,
+        "declaredModelSha256": null,
+        "observedModelSha256": null,
+        "modelBytes": null,
+        "textEncoderSha256": null,
+        "closureComplete": false,
+        "closureEvidence": null,
+        "artifactArrayPointer": null,
+        "mechanicallyCarriesArtifacts": false,
+        "artifacts": [],
+        "closureLevel": "none"
+      },
+      "admissionStatus": "not_verified_no_modelpack",
+      "trainingStatus": "not_preflighted",
+      "trainingBlockers": [
+        "model_assets_missing",
+        "exact_closure_missing",
+        "sixteen_kilohertz_mono_quality_limit",
+        "eight_gib_inference_preflight_not_run"
+      ],
+      "qualificationStatus": "missing",
+      "scopedDispositions": [
+        "educational_probe_only_if_future_intake_authorized",
+        "not_a_ui_quality_front_runner"
+      ],
+      "evidencePaths": [
+        "plan/sfx-production-platform/MODEL-GENERATED-SFX-QUALITY-ADAPTATION-DEVELOPMENT-PLAN-v1.md",
+        "plan/sfx-production-platform/MODEL-RUNTIME-STAGING-cleanup-report.md"
+      ],
+      "runnableAssetsPresent": false
+    }
+  ],
+  "historicalObservations": [
+    {
+      "observationId": "small6b_ui",
+      "closureId": "sa3_small_sfx_post_trained_ae127552",
+      "batchId": "batch6b",
+      "domain": "ui",
+      "scenario": "stage_a_ui_suite",
+      "reviewState": "human_reject_report_attested",
+      "sampleCount": 12,
+      "usableCount": 0,
+      "usableCountBasis": "report_attested_human_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": false,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "do_not_advance",
+      "claimScope": "Batch6B UI suite and exact post-trained closure",
+      "forbiddenInference": "The missing response bytes forbid claiming a fresh strict decode or transferring the result to Small-SFX-base.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH6B-local-model-qualification-execution-report.md",
+        "rawSha256": "2465cd6f35ad8983d04307dbfb0c4862ebbbd08cd491858cd13d09ae2c7b9322"
+      },
+      "responseEvidence": null,
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "small6b_impact",
+      "closureId": "sa3_small_sfx_post_trained_ae127552",
+      "batchId": "batch6b",
+      "domain": "impact",
+      "scenario": "stage_a_impact_suite",
+      "reviewState": "human_reject_report_attested",
+      "sampleCount": 12,
+      "usableCount": 0,
+      "usableCountBasis": "report_attested_human_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": false,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "do_not_advance",
+      "claimScope": "Batch6B impact suite and exact post-trained closure",
+      "forbiddenInference": "Machine passes cannot replace the missing bound human response or qualify a new task.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH6B-local-model-qualification-execution-report.md",
+        "rawSha256": "2465cd6f35ad8983d04307dbfb0c4862ebbbd08cd491858cd13d09ae2c7b9322"
+      },
+      "responseEvidence": null,
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "small6b_foley",
+      "closureId": "sa3_small_sfx_post_trained_ae127552",
+      "batchId": "batch6b",
+      "domain": "foley",
+      "scenario": "stage_a_foley_suite",
+      "reviewState": "human_reject_report_attested",
+      "sampleCount": 12,
+      "usableCount": 0,
+      "usableCountBasis": "report_attested_human_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": false,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "do_not_advance",
+      "claimScope": "Batch6B foley suite and exact post-trained closure",
+      "forbiddenInference": "No current-schema high-quality pass can be reconstructed from the report.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH6B-local-model-qualification-execution-report.md",
+        "rawSha256": "2465cd6f35ad8983d04307dbfb0c4862ebbbd08cd491858cd13d09ae2c7b9322"
+      },
+      "responseEvidence": null,
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "small6b_forest_ambience",
+      "closureId": "sa3_small_sfx_post_trained_ae127552",
+      "batchId": "batch6b",
+      "domain": "ambience",
+      "scenario": "forest_ambience",
+      "reviewState": "human_reject_report_attested",
+      "sampleCount": 6,
+      "usableCount": 0,
+      "usableCountBasis": "report_attested_human_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": false,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "do_not_advance",
+      "claimScope": "Batch6B forest ambience scenario",
+      "forbiddenInference": "Machine-room success does not qualify the ambience category.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH6B-local-model-qualification-execution-report.md",
+        "rawSha256": "2465cd6f35ad8983d04307dbfb0c4862ebbbd08cd491858cd13d09ae2c7b9322"
+      },
+      "responseEvidence": null,
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "small6b_machine_room",
+      "closureId": "sa3_small_sfx_post_trained_ae127552",
+      "batchId": "batch6b",
+      "domain": "ambience",
+      "scenario": "steady_machine_room",
+      "reviewState": "human_legacy_pass",
+      "sampleCount": 6,
+      "usableCount": 6,
+      "usableCountBasis": "report_attested_human_usable",
+      "normalizedDirectUsableCount": 6,
+      "responsePresent": false,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "narrow_legacy_signal_only",
+      "claimScope": "Exact machine-room scenario only",
+      "forbiddenInference": "This does not qualify ambience, UI, magic, Small-SFX-base, or the current high-quality predicate.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH6B-local-model-qualification-execution-report.md",
+        "rawSha256": "2465cd6f35ad8983d04307dbfb0c4862ebbbd08cd491858cd13d09ae2c7b9322"
+      },
+      "responseEvidence": null,
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "small6c_automatic_search",
+      "closureId": "sa3_small_sfx_post_trained_ae127552",
+      "batchId": "batch6c",
+      "domain": "model_runtime",
+      "scenario": "automated_prompt_and_perceptual_search",
+      "reviewState": "technical_only",
+      "sampleCount": 180,
+      "usableCount": null,
+      "usableCountBasis": "not_applicable",
+      "normalizedDirectUsableCount": null,
+      "responsePresent": false,
+      "legacySchema": false,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "no_category_qualified",
+      "claimScope": "Technical automated search only",
+      "forbiddenInference": "No human review was performed, so the search cannot confer quality or domain qualification.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH6C-automated-prompt-and-perceptual-gate-execution-report.md",
+        "rawSha256": "5f9bdeb975d13941ffeb0f5a83d4143e1946d759144fb4a2b281fc13123d1987"
+      },
+      "responseEvidence": null,
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "medium20_ceramic_mug",
+      "closureId": "sa3_medium_post_trained_27b5a21b",
+      "batchId": "batch20",
+      "domain": "foley",
+      "scenario": "simple_foley_mug_on_wood",
+      "reviewState": "human_reject",
+      "sampleCount": 2,
+      "usableCount": 0,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "do_not_advance",
+      "claimScope": "Exact mug-on-wood scenario and seeds",
+      "forbiddenInference": "The result does not prove sub-second porcelain UI foley or current-schema qualification.",
+      "evidence": {
+        "path": "outputs/sfx-batch20/stable-audio-3-medium-category-blind-v1/human-analysis.json",
+        "rawSha256": "485e8e4717b0d48b59cfd751ca7f4267933c4078aabeb29e7589a7009993270a"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch20/stable-audio-3-medium-category-blind-v1/review/human-response.json",
+        "rawSha256": "7a6678eac38411e43771a262d18731fbd648924dc4891a9e3bcf7222b4a824ce"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "medium20_electric_arc",
+      "closureId": "sa3_medium_post_trained_27b5a21b",
+      "batchId": "batch20",
+      "domain": "magic",
+      "scenario": "single_electric_arc_pulse",
+      "reviewState": "human_legacy_mixed",
+      "sampleCount": 2,
+      "usableCount": 1,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 1,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "seed_screened_candidate_route_only",
+      "claimScope": "Exact single electric arc scenario and seeds",
+      "forbiddenInference": "One of two usable samples cannot qualify complex magic phase clusters or Medium-base.",
+      "evidence": {
+        "path": "outputs/sfx-batch20/stable-audio-3-medium-category-blind-v1/human-analysis.json",
+        "rawSha256": "485e8e4717b0d48b59cfd751ca7f4267933c4078aabeb29e7589a7009993270a"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch20/stable-audio-3-medium-category-blind-v1/review/human-response.json",
+        "rawSha256": "7a6678eac38411e43771a262d18731fbd648924dc4891a9e3bcf7222b4a824ce"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "medium20_pine_wind",
+      "closureId": "sa3_medium_post_trained_27b5a21b",
+      "batchId": "batch20",
+      "domain": "ambience",
+      "scenario": "steady_wind_through_pines",
+      "reviewState": "human_legacy_pass",
+      "sampleCount": 2,
+      "usableCount": 2,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 2,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "narrow_source_development_qualified_legacy",
+      "claimScope": "Exact steady wind-through-pines scenario",
+      "forbiddenInference": "This narrow ambience result cannot qualify UI, magic, the provider globally, or the current human predicate.",
+      "evidence": {
+        "path": "outputs/sfx-batch20/stable-audio-3-medium-category-blind-v1/human-analysis.json",
+        "rawSha256": "485e8e4717b0d48b59cfd751ca7f4267933c4078aabeb29e7589a7009993270a"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch20/stable-audio-3-medium-category-blind-v1/review/human-response.json",
+        "rawSha256": "7a6678eac38411e43771a262d18731fbd648924dc4891a9e3bcf7222b4a824ce"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "medium20_can_crush",
+      "closureId": "sa3_medium_post_trained_27b5a21b",
+      "batchId": "batch20",
+      "domain": "foley",
+      "scenario": "single_aluminum_can_crush",
+      "reviewState": "human_legacy_pass",
+      "sampleCount": 2,
+      "usableCount": 2,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 2,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "conditional_candidate_route_with_timbre_gate",
+      "claimScope": "Exact aluminum-can-crush scenario",
+      "forbiddenInference": "Low comfort and legacy fields prevent current qualification or cross-material transfer.",
+      "evidence": {
+        "path": "outputs/sfx-batch20/stable-audio-3-medium-category-blind-v1/human-analysis.json",
+        "rawSha256": "485e8e4717b0d48b59cfd751ca7f4267933c4078aabeb29e7589a7009993270a"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch20/stable-audio-3-medium-category-blind-v1/review/human-response.json",
+        "rawSha256": "7a6678eac38411e43771a262d18731fbd648924dc4891a9e3bcf7222b4a824ce"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "moss12_magic",
+      "closureId": "moss_v2_e35df4d8_58b20a0d",
+      "batchId": "batch12",
+      "domain": "magic",
+      "scenario": "arcane_spell_and_teleport",
+      "reviewState": "human_reject",
+      "sampleCount": 2,
+      "usableCount": 0,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "do_not_advance",
+      "claimScope": "Batch12 two fantasy and science-fiction scenarios",
+      "forbiddenInference": "A new repository revision without runtime-relevant closure change is not a new model hypothesis.",
+      "evidence": {
+        "path": "outputs/sfx-batch12/moss-v2-vs-woosh-direct-comparison-analysis-v1.json",
+        "rawSha256": "6b7f532d644db3d1275dc60ffca5b3f3ae419ad7efb22cf1054f7d130709e48a"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/human-response.json",
+        "rawSha256": "9fa39db2856a0447efe5646880dd95815ed4d89bb656af3da4ccc9f438baedbb"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "moss12_ui",
+      "closureId": "moss_v2_e35df4d8_58b20a0d",
+      "batchId": "batch12",
+      "domain": "ui",
+      "scenario": "positive_notification_and_rule_warning",
+      "reviewState": "human_reject",
+      "sampleCount": 2,
+      "usableCount": 0,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "do_not_advance",
+      "claimScope": "Batch12 two UI and alarm scenarios",
+      "forbiddenInference": "The same MOSS closure may not be redownloaded and presented as an untested UI model.",
+      "evidence": {
+        "path": "outputs/sfx-batch12/moss-v2-vs-woosh-direct-comparison-analysis-v1.json",
+        "rawSha256": "6b7f532d644db3d1275dc60ffca5b3f3ae419ad7efb22cf1054f7d130709e48a"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/human-response.json",
+        "rawSha256": "9fa39db2856a0447efe5646880dd95815ed4d89bb656af3da4ccc9f438baedbb"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "moss12_ambience",
+      "closureId": "moss_v2_e35df4d8_58b20a0d",
+      "batchId": "batch12",
+      "domain": "ambience",
+      "scenario": "wood_fire_and_strong_wind",
+      "reviewState": "human_reject",
+      "sampleCount": 2,
+      "usableCount": 0,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "do_not_advance",
+      "claimScope": "Batch12 two sustained soundscape scenarios",
+      "forbiddenInference": "Machine availability cannot override the complete human failure.",
+      "evidence": {
+        "path": "outputs/sfx-batch12/moss-v2-vs-woosh-direct-comparison-analysis-v1.json",
+        "rawSha256": "6b7f532d644db3d1275dc60ffca5b3f3ae419ad7efb22cf1054f7d130709e48a"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/human-response.json",
+        "rawSha256": "9fa39db2856a0447efe5646880dd95815ed4d89bb656af3da4ccc9f438baedbb"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "dflow11_magic",
+      "closureId": "woosh_dflow_v1_f6ff658e",
+      "batchId": "batch11",
+      "domain": "magic",
+      "scenario": "fantasy_scifi_skill_four",
+      "reviewState": "human_legacy_mixed",
+      "sampleCount": 4,
+      "usableCount": 2,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 2,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "hold_below_advance_threshold_no_seed_extension",
+      "claimScope": "Batch11 four fantasy and science-fiction tasks",
+      "forbiddenInference": "Two usable legacy items do not qualify the magic domain or a current phase cluster.",
+      "evidence": {
+        "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-analysis-v1.json",
+        "rawSha256": "6be2dd9b2878be960fb9f7b815d5c08bdd03ba952c455660ec64a49214028e64"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-review-v1/human-response.json",
+        "rawSha256": "3df8ca82143bf506dc7f1cc47b6f900f7f9abe1e637e0b26d5d1bc446e15ec2b"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [
+        "6e2e9185b6fd7e83ebb6af8e6e808d53a59d6152eb022f86f7ec28b122fc12d8",
+        "382b7eb58b2c0cf73d313ad23c4f99aadf2df262ffd584f4db46ed8803b58c89",
+        "3cdc2c39448ed9f506a73ba6dca0d6c990de97054959fbcddfda28d9da16b095",
+        "452a592cc331076a70e19ab79c3ff1909e8d4f9603269bd4a3b79b0a7e04fd4b"
+      ],
+      "sameBytesHumanLabelConflict": true,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "dflow11_ui",
+      "closureId": "woosh_dflow_v1_f6ff658e",
+      "batchId": "batch11",
+      "domain": "ui",
+      "scenario": "ui_electronic_alarm_four",
+      "reviewState": "human_legacy_mixed",
+      "sampleCount": 4,
+      "usableCount": 1,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 1,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "do_not_advance",
+      "claimScope": "Batch11 four UI and alarm tasks",
+      "forbiddenInference": "The single usable notification does not qualify system-interaction event logic.",
+      "evidence": {
+        "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-analysis-v1.json",
+        "rawSha256": "6be2dd9b2878be960fb9f7b815d5c08bdd03ba952c455660ec64a49214028e64"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-review-v1/human-response.json",
+        "rawSha256": "3df8ca82143bf506dc7f1cc47b6f900f7f9abe1e637e0b26d5d1bc446e15ec2b"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [
+        "d2e89a423c91ee70bae7a4232228c8a3260a1d9de968465a11fcd6ab6872a05d",
+        "c59e0ad7195387d61e20eba189874aa230979df316411df57a13494b876ed792",
+        "e1acc8505286a19268c83c8db8a7cdf63ce0fa2263837bd9233e72f6c794e1ab",
+        "351a3ba1d1ab38049de115df357478fbf099e0bca0f5a5d0e498f6fb823b0e50"
+      ],
+      "sameBytesHumanLabelConflict": true,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "dflow11_ambience",
+      "closureId": "woosh_dflow_v1_f6ff658e",
+      "batchId": "batch11",
+      "domain": "ambience",
+      "scenario": "sustained_soundscape_four",
+      "reviewState": "human_legacy_mixed",
+      "sampleCount": 4,
+      "usableCount": 3,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 3,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "sustained_soundscape_research_only",
+      "claimScope": "Batch11 sustained soundscape tasks",
+      "forbiddenInference": "This narrow signal cannot be transferred to UI or magic qualification.",
+      "evidence": {
+        "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-analysis-v1.json",
+        "rawSha256": "6be2dd9b2878be960fb9f7b815d5c08bdd03ba952c455660ec64a49214028e64"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-review-v1/human-response.json",
+        "rawSha256": "3df8ca82143bf506dc7f1cc47b6f900f7f9abe1e637e0b26d5d1bc446e15ec2b"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [
+        "c465436c91ffb588703e6172aa9e699263c179f820f7903bd2520af3921052fe",
+        "89144e31748ce282ed5f8960e83ce73fd6bdeadcec2a6caf8d66f1d97c861e28",
+        "7d5ee14aca8ddc79bc1ac8ba2f9abfcf5b48bd5e55a385d04097e1b26b743330",
+        "589c24eea7d97d27be74178d7e7c0dc7fd9fc95961395a374220af4a5c26c30c"
+      ],
+      "sameBytesHumanLabelConflict": true,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "dflow12_magic",
+      "closureId": "woosh_dflow_v1_f6ff658e",
+      "batchId": "batch12",
+      "domain": "magic",
+      "scenario": "arcane_spell_and_teleport",
+      "reviewState": "human_legacy_mixed",
+      "sampleCount": 2,
+      "usableCount": 1,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 1,
+      "responsePresent": true,
+      "responseEvidence": {
+        "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/human-response.json",
+        "rawSha256": "9fa39db2856a0447efe5646880dd95815ed4d89bb656af3da4ccc9f438baedbb"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [
+        "6e2e9185b6fd7e83ebb6af8e6e808d53a59d6152eb022f86f7ec28b122fc12d8",
+        "3cdc2c39448ed9f506a73ba6dca0d6c990de97054959fbcddfda28d9da16b095"
+      ],
+      "sameBytesHumanLabelConflict": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "trainingLabelEligible": false,
+      "qualificationGranted": false,
+      "disposition": "same_bytes_label_conflict_magic_below_advance_threshold",
+      "claimScope": "batch12 DFlow exact reused magic candidates",
+      "forbiddenInference": "Do not use conflicting same-byte legacy labels as calibration, preference, or training truth.",
+      "evidence": {
+        "path": "outputs/sfx-batch12/moss-v2-vs-woosh-direct-comparison-analysis-v1.json",
+        "rawSha256": "6b7f532d644db3d1275dc60ffca5b3f3ae419ad7efb22cf1054f7d130709e48a"
+      }
+    },
+    {
+      "observationId": "dflow12_ui",
+      "closureId": "woosh_dflow_v1_f6ff658e",
+      "batchId": "batch12",
+      "domain": "ui",
+      "scenario": "positive_notification_and_rule_warning",
+      "reviewState": "human_reject",
+      "sampleCount": 2,
+      "usableCount": 0,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": true,
+      "responseEvidence": {
+        "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/human-response.json",
+        "rawSha256": "9fa39db2856a0447efe5646880dd95815ed4d89bb656af3da4ccc9f438baedbb"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [
+        "d2e89a423c91ee70bae7a4232228c8a3260a1d9de968465a11fcd6ab6872a05d",
+        "e1acc8505286a19268c83c8db8a7cdf63ce0fa2263837bd9233e72f6c794e1ab"
+      ],
+      "sameBytesHumanLabelConflict": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "trainingLabelEligible": false,
+      "qualificationGranted": false,
+      "disposition": "same_bytes_label_conflict_do_not_advance",
+      "claimScope": "batch12 DFlow exact reused ui candidates",
+      "forbiddenInference": "Do not use conflicting same-byte legacy labels as calibration, preference, or training truth.",
+      "evidence": {
+        "path": "outputs/sfx-batch12/moss-v2-vs-woosh-direct-comparison-analysis-v1.json",
+        "rawSha256": "6b7f532d644db3d1275dc60ffca5b3f3ae419ad7efb22cf1054f7d130709e48a"
+      }
+    },
+    {
+      "observationId": "dflow12_ambience",
+      "closureId": "woosh_dflow_v1_f6ff658e",
+      "batchId": "batch12",
+      "domain": "ambience",
+      "scenario": "wood_fire_and_strong_wind",
+      "reviewState": "human_legacy_pass",
+      "sampleCount": 2,
+      "usableCount": 2,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 2,
+      "responsePresent": true,
+      "responseEvidence": {
+        "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/human-response.json",
+        "rawSha256": "9fa39db2856a0447efe5646880dd95815ed4d89bb656af3da4ccc9f438baedbb"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [
+        "c465436c91ffb588703e6172aa9e699263c179f820f7903bd2520af3921052fe",
+        "7d5ee14aca8ddc79bc1ac8ba2f9abfcf5b48bd5e55a385d04097e1b26b743330"
+      ],
+      "sameBytesHumanLabelConflict": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "trainingLabelEligible": false,
+      "qualificationGranted": false,
+      "disposition": "same_bytes_label_conflict_stability_pilot_only",
+      "claimScope": "batch12 DFlow exact reused ambience candidates",
+      "forbiddenInference": "Do not use conflicting same-byte legacy labels as calibration, preference, or training truth.",
+      "evidence": {
+        "path": "outputs/sfx-batch12/moss-v2-vs-woosh-direct-comparison-analysis-v1.json",
+        "rawSha256": "6b7f532d644db3d1275dc60ffca5b3f3ae419ad7efb22cf1054f7d130709e48a"
+      }
+    },
+    {
+      "observationId": "dflow13_magic",
+      "closureId": "woosh_dflow_v1_f6ff658e",
+      "batchId": "batch13",
+      "domain": "magic",
+      "scenario": "arcane_spell_and_teleport",
+      "reviewState": "human_legacy_mixed",
+      "sampleCount": 2,
+      "usableCount": 1,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 1,
+      "responsePresent": true,
+      "responseEvidence": {
+        "path": "outputs/sfx-batch13/model-blind-six-review-v1/human-response.json",
+        "rawSha256": "245514c742be3c1231b9f3afb2dc6c99bb2358495bc5602ef487677c69e04706"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [
+        "6e2e9185b6fd7e83ebb6af8e6e808d53a59d6152eb022f86f7ec28b122fc12d8",
+        "3cdc2c39448ed9f506a73ba6dca0d6c990de97054959fbcddfda28d9da16b095"
+      ],
+      "sameBytesHumanLabelConflict": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "trainingLabelEligible": false,
+      "qualificationGranted": false,
+      "disposition": "same_bytes_label_conflict_magic_below_advance_threshold",
+      "claimScope": "batch13 DFlow exact reused magic candidates",
+      "forbiddenInference": "Do not use conflicting same-byte legacy labels as calibration, preference, or training truth.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH13-woosh-flow-vs-dflow-blind-review-analysis-report.md",
+        "rawSha256": "92efd1245dadb13422d63ddc7add4a9773fa83a317c9cdff310b60745a003236"
+      }
+    },
+    {
+      "observationId": "dflow13_ui",
+      "closureId": "woosh_dflow_v1_f6ff658e",
+      "batchId": "batch13",
+      "domain": "ui",
+      "scenario": "positive_notification_and_rule_warning",
+      "reviewState": "human_reject",
+      "sampleCount": 2,
+      "usableCount": 0,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": true,
+      "responseEvidence": {
+        "path": "outputs/sfx-batch13/model-blind-six-review-v1/human-response.json",
+        "rawSha256": "245514c742be3c1231b9f3afb2dc6c99bb2358495bc5602ef487677c69e04706"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [
+        "d2e89a423c91ee70bae7a4232228c8a3260a1d9de968465a11fcd6ab6872a05d",
+        "e1acc8505286a19268c83c8db8a7cdf63ce0fa2263837bd9233e72f6c794e1ab"
+      ],
+      "sameBytesHumanLabelConflict": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "trainingLabelEligible": false,
+      "qualificationGranted": false,
+      "disposition": "same_bytes_label_conflict_do_not_advance",
+      "claimScope": "batch13 DFlow exact reused ui candidates",
+      "forbiddenInference": "Do not use conflicting same-byte legacy labels as calibration, preference, or training truth.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH13-woosh-flow-vs-dflow-blind-review-analysis-report.md",
+        "rawSha256": "92efd1245dadb13422d63ddc7add4a9773fa83a317c9cdff310b60745a003236"
+      }
+    },
+    {
+      "observationId": "dflow13_ambience",
+      "closureId": "woosh_dflow_v1_f6ff658e",
+      "batchId": "batch13",
+      "domain": "ambience",
+      "scenario": "wood_fire_and_strong_wind",
+      "reviewState": "human_legacy_pass",
+      "sampleCount": 2,
+      "usableCount": 2,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 2,
+      "responsePresent": true,
+      "responseEvidence": {
+        "path": "outputs/sfx-batch13/model-blind-six-review-v1/human-response.json",
+        "rawSha256": "245514c742be3c1231b9f3afb2dc6c99bb2358495bc5602ef487677c69e04706"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [
+        "c465436c91ffb588703e6172aa9e699263c179f820f7903bd2520af3921052fe",
+        "7d5ee14aca8ddc79bc1ac8ba2f9abfcf5b48bd5e55a385d04097e1b26b743330"
+      ],
+      "sameBytesHumanLabelConflict": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "trainingLabelEligible": false,
+      "qualificationGranted": false,
+      "disposition": "same_bytes_label_conflict_stability_pilot_only",
+      "claimScope": "batch13 DFlow exact reused ambience candidates",
+      "forbiddenInference": "Do not use conflicting same-byte legacy labels as calibration, preference, or training truth.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH13-woosh-flow-vs-dflow-blind-review-analysis-report.md",
+        "rawSha256": "92efd1245dadb13422d63ddc7add4a9773fa83a317c9cdff310b60745a003236"
+      }
+    },
+    {
+      "observationId": "flow13_magic",
+      "closureId": "woosh_flow_v1_f6ff658e",
+      "batchId": "batch13",
+      "domain": "magic",
+      "scenario": "arcane_spell_and_teleport",
+      "reviewState": "human_reject",
+      "sampleCount": 2,
+      "usableCount": 0,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "do_not_expand_flow_and_move_to_next_model_candidate",
+      "claimScope": "Batch13 two magic scenarios",
+      "forbiddenInference": "The same Flow v1 closure is a historical control, not a new Round A challenger.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH13-woosh-flow-vs-dflow-blind-review-analysis-report.md",
+        "rawSha256": "92efd1245dadb13422d63ddc7add4a9773fa83a317c9cdff310b60745a003236"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch13/model-blind-six-review-v1/human-response.json",
+        "rawSha256": "245514c742be3c1231b9f3afb2dc6c99bb2358495bc5602ef487677c69e04706"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "flow13_ui",
+      "closureId": "woosh_flow_v1_f6ff658e",
+      "batchId": "batch13",
+      "domain": "ui",
+      "scenario": "positive_notification_and_rule_warning",
+      "reviewState": "human_reject",
+      "sampleCount": 2,
+      "usableCount": 0,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "do_not_expand_flow_and_move_to_next_model_candidate",
+      "claimScope": "Batch13 two UI and warning scenarios",
+      "forbiddenInference": "Technical stability does not establish system-event semantics.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH13-woosh-flow-vs-dflow-blind-review-analysis-report.md",
+        "rawSha256": "92efd1245dadb13422d63ddc7add4a9773fa83a317c9cdff310b60745a003236"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch13/model-blind-six-review-v1/human-response.json",
+        "rawSha256": "245514c742be3c1231b9f3afb2dc6c99bb2358495bc5602ef487677c69e04706"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "flow13_ambience",
+      "closureId": "woosh_flow_v1_f6ff658e",
+      "batchId": "batch13",
+      "domain": "ambience",
+      "scenario": "wood_fire_and_strong_wind",
+      "reviewState": "human_legacy_pass",
+      "sampleCount": 2,
+      "usableCount": 2,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 2,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "historical_sustained_soundscape_signal_only",
+      "claimScope": "Batch13 two sustained soundscape scenarios",
+      "forbiddenInference": "This does not reverse the overall Flow stop or qualify other domains.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH13-woosh-flow-vs-dflow-blind-review-analysis-report.md",
+        "rawSha256": "92efd1245dadb13422d63ddc7add4a9773fa83a317c9cdff310b60745a003236"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch13/model-blind-six-review-v1/human-response.json",
+        "rawSha256": "245514c742be3c1231b9f3afb2dc6c99bb2358495bc5602ef487677c69e04706"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "tango18_strict_foley",
+      "closureId": "tangoflux_367005e9_164420fa",
+      "batchId": "batch18",
+      "domain": "foley",
+      "scenario": "three_strict_foley_targets",
+      "reviewState": "human_reject",
+      "sampleCount": 6,
+      "usableCount": 1,
+      "usableCountBasis": "legacy_ambiguous_off_target_source_layer",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "not_a_stable_finished_sfx_generator",
+      "claimScope": "Batch18 heavy case, snow, and hollow plate foley targets",
+      "forbiddenInference": "One off-target reusable item does not qualify exact target generation.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH18-tangoflux-foley-challenger-analysis-report.md",
+        "rawSha256": "8588242737de493ba55119a736a77c7f91207669aebfb2b23281951708b4d752"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch18/tangoflux-foley-challenger-v1/review/human-response.json",
+        "rawSha256": "28394df0da8abd83f607647bb896d932be1b28165851ba7e212d353d8c372989"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "tango18_footsteps",
+      "closureId": "tangoflux_367005e9_164420fa",
+      "batchId": "batch18",
+      "domain": "foley",
+      "scenario": "concrete_footsteps",
+      "reviewState": "human_reject",
+      "sampleCount": 2,
+      "usableCount": 0,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "off_target_source_layer_only_not_finished_effect",
+      "claimScope": "Batch18 concrete-footstep pair",
+      "forbiddenInference": "A reusable footstep atom cannot be counted as a finished effect or magic capability.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH18-tangoflux-foley-challenger-analysis-report.md",
+        "rawSha256": "8588242737de493ba55119a736a77c7f91207669aebfb2b23281951708b4d752"
+      },
+      "candidateWavSha256s": [
+        "3e72acb3632b953ccf3e476d12e92011cca67b70fe976eb5280d760d328d6ecb",
+        "34282b7eaf85f3473be6e42c3204be3edc4436baf7ea89d067baac762e16bf17"
+      ],
+      "responseEvidence": {
+        "path": "outputs/sfx-batch18/tangoflux-category-strength-probe-v1/review/human-response.json",
+        "rawSha256": "7f2f606980b5065c89d3c807454b56b63f5051d03a92ba0580139aad2e3db01d"
+      },
+      "artifactBindings": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "tango18_wood_fire",
+      "closureId": "tangoflux_367005e9_164420fa",
+      "batchId": "batch18",
+      "domain": "ambience",
+      "scenario": "wood_fire_continuous",
+      "reviewState": "human_reject",
+      "sampleCount": 2,
+      "usableCount": 0,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "do_not_advance",
+      "claimScope": "Batch18 continuous wood-fire pair",
+      "forbiddenInference": "Semantic recognition of fire cannot override the two direct-usability failures or qualify an ambience route.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH18-tangoflux-foley-challenger-analysis-report.md",
+        "rawSha256": "8588242737de493ba55119a736a77c7f91207669aebfb2b23281951708b4d752"
+      },
+      "candidateWavSha256s": [
+        "05ddd5668ad731462209eea8c6b854eea3a830fbc460dcc1a0a21eddb47c6ff1",
+        "5f57d1752dd00c23c2c73c93843229ca4c05cb226247d3ed3f4c2867116c8d1f"
+      ],
+      "responseEvidence": {
+        "path": "outputs/sfx-batch18/tangoflux-category-strength-probe-v1/review/human-response.json",
+        "rawSha256": "7f2f606980b5065c89d3c807454b56b63f5051d03a92ba0580139aad2e3db01d"
+      },
+      "artifactBindings": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "tango18_arcane_field",
+      "closureId": "tangoflux_367005e9_164420fa",
+      "batchId": "batch18",
+      "domain": "magic",
+      "scenario": "arcane_energy_field",
+      "reviewState": "human_reject",
+      "sampleCount": 2,
+      "usableCount": 0,
+      "usableCountBasis": "legacy_direct_production_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": true,
+      "legacySchema": true,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "do_not_advance",
+      "claimScope": "Batch18 arcane-energy-field pair",
+      "forbiddenInference": "The two direct-usability failures cannot be reframed as a reusable magic texture or domain qualification.",
+      "evidence": {
+        "path": "plan/sfx-production-platform/BATCH18-tangoflux-foley-challenger-analysis-report.md",
+        "rawSha256": "8588242737de493ba55119a736a77c7f91207669aebfb2b23281951708b4d752"
+      },
+      "candidateWavSha256s": [
+        "8e5c0bd489a5ea222b0f3755a4a7d0f8c91b2a5b62f825636d4acd9a94de4b75",
+        "ec48e3e0d97d5c592430ba3e37d1006e5a43036f8805e8e053cf9aa0b573e832"
+      ],
+      "responseEvidence": {
+        "path": "outputs/sfx-batch18/tangoflux-category-strength-probe-v1/review/human-response.json",
+        "rawSha256": "7f2f606980b5065c89d3c807454b56b63f5051d03a92ba0580139aad2e3db01d"
+      },
+      "artifactBindings": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "batch71_chip_retro_root",
+      "closureId": "deterministic_chip_retro_batch71",
+      "batchId": "batch71",
+      "domain": "deterministic_system_sound",
+      "scenario": "menu_item_selected_select",
+      "reviewState": "human_reject",
+      "sampleCount": 1,
+      "usableCount": 0,
+      "usableCountBasis": "current_direct_production_usable",
+      "normalizedDirectUsableCount": 0,
+      "responsePresent": true,
+      "legacySchema": false,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "permanent_high_confidence_reject_regression",
+      "claimScope": "Exact Batch71 package, score, preflight, and WAV",
+      "forbiddenInference": "This deterministic reject is a regression boundary, not model evidence or training-positive data.",
+      "evidence": {
+        "path": "outputs/sfx-batch71/chip-retro-menu-select-root-anchor-v1/human-response.json",
+        "rawSha256": "7656171346d0ac157f4ae05c358f655a7fcee32dc94f45b7e8730fef2ca482ba"
+      },
+      "responseEvidence": {
+        "path": "outputs/sfx-batch71/chip-retro-menu-select-root-anchor-v1/human-response.json",
+        "rawSha256": "7656171346d0ac157f4ae05c358f655a7fcee32dc94f45b7e8730fef2ca482ba"
+      },
+      "artifactBindings": [],
+      "candidateWavSha256s": [
+        "913c9ce040394016324faee6f1e9a8230ea63d3c853a7dc085b35501cc7e00dd"
+      ],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "batch72_three_roots",
+      "closureId": "deterministic_three_roots_batch72",
+      "batchId": "batch72",
+      "domain": "deterministic_system_sound",
+      "scenario": "menu_item_selected_three_style_comparison",
+      "reviewState": "unadjudicated",
+      "sampleCount": 3,
+      "usableCount": null,
+      "usableCountBasis": "unadjudicated",
+      "normalizedDirectUsableCount": null,
+      "responsePresent": false,
+      "legacySchema": false,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "await_bound_human_response",
+      "claimScope": "Exact Batch72 three-root package",
+      "forbiddenInference": "Machine preflight cannot be converted into a human conclusion, calibration item, or training label.",
+      "evidence": {
+        "path": "outputs/sfx-batch72/menu-select-three-style-root-comparison-v1/review-manifest.json",
+        "rawSha256": "7b377f55eb59933e117cddb30b1f5f2ab649d144b4467a0faa82146294c69cd1"
+      },
+      "responseEvidence": null,
+      "artifactBindings": [],
+      "candidateWavSha256s": [],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "medium73_ui_exit",
+      "closureId": "sa3_medium_post_trained_27b5a21b",
+      "batchId": "batch73",
+      "domain": "ui",
+      "scenario": "ceramic_ui_exit_prompt_experiment",
+      "reviewState": "unadjudicated",
+      "sampleCount": 1,
+      "usableCount": null,
+      "usableCountBasis": "unadjudicated",
+      "normalizedDirectUsableCount": null,
+      "responsePresent": false,
+      "legacySchema": false,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "informal_feedback_only_no_bound_response",
+      "claimScope": "Batch73 request and output only",
+      "forbiddenInference": "Conversation feedback must not be converted into six-dimensional qualification by the Agent.",
+      "evidence": {
+        "path": "outputs/sfx-batch73/sa3-medium-ceramic-ui-exit-v1/ceramic_ui_exit-seed-2026082301.request.json",
+        "rawSha256": "9b76b5a2e146520668b888e92d5ab67be7fce8fe26467bcf5430ee5c36a1afe8"
+      },
+      "responseEvidence": null,
+      "artifactBindings": [
+        {
+          "path": "outputs/sfx-batch73/sa3-medium-ceramic-ui-exit-v1/ceramic_ui_exit-seed-2026082301.mastering.json",
+          "rawSha256": "2c096f0b015590b1cb7be5ae9034bd6236b559aa46c450461430d02dec0badb5"
+        },
+        {
+          "path": "outputs/sfx-batch73/sa3-medium-ceramic-ui-exit-v1/ceramic_ui_exit-seed-2026082301.raw.wav",
+          "rawSha256": "2f8fac4eeb79ddb21185641ca113711e7205c93523757a0b6e03dc42021d4245"
+        },
+        {
+          "path": "outputs/sfx-batch73/sa3-medium-ceramic-ui-exit-v1/ceramic_ui_exit-seed-2026082301.request.json",
+          "rawSha256": "9b76b5a2e146520668b888e92d5ab67be7fce8fe26467bcf5430ee5c36a1afe8"
+        },
+        {
+          "path": "outputs/sfx-batch73/sa3-medium-ceramic-ui-exit-v1/ceramic_ui_exit-seed-2026082301.result.json",
+          "rawSha256": "725c21d6a4ecfae79667b20e73ca3d1377fcc356b088ca9245b08da17a96e672"
+        },
+        {
+          "path": "outputs/sfx-batch73/sa3-medium-ceramic-ui-exit-v1/ceramic_ui_exit-seed-2026082301.wav",
+          "rawSha256": "b7bf08889d618b7e21342e3089fa6099101876a0a0446fe995c85cba0262623b"
+        }
+      ],
+      "candidateWavSha256s": [
+        "b7bf08889d618b7e21342e3089fa6099101876a0a0446fe995c85cba0262623b"
+      ],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "medium74_ui_exit_simple",
+      "closureId": "sa3_medium_post_trained_27b5a21b",
+      "batchId": "batch74",
+      "domain": "ui",
+      "scenario": "ceramic_ui_exit_simple_prompt_experiment",
+      "reviewState": "unadjudicated",
+      "sampleCount": 1,
+      "usableCount": null,
+      "usableCountBasis": "unadjudicated",
+      "normalizedDirectUsableCount": null,
+      "responsePresent": false,
+      "legacySchema": false,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "informal_feedback_only_no_bound_response",
+      "claimScope": "Batch74 request and output only",
+      "forbiddenInference": "No formal human response exists.",
+      "evidence": {
+        "path": "outputs/sfx-batch74/sa3-medium-ceramic-ui-exit-simple-v1/ceramic_ui_exit_simple-seed-2026082301.request.json",
+        "rawSha256": "49a432b9a45876ee1fbbfd8cd548e8174af1fa0e2010d6ab624ff278316dcfc4"
+      },
+      "responseEvidence": null,
+      "artifactBindings": [
+        {
+          "path": "outputs/sfx-batch74/sa3-medium-ceramic-ui-exit-simple-v1/ceramic_ui_exit_simple-seed-2026082301.audition-pcm16.wav",
+          "rawSha256": "1af1277317139d4a7f7fc507bea99523fcbcececd4bd4355e79ec833d0cc5deb"
+        },
+        {
+          "path": "outputs/sfx-batch74/sa3-medium-ceramic-ui-exit-simple-v1/ceramic_ui_exit_simple-seed-2026082301.mastering.json",
+          "rawSha256": "471c658c15d782a24df52ff3056b21db1b97a4ad46c892f747218f64a1e678ba"
+        },
+        {
+          "path": "outputs/sfx-batch74/sa3-medium-ceramic-ui-exit-simple-v1/ceramic_ui_exit_simple-seed-2026082301.raw.wav",
+          "rawSha256": "3d1ca11124a1b25ffb737e9ea8d0ac5f608705862622cb22223d7533b85999b5"
+        },
+        {
+          "path": "outputs/sfx-batch74/sa3-medium-ceramic-ui-exit-simple-v1/ceramic_ui_exit_simple-seed-2026082301.request.json",
+          "rawSha256": "49a432b9a45876ee1fbbfd8cd548e8174af1fa0e2010d6ab624ff278316dcfc4"
+        },
+        {
+          "path": "outputs/sfx-batch74/sa3-medium-ceramic-ui-exit-simple-v1/ceramic_ui_exit_simple-seed-2026082301.result.json",
+          "rawSha256": "43ddd85ce4daf5bdd0241fe3ce39313123b3e9cb7dfc17254f8f1870702b481d"
+        },
+        {
+          "path": "outputs/sfx-batch74/sa3-medium-ceramic-ui-exit-simple-v1/ceramic_ui_exit_simple-seed-2026082301.wav",
+          "rawSha256": "4400f796d5afb03dfc1f627d04386432c10ed6d97b294adcdcc4ad60d051af98"
+        },
+        {
+          "path": "outputs/sfx-batch74/sa3-medium-ceramic-ui-exit-simple-v1/index.html",
+          "rawSha256": "b095511771e9807730a0276ffb1a901f437e81ab8c1587a07af41665046cd285"
+        }
+      ],
+      "candidateWavSha256s": [
+        "4400f796d5afb03dfc1f627d04386432c10ed6d97b294adcdcc4ad60d051af98"
+      ],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "medium75_ui_exit_ring",
+      "closureId": "sa3_medium_post_trained_27b5a21b",
+      "batchId": "batch75",
+      "domain": "ui",
+      "scenario": "ceramic_ui_exit_ring_prompt_experiment",
+      "reviewState": "unadjudicated",
+      "sampleCount": 1,
+      "usableCount": null,
+      "usableCountBasis": "unadjudicated",
+      "normalizedDirectUsableCount": null,
+      "responsePresent": false,
+      "legacySchema": false,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "informal_feedback_only_no_bound_response",
+      "claimScope": "Batch75 request and output only",
+      "forbiddenInference": "No formal human response exists.",
+      "evidence": {
+        "path": "outputs/sfx-batch75/sa3-medium-ceramic-ui-exit-ring-v1/ceramic_ui_exit_ring-seed-2026082301.request.json",
+        "rawSha256": "e7a31b40effc6664137807d1872becc94a468cae33271a793d9ec34eb91b43a9"
+      },
+      "responseEvidence": null,
+      "artifactBindings": [
+        {
+          "path": "outputs/sfx-batch75/sa3-medium-ceramic-ui-exit-ring-v1/ceramic_ui_exit_ring-seed-2026082301.audition-pcm16.wav",
+          "rawSha256": "ea8f97f6d407b0b13f3a79fc4e72a4e48d424c30eb840331d8d3497955228069"
+        },
+        {
+          "path": "outputs/sfx-batch75/sa3-medium-ceramic-ui-exit-ring-v1/ceramic_ui_exit_ring-seed-2026082301.mastering.json",
+          "rawSha256": "1843ed34bc681d38c2782ab36c74544ba3418acd4563cea4d695134f98551a29"
+        },
+        {
+          "path": "outputs/sfx-batch75/sa3-medium-ceramic-ui-exit-ring-v1/ceramic_ui_exit_ring-seed-2026082301.raw.wav",
+          "rawSha256": "69cdb89a559f566654b557f2f287fdb9922a6f9aa58476fdec25a649cee5c2c4"
+        },
+        {
+          "path": "outputs/sfx-batch75/sa3-medium-ceramic-ui-exit-ring-v1/ceramic_ui_exit_ring-seed-2026082301.request.json",
+          "rawSha256": "e7a31b40effc6664137807d1872becc94a468cae33271a793d9ec34eb91b43a9"
+        },
+        {
+          "path": "outputs/sfx-batch75/sa3-medium-ceramic-ui-exit-ring-v1/ceramic_ui_exit_ring-seed-2026082301.result.json",
+          "rawSha256": "31df1c4e7263cbdb264c2f17ac90f32ec412496e31d16f6f2ef9c00cc996141b"
+        },
+        {
+          "path": "outputs/sfx-batch75/sa3-medium-ceramic-ui-exit-ring-v1/ceramic_ui_exit_ring-seed-2026082301.wav",
+          "rawSha256": "5ad45dfeaa834883f3cbc312516fcba5dfbd78f0138f1e592b6711d66dbcbf42"
+        },
+        {
+          "path": "outputs/sfx-batch75/sa3-medium-ceramic-ui-exit-ring-v1/index.html",
+          "rawSha256": "2970c17da7397f8f73b9534c18fc07b9fca9b966b295979acfce6d50d80cad88"
+        }
+      ],
+      "candidateWavSha256s": [
+        "5ad45dfeaa834883f3cbc312516fcba5dfbd78f0138f1e592b6711d66dbcbf42"
+      ],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "medium76_ui_exit_withdraw",
+      "closureId": "sa3_medium_post_trained_27b5a21b",
+      "batchId": "batch76",
+      "domain": "ui",
+      "scenario": "ceramic_ui_exit_withdraw_prompt_experiment",
+      "reviewState": "unadjudicated",
+      "sampleCount": 1,
+      "usableCount": null,
+      "usableCountBasis": "unadjudicated",
+      "normalizedDirectUsableCount": null,
+      "responsePresent": false,
+      "legacySchema": false,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "informal_feedback_only_no_bound_response",
+      "claimScope": "Batch76 request and output only",
+      "forbiddenInference": "No formal human response exists.",
+      "evidence": {
+        "path": "outputs/sfx-batch76/sa3-medium-ceramic-ui-exit-withdraw-v1/ceramic_ui_exit_withdraw-seed-2026082301.request.json",
+        "rawSha256": "97358b3432d5bbbc07b8d0f6c54605d1ca4b4c728d6be2cd2da119d932d59684"
+      },
+      "responseEvidence": null,
+      "artifactBindings": [
+        {
+          "path": "outputs/sfx-batch76/sa3-medium-ceramic-ui-exit-withdraw-v1/ceramic_ui_exit_withdraw-seed-2026082301.final.audition-pcm16.wav",
+          "rawSha256": "53980304d2048c4eaf2d86c535f142d380c854f1a5c53fac5c5a78cd28dd8263"
+        },
+        {
+          "path": "outputs/sfx-batch76/sa3-medium-ceramic-ui-exit-withdraw-v1/ceramic_ui_exit_withdraw-seed-2026082301.mastering.json",
+          "rawSha256": "b04ea63f435bacd157536421c666bb41ed4c0f8af283b3b224800868d1bfca05"
+        },
+        {
+          "path": "outputs/sfx-batch76/sa3-medium-ceramic-ui-exit-withdraw-v1/ceramic_ui_exit_withdraw-seed-2026082301.raw.audition-pcm16.wav",
+          "rawSha256": "f772da30bc63a79ac16847c127595cb12b3a2e516a51f4a597fa06f99dd0a3dd"
+        },
+        {
+          "path": "outputs/sfx-batch76/sa3-medium-ceramic-ui-exit-withdraw-v1/ceramic_ui_exit_withdraw-seed-2026082301.raw.wav",
+          "rawSha256": "cae502d6ca06029d3d6cfc37ae03ee30545eb73756249345200e01c295d3cca8"
+        },
+        {
+          "path": "outputs/sfx-batch76/sa3-medium-ceramic-ui-exit-withdraw-v1/ceramic_ui_exit_withdraw-seed-2026082301.request.json",
+          "rawSha256": "97358b3432d5bbbc07b8d0f6c54605d1ca4b4c728d6be2cd2da119d932d59684"
+        },
+        {
+          "path": "outputs/sfx-batch76/sa3-medium-ceramic-ui-exit-withdraw-v1/ceramic_ui_exit_withdraw-seed-2026082301.result.json",
+          "rawSha256": "10af2f3f67506c9111b3763a2374dd43416ad1a1582bab2874c03d9deda01669"
+        },
+        {
+          "path": "outputs/sfx-batch76/sa3-medium-ceramic-ui-exit-withdraw-v1/ceramic_ui_exit_withdraw-seed-2026082301.wav",
+          "rawSha256": "cfcd033d226bb774bb0656158e709c514e72d4802b64e538fa388d9b97830463"
+        },
+        {
+          "path": "outputs/sfx-batch76/sa3-medium-ceramic-ui-exit-withdraw-v1/index.html",
+          "rawSha256": "dc2693d72a114dea4e62c987fec4510b8f663efc66bc18c7d1018fa2dc09a265"
+        }
+      ],
+      "candidateWavSha256s": [
+        "cfcd033d226bb774bb0656158e709c514e72d4802b64e538fa388d9b97830463"
+      ],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "medium77_ui_exit_slide",
+      "closureId": "sa3_medium_post_trained_27b5a21b",
+      "batchId": "batch77",
+      "domain": "ui",
+      "scenario": "ceramic_ui_exit_slide_prompt_experiment",
+      "reviewState": "unadjudicated",
+      "sampleCount": 1,
+      "usableCount": null,
+      "usableCountBasis": "unadjudicated",
+      "normalizedDirectUsableCount": null,
+      "responsePresent": false,
+      "legacySchema": false,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "informal_feedback_only_no_bound_response",
+      "claimScope": "Batch77 request and output only",
+      "forbiddenInference": "Informal quality feedback is not a current-schema pass or production grant.",
+      "evidence": {
+        "path": "outputs/sfx-batch77/sa3-medium-ceramic-ui-exit-slide-v1/ceramic_ui_exit_slide-seed-2026082301.request.json",
+        "rawSha256": "1f47b4b5c38fb71f9716fab5ef66d3057e3d828e05b3cf3895961de6ca2a9613"
+      },
+      "responseEvidence": null,
+      "artifactBindings": [
+        {
+          "path": "outputs/sfx-batch77/sa3-medium-ceramic-ui-exit-slide-v1/audition-manifest.json",
+          "rawSha256": "1f881e2e5cd8a45cbb538779983e151ee3d3af90670fcf1ec0d1d1b50d8a2f4c"
+        },
+        {
+          "path": "outputs/sfx-batch77/sa3-medium-ceramic-ui-exit-slide-v1/ceramic_ui_exit_slide-seed-2026082301.audition-pcm16.wav",
+          "rawSha256": "b21368fdeb0e89ce888759cd222331eab510ff5ad870993adccfb27962d912fd"
+        },
+        {
+          "path": "outputs/sfx-batch77/sa3-medium-ceramic-ui-exit-slide-v1/ceramic_ui_exit_slide-seed-2026082301.mastering.json",
+          "rawSha256": "3710f32f6397132df71db26663b0645be6ef688795079c3c89b1e4f9ec7436ab"
+        },
+        {
+          "path": "outputs/sfx-batch77/sa3-medium-ceramic-ui-exit-slide-v1/ceramic_ui_exit_slide-seed-2026082301.raw.audition-pcm16.wav",
+          "rawSha256": "3603e40a25c295ba71367a646277818d93ef42b722703fd2bfe87dc1fb9c1ab7"
+        },
+        {
+          "path": "outputs/sfx-batch77/sa3-medium-ceramic-ui-exit-slide-v1/ceramic_ui_exit_slide-seed-2026082301.raw.wav",
+          "rawSha256": "aa4ceb44d053e117b9a09dd31911a12d92c388e78289c2934ead7fcda19b409f"
+        },
+        {
+          "path": "outputs/sfx-batch77/sa3-medium-ceramic-ui-exit-slide-v1/ceramic_ui_exit_slide-seed-2026082301.request.json",
+          "rawSha256": "1f47b4b5c38fb71f9716fab5ef66d3057e3d828e05b3cf3895961de6ca2a9613"
+        },
+        {
+          "path": "outputs/sfx-batch77/sa3-medium-ceramic-ui-exit-slide-v1/ceramic_ui_exit_slide-seed-2026082301.result.json",
+          "rawSha256": "3e7d6016385b3e9e6d4bb689c335cc8b9270cbeede02f693cdf10c29a43bd253"
+        },
+        {
+          "path": "outputs/sfx-batch77/sa3-medium-ceramic-ui-exit-slide-v1/ceramic_ui_exit_slide-seed-2026082301.wav",
+          "rawSha256": "6bbd2d3e1b1c0f851a7805d697b7421b2d8b9d63c88da30d5eb17a4dd50c65e9"
+        },
+        {
+          "path": "outputs/sfx-batch77/sa3-medium-ceramic-ui-exit-slide-v1/index.html",
+          "rawSha256": "d366e05903d7bc1ddc7baba167e0be0a19fd7790f052379e87ddfff8c51cb4ce"
+        }
+      ],
+      "candidateWavSha256s": [
+        "6bbd2d3e1b1c0f851a7805d697b7421b2d8b9d63c88da30d5eb17a4dd50c65e9"
+      ],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "medium78_ui_exit_natural",
+      "closureId": "sa3_medium_post_trained_27b5a21b",
+      "batchId": "batch78",
+      "domain": "ui",
+      "scenario": "ceramic_ui_exit_natural_prompt_experiment",
+      "reviewState": "unadjudicated",
+      "sampleCount": 1,
+      "usableCount": null,
+      "usableCountBasis": "unadjudicated",
+      "normalizedDirectUsableCount": null,
+      "responsePresent": false,
+      "legacySchema": false,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "informal_feedback_only_no_bound_response",
+      "claimScope": "Batch78 request and output only",
+      "forbiddenInference": "The reported laser-like similarity cannot be converted into a bound tier or six-dimensional response.",
+      "evidence": {
+        "path": "outputs/sfx-batch78/sa3-medium-ceramic-ui-exit-natural-v1/ceramic_ui_exit_natural-seed-2026082301.request.json",
+        "rawSha256": "b958fe0c44075348bcd3eb4d678458d93330e9b2780c0b1f48dac371627a0363"
+      },
+      "responseEvidence": null,
+      "artifactBindings": [
+        {
+          "path": "outputs/sfx-batch78/sa3-medium-ceramic-ui-exit-natural-v1/audition-manifest.json",
+          "rawSha256": "cc2b41213c4c9a0367379e76a9640f72d17c4c0cd53fdcd099666f7a5002cdb8"
+        },
+        {
+          "path": "outputs/sfx-batch78/sa3-medium-ceramic-ui-exit-natural-v1/ceramic_ui_exit_natural-seed-2026082301.audition-pcm16.wav",
+          "rawSha256": "f48ed4100248c84a2d425ec188aa2e1025ca0d02b97c79d91c37e36d20a699a8"
+        },
+        {
+          "path": "outputs/sfx-batch78/sa3-medium-ceramic-ui-exit-natural-v1/ceramic_ui_exit_natural-seed-2026082301.mastering.json",
+          "rawSha256": "8c608dae3c4585daecc421be0e903f5755c4f5677309cb420097e60ecd896ccd"
+        },
+        {
+          "path": "outputs/sfx-batch78/sa3-medium-ceramic-ui-exit-natural-v1/ceramic_ui_exit_natural-seed-2026082301.raw.audition-pcm16.wav",
+          "rawSha256": "bdefcae0f7b14f3cd6701c3e179089c1bfeeade34eaa76f008f9351b8a1020c0"
+        },
+        {
+          "path": "outputs/sfx-batch78/sa3-medium-ceramic-ui-exit-natural-v1/ceramic_ui_exit_natural-seed-2026082301.raw.wav",
+          "rawSha256": "8deb14b84d1a1104b456ea786d02cb0c1f9ac6ff8d63fd71f8ca9f878e06b281"
+        },
+        {
+          "path": "outputs/sfx-batch78/sa3-medium-ceramic-ui-exit-natural-v1/ceramic_ui_exit_natural-seed-2026082301.request.json",
+          "rawSha256": "b958fe0c44075348bcd3eb4d678458d93330e9b2780c0b1f48dac371627a0363"
+        },
+        {
+          "path": "outputs/sfx-batch78/sa3-medium-ceramic-ui-exit-natural-v1/ceramic_ui_exit_natural-seed-2026082301.result.json",
+          "rawSha256": "19ce531d07654aabf62861c21baa98162871487e48885be33c480bed1ccf9ffb"
+        },
+        {
+          "path": "outputs/sfx-batch78/sa3-medium-ceramic-ui-exit-natural-v1/ceramic_ui_exit_natural-seed-2026082301.wav",
+          "rawSha256": "653f12d84d47df3f3dd6094d03ad82466946cd66faeb649a1a3ac28c5aeec8c2"
+        },
+        {
+          "path": "outputs/sfx-batch78/sa3-medium-ceramic-ui-exit-natural-v1/delivery-receipt.json",
+          "rawSha256": "78089439dbf8fdc8dee94cb09e9641d0ecd0fd39869b845eaef892b522f43f8a"
+        },
+        {
+          "path": "outputs/sfx-batch78/sa3-medium-ceramic-ui-exit-natural-v1/index.html",
+          "rawSha256": "a2fb1af389be31fe56117e7d2ba306cb0910e998fdae963f284cc625bf240535"
+        }
+      ],
+      "candidateWavSha256s": [
+        "653f12d84d47df3f3dd6094d03ad82466946cd66faeb649a1a3ac28c5aeec8c2"
+      ],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    },
+    {
+      "observationId": "medium79_official_hihat",
+      "closureId": "sa3_medium_post_trained_27b5a21b",
+      "batchId": "batch79",
+      "domain": "model_runtime",
+      "scenario": "official_closed_hihat_prompt_example",
+      "reviewState": "unadjudicated",
+      "sampleCount": 1,
+      "usableCount": null,
+      "usableCountBasis": "unadjudicated",
+      "normalizedDirectUsableCount": null,
+      "responsePresent": false,
+      "legacySchema": false,
+      "currentHighQualityPass": false,
+      "qualificationGranted": false,
+      "disposition": "unadjudicated_generic_sfx_control",
+      "claimScope": "Batch79 generic closed-hi-hat prompt control",
+      "forbiddenInference": "A generic official prompt control cannot prove UI or magic capability.",
+      "evidence": {
+        "path": "outputs/sfx-batch79/sa3-medium-official-sfx-closed-hihat-v1/official_sfx_closed_hihat-seed-2026082301.request.json",
+        "rawSha256": "6cd8d484120e225d450e41211a468439c482efa9cb7af138068755bbdea958cb"
+      },
+      "responseEvidence": null,
+      "artifactBindings": [
+        {
+          "path": "outputs/sfx-batch79/sa3-medium-official-sfx-closed-hihat-v1/audition-manifest.json",
+          "rawSha256": "d48196e8439214de213d67c191a70bcbb865fc218c2b7946fe26aed93cbebc8f"
+        },
+        {
+          "path": "outputs/sfx-batch79/sa3-medium-official-sfx-closed-hihat-v1/official_sfx_closed_hihat-seed-2026082301.mastering.json",
+          "rawSha256": "d1b43859ad9391a924cd8917a3ad4270beeb06b97f784878207572609a7f39a3"
+        },
+        {
+          "path": "outputs/sfx-batch79/sa3-medium-official-sfx-closed-hihat-v1/official_sfx_closed_hihat-seed-2026082301.raw.audition-pcm16.wav",
+          "rawSha256": "5aa410a7dfb89e01e6bcdbf81f8fde094ee87c4e3b0aeaa4e52db5d007e6ffa5"
+        },
+        {
+          "path": "outputs/sfx-batch79/sa3-medium-official-sfx-closed-hihat-v1/official_sfx_closed_hihat-seed-2026082301.raw.wav",
+          "rawSha256": "63b55895d6f8e43daf303273a9f1af7a5cd5889583a80fbe79daa302d3ace69f"
+        },
+        {
+          "path": "outputs/sfx-batch79/sa3-medium-official-sfx-closed-hihat-v1/official_sfx_closed_hihat-seed-2026082301.request.json",
+          "rawSha256": "6cd8d484120e225d450e41211a468439c482efa9cb7af138068755bbdea958cb"
+        },
+        {
+          "path": "outputs/sfx-batch79/sa3-medium-official-sfx-closed-hihat-v1/official_sfx_closed_hihat-seed-2026082301.result.json",
+          "rawSha256": "c961072b8b6ee8692a1314b4a8572315ae0e326ec2d0820089a01e92cc04001f"
+        },
+        {
+          "path": "outputs/sfx-batch79/sa3-medium-official-sfx-closed-hihat-v1/official_sfx_closed_hihat-seed-2026082301.wav",
+          "rawSha256": "6c2d32cf6bbc2aca4c2a62add648f02df73ed78f0a7ae24f7fb8db729d7d6e9b"
+        }
+      ],
+      "candidateWavSha256s": [
+        "6c2d32cf6bbc2aca4c2a62add648f02df73ed78f0a7ae24f7fb8db729d7d6e9b"
+      ],
+      "sameBytesHumanLabelConflict": false,
+      "trainingLabelEligible": false
+    }
+  ],
+  "sameBytesLabelConflicts": [
+    {
+      "wavSha256": "6e2e9185b6fd7e83ebb6af8e6e808d53a59d6152eb022f86f7ec28b122fc12d8",
+      "scenarioId": "arcane-spell-cast",
+      "domain": "magic",
+      "conflictFields": ["semanticIdentity", "eventStructure", "comfort"],
+      "adjudications": [
+        {
+          "batchId": "batch11",
+          "packageId": "sfx-woosh-dflow-basic-acceptance-review-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-review-v1/review-manifest.json",
+            "rawSha256": "a4d57b2dc3546d769b7074e488f6b174e38f14d2b579d8e5319815a035f89d19"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-review-v1/human-response.json",
+            "rawSha256": "3df8ca82143bf506dc7f1cc47b6f900f7f9abe1e637e0b26d5d1bc446e15ec2b"
+          },
+          "manifestLocator": "/items/0",
+          "responseLocator": "/decisions/0",
+          "labels": {
+            "semanticIdentity": "pass",
+            "eventStructure": "fail",
+            "comfort": 4,
+            "productionUsable": false
+          }
+        },
+        {
+          "batchId": "batch12",
+          "packageId": "sfx-batch12-provider-blind-direct-comparison-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/review-manifest.json",
+            "rawSha256": "b344abd4b6954ec4d4cf50761853856e97d129c3c2370d9a24de42982f5a9e11"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/human-response.json",
+            "rawSha256": "9fa39db2856a0447efe5646880dd95815ed4d89bb656af3da4ccc9f438baedbb"
+          },
+          "manifestLocator": "/pairs/0/variants/1",
+          "responseLocator": "/decisions/0/variants/B",
+          "labels": {
+            "semanticIdentity": "fail",
+            "eventStructure": "pass",
+            "comfort": 4,
+            "productionUsable": false
+          }
+        },
+        {
+          "batchId": "batch13",
+          "packageId": "sfx-batch13-model-blind-six-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch13/model-blind-six-review-v1/review-manifest.json",
+            "rawSha256": "30f412e1732de0e0773444b957e3cb924d121765b7d48928172263825d176014"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch13/model-blind-six-review-v1/human-response.json",
+            "rawSha256": "245514c742be3c1231b9f3afb2dc6c99bb2358495bc5602ef487677c69e04706"
+          },
+          "manifestLocator": "/pairs/0/variants/0",
+          "responseLocator": "/decisions/0/variants/A",
+          "labels": {
+            "semanticIdentity": "fail",
+            "eventStructure": "pass",
+            "comfort": 1,
+            "productionUsable": false
+          }
+        }
+      ],
+      "disposition": "exclude_from_calibration_preference_and_training"
+    },
+    {
+      "wavSha256": "3cdc2c39448ed9f506a73ba6dca0d6c990de97054959fbcddfda28d9da16b095",
+      "scenarioId": "teleport-rift",
+      "domain": "magic",
+      "conflictFields": ["comfort"],
+      "adjudications": [
+        {
+          "batchId": "batch11",
+          "packageId": "sfx-woosh-dflow-basic-acceptance-review-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-review-v1/review-manifest.json",
+            "rawSha256": "a4d57b2dc3546d769b7074e488f6b174e38f14d2b579d8e5319815a035f89d19"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-review-v1/human-response.json",
+            "rawSha256": "3df8ca82143bf506dc7f1cc47b6f900f7f9abe1e637e0b26d5d1bc446e15ec2b"
+          },
+          "manifestLocator": "/items/2",
+          "responseLocator": "/decisions/2",
+          "labels": {
+            "semanticIdentity": "pass",
+            "eventStructure": "pass",
+            "comfort": 5,
+            "productionUsable": true
+          }
+        },
+        {
+          "batchId": "batch12",
+          "packageId": "sfx-batch12-provider-blind-direct-comparison-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/review-manifest.json",
+            "rawSha256": "b344abd4b6954ec4d4cf50761853856e97d129c3c2370d9a24de42982f5a9e11"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/human-response.json",
+            "rawSha256": "9fa39db2856a0447efe5646880dd95815ed4d89bb656af3da4ccc9f438baedbb"
+          },
+          "manifestLocator": "/pairs/1/variants/0",
+          "responseLocator": "/decisions/1/variants/A",
+          "labels": {
+            "semanticIdentity": "pass",
+            "eventStructure": "pass",
+            "comfort": 5,
+            "productionUsable": true
+          }
+        },
+        {
+          "batchId": "batch13",
+          "packageId": "sfx-batch13-model-blind-six-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch13/model-blind-six-review-v1/review-manifest.json",
+            "rawSha256": "30f412e1732de0e0773444b957e3cb924d121765b7d48928172263825d176014"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch13/model-blind-six-review-v1/human-response.json",
+            "rawSha256": "245514c742be3c1231b9f3afb2dc6c99bb2358495bc5602ef487677c69e04706"
+          },
+          "manifestLocator": "/pairs/1/variants/0",
+          "responseLocator": "/decisions/1/variants/A",
+          "labels": {
+            "semanticIdentity": "pass",
+            "eventStructure": "pass",
+            "comfort": 4,
+            "productionUsable": true
+          }
+        }
+      ],
+      "disposition": "exclude_from_calibration_preference_and_training"
+    },
+    {
+      "wavSha256": "d2e89a423c91ee70bae7a4232228c8a3260a1d9de968465a11fcd6ab6872a05d",
+      "scenarioId": "ui-positive-notification",
+      "domain": "ui",
+      "conflictFields": ["semanticIdentity", "eventStructure", "comfort", "productionUsable"],
+      "adjudications": [
+        {
+          "batchId": "batch11",
+          "packageId": "sfx-woosh-dflow-basic-acceptance-review-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-review-v1/review-manifest.json",
+            "rawSha256": "a4d57b2dc3546d769b7074e488f6b174e38f14d2b579d8e5319815a035f89d19"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-review-v1/human-response.json",
+            "rawSha256": "3df8ca82143bf506dc7f1cc47b6f900f7f9abe1e637e0b26d5d1bc446e15ec2b"
+          },
+          "manifestLocator": "/items/4",
+          "responseLocator": "/decisions/4",
+          "labels": {
+            "semanticIdentity": "pass",
+            "eventStructure": "pass",
+            "comfort": 4,
+            "productionUsable": true
+          }
+        },
+        {
+          "batchId": "batch12",
+          "packageId": "sfx-batch12-provider-blind-direct-comparison-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/review-manifest.json",
+            "rawSha256": "b344abd4b6954ec4d4cf50761853856e97d129c3c2370d9a24de42982f5a9e11"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/human-response.json",
+            "rawSha256": "9fa39db2856a0447efe5646880dd95815ed4d89bb656af3da4ccc9f438baedbb"
+          },
+          "manifestLocator": "/pairs/2/variants/1",
+          "responseLocator": "/decisions/2/variants/B",
+          "labels": {
+            "semanticIdentity": "fail",
+            "eventStructure": "fail",
+            "comfort": 1,
+            "productionUsable": false
+          }
+        },
+        {
+          "batchId": "batch13",
+          "packageId": "sfx-batch13-model-blind-six-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch13/model-blind-six-review-v1/review-manifest.json",
+            "rawSha256": "30f412e1732de0e0773444b957e3cb924d121765b7d48928172263825d176014"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch13/model-blind-six-review-v1/human-response.json",
+            "rawSha256": "245514c742be3c1231b9f3afb2dc6c99bb2358495bc5602ef487677c69e04706"
+          },
+          "manifestLocator": "/pairs/2/variants/1",
+          "responseLocator": "/decisions/2/variants/B",
+          "labels": {
+            "semanticIdentity": "fail",
+            "eventStructure": "fail",
+            "comfort": 1,
+            "productionUsable": false
+          }
+        }
+      ],
+      "disposition": "exclude_from_calibration_preference_and_training"
+    },
+    {
+      "wavSha256": "c465436c91ffb588703e6172aa9e699263c179f820f7903bd2520af3921052fe",
+      "scenarioId": "wood-fire-burning",
+      "domain": "ambience",
+      "conflictFields": ["comfort", "productionUsable"],
+      "adjudications": [
+        {
+          "batchId": "batch11",
+          "packageId": "sfx-woosh-dflow-basic-acceptance-review-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-review-v1/review-manifest.json",
+            "rawSha256": "a4d57b2dc3546d769b7074e488f6b174e38f14d2b579d8e5319815a035f89d19"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-review-v1/human-response.json",
+            "rawSha256": "3df8ca82143bf506dc7f1cc47b6f900f7f9abe1e637e0b26d5d1bc446e15ec2b"
+          },
+          "manifestLocator": "/items/8",
+          "responseLocator": "/decisions/8",
+          "labels": {
+            "semanticIdentity": "pass",
+            "eventStructure": "pass",
+            "comfort": 3,
+            "productionUsable": false
+          }
+        },
+        {
+          "batchId": "batch12",
+          "packageId": "sfx-batch12-provider-blind-direct-comparison-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/review-manifest.json",
+            "rawSha256": "b344abd4b6954ec4d4cf50761853856e97d129c3c2370d9a24de42982f5a9e11"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/human-response.json",
+            "rawSha256": "9fa39db2856a0447efe5646880dd95815ed4d89bb656af3da4ccc9f438baedbb"
+          },
+          "manifestLocator": "/pairs/4/variants/1",
+          "responseLocator": "/decisions/4/variants/B",
+          "labels": {
+            "semanticIdentity": "pass",
+            "eventStructure": "pass",
+            "comfort": 4,
+            "productionUsable": true
+          }
+        },
+        {
+          "batchId": "batch13",
+          "packageId": "sfx-batch13-model-blind-six-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch13/model-blind-six-review-v1/review-manifest.json",
+            "rawSha256": "30f412e1732de0e0773444b957e3cb924d121765b7d48928172263825d176014"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch13/model-blind-six-review-v1/human-response.json",
+            "rawSha256": "245514c742be3c1231b9f3afb2dc6c99bb2358495bc5602ef487677c69e04706"
+          },
+          "manifestLocator": "/pairs/4/variants/0",
+          "responseLocator": "/decisions/4/variants/A",
+          "labels": {
+            "semanticIdentity": "pass",
+            "eventStructure": "pass",
+            "comfort": 4,
+            "productionUsable": true
+          }
+        }
+      ],
+      "disposition": "exclude_from_calibration_preference_and_training"
+    },
+    {
+      "wavSha256": "7d5ee14aca8ddc79bc1ac8ba2f9abfcf5b48bd5e55a385d04097e1b26b743330",
+      "scenarioId": "strong-natural-wind",
+      "domain": "ambience",
+      "conflictFields": ["comfort"],
+      "adjudications": [
+        {
+          "batchId": "batch11",
+          "packageId": "sfx-woosh-dflow-basic-acceptance-review-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-review-v1/review-manifest.json",
+            "rawSha256": "a4d57b2dc3546d769b7074e488f6b174e38f14d2b579d8e5319815a035f89d19"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch11/woosh-dflow-basic-acceptance-review-v1/human-response.json",
+            "rawSha256": "3df8ca82143bf506dc7f1cc47b6f900f7f9abe1e637e0b26d5d1bc446e15ec2b"
+          },
+          "manifestLocator": "/items/10",
+          "responseLocator": "/decisions/10",
+          "labels": {
+            "semanticIdentity": "pass",
+            "eventStructure": "pass",
+            "comfort": 5,
+            "productionUsable": true
+          }
+        },
+        {
+          "batchId": "batch12",
+          "packageId": "sfx-batch12-provider-blind-direct-comparison-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/review-manifest.json",
+            "rawSha256": "b344abd4b6954ec4d4cf50761853856e97d129c3c2370d9a24de42982f5a9e11"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch12/provider-blind-direct-comparison-review-v1/human-response.json",
+            "rawSha256": "9fa39db2856a0447efe5646880dd95815ed4d89bb656af3da4ccc9f438baedbb"
+          },
+          "manifestLocator": "/pairs/5/variants/0",
+          "responseLocator": "/decisions/5/variants/A",
+          "labels": {
+            "semanticIdentity": "pass",
+            "eventStructure": "pass",
+            "comfort": 4,
+            "productionUsable": true
+          }
+        },
+        {
+          "batchId": "batch13",
+          "packageId": "sfx-batch13-model-blind-six-v1",
+          "reviewManifest": {
+            "path": "outputs/sfx-batch13/model-blind-six-review-v1/review-manifest.json",
+            "rawSha256": "30f412e1732de0e0773444b957e3cb924d121765b7d48928172263825d176014"
+          },
+          "responseEvidence": {
+            "path": "outputs/sfx-batch13/model-blind-six-review-v1/human-response.json",
+            "rawSha256": "245514c742be3c1231b9f3afb2dc6c99bb2358495bc5602ef487677c69e04706"
+          },
+          "manifestLocator": "/pairs/5/variants/1",
+          "responseLocator": "/decisions/5/variants/B",
+          "labels": {
+            "semanticIdentity": "pass",
+            "eventStructure": "pass",
+            "comfort": 5,
+            "productionUsable": true
+          }
+        }
+      ],
+      "disposition": "exclude_from_calibration_preference_and_training"
+    }
+  ],
+  "sameBytesDoNotRequalify": [
+    {
+      "closureId": "sa3_small_sfx_post_trained_ae127552",
+      "frozenScopes": [
+        "Batch6B UI",
+        "Batch6B impact",
+        "Batch6B foley",
+        "Batch6B ambience",
+        "Batch6C exact compiler search"
+      ],
+      "disposition": "preserve_do_not_advance",
+      "newHypothesisRequirement": "A runtime-relevant closure change, a domain adapter, or a new authorized benchmark may add evidence but may not rewrite the old rows.",
+      "evidencePaths": [
+        "plan/sfx-production-platform/BATCH6B-local-model-qualification-execution-report.md",
+        "plan/sfx-production-platform/BATCH6C-automated-prompt-and-perceptual-gate-execution-report.md"
+      ]
+    },
+    {
+      "closureId": "sa3_medium_post_trained_27b5a21b",
+      "frozenScopes": [
+        "Batch20 mug-on-wood",
+        "Batch20 electric arc",
+        "Batch20 pine wind",
+        "Batch20 aluminum can",
+        "Batch73-79 unadjudicated outputs"
+      ],
+      "disposition": "preserve_exact_scenario_rows_without_global_qualification",
+      "newHypothesisRequirement": "Any new UI or magic run needs a new authorized fixed-denominator package; no old result may be promoted into the current predicate.",
+      "evidencePaths": [
+        "outputs/sfx-batch20/stable-audio-3-medium-category-blind-v1/human-analysis.json",
+        "plan/sfx-production-platform/MODEL-GENERATED-SFX-QUALITY-ADAPTATION-DEVELOPMENT-PLAN-v1.md"
+      ]
+    },
+    {
+      "closureId": "moss_v2_e35df4d8_58b20a0d",
+      "frozenScopes": [
+        "Batch12 magic",
+        "Batch12 UI",
+        "Batch12 sustained soundscape"
+      ],
+      "disposition": "do_not_redownload_or_requalify_same_bare_closure",
+      "newHypothesisRequirement": "Only a changed runtime-relevant model closure or an explicitly trained domain adapter is a new hypothesis.",
+      "evidencePaths": [
+        "outputs/sfx-batch7/moss-v2-smoke-v1/smoke-report.json",
+        "outputs/sfx-batch12/moss-v2-vs-woosh-direct-comparison-analysis-v1.json"
+      ]
+    },
+    {
+      "closureId": "woosh_dflow_v1_f6ff658e",
+      "frozenScopes": [
+        "Batch11 magic",
+        "Batch11 UI",
+        "Batch11 sustained soundscape",
+        "Batch12 direct comparison",
+        "Batch13 comparison",
+        "Cross-package same-byte label conflicts"
+      ],
+      "disposition": "preserve_scoped_legacy_conclusions_and_exclude_conflicting_labels",
+      "newHypothesisRequirement": "Only a new runtime-relevant release or trained adapter may form a new model hypothesis; conflicting same-byte labels remain ineligible for calibration or training.",
+      "evidencePaths": [
+        "outputs/sfx-batch11/woosh-dflow-basic-acceptance-v1/generation-manifest.json",
+        "outputs/sfx-batch11/woosh-dflow-basic-acceptance-analysis-v1.json",
+        "outputs/sfx-batch12/moss-v2-vs-woosh-direct-comparison-analysis-v1.json",
+        "plan/sfx-production-platform/BATCH13-woosh-flow-vs-dflow-blind-review-analysis-report.md"
+      ]
+    },
+    {
+      "closureId": "woosh_flow_v1_f6ff658e",
+      "frozenScopes": [
+        "Batch13 six-scenario comparison"
+      ],
+      "disposition": "frozen_historical_control_do_not_expand",
+      "newHypothesisRequirement": "Only a new runtime-relevant release or an explicit domain adapter may re-enter research.",
+      "evidencePaths": [
+        "outputs/sfx-batch13/woosh-flow-vs-dflow-six-generation-v1/generation-manifest.json",
+        "plan/sfx-production-platform/BATCH13-woosh-flow-vs-dflow-blind-review-analysis-report.md"
+      ]
+    },
+    {
+      "closureId": "tangoflux_367005e9_164420fa",
+      "frozenScopes": [
+        "Batch18 strict foley",
+        "Batch18 footsteps",
+        "Batch18 wood fire",
+        "Batch18 arcane field"
+      ],
+      "disposition": "preserve_not_stable_finished_generator",
+      "newHypothesisRequirement": "Only a changed closure, explicit training experiment, or later human-pair DPO hypothesis may add evidence.",
+      "evidencePaths": [
+        "outputs/sfx-batch18/tangoflux-category-strength-probe-v1/generation-manifest.json",
+        "plan/sfx-production-platform/BATCH18-tangoflux-foley-challenger-analysis-report.md"
+      ]
+    },
+    {
+      "closureId": "deterministic_chip_retro_batch71",
+      "frozenScopes": [
+        "Exact Batch71 package and WAV"
+      ],
+      "disposition": "permanent_high_confidence_reject_regression",
+      "newHypothesisRequirement": "A different design and new package may be tested; the rejected bytes remain rejected forever.",
+      "evidencePaths": [
+        "outputs/sfx-batch71/chip-retro-menu-select-root-anchor-v1/human-response.json"
+      ]
+    },
+    {
+      "closureId": "deterministic_three_roots_batch72",
+      "frozenScopes": [
+        "Exact Batch72 comparison package and three WAVs"
+      ],
+      "disposition": "preserve_unadjudicated_existing_pack",
+      "newHypothesisRequirement": "Only a bound response to the existing package may adjudicate it; machine results and replacement audio cannot do so.",
+      "evidencePaths": [
+        "outputs/sfx-batch72/menu-select-three-style-root-comparison-v1/review-manifest.json"
+      ]
+    }
+  ],
+  "downloadDecisions": [
+    {
+      "candidateId": "sa3_medium_post_trained",
+      "decision": "no_download_phase_a",
+      "reason": "Verified bytes already exist on D and remain unapproved; Batch A performs no model writes.",
+      "requiresUserAuthorization": false,
+      "downloadArchiveBytes": null,
+      "runtimeArtifactBytes": 10405139604
+    },
+    {
+      "candidateId": "sa3_medium_base",
+      "decision": "candidate_for_future_authorized_intake",
+      "reason": "Required for a Medium LoRA training hypothesis, but exact revision, total bytes, terms, destination, dependencies, and hardware preflight remain unfrozen.",
+      "requiresUserAuthorization": true,
+      "downloadArchiveBytes": null,
+      "runtimeArtifactBytes": null
+    },
+    {
+      "candidateId": "sa3_small_sfx_post_trained",
+      "decision": "no_download_phase_a",
+      "reason": "Verified bytes already exist on D and the same closure retains do-not-advance history.",
+      "requiresUserAuthorization": false,
+      "downloadArchiveBytes": null,
+      "runtimeArtifactBytes": 3453407884
+    },
+    {
+      "candidateId": "sa3_small_sfx_base",
+      "decision": "candidate_for_future_authorized_intake",
+      "reason": "Required for a Small-SFX LoRA hypothesis, but exact revision, total bytes, terms, destination, dependencies, and hardware preflight remain unfrozen.",
+      "requiresUserAuthorization": true,
+      "downloadArchiveBytes": null,
+      "runtimeArtifactBytes": null
+    },
+    {
+      "candidateId": "moss_soundeffect_v2_historical",
+      "decision": "do_not_redownload_same_closure",
+      "reason": "The historical runnable weights are deleted and only a revision ref remains; the exact runtime-artifact closure already has a complete human do-not-advance result.",
+      "requiresUserAuthorization": false,
+      "downloadArchiveBytes": null,
+      "runtimeArtifactBytes": 11214256117
+    },
+    {
+      "candidateId": "woosh_flow_public_v1_historical",
+      "decision": "do_not_redownload_same_closure",
+      "reason": "The exact public v1 closure is a frozen historical control with do-not-expand status.",
+      "requiresUserAuthorization": false,
+      "downloadArchiveBytes": 1253883744,
+      "runtimeArtifactBytes": 3659335498
+    },
+    {
+      "candidateId": "woosh_dflow_public_v1_historical",
+      "decision": "do_not_redownload_same_closure",
+      "reason": "The deleted exact public v1 DFlow runtime-artifact closure already has frozen scoped dispositions; re-downloading the same bytes would not test a new hypothesis.",
+      "requiresUserAuthorization": false,
+      "downloadArchiveBytes": null,
+      "runtimeArtifactBytes": 3689246862
+    },
+    {
+      "candidateId": "tangoflux_historical",
+      "decision": "do_not_redownload_same_closure",
+      "reason": "The deleted closure already failed its exact finished-effect scopes; later human-pair DPO would be a separate training hypothesis.",
+      "requiresUserAuthorization": false,
+      "downloadArchiveBytes": null,
+      "runtimeArtifactBytes": 7197432493
+    },
+    {
+      "candidateId": "stable_audio_open_1_0",
+      "decision": "candidate_for_future_authorized_intake",
+      "reason": "Optional old-architecture technical probe only; a download is not justified until exact probe scope and disk budget are authorized.",
+      "requiresUserAuthorization": true,
+      "downloadArchiveBytes": null,
+      "runtimeArtifactBytes": null
+    },
+    {
+      "candidateId": "audioldm_s_full_v2",
+      "decision": "candidate_for_future_authorized_intake",
+      "reason": "Optional educational 16 kHz mono probe only; it is not a quality-front-runner and requires a separate exact intake decision.",
+      "requiresUserAuthorization": true,
+      "downloadArchiveBytes": null,
+      "runtimeArtifactBytes": null
+    }
+  ],
+  "benchmarkArtifacts": [
+    {
+      "path": "schemas/sfx/qualification/model-generated-sfx-ui-domain-plan.v1.json",
+      "rawSha256": "5ed84e7a029f9829488041e432f17d158351738012a01a5578649feda69fbaf3"
+    },
+    {
+      "path": "schemas/sfx/qualification/model-generated-sfx-magic-domain-plan.v1.json",
+      "rawSha256": "feb22a787dad9b20f570fb3f59f58cd7307f0d2fdd49cfc678f391c72e9c5a5f"
+    },
+    {
+      "path": "schemas/sfx/qualification/model-generated-sfx-round-ab-benchmark-suite.v1.json",
+      "rawSha256": "101432e070854ed4e9c39f0df37662b5f5576b5564bde8abc00bab4def7e509d"
+    }
+  ],
+  "operationCounters": {
+    "downloadCount": 0,
+    "modelInvocationCount": 0,
+    "generatedAudioCount": 0,
+    "trainingRunCount": 0,
+    "productionMutationCount": 0
+  },
+  "authority": {
+    "termsAcceptedByAgent": false,
+    "generationAuthorized": false,
+    "trainingAuthorized": false,
+    "qualificationGranted": false,
+    "productionReachable": false,
+    "productionReady": false
+  },
+  "phaseStatus": "phase_a_complete_no_generation_authority"
+}

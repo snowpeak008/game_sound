@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "scope_id": "system-interaction-cross-style-semantic-scope-v1",
+  "source_registry_payload_sha256": "dd736db8174550479e0582182b019254fb51c1ff5284b662fa98005f4b9a2774",
+  "batch16_confirm_archetype_human_observation_file_sha256": "2d0376a3ff34c6bcfe914f89cec87750c2e45bfae4b3ebe45ca064c06d73a2cd",
+  "batch28_neutral_event_human_response_file_sha256": "d65f7ca8f6f879ae9f6cc5ac4e289414f01be505fca861d8579615d53625dfa3",
+  "batch33_warning_package_rejection_file_sha256": "c75456b0f568e156d9e1bd412a6f967fd529c0b88f2680a41c7d25d655888c07",
+  "batch37_warning_human_response_file_sha256": "36261fb7483b03db8c533ef57f4bdb8ee35cd2bdffa49fe7deea7f56b0960d0e",
+  "batch37_warning_human_analysis_file_sha256": "6fd2e6cb2d3adca020657ba569ae7d2ebe89c3f3feb2a6f2b59276df28d349c1",
+  "batch37_warning_reviewed_candidate_sha256": "ddad4b42a74822622f12bfd96218d40ad175a23d17babe9c7734d247790f3038",
+  "core_events": [
+    {
+      "event_id": "confirm",
+      "allowed_style_ids": [
+        "neutral_clear--balanced", "soft_round--balanced", "crystal_tech--balanced",
+        "mechanical_tactile--balanced", "retro_pixel--balanced", "playful_bubble--balanced",
+        "dark_cinematic--balanced", "luxury_glass--balanced", "warm_analog--balanced",
+        "minimal_zen--balanced", "arcade_punch--balanced", "holographic_air--balanced",
+        "industrial_rugged--balanced", "fantasy_rune--balanced", "bio_organic--balanced",
+        "cyber_glitch--balanced"
+      ],
+      "reason": "batch16_confirm_archetype_human_calibration"
+    },
+    {
+      "event_id": "error",
+      "allowed_style_ids": ["neutral_clear--balanced"],
+      "reason": "batch28_neutral_only_human_semantic_approval"
+    },
+    {
+      "event_id": "warning",
+      "allowed_style_ids": ["neutral_clear--balanced"],
+      "reason": "batch37_neutral_warning_human_approval"
+    }
+  ],
+  "qualified_core_cell_count": 18,
+  "qualified_total_cell_count": 30,
+  "machine_scores_can_promote": false,
+  "unlisted_core_cells_qualified": false
+}

@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/modelpack/timbre-runtime/v1.json",
+  "title": "Timbre ModelPack Runtime Binding v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "pack_id",
+    "pack_version",
+    "engine",
+    "worker_protocol_version",
+    "runtime_version",
+    "application_version",
+    "python_executable",
+    "worker_entrypoint",
+    "model_root"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "pack_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$" },
+    "pack_version": {
+      "type": "string",
+      "pattern": "^[0-9A-Za-z][0-9A-Za-z._-]{0,63}$",
+      "allOf": [
+        { "not": { "pattern": "\\.$" } },
+        {
+          "not": {
+            "pattern": "^(?:[Cc][Oo][Nn]|[Pp][Rr][Nn]|[Aa][Uu][Xx]|[Nn][Uu][Ll]|[Cc][Oo][Mm][1-9]|[Ll][Pp][Tt][1-9])(?:\\..*)?$"
+          }
+        }
+      ]
+    },
+    "engine": {
+      "enum": ["acestep-1.5", "stable-audio-3", "moss-soundeffect-v2"]
+    },
+    "model_variant": { "enum": ["small-sfx", "medium"] },
+    "worker_protocol_version": { "const": 1 },
+    "runtime_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "not": { "pattern": "[\\u0000-\\u001F\\u007F-\\u009F]" }
+    },
+    "application_version": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["minimum_inclusive", "maximum_exclusive"],
+      "properties": {
+        "minimum_inclusive": { "$ref": "#/$defs/semanticVersion" },
+        "maximum_exclusive": { "$ref": "#/$defs/semanticVersion" }
+      }
+    },
+    "python_executable": { "$ref": "#/$defs/relativePath" },
+    "worker_entrypoint": { "$ref": "#/$defs/relativePath" },
+    "source_root": { "$ref": "#/$defs/relativePath" },
+    "model_root": { "$ref": "#/$defs/relativePath" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "engine": { "const": "acestep-1.5" } } },
+      "then": {
+        "required": ["source_root"],
+        "properties": { "source_root": { "$ref": "#/$defs/relativePath" } }
+      }
+    },
+    {
+      "if": { "properties": { "engine": { "const": "stable-audio-3" } } },
+      "then": {
+        "required": ["model_variant"],
+        "properties": {
+          "model_variant": { "enum": ["small-sfx", "medium"] },
+          "source_root": false
+        }
+      },
+      "else": { "properties": { "model_variant": false } }
+    },
+    {
+      "if": { "properties": { "engine": { "const": "moss-soundeffect-v2" } } },
+      "then": { "properties": { "source_root": false } }
+    }
+  ],
+  "$defs": {
+    "semanticVersion": {
+      "type": "string",
+      "pattern": "^[0-9]{1,19}\\.[0-9]{1,19}\\.[0-9]{1,19}$"
+    },
+    "relativePath": {
+      "type": "string",
+      "minLength": 1,
+      "allOf": [
+        { "pattern": "^(?![A-Za-z]:)(?!/)(?!\\\\)(?:[^/]+/)*[^/]+$" },
+        { "not": { "pattern": "[\\\\:\\u0000-\\u001F\\u007F-\\u009F]" } },
+        { "not": { "pattern": "(?:^|/)(?:\\.|\\.\\.)(?:/|$)" } },
+        { "not": { "pattern": "(?:^|/)[^/]*[. ](?:/|$)" } },
+        {
+          "not": {
+            "pattern": "(?:^|/)(?:[Cc][Oo][Nn]|[Pp][Rr][Nn]|[Aa][Uu][Xx]|[Nn][Uu][Ll]|[Cc][Oo][Mm][1-9]|[Ll][Pp][Tt][1-9])(?:\\..*)?(?:/|$)"
+          }
+        }
+      ]
+    }
+  }
+}

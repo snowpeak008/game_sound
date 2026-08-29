@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-derive-sfx-layer-request"
+description = "Enables the derive_sfx_layer_request command without any pre-configured scope."
+commands.allow = ["derive_sfx_layer_request"]
+
+[[permission]]
+identifier = "deny-derive-sfx-layer-request"
+description = "Denies the derive_sfx_layer_request command without any pre-configured scope."
+commands.deny = ["derive_sfx_layer_request"]

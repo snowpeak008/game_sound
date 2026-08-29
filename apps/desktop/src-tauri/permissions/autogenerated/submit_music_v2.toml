@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-submit-music-v2"
+description = "Enables the submit_music_v2 command without any pre-configured scope."
+commands.allow = ["submit_music_v2"]
+
+[[permission]]
+identifier = "deny-submit-music-v2"
+description = "Denies the submit_music_v2 command without any pre-configured scope."
+commands.deny = ["submit_music_v2"]

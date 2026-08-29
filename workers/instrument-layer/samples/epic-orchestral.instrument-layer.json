@@ -1,0 +1,387 @@
+{
+  "arrangement_policy": {
+    "all_stems_exposed_solo": false,
+    "deterministic_template": true,
+    "ensemble_or_bed_only": true,
+    "no_exposed_solo": true
+  },
+  "bpm": 96,
+  "duration_seconds": 12.0,
+  "engine": "instrument_layer",
+  "key": "D minor",
+  "license_gate": {
+    "all_selected_instruments_authorized": true,
+    "catalog": "workers/instrument-render/instrument-map.csv",
+    "inventory": "workers/instrument-render/license-inventory.csv"
+  },
+  "mix": {
+    "final_peak_guard_db": -2.5,
+    "method": "per-stem RMS trim, equal-power pan, mono-safe mid-side width, linear sum, shared algorithmic reverb",
+    "metrics": {
+      "crest_db": 15.408072,
+      "duration_seconds": 12.0,
+      "peak_dbfs": -4.0,
+      "rms_dbfs": -19.408071,
+      "side_to_mid_db": -2.397279
+    },
+    "pre_reverb_peak_guard_db": -1.846265,
+    "reverb": {
+      "algorithm": "FreeVerb-style algorithmic stereo reverb",
+      "external_ir": null,
+      "nominal_tail_seconds": 5.2,
+      "parameters": {
+        "damping": 0.5,
+        "dry_level": 0.72,
+        "freeze_mode": 0.0,
+        "room_size": 0.88,
+        "wet_level": 0.34,
+        "width": 1.0
+      },
+      "pedalboard_version": "0.9.24",
+      "post_reverb_peak_guard_db": -0.920786,
+      "post_reverb_side_limit": {
+        "input_side_to_mid_db": -2.397279,
+        "limit_applied": false,
+        "maximum_side_to_mid_db": -1.723723,
+        "mono_sum_preserved": true,
+        "side_gain_db": 0.0
+      },
+      "preset": "large_hall",
+      "processor": "pedalboard.Reverb",
+      "tail_policy": "rendered inside requested duration; final output is frame-exact"
+    }
+  },
+  "output": {
+    "bytes": 3456104,
+    "channels": 2,
+    "frames": 576000,
+    "path": "D:\\WorkWork\\Assist\\music_and_sound\\workers\\instrument-layer\\samples\\epic-orchestral.wav",
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "47fef19031af8274172673857b79f16268849459b0d4fb2f32b9c32296ccdc60"
+  },
+  "runtime_policy": {
+    "ace_step_access": false,
+    "caller_supplied_instrument_or_path": false,
+    "gpu_access": false,
+    "network_access": false
+  },
+  "schema_version": 1,
+  "seed": 20260808,
+  "stems": [
+    {
+      "arrangement": {
+        "end_tick": 9216,
+        "max_simultaneous_notes": 6,
+        "meter": "4/4",
+        "note_on_count": 48,
+        "tempo_bpm": 96,
+        "velocity_range": [
+          40,
+          74
+        ]
+      },
+      "arrangement_note": "Continuous six-voice transposed string pressure grows across the requested grid.",
+      "exposed_solo": false,
+      "instrument_family": "strings_section",
+      "instrument_id": "strings-section-sustain",
+      "license_gate": {
+        "instrument_family": "strings_section",
+        "library_name": "VSCO2 Community Edition",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VSCO-2-CE/tree/SFZ"
+      },
+      "metrics": {
+        "crest_db": 19.64736,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -5.242227,
+        "rms_dbfs": -24.889588,
+        "side_to_mid_db": -2.935467
+      },
+      "mix": {
+        "pan": -0.14,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 14.972483,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 0.797018,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.36
+        },
+        "stereo_width": 1.36,
+        "target_rms_dbfs": -25.0
+      },
+      "render_evidence": {
+        "midi_sha256": "bc5f737ce197959054ef66a87d942e5a6670e174bcfa4d027b4109fd214af564",
+        "sfizz_log_sha256": "105c5ed2d819c2bf3328dc96a4d36bc5fa004c2d4e2d8e2abf52aeff75b746ce",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "continuous harmonic pressure"
+    },
+    {
+      "arrangement": {
+        "end_tick": 9216,
+        "max_simultaneous_notes": 13,
+        "meter": "4/4",
+        "note_on_count": 104,
+        "tempo_bpm": 96,
+        "velocity_range": [
+          37,
+          81
+        ]
+      },
+      "arrangement_note": "Transposed pizzicato chord pulses add ensemble motion without a top-line melody.",
+      "exposed_solo": false,
+      "instrument_family": "pizzicato_strings",
+      "instrument_id": "strings-section-pizzicato",
+      "license_gate": {
+        "instrument_family": "pizzicato_strings",
+        "library_name": "VSCO2 Community Edition",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VSCO-2-CE/tree/SFZ"
+      },
+      "metrics": {
+        "crest_db": 19.995761,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -10.212216,
+        "rms_dbfs": -30.207978,
+        "side_to_mid_db": -3.090328
+      },
+      "mix": {
+        "pan": 0.2,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 11.799449,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 0.598114,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.28
+        },
+        "stereo_width": 1.28,
+        "target_rms_dbfs": -30.0
+      },
+      "render_evidence": {
+        "midi_sha256": "5d2482d93ee3406e74d3031fe427a94cfaf2f06dac240afd7995ace3baccf9c2",
+        "sfizz_log_sha256": "ef66cf21a815efaaf7c38ce96574d55969f19c0c0add80b0473b41708361ed33",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "rhythmic motion"
+    },
+    {
+      "arrangement": {
+        "end_tick": 9216,
+        "max_simultaneous_notes": 12,
+        "meter": "4/4",
+        "note_on_count": 48,
+        "tempo_bpm": 96,
+        "velocity_range": [
+          37,
+          76
+        ]
+      },
+      "arrangement_note": "Transposed six-voice horn choir supplies centered support, never an exposed solo.",
+      "exposed_solo": false,
+      "instrument_family": "brass_section",
+      "instrument_id": "brass-horn-section",
+      "license_gate": {
+        "instrument_family": "brass_section",
+        "library_name": "VSCO2 Community Edition",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VSCO-2-CE/tree/SFZ"
+      },
+      "metrics": {
+        "crest_db": 14.240034,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -11.432967,
+        "rms_dbfs": -25.673001,
+        "side_to_mid_db": -5.18583
+      },
+      "mix": {
+        "pan": 0.08,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 9.644014,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 1.22,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.22
+        },
+        "stereo_width": 1.22,
+        "target_rms_dbfs": -25.5
+      },
+      "render_evidence": {
+        "midi_sha256": "3517debf7256dfec2b1026bdcf96e4229e26f423eaffd711be82d40f469db43f",
+        "sfizz_log_sha256": "7f0fb2aba55d315b74c072eae99a1327ecb459d8e7d7791a66c5dea09abf1e18",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "supporting orchestral weight"
+    },
+    {
+      "arrangement": {
+        "end_tick": 9216,
+        "max_simultaneous_notes": 1,
+        "meter": "4/4",
+        "note_on_count": 4,
+        "tempo_bpm": 96,
+        "velocity_range": [
+          45,
+          72
+        ]
+      },
+      "arrangement_note": "Mapped sampled timpani rolls mark internal section boundaries as low support.",
+      "exposed_solo": false,
+      "instrument_family": "orchestral_percussion",
+      "instrument_id": "timpani-roll-bed",
+      "license_gate": {
+        "instrument_family": "orchestral_percussion",
+        "library_name": "VSCO2 Community Edition",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VSCO-2-CE/tree/SFZ"
+      },
+      "metrics": {
+        "crest_db": 15.875174,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -10.124826,
+        "rms_dbfs": -26.0,
+        "side_to_mid_db": -4.658577
+      },
+      "mix": {
+        "pan": 0.0,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 19.642299,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 1.12,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.12
+        },
+        "stereo_width": 1.12,
+        "target_rms_dbfs": -26.0
+      },
+      "render_evidence": {
+        "midi_sha256": "2705a0ba592b66200f7de89c6437283c34b6d5c51424172c9f07a76aa8fea048",
+        "sfizz_log_sha256": "82e113e6bbe38da0c841117d6fc5bfda452d2f783d29bea7f7171dfc2914f8bb",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "low build and transition roll"
+    },
+    {
+      "arrangement": {
+        "end_tick": 9216,
+        "max_simultaneous_notes": 3,
+        "meter": "4/4",
+        "note_on_count": 19,
+        "tempo_bpm": 96,
+        "velocity_range": [
+          40,
+          74
+        ]
+      },
+      "arrangement_note": "Paired mapped timpani accents reinforce downbeats beneath the ensemble.",
+      "exposed_solo": false,
+      "instrument_family": "membranophone",
+      "instrument_id": "timpani-hit-accent",
+      "license_gate": {
+        "instrument_family": "membranophone",
+        "library_name": "VCSL",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VCSL/tree/sfz"
+      },
+      "metrics": {
+        "crest_db": 21.877818,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -6.007979,
+        "rms_dbfs": -27.885797,
+        "side_to_mid_db": -3.000897
+      },
+      "mix": {
+        "pan": -0.05,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 13.590491,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 0.899835,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.1
+        },
+        "stereo_width": 1.1,
+        "target_rms_dbfs": -28.0
+      },
+      "render_evidence": {
+        "midi_sha256": "be842a59fcbc2d729c9a820ccd5280360271479c4fac3e73dbc8847c8ff8a15f",
+        "sfizz_log_sha256": "9c6076ccb88fdd5fea9896cb032e34bb29609c3541ab5be790cf902ef71a4fcd",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "downbeat reinforcement"
+    },
+    {
+      "arrangement": {
+        "end_tick": 9216,
+        "max_simultaneous_notes": 2,
+        "meter": "4/4",
+        "note_on_count": 8,
+        "tempo_bpm": 96,
+        "velocity_range": [
+          51,
+          81
+        ]
+      },
+      "arrangement_note": "Mapped cymbal swells and grouped section-edge impacts remain restrained accents.",
+      "exposed_solo": false,
+      "instrument_family": "idiophone",
+      "instrument_id": "cymbal-swell-accent",
+      "license_gate": {
+        "instrument_family": "idiophone",
+        "library_name": "VCSL",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VCSL/tree/sfz"
+      },
+      "metrics": {
+        "crest_db": 20.057547,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -11.889391,
+        "rms_dbfs": -31.946937,
+        "side_to_mid_db": -7.463048
+      },
+      "mix": {
+        "pan": 0.14,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 7.280333,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 1.42,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.42
+        },
+        "stereo_width": 1.42,
+        "target_rms_dbfs": -32.0
+      },
+      "render_evidence": {
+        "midi_sha256": "e3a0fbcf9ccb38c44953a443d2a6f073dda5ba98529b1a0ac52c811929180fd4",
+        "sfizz_log_sha256": "1c7c1f6d49d9789f064be4f810156ca62c33be87be2a7423717c0affce719347",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "phrase lift and section edge"
+    }
+  ],
+  "structure": "4",
+  "style_preset": "epic-orchestral"
+}

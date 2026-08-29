@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch23-system-interaction-material-first-diagnostic-v1",
+  "purpose": "bounded_material_first_architecture_diagnostic",
+  "selection_rule": "five_predeclared_tone_first_vs_material_first_pairs_no_extension",
+  "automatic_analysis_sha256": "de8919a392be974ca8f76d5c973379edb4e0c04d646ec80430db254054963a3b",
+  "pair_count": 5,
+  "item_count": 10,
+  "pairs": [
+    {
+      "pair_id": "hover-architecture",
+      "label_zh": "悬停提示",
+      "variants": {
+        "A": {
+          "token": "hover-architecture-a",
+          "label_zh": "悬停提示 · 方案 A",
+          "expectation_zh": "极短、轻微的空气边缘和软触点；不应被高音调主导。",
+          "audio_path": "01-hover-A-tone-first.wav",
+          "audio_sha256": "db4fc3bd5705978c427a36a69804395f3dacefd7f9ac221db82e325e99855817",
+          "technical_passed": true
+        },
+        "B": {
+          "token": "hover-architecture-b",
+          "label_zh": "悬停提示 · 方案 B",
+          "expectation_zh": "极短、轻微的空气边缘和软触点；不应被高音调主导。",
+          "audio_path": "01-hover-B-material-first.wav",
+          "audio_sha256": "228f30cdc7bf03f67d6481f4824a92ea8fa0b4d0c30e6774efefab60711e978a",
+          "technical_passed": true
+        }
+      }
+    },
+    {
+      "pair_id": "select-architecture",
+      "label_zh": "按下选择",
+      "variants": {
+        "A": {
+          "token": "select-architecture-a",
+          "label_zh": "按下选择 · 方案 A",
+          "expectation_zh": "一次接触、按钮实体回馈和轻微回弹；应比悬停扎实。",
+          "audio_path": "02-select-A-tone-first.wav",
+          "audio_sha256": "7184304addfc82a571ec7ce4609be97ca012908b2cf573a80e2206c8f5d837f2",
+          "technical_passed": true
+        },
+        "B": {
+          "token": "select-architecture-b",
+          "label_zh": "按下选择 · 方案 B",
+          "expectation_zh": "一次接触、按钮实体回馈和轻微回弹；应比悬停扎实。",
+          "audio_path": "02-select-B-material-first.wav",
+          "audio_sha256": "10e2208a1849c8a03c116b569da02ed1620255cfa8d188bb2c011f1f14ad6b2b",
+          "technical_passed": true
+        }
+      }
+    },
+    {
+      "pair_id": "progress_tick-architecture",
+      "label_zh": "进度步进",
+      "variants": {
+        "A": {
+          "token": "progress_tick-architecture-a",
+          "label_zh": "进度步进 · 方案 A",
+          "expectation_zh": "一次进度向前移动：应能听到移动过程和落位，不能过短过轻。",
+          "audio_path": "03-progress_tick-A-tone-first.wav",
+          "audio_sha256": "34fba8c23032d84df7a0e8edff69a467fa886210e009c81ea820239b82916259",
+          "technical_passed": true
+        },
+        "B": {
+          "token": "progress_tick-architecture-b",
+          "label_zh": "进度步进 · 方案 B",
+          "expectation_zh": "一次进度向前移动：应能听到移动过程和落位，不能过短过轻。",
+          "audio_path": "03-progress_tick-B-material-first.wav",
+          "audio_sha256": "4aa953e910424d73e4d35ccc6d3418b412be9d811b39f5e8c455c34f5bf917a2",
+          "technical_passed": true
+        }
+      }
+    },
+    {
+      "pair_id": "toggle_on-architecture",
+      "label_zh": "开关开启",
+      "variants": {
+        "A": {
+          "token": "toggle_on-architecture-a",
+          "label_zh": "开关开启 · 方案 A",
+          "expectation_zh": "触点、机构移动和锁止形成一次开启；质感不能只是廉价双音。",
+          "audio_path": "04-toggle_on-A-tone-first.wav",
+          "audio_sha256": "37f5137abd0b694f7d20187921d58f750b3d562a512e6b6c22d1fd75775d2306",
+          "technical_passed": true
+        },
+        "B": {
+          "token": "toggle_on-architecture-b",
+          "label_zh": "开关开启 · 方案 B",
+          "expectation_zh": "触点、机构移动和锁止形成一次开启；质感不能只是廉价双音。",
+          "audio_path": "04-toggle_on-B-material-first.wav",
+          "audio_sha256": "05f9ae91b8ddc3bb1333198f27e3024d220d197fe8f66eb0642de1fd88985585",
+          "technical_passed": true
+        }
+      }
+    },
+    {
+      "pair_id": "notification-architecture",
+      "label_zh": "普通通知",
+      "variants": {
+        "A": {
+          "token": "notification-architecture-a",
+          "label_zh": "普通通知 · 方案 A",
+          "expectation_zh": "通知含义清楚、音区适中、阻尼舒适，不应刺耳。",
+          "audio_path": "05-notification-A-tone-first.wav",
+          "audio_sha256": "2f4f6b4aebb7720f2bdd54e2af2a5918de970d9c8996096016127cc2c53861ad",
+          "technical_passed": true
+        },
+        "B": {
+          "token": "notification-architecture-b",
+          "label_zh": "普通通知 · 方案 B",
+          "expectation_zh": "通知含义清楚、音区适中、阻尼舒适，不应刺耳。",
+          "audio_path": "05-notification-B-material-first.wav",
+          "audio_sha256": "f7693801400fc30f9693d995c17c026c386556a3855a3d4d6916fed2af07f8c8",
+          "technical_passed": true
+        }
+      }
+    }
+  ],
+  "human_review_complete": false,
+  "qualification_granted": false
+}

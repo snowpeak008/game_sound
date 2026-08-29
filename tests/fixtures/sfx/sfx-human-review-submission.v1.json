@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0.0",
+  "reviewId": "human-review-fixture-01",
+  "revision": 1,
+  "reviewerKind": "human",
+  "reviewerId": "reviewer-fixture-01",
+  "packageId": "sfx-review-package-111111111111111111111111",
+  "packageSha256": "1111111111111111111111111111111111111111111111111111111111111111",
+  "slotId": "slot-33333333333333333333",
+  "candidateFingerprintSha256": "6666666666666666666666666666666666666666666666666666666666666666",
+  "variantASha256": "4444444444444444444444444444444444444444444444444444444444444444",
+  "variantBSha256": "5555555555555555555555555555555555555555555555555555555555555555",
+  "recognizableEvent": true,
+  "matchesDesignSpec": true,
+  "pleasantAndSafe": true,
+  "usableAsLayer": true,
+  "usableAsFinishedEffect": true,
+  "commercialReadiness": "commercial_candidate",
+  "preferredVariant": "a",
+  "rejectionCodes": [],
+  "notes": "Human-only canonical contract fixture.",
+  "supersedesReviewSha256": null
+}

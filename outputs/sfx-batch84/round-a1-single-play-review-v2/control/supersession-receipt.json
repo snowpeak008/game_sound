@@ -1,0 +1,10 @@
+{
+  "audioRegenerated": false,
+  "blindOrderChanged": false,
+  "contract": "timbre_model_generated_sfx_review_supersession_v1",
+  "reason": "user_authorized_single_play_only",
+  "replacementProtocolId": "single_play_only_v1",
+  "replacementRequiredPlayCountPerItem": 1,
+  "supersededDeliveryManifestRawSha256": "295f7dc247507595de252ea827dcd623708724bc0302df0288cd5271a63099c7",
+  "supersededResponseCount": 0
+}

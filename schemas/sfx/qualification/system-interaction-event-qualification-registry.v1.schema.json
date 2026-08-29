@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/qualification/system-interaction-event-qualification-registry.v1.schema.json",
+  "title": "System Interaction Event Qualification Registry V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "registry_id", "events", "machine_scores_can_promote", "qualification_granted_for_experimental_events"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "registry_id": { "const": "system-interaction-event-qualification-registry-v1" },
+    "events": {
+      "type": "array",
+      "minItems": 14,
+      "maxItems": 14,
+      "prefixItems": [
+        { "$ref": "#/$defs/confirm" },
+        { "$ref": "#/$defs/error" },
+        { "$ref": "#/$defs/warning" },
+        { "$ref": "#/$defs/notification" },
+        { "$ref": "#/$defs/hover" },
+        { "$ref": "#/$defs/select" },
+        { "$ref": "#/$defs/toggle_on" },
+        { "$ref": "#/$defs/toggle_off" },
+        { "$ref": "#/$defs/panel_open" },
+        { "$ref": "#/$defs/panel_close" },
+        { "$ref": "#/$defs/progress_tick" },
+        { "$ref": "#/$defs/delete_commit" },
+        { "$ref": "#/$defs/denied" },
+        { "$ref": "#/$defs/achievement" }
+      ],
+      "items": false
+    },
+    "machine_scores_can_promote": { "const": false },
+    "qualification_granted_for_experimental_events": { "const": false }
+  },
+  "$defs": {
+    "production": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event_id", "status", "reason"],
+      "properties": {
+        "event_id": { "type": "string" },
+        "status": { "const": "production_ready" },
+        "reason": { "const": "batch16_human_approved" }
+      }
+    },
+    "experimental": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event_id", "status", "reason"],
+      "properties": {
+        "event_id": { "type": "string" },
+        "status": { "const": "experimental_unqualified" },
+        "reason": { "const": "expanded_event_not_promoted" }
+      }
+    },
+    "confirm": { "allOf": [{ "$ref": "#/$defs/production" }, { "type": "object", "properties": { "event_id": { "const": "confirm" } } }] },
+    "error": { "allOf": [{ "$ref": "#/$defs/production" }, { "type": "object", "properties": { "event_id": { "const": "error" } } }] },
+    "warning": { "allOf": [{ "$ref": "#/$defs/production" }, { "type": "object", "properties": { "event_id": { "const": "warning" } } }] },
+    "notification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event_id", "status", "reason"],
+      "properties": {
+        "event_id": { "const": "notification" },
+        "status": { "const": "production_revalidation_blocked" },
+        "reason": { "const": "human_timbre_comfort_below_threshold" }
+      }
+    },
+    "hover": { "allOf": [{ "$ref": "#/$defs/experimental" }, { "type": "object", "properties": { "event_id": { "const": "hover" } } }] },
+    "select": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event_id", "status", "reason"],
+      "properties": {
+        "event_id": { "const": "select" },
+        "status": { "const": "experimental_unqualified" },
+        "reason": { "const": "human_semantic_unstable" }
+      }
+    },
+    "toggle_on": { "allOf": [{ "$ref": "#/$defs/experimental" }, { "type": "object", "properties": { "event_id": { "const": "toggle_on" } } }] },
+    "toggle_off": { "allOf": [{ "$ref": "#/$defs/experimental" }, { "type": "object", "properties": { "event_id": { "const": "toggle_off" } } }] },
+    "panel_open": { "allOf": [{ "$ref": "#/$defs/experimental" }, { "type": "object", "properties": { "event_id": { "const": "panel_open" } } }] },
+    "panel_close": { "allOf": [{ "$ref": "#/$defs/experimental" }, { "type": "object", "properties": { "event_id": { "const": "panel_close" } } }] },
+    "progress_tick": { "allOf": [{ "$ref": "#/$defs/experimental" }, { "type": "object", "properties": { "event_id": { "const": "progress_tick" } } }] },
+    "delete_commit": { "allOf": [{ "$ref": "#/$defs/experimental" }, { "type": "object", "properties": { "event_id": { "const": "delete_commit" } } }] },
+    "denied": { "allOf": [{ "$ref": "#/$defs/experimental" }, { "type": "object", "properties": { "event_id": { "const": "denied" } } }] },
+    "achievement": { "allOf": [{ "$ref": "#/$defs/experimental" }, { "type": "object", "properties": { "event_id": { "const": "achievement" } } }] }
+  }
+}

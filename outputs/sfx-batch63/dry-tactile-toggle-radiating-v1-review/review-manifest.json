@@ -1,0 +1,31 @@
+{
+  "accepted_anchor_wav_sha256": "cf780365b3b37917165556fb9eb75367b261a0202fcf609de053e3917cada44b",
+  "anchor_event_id": "item_docked",
+  "causal_phase_legibility_passed": true,
+  "causal_radiation_passed": true,
+  "human_review_complete": false,
+  "internal_stable_quality_granted": false,
+  "items": [
+    {
+      "candidate_event_id": "toggle_engaged",
+      "candidate_score_sha256": "0765891b8fb43ee076a58d6da4ca5fabd4d596eb7f44646a48f61b1da0e34ec9",
+      "candidate_wav_sha256": "c29be386fa4d7e37c8b433a35b5c03b3268714f16e19b8d15ff22b2ba323e0d8",
+      "preflight_receipt_sha256": "02440783a58d50650dfaa0470d27b5fb2a602e8b3455347b5aee6aef0d863014",
+      "slot_id": "candidate_01"
+    }
+  ],
+  "machine_preflight_passed": true,
+  "package_id": "system_review_2c8154dbf6ba4443",
+  "production_reachable": false,
+  "production_target": {
+    "eventId": "toggle_on",
+    "styleId": "mechanical_tactile--balanced"
+  },
+  "purpose": "system_interaction_candidate_human_review",
+  "repair_basis": "BATCH63-system-interaction-radiation-gate-and-renderer-repair-report.md",
+  "research_basis": "BATCH62-dry-tactile-toggle-physical-event-research.md",
+  "review_contract": "system_interaction_candidate_v1",
+  "review_pack_allowed": true,
+  "schema_version": "1.0.0",
+  "theme_id": "dry_tactile"
+}

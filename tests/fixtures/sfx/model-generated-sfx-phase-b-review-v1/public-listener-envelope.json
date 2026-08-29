@@ -1,0 +1,74 @@
+{
+  "contract": "timbre_model_generated_sfx_review_public_envelope_v1",
+  "reviewSessionId": "review_session_batch81_fixture",
+  "benchmarkManifestSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "scopeId": "ui_system_interaction",
+  "publicEnvelopeId": "public_envelope_batch81_fixture",
+  "orderPlanCommitmentSha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+  "items": [
+    {
+      "order": 1,
+      "blindItemId": "blind_item_left",
+      "benchmarkId": "ui_select_porcelain_v1",
+      "taskId": "select",
+      "targetMaterialIds": ["glazed_porcelain", "internal_felt_damping"],
+      "successCriteria": [
+        "A single light contact makes the selected state immediately clear.",
+        "The short ending remains comfortable across repeated playback."
+      ],
+      "servedWavSha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "auditionArtifactStage": "delivery_final",
+      "audioDurationMs": 220,
+      "playbackProtocol": {
+        "singlePlayCount": 1,
+        "requiredRepeatCount": 8,
+        "repeatIntervalFormula": "max_duration_plus_200_700",
+        "repeatIntervalMs": 700,
+        "onsetToleranceMs": 25,
+        "extraDiagnosticRoundsMax": 2,
+        "digitalGain": 1
+      }
+    },
+    {
+      "order": 2,
+      "blindItemId": "blind_item_right",
+      "benchmarkId": "ui_select_porcelain_v1",
+      "taskId": "select",
+      "targetMaterialIds": ["glazed_porcelain", "internal_felt_damping"],
+      "successCriteria": [
+        "A single light contact makes the selected state immediately clear.",
+        "The short ending remains comfortable across repeated playback."
+      ],
+      "servedWavSha256": "2222222222222222222222222222222222222222222222222222222222222222",
+      "auditionArtifactStage": "delivery_final",
+      "audioDurationMs": 220,
+      "playbackProtocol": {
+        "singlePlayCount": 1,
+        "requiredRepeatCount": 8,
+        "repeatIntervalFormula": "max_duration_plus_200_700",
+        "repeatIntervalMs": 700,
+        "onsetToleranceMs": 25,
+        "extraDiagnosticRoundsMax": 2,
+        "digitalGain": 1
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "blindPairId": "blind_pair_01",
+      "leftBlindItemId": "blind_item_left",
+      "rightBlindItemId": "blind_item_right",
+      "leftLevelMatchedWavSha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "rightLevelMatchedWavSha256": "3333333333333333333333333333333333333333333333333333333333333333",
+      "levelMatchTransformReceiptSha256": "43b4e51005e7765ea6260c0f62f5a972df7f7763b68ce452768a050339af5178"
+    }
+  ],
+  "humanReviewComplete": false,
+  "authority": {
+    "generationAuthorized": false,
+    "trainingAuthorized": false,
+    "qualificationGranted": false,
+    "productionReachable": false,
+    "productionReady": false
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/sfx-technical-qa-policy.v1.schema.json",
+  "title": "Timbre SFX technical QA policy v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion", "policyId", "sampleRateHz", "sampleWidthBits", "allowedChannels",
+    "durationToleranceMs", "nearSilenceRmsDbfsMilli", "maximumClippedSampleRatioPpm",
+    "minimumPeakDbfsMilli", "maximumPeakDbfsMilli", "minimumLoudnessDbfsMilli",
+    "maximumLoudnessDbfsMilli", "oneShotTailRmsDbfsMilli", "loopBoundaryRmsDbfsMilli",
+    "loopEnergyDriftDbMilli", "duplicateFingerprintBlocks"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "policyId": { "$ref": "#/$defs/id" },
+    "sampleRateHz": { "const": 48000 },
+    "sampleWidthBits": { "const": 24 },
+    "allowedChannels": { "const": [1, 2] },
+    "durationToleranceMs": { "type": "integer", "minimum": 0, "maximum": 2000 },
+    "nearSilenceRmsDbfsMilli": { "$ref": "#/$defs/db" },
+    "maximumClippedSampleRatioPpm": { "type": "integer", "minimum": 0, "maximum": 1000000 },
+    "minimumPeakDbfsMilli": { "$ref": "#/$defs/db" },
+    "maximumPeakDbfsMilli": { "$ref": "#/$defs/db" },
+    "minimumLoudnessDbfsMilli": { "$ref": "#/$defs/db" },
+    "maximumLoudnessDbfsMilli": { "$ref": "#/$defs/db" },
+    "oneShotTailRmsDbfsMilli": { "$ref": "#/$defs/db" },
+    "loopBoundaryRmsDbfsMilli": { "$ref": "#/$defs/db" },
+    "loopEnergyDriftDbMilli": { "$ref": "#/$defs/db" },
+    "duplicateFingerprintBlocks": { "type": "integer", "minimum": 1, "maximum": 256 }
+  },
+  "$defs": {
+    "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$" },
+    "db": { "type": "integer", "minimum": -120000, "maximum": 12000 }
+  }
+}

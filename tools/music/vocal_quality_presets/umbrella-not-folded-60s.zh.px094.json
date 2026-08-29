@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "umbrella-not-folded-60s-zh",
+  "title": "伞还没收",
+  "duration_seconds": 60,
+  "seed_candidates": [2026073111, 2026073112, 2026073113],
+  "bpm": 70,
+  "keyscale": "A minor",
+  "timesignature": "4",
+  "vocal_language": "zh",
+  "instrumental": false,
+  "content_source": "claude_authored",
+  "lyrics_file": "tools/music/lyrics_input/love-after-separation-60s-zh.optimized.txt",
+  "caption": "60-second Mandarin breakup ballad titled 伞还没收. Slow 70 BPM in A minor. Piano-led arrangement with soft strings and a faint ambient pad. Female Chinese lead vocal: restrained breathy verse, then a stronger chorus with a choked, tearful emotional edge while staying intelligible. Intimate close vocal, spacious dynamics, sad and vulnerable, no cheerful mood, no aggressive drums, no distorted noise, no muddy ambience."
+}

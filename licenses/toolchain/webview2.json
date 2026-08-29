@@ -1,0 +1,9 @@
+{
+  "component": "Microsoft Edge WebView2 Runtime 150.0.4078.48",
+  "use": "system-provided desktop runtime during development",
+  "distribution": false,
+  "license_summary": ["Microsoft WebView2 Runtime terms"],
+  "evidence_url": "https://developer.microsoft.com/microsoft-edge/webview2/",
+  "status": "approved_for_development",
+  "release_review_required": true
+}

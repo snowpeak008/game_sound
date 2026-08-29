@@ -1,0 +1,24 @@
+{
+  "component": "FFmpeg n8.1.2-22-g94138f6973-20260710 BtbN win64-lgpl-shared build",
+  "use": "local audio inspection and rendering runtime",
+  "distribution": "planned_as_replaceable_shared_binaries",
+  "variant": "lgpl-shared",
+  "build_flags": {
+    "required": ["--enable-shared", "--disable-static", "--disable-libx264", "--disable-libx265", "--disable-libfdk-aac"],
+    "forbidden": ["--enable-gpl", "--enable-nonfree"]
+  },
+  "license_summary": [
+    "Archive provides GNU Lesser General Public License version 3 text",
+    "FFmpeg and bundled third-party notices require final release review"
+  ],
+  "evidence_url": "https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-07-10-13-44",
+  "archive_sha256": "cd39114d50ad2d17d892571d896f67fbe8b25333958682430f095eeffbb58598",
+  "status": "approved_for_development",
+  "release_review_required": true,
+  "release_obligations": [
+    "keep shared DLLs replaceable and separate from proprietary application code",
+    "ship applicable license and notices",
+    "provide the required corresponding source or durable written/source offer for the exact build",
+    "retain exact build configuration and archive hash"
+  ]
+}

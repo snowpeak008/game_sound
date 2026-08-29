@@ -1,0 +1,264 @@
+{
+  "authority": {
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false
+  },
+  "contract": "timbre_model_generated_sfx_review_post_reveal_v1",
+  "derivedItemOutcomes": [
+    {
+      "blindItemId": "blind_ui_01",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_02",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_03",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_04",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_05",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_06",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_07",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_08",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_09",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_10",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_11",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    }
+  ],
+  "generatedAfterHumanResponse": true,
+  "humanResponseCanonicalSha256": "6405059e43bbe1f30498619b434c0e3c79620d977099cd118e9ac6e858af1140",
+  "humanResponseRawSha256": "ef09eb4697705f6392390b0369ac3c80eece23e0a9ddd11c94d81f4923b30156",
+  "itemMappings": [
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_round_b_medium_select_t4",
+      "blindItemId": "blind_ui_01",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_round_b_medium_select_t3",
+      "blindItemId": "blind_ui_02",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_round_b_medium_select_t5",
+      "blindItemId": "blind_ui_03",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_round_b_medium_dismiss_t3",
+      "blindItemId": "blind_ui_04",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_round_b_medium_dismiss_t5",
+      "blindItemId": "blind_ui_05",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_round_b_medium_confirm_t3",
+      "blindItemId": "blind_ui_06",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_round_b_medium_confirm_t5",
+      "blindItemId": "blind_ui_07",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_round_b_medium_confirm_t4",
+      "blindItemId": "blind_ui_08",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_round_b_medium_error_t5",
+      "blindItemId": "blind_ui_09",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_round_b_medium_error_t3",
+      "blindItemId": "blind_ui_10",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_round_b_medium_error_t4",
+      "blindItemId": "blind_ui_11",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    }
+  ],
+  "outerPackageCanonicalSha256": "dfb3e07e31b36ef82e1d747d9de303220ccb305c33b963a2d2518bb511c3f601",
+  "pairAdjudications": [],
+  "revealReceiptId": "post_review_reveal_batch86_ui_round_b_v1",
+  "revealedControlCanonicalSha256": "36da0d3f3a490c75c7ec70aee684d6b27a86d8184f6fdf8e26c273279295e87b",
+  "revealedControlRawSha256": "ba6da6984b4a23f12ef63b19f6982031cc6cdfaa012c13f89394506fe97c1d1c",
+  "reviewSessionId": "review_round_b_ui_batch86_manual_replay_v1",
+  "sealedControlRawCommitmentSha256": "ba6da6984b4a23f12ef63b19f6982031cc6cdfaa012c13f89394506fe97c1d1c"
+}

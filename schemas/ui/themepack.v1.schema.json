@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/ui/themepack.v1.schema.json",
+  "title": "ThemePack v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema.version", "theme.id", "theme.name", "theme.mode", "tokens"],
+  "properties": {
+    "schema.version": {
+      "const": 1
+    },
+    "theme.id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{2,63}$"
+    },
+    "theme.name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "theme.mode": {
+      "type": "string",
+      "enum": ["dark", "light", "high-contrast"]
+    },
+    "tokens": {
+      "type": "object",
+      "required": [
+        "surface.canvas",
+        "surface.panel",
+        "surface.raised",
+        "surface.border",
+        "text.primary",
+        "text.secondary",
+        "text.muted",
+        "accent.primary",
+        "accent.soft",
+        "status.safe",
+        "focus.ring",
+        "waveform.primary",
+        "meter.safe"
+      ],
+      "properties": {
+        "surface.canvas": {
+          "$ref": "#/$defs/color"
+        },
+        "surface.panel": {
+          "$ref": "#/$defs/color"
+        },
+        "surface.raised": {
+          "$ref": "#/$defs/color"
+        },
+        "surface.border": {
+          "$ref": "#/$defs/color"
+        },
+        "text.primary": {
+          "$ref": "#/$defs/color"
+        },
+        "text.secondary": {
+          "$ref": "#/$defs/color"
+        },
+        "text.muted": {
+          "$ref": "#/$defs/color"
+        },
+        "accent.primary": {
+          "$ref": "#/$defs/color"
+        },
+        "accent.soft": {
+          "$ref": "#/$defs/color"
+        },
+        "status.safe": {
+          "$ref": "#/$defs/color"
+        },
+        "focus.ring": {
+          "$ref": "#/$defs/color"
+        },
+        "waveform.primary": {
+          "$ref": "#/$defs/color"
+        },
+        "meter.safe": {
+          "$ref": "#/$defs/color"
+        }
+      },
+      "propertyNames": {
+        "pattern": "^(surface|text|accent|status|focus|waveform|meter)\\.[a-z][a-z0-9-]*$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/color"
+      }
+    }
+  },
+  "$defs": {
+    "color": {
+      "type": "string",
+      "pattern": "^#(?:[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$"
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "algorithmId": "task_order_nonce_trial_order_v1",
+  "contract": "timbre_model_generated_sfx_round_b_balance_plan_v1",
+  "entries": [
+    {
+      "blindItemId": "blind_magic_01",
+      "order": 1,
+      "slotId": "slot_round_b_medium_charge_release_impact_t3",
+      "taskId": "charge_release_impact"
+    },
+    {
+      "blindItemId": "blind_magic_02",
+      "order": 2,
+      "slotId": "slot_round_b_medium_charge_release_impact_t5",
+      "taskId": "charge_release_impact"
+    },
+    {
+      "blindItemId": "blind_magic_03",
+      "order": 3,
+      "slotId": "slot_round_b_medium_charge_release_impact_t4",
+      "taskId": "charge_release_impact"
+    },
+    {
+      "blindItemId": "blind_magic_04",
+      "order": 4,
+      "slotId": "slot_round_b_medium_launch_travel_impact_t4",
+      "taskId": "launch_travel_impact"
+    },
+    {
+      "blindItemId": "blind_magic_05",
+      "order": 5,
+      "slotId": "slot_round_b_medium_launch_travel_impact_t3",
+      "taskId": "launch_travel_impact"
+    },
+    {
+      "blindItemId": "blind_magic_06",
+      "order": 6,
+      "slotId": "slot_round_b_medium_launch_travel_impact_t5",
+      "taskId": "launch_travel_impact"
+    },
+    {
+      "blindItemId": "blind_magic_07",
+      "order": 7,
+      "slotId": "slot_round_b_medium_activation_sustain_collapse_t4",
+      "taskId": "activation_sustain_collapse"
+    },
+    {
+      "blindItemId": "blind_magic_08",
+      "order": 8,
+      "slotId": "slot_round_b_medium_activation_sustain_collapse_t3",
+      "taskId": "activation_sustain_collapse"
+    },
+    {
+      "blindItemId": "blind_magic_09",
+      "order": 9,
+      "slotId": "slot_round_b_medium_activation_sustain_collapse_t5",
+      "taskId": "activation_sustain_collapse"
+    },
+    {
+      "blindItemId": "blind_magic_10",
+      "order": 10,
+      "slotId": "slot_round_b_medium_summon_materialize_decay_t4",
+      "taskId": "summon_materialize_decay"
+    },
+    {
+      "blindItemId": "blind_magic_11",
+      "order": 11,
+      "slotId": "slot_round_b_medium_summon_materialize_decay_t5",
+      "taskId": "summon_materialize_decay"
+    },
+    {
+      "blindItemId": "blind_magic_12",
+      "order": 12,
+      "slotId": "slot_round_b_medium_summon_materialize_decay_t3",
+      "taskId": "summon_materialize_decay"
+    }
+  ],
+  "reviewSessionId": "review_round_b_magic_batch86_manual_replay_v1"
+}

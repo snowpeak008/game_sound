@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "sfx-system-interaction-style-matrix-v1",
+  "renderer_version": "procedural-system-interaction-renderer-v2",
+  "sample_rate_hz": 48000,
+  "channels": 2,
+  "sample_width_bits": 24,
+  "target_peak_dbfs": -8.0,
+  "expected_trial_count": 12,
+  "allow_variants": false,
+  "styles": [
+    {
+      "style_id": "soft_round",
+      "label_zh": "柔和圆润",
+      "pitch_scale_milli": 940,
+      "second_harmonic_milli": 40,
+      "third_harmonic_milli": 0
+    },
+    {
+      "style_id": "neutral_clear",
+      "label_zh": "中性清晰",
+      "pitch_scale_milli": 1000,
+      "second_harmonic_milli": 130,
+      "third_harmonic_milli": 25
+    },
+    {
+      "style_id": "crystal_tech",
+      "label_zh": "科技晶亮",
+      "pitch_scale_milli": 1080,
+      "second_harmonic_milli": 260,
+      "third_harmonic_milli": 80
+    }
+  ],
+  "events": [
+    {
+      "event_id": "confirm",
+      "label_zh": "确认成功",
+      "semantic_pattern": "rising_pair",
+      "target_ms": 650,
+      "pulses": [
+        {"start_ms": 70, "duration_ms": 150, "frequency_start_hz": 523.25, "frequency_end_hz": 523.25, "amplitude_milli": 560},
+        {"start_ms": 285, "duration_ms": 185, "frequency_start_hz": 659.25, "frequency_end_hz": 659.25, "amplitude_milli": 540}
+      ]
+    },
+    {
+      "event_id": "error",
+      "label_zh": "操作错误",
+      "semantic_pattern": "falling_pair",
+      "target_ms": 700,
+      "pulses": [
+        {"start_ms": 65, "duration_ms": 155, "frequency_start_hz": 440.0, "frequency_end_hz": 392.0, "amplitude_milli": 555},
+        {"start_ms": 300, "duration_ms": 180, "frequency_start_hz": 392.0, "frequency_end_hz": 329.63, "amplitude_milli": 575}
+      ]
+    },
+    {
+      "event_id": "warning",
+      "label_zh": "系统警告",
+      "semantic_pattern": "even_triple_warning",
+      "target_ms": 900,
+      "pulses": [
+        {"start_ms": 60, "duration_ms": 125, "frequency_start_hz": 349.23, "frequency_end_hz": 329.63, "amplitude_milli": 520},
+        {"start_ms": 295, "duration_ms": 125, "frequency_start_hz": 349.23, "frequency_end_hz": 329.63, "amplitude_milli": 520},
+        {"start_ms": 530, "duration_ms": 145, "frequency_start_hz": 349.23, "frequency_end_hz": 293.66, "amplitude_milli": 550}
+      ]
+    },
+    {
+      "event_id": "notification",
+      "label_zh": "普通通知",
+      "semantic_pattern": "single_gentle_chime",
+      "target_ms": 600,
+      "pulses": [
+        {"start_ms": 75, "duration_ms": 280, "frequency_start_hz": 587.33, "frequency_end_hz": 659.25, "amplitude_milli": 540}
+      ]
+    }
+  ],
+  "human_review_complete": false,
+  "style_standard_granted": false
+}

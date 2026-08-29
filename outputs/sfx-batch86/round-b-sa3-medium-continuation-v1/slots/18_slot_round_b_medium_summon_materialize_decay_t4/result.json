@@ -1,0 +1,88 @@
+{
+  "attemptId": "attempt_round_b_medium_summon_materialize_decay_t4",
+  "auditionArtifactStage": "delivery_final",
+  "authority": {
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false
+  },
+  "contract": "timbre_model_generated_sfx_result_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_medium_post_trained",
+    "roundId": "round_b",
+    "taskId": "summon_materialize_decay",
+    "trialIndex": 4
+  },
+  "durationMs": 3000,
+  "modelIdentity": {
+    "adapterId": null,
+    "adapterSha256": null,
+    "checkpointRole": "post_trained",
+    "modelId": "sa3_medium_post_trained",
+    "revision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+    "textEncoderSha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3",
+    "weightsSha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5"
+  },
+  "requestClosureSha256": "e8d4b9845d0eff9f8f409c1fc94f22885de8d7c1cb10af5f4be4241cc80f5748",
+  "requestFingerprint": "c3b38f84aec7e7bbf646d9925d65badda8f979d4fc93cd403300ccae7895dfb8",
+  "resultId": "result_round_b_medium_summon_materialize_decay",
+  "runtimeClosureSha256": "4ff514fc3cbc921927c8834313dbf30f9431b75dbe1fe0c7934913ae7d5f7815",
+  "runtimeIdentity": {
+    "closureSha256": "4ff514fc3cbc921927c8834313dbf30f9431b75dbe1fe0c7934913ae7d5f7815",
+    "runtimeId": "stable_audio_3_round_b_adapter_v1",
+    "sourceRevision": "9ae61a0ae72fb22c80caf00378c61882fff25921"
+  },
+  "sampler": {
+    "cfgScale": 1,
+    "durationPaddingMs": 6000,
+    "hiddenDefaultsSha256": "26f8a2f07a50b84d917b45931cfd6b16c66d904f37d57f7d23c26984ea445948",
+    "name": "pingpong",
+    "steps": 8
+  },
+  "seed": 237532796,
+  "semanticAndQualityNotMachineProven": true,
+  "stages": [
+    {
+      "bitsPerSample": 24,
+      "bytes": 793844,
+      "channels": 2,
+      "encoding": "pcm_s24le",
+      "frames": 132300,
+      "sampleRateHz": 44100,
+      "sha256": "35e0de4a3edad91f007df0d1e8404a7cea7ab9897caa1e9290583daff77cbf8a",
+      "stage": "model_native_raw"
+    },
+    {
+      "bitsPerSample": 24,
+      "bytes": 864044,
+      "channels": 2,
+      "encoding": "pcm_s24le",
+      "frames": 144000,
+      "sampleRateHz": 48000,
+      "sha256": "3941cae16b187132a65c6865a37615ad0e2a4409bebd2989dc460fd83af2cff7",
+      "stage": "delivery_input_48000"
+    },
+    {
+      "bitsPerSample": 24,
+      "bytes": 864044,
+      "channels": 2,
+      "encoding": "pcm_s24le",
+      "frames": 144000,
+      "sampleRateHz": 48000,
+      "sha256": "b4b601113949a40647c603b0bf3dac876c8abb1c16585a291802c9a6fdc56d71",
+      "stage": "delivery_final"
+    }
+  ],
+  "status": "technical_complete",
+  "technicalAudit": {
+    "errorCodes": [],
+    "passed": true
+  },
+  "transformAudit": {
+    "attenuationOnly": true,
+    "deliveryTransformProfileSha256": "632a20c23d2d5d2638828babe76c7b9e27c6125af6fed5ff3b54f82e9e281826",
+    "forbiddenStructuralProcessingAbsent": true,
+    "resampleReceiptSha256": "b325d78eb9f2955b1383c5751000e6d6346714f45f18e48dd9b43d794c3fcef0",
+    "transformManifestSha256": "a7caeddf1607afe638ef1d9590c6f7770eb7d682c37e0229d17c0780c15ac379"
+  }
+}

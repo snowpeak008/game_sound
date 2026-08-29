@@ -1,0 +1,235 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/material-acquisition-pin-proposal/v1.json",
+  "title": "Timbre Material Acquisition Pin Proposal v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "proposal_id",
+    "wave_id",
+    "source_id",
+    "status",
+    "observed_at",
+    "registry",
+    "frozen_source",
+    "non_claims"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "proposal_id": { "$ref": "#/$defs/identifier" },
+    "wave_id": { "const": "pop-arrangement-wave01-cc0-github-release-v1" },
+    "source_id": { "$ref": "#/$defs/identifier" },
+    "status": { "enum": ["requires_independent_review", "blocked"] },
+    "observed_at": { "$ref": "#/$defs/timestamp" },
+    "registry": { "$ref": "#/$defs/registry" },
+    "frozen_source": { "$ref": "#/$defs/frozenSource" },
+    "release": { "$ref": "#/$defs/release" },
+    "archive": { "$ref": "#/$defs/archive" },
+    "inspection": { "$ref": "#/$defs/inspection" },
+    "block_stage": { "$ref": "#/$defs/blockStage" },
+    "block_reasons": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 12,
+      "items": { "$ref": "#/$defs/reason" },
+      "uniqueItems": true
+    },
+    "non_claims": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 8,
+      "items": { "type": "string", "minLength": 1, "maxLength": 240, "pattern": "^[^\\u0000-\\u001F\\u007F-\\u009F]+$" },
+      "uniqueItems": true
+    }
+  },
+  "oneOf": [
+    {
+      "required": ["release", "archive", "inspection"],
+      "properties": {
+        "status": { "const": "requires_independent_review" },
+        "release": {},
+        "archive": {},
+        "inspection": {},
+        "frozen_source": { "$ref": "#/$defs/resolvedFrozenSource" }
+      },
+      "allOf": [
+        {
+          "not": {
+            "type": "object",
+            "properties": { "block_stage": {} },
+            "required": ["block_stage"]
+          }
+        },
+        {
+          "not": {
+            "type": "object",
+            "properties": { "block_reasons": {} },
+            "required": ["block_reasons"]
+          }
+        }
+      ]
+    },
+    {
+      "required": ["block_stage", "block_reasons"],
+      "properties": {
+        "status": { "const": "blocked" },
+        "block_stage": {},
+        "block_reasons": {}
+      }
+    }
+  ],
+  "$defs": {
+    "identifier": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,95}$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "commit": { "type": "string", "pattern": "^[a-f0-9]{40}$" },
+    "timestamp": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\\.[0-9]{1,6})?Z$" },
+    "httpsUrl": { "type": "string", "maxLength": 2048, "pattern": "^https://[a-z0-9](?:[a-z0-9.-]{0,251}[a-z0-9])?(?::443)?/[^\\s?#]*(?:\\?[^\\s#]*)?$" },
+    "safeText": { "type": "string", "minLength": 1, "maxLength": 512, "pattern": "^[^\\u0000-\\u001F\\u007F-\\u009F]+$" },
+    "registry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["registry_id", "entry_sha256", "acquisition_state", "readiness", "pins_present"],
+      "properties": {
+        "registry_id": { "$ref": "#/$defs/identifier" },
+        "entry_sha256": { "$ref": "#/$defs/sha256" },
+        "acquisition_state": { "const": "not_acquired" },
+        "readiness": { "const": "inspection_only" },
+        "pins_present": { "const": false }
+      }
+    },
+    "frozenSource": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["owner", "repository", "release_tag", "commit_short_prefix", "expected_asset_name"],
+      "properties": {
+        "owner": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$" },
+        "repository": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$" },
+        "release_tag": { "type": "string", "minLength": 1, "maxLength": 96, "pattern": "^[A-Za-z0-9][A-Za-z0-9._.-]{0,95}$" },
+        "commit_short_prefix": { "type": "string", "pattern": "^[a-f0-9]{7,12}$" },
+        "resolved_commit_sha": { "$ref": "#/$defs/commit" },
+        "expected_asset_name": { "type": "string", "minLength": 5, "maxLength": 160, "pattern": "^[A-Za-z0-9][A-Za-z0-9._ -]{0,155}\\.zip$" }
+      }
+    },
+    "resolvedFrozenSource": {
+      "allOf": [
+        { "$ref": "#/$defs/frozenSource" },
+        {
+          "type": "object",
+          "properties": { "resolved_commit_sha": { "$ref": "#/$defs/commit" } },
+          "required": ["resolved_commit_sha"]
+        }
+      ]
+    },
+    "stableInitialUrlObservation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scheme", "host", "path", "exact_url_sha256", "query_present"],
+      "properties": {
+        "scheme": { "const": "https" },
+        "host": { "const": "github.com" },
+        "path": { "type": "string", "minLength": 1, "maxLength": 1800, "pattern": "^/[^\\s?#]*$" },
+        "exact_url_sha256": { "$ref": "#/$defs/sha256" },
+        "query_present": { "const": false }
+      }
+    },
+    "signedReleaseAssetUrlObservation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scheme", "host", "path", "exact_url_sha256", "query_present"],
+      "properties": {
+        "scheme": { "const": "https" },
+        "host": { "const": "release-assets.githubusercontent.com" },
+        "path": { "type": "string", "pattern": "^/github-production-release-asset/[1-9][0-9]*/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$" },
+        "exact_url_sha256": { "$ref": "#/$defs/sha256" },
+        "query_present": { "const": true }
+      }
+    },
+    "release": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["release_id", "published_at", "asset_id", "asset_name", "asset_size", "asset_content_type", "initial_url", "redirect_chain", "final_url", "etag", "last_modified"],
+      "properties": {
+        "release_id": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+        "published_at": { "$ref": "#/$defs/timestamp" },
+        "asset_id": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+        "asset_name": { "type": "string", "minLength": 5, "maxLength": 160, "pattern": "^[A-Za-z0-9][A-Za-z0-9._ -]{0,155}\\.zip$" },
+        "asset_size": { "type": "integer", "minimum": 1, "maximum": 2147483647 },
+        "asset_content_type": { "enum": ["application/zip", "application/x-zip-compressed", "application/octet-stream"] },
+        "initial_url": { "$ref": "#/$defs/stableInitialUrlObservation" },
+        "redirect_chain": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "prefixItems": [
+            { "$ref": "#/$defs/stableInitialUrlObservation" },
+            { "$ref": "#/$defs/signedReleaseAssetUrlObservation" }
+          ]
+        },
+        "final_url": { "$ref": "#/$defs/signedReleaseAssetUrlObservation" },
+        "etag": { "type": ["string", "null"], "maxLength": 512, "pattern": "^[^\\u0000-\\u001F\\u007F-\\u009F]*$" },
+        "last_modified": { "type": ["string", "null"], "maxLength": 128, "pattern": "^[^\\u0000-\\u001F\\u007F-\\u009F]*$" }
+      }
+    },
+    "archive": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sha256", "bytes", "quarantine_locator", "partial_policy", "content_type", "content_length_verified"],
+      "properties": {
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "bytes": { "type": "integer", "minimum": 1, "maximum": 2147483647 },
+        "quarantine_locator": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,95}/[a-f0-9]{64}\\.zip$" },
+        "partial_policy": { "const": "retain-unresumable-partials-v1" },
+        "content_type": { "enum": ["application/zip", "application/x-zip-compressed", "application/octet-stream"] },
+        "content_length_verified": { "type": "boolean" }
+      }
+    },
+    "inspection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["entry_count", "compressed_bytes", "unpacked_bytes", "root_directory", "checks", "license", "sfz_file_count", "sample_file_count"],
+      "properties": {
+        "entry_count": { "type": "integer", "minimum": 1, "maximum": 100000 },
+        "compressed_bytes": { "type": "integer", "minimum": 0, "maximum": 2147483647 },
+        "unpacked_bytes": { "type": "integer", "minimum": 1, "maximum": 4294967295 },
+        "root_directory": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[^/\\\\:\\u0000-\\u001F\\u007F-\\u009F. ][^/\\\\:\\u0000-\\u001F\\u007F-\\u009F]{0,127}$" },
+        "checks": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["path", "link_and_special_file", "lfs_pointer", "extensions", "resource_limits"],
+          "properties": {
+            "path": { "const": "passed" },
+            "link_and_special_file": { "const": "passed" },
+            "lfs_pointer": { "const": "passed" },
+            "extensions": { "const": "passed" },
+            "resource_limits": { "const": "passed" }
+          }
+        },
+        "license": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["archive_path", "text_sha256", "utf8_status", "bytes", "cc0_text_evidence"],
+          "properties": {
+            "archive_path": { "type": "string", "minLength": 1, "maxLength": 240, "pattern": "^[^\\\\:\\u0000-\\u001F\\u007F-\\u009F]+$" },
+            "text_sha256": { "$ref": "#/$defs/sha256" },
+            "utf8_status": { "const": "strict_utf8_within_limit" },
+            "bytes": { "type": "integer", "minimum": 1, "maximum": 1048576 },
+            "cc0_text_evidence": { "const": "matched_required_terms_not_a_legal_approval" }
+          }
+        },
+        "sfz_file_count": { "type": "integer", "minimum": 1, "maximum": 100000 },
+        "sample_file_count": { "type": "integer", "minimum": 1, "maximum": 100000 }
+      }
+    },
+    "blockStage": { "enum": ["manifest", "metadata", "tag_resolution", "asset_selection", "download", "quarantine", "archive_inspection", "license", "proposal" ] },
+    "reason": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code", "field"],
+      "properties": {
+        "code": { "type": "string", "pattern": "^[A-Z0-9_]{3,96}$" },
+        "field": { "type": "string", "minLength": 1, "maxLength": 160, "pattern": "^[a-z0-9._/-]+$" }
+      }
+    }
+  }
+}

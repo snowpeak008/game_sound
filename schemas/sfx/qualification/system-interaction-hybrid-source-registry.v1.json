@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "registry_version": "system-interaction-hybrid-source-registry-v1",
+  "package": {
+    "package_id": "kenney-interface-sounds-1.0",
+    "official_page_url": "https://kenney.nl/assets/interface-sounds",
+    "official_download_url": "https://kenney.nl/media/pages/assets/interface-sounds/fa43c1dd4d-1677589452/kenney_interface-sounds.zip",
+    "declared_file_count": 100,
+    "license_id": "CC0-1.0",
+    "archive_sha256": "f2193d072726d6758a5f7871b2dcc54dcce0d5c35c6f0a62f92549b327c81232",
+    "license_file_sha256": "f7966c773bbed0eca6a9c75081c44a178b38eae112724dbb5fdfbd4192d118a9"
+  },
+  "progress_contexts": [
+    {"event_id":"progress_increment","description_zh":"确定进度条增加一个可见增量；短促、可重复、不表示完成","loop":false},
+    {"event_id":"workflow_step_advanced","description_zh":"向导或安装流程进入下一步骤；包含移动和落位","loop":false},
+    {"event_id":"background_working_loop","description_zh":"持续处理中；属于循环路径","loop":true},
+    {"event_id":"progress_complete","description_zh":"进度完成；复用确认或成就语法","loop":false}
+  ],
+  "selected_source_candidates": [
+    {"relative_path":"Audio/click_001.ogg","sha256":"ccfb7fa0cccdd9faec0eb16033c732b1e308d139d80f799161495d58f7adcdb9"},
+    {"relative_path":"Audio/click_002.ogg","sha256":"adcd1f4adc35f1b41bc1b5bbefeff7aa44f2f3f0d96d3199b544140c7c1e761c"},
+    {"relative_path":"Audio/select_001.ogg","sha256":"aec0c31ea934a35936ae0d2ab8fac8123c93aa5647f935853a58dbaf90278b7a"},
+    {"relative_path":"Audio/select_002.ogg","sha256":"4cc6ac5341b9b2c86fef80c347de028e9ab9f2e037586ac7d9fa59a403a1c012"},
+    {"relative_path":"Audio/select_003.ogg","sha256":"9a612fd2f513d52a296906b41071c990f75defe56be3bee60d2d4e2423b51b8b"},
+    {"relative_path":"Audio/select_004.ogg","sha256":"eb6cb435f3f2ab14f85f46a2bdd9073ec511d0f1f8d8c890c6636045703a5fd4"},
+    {"relative_path":"Audio/tick_001.ogg","sha256":"9d057b918024c787bbe6c00beed13a7ef72a3fa0c259add3cef36582792f4230"},
+    {"relative_path":"Audio/tick_002.ogg","sha256":"869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b"},
+    {"relative_path":"Audio/tick_004.ogg","sha256":"0253d5f7d8d2afbbc370eac2a4539bb844239f0c98343e516d376b137c06d27c"},
+    {"relative_path":"Audio/scroll_001.ogg","sha256":"320c6aafb2c7a503eae508dc443b72d7f7c0a317bfd16813157ed400cd04cf16"},
+    {"relative_path":"Audio/scroll_002.ogg","sha256":"6fbcda22bc45349c66f1ba4b56d6c211b12264e83667de4b9af1e4ffcef74be5"},
+    {"relative_path":"Audio/scroll_003.ogg","sha256":"c2fecaa6e37c73d7141d0bd303d1c2231428d97c19ce83d50236a56804818643"}
+  ],
+  "qualification_granted": false
+}

@@ -1,0 +1,65 @@
+{
+  "contract": "timbre_model_generated_sfx_single_anchor_codec_review_pack_v1",
+  "diagnosticManifestRawSha256": "6ecbffb541909f733dfb5db0bd509b5c04527324fb1659bce162c58ae09e3538",
+  "diagnosticPackageId": "sa3_codec_diagnostic_5f1a36d111e778fc",
+  "diagnosticPackageSha256": "5f1a36d111e778fce3c226cb8f70ba141ec2bac27ed94c9a3887165e7d4fb539",
+  "scopeId": "single_reviewed_ui_anchor_codec_diagnostic",
+  "anchorItemId": "dry_tactile--item_docked",
+  "playbackProtocol": {
+    "protocolId": "manual_single_play_replay_unbounded_v1",
+    "minimumCompletedPlayCountPerArtifact": 1,
+    "manualReplayAllowed": true,
+    "scheduledRepeatRequirement": false,
+    "digitalGain": 1
+  },
+  "artifacts": [
+    {
+      "order": 1,
+      "role": "source_original",
+      "label": "1 · 已通过人工验收的原声",
+      "authorityWavSha256": "cf780365b3b37917165556fb9eb75367b261a0202fcf609de053e3917cada44b",
+      "auditionFile": "source-original-48000.audition-pcm16.wav",
+      "auditionWavSha256": "d01e5bcdce36da3f55af476faf62373ecd53c18330f3032a5d3beecce56f7def",
+      "derivedBy": "signed_pcm24le_arithmetic_shift_right_8_to_pcm16le_v1"
+    },
+    {
+      "order": 2,
+      "role": "resample_only_control",
+      "label": "2 · 仅 48↔44.1 kHz 重采样对照",
+      "authorityWavSha256": "fda6e909b3b0dfd81147d8fc57e78086c8e96de4838616506a13217befd55ff8",
+      "auditionFile": "resample-control-48000.audition-pcm16.wav",
+      "auditionWavSha256": "32ab37bd44b44fee78a70cc2efbac77d3c68d31bac300568f1cc9c1349e0310b",
+      "derivedBy": "signed_pcm24le_arithmetic_shift_right_8_to_pcm16le_v1"
+    },
+    {
+      "order": 3,
+      "role": "codec_reconstruction",
+      "label": "3 · SA3 Medium codec 重建声",
+      "authorityWavSha256": "b7e4ae93788c7930e85695003b3baeebe1d49c75203629f4325dc37876913a0a",
+      "auditionFile": "codec-reconstruction-48000.audition-pcm16.wav",
+      "auditionWavSha256": "4335a00818e5f2fdb9e495c238e50438b5e65a1ed2e4a0c41c15d7952cde7f83",
+      "derivedBy": "signed_pcm24le_arithmetic_shift_right_8_to_pcm16le_v1"
+    }
+  ],
+  "reviewFields": [
+    "resampleOnlyTransparent",
+    "sourceIdentityPreserved",
+    "temporalEnvelopePreserved",
+    "materialPreserved",
+    "noNewArtifact",
+    "comfort",
+    "qualityTier",
+    "decisionConfidence",
+    "notes"
+  ],
+  "authority": {
+    "codecGateAuthorized": false,
+    "baseCheckpointDownloadAuthorized": false,
+    "trainingAuthorized": false,
+    "qualificationGranted": false,
+    "productionReachable": false,
+    "productionReady": false
+  },
+  "reviewPackageId": "sa3_codec_review_7db7aacb6537df12",
+  "reviewPackageSha256": "7db7aacb6537df1246cc17207a3fca6cccfd136ea5642253c400c20bb06d525b"
+}

@@ -1,0 +1,47 @@
+{
+  "contract": "timbre_model_generated_sfx_round_a1_single_play_blind_delivery_v2",
+  "humanReviewComplete": false,
+  "packageId": "model_generated_sfx_round_a1_single_play_blind_delivery_batch84_v2",
+  "productionReachable": false,
+  "qualificationGranted": false,
+  "requiredPlayCountPerItem": 1,
+  "reviewPageRawSha256": "f6fd0eeae2fa4239cde78c68eb6eaa8f903c2a40cb1114c0926916d84e5826ce",
+  "scopes": [
+    {
+      "balancePlanRawSha256": "30c0acc4b6a103df571eca3a89e77a6c4e217c7f34eb9fc042d8a88583cd0ec0",
+      "itemCount": 8,
+      "outerPackageCanonicalSha256": "bde3bc99a82d48fdafcfd5b5650b9fa07f6a0b6767ee6df7b058e37737f0ac22",
+      "outerPackageRawSha256": "7ebbc740aa913b7af2ed4980b98e59be7ffbad15d57d1daccc6b1c7f29c37ccb",
+      "publicEnvelopeCanonicalSha256": "67817e0f98de01724ddeaecb689321f7e4fcb4f3a283bd4241ced920f9418a81",
+      "publicEnvelopeRawSha256": "41fb996974965546fb2f903f402691a59201553abfb88338e39cfd8edcf1d560",
+      "requiredPlayCountPerItem": 1,
+      "reviewSessionId": "review_a1_ui_batch84_single_play_v2",
+      "reviewSessionNonceRawSha256": "1e919dbd74ba2a674df1d2fbe43fa5998b6b47f2d61d2fbdf98b76afe68dc21a",
+      "scopeId": "ui_system_interaction",
+      "scopeLabel": "ui",
+      "sealedControlRawSha256": "d38117248e151a4376f38db21ed7cf2f080f2875bd865139fbc3ed57dbb4c614",
+      "supersededOuterPackageRawSha256": "b1222c6d787154c4c673beeb6d6dabc049bf2eb20220faa5dd746c254b5bc894",
+      "supersededPublicEnvelopeRawSha256": "17accdc959953fa50b7775d6db1606320aaf2703fccb7b234c96151f2c838b6e"
+    },
+    {
+      "balancePlanRawSha256": "c9f3ef2da16465ae11c4972840d991d68bb1d1a62ba010bc161aaccef36f5436",
+      "itemCount": 8,
+      "outerPackageCanonicalSha256": "29bcf4883c821fe1af965836922b4d21eef205380fb1489d27450a32e008a015",
+      "outerPackageRawSha256": "1d7b0a4538a9787813cc586ba4f23cadc1e3fff80a43022d32b413301d9b6216",
+      "publicEnvelopeCanonicalSha256": "d2872d2fd15a1fc49197209c8caf73793f26773d9c9c2440b2592ebf35e2071f",
+      "publicEnvelopeRawSha256": "31511d02c30559d404287915f33884f65b0738c82d80c7f6e0fe5aa79abf9210",
+      "requiredPlayCountPerItem": 1,
+      "reviewSessionId": "review_a1_magic_batch84_single_play_v2",
+      "reviewSessionNonceRawSha256": "0a49d37059a109371c633ddd5c8a075a6dd77072a933e9ba7d1f5a43bb32d2e6",
+      "scopeId": "game_magic_skill",
+      "scopeLabel": "magic",
+      "sealedControlRawSha256": "bc5b4da90d2a4d12acf953b67a46061126f0a77bc30845c9f4e68f22de9bc41c",
+      "supersededOuterPackageRawSha256": "d10771dbfddf37f48bc940da58795f14905a01c0270bbfba8f675dc8f1b50187",
+      "supersededPublicEnvelopeRawSha256": "84efd5d3d9cc473f8b17a95e4f74e3a94f85e8595f98c958a2e3121104d08563"
+    }
+  ],
+  "semanticAndQualityNotMachineProven": true,
+  "supersededDeliveryManifestRawSha256": "295f7dc247507595de252ea827dcd623708724bc0302df0288cd5271a63099c7",
+  "supersessionReceiptRawSha256": "9020bb03b2ae514a80762b340fa6bcd06c1c1cd8007e36e684c3928f85b4ea20",
+  "trainingAuthorized": false
+}

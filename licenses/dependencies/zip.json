@@ -1,0 +1,10 @@
+{
+  "component": "zip 8.6.0",
+  "use": "bounded inspection and extraction of offline ModelPack archives",
+  "distribution": true,
+  "license_summary": ["MIT"],
+  "evidence_url": "https://github.com/zip-rs/zip2/tree/v8.6.0",
+  "status": "approved_for_development",
+  "release_review_required": true,
+  "enabled_features": ["deflate-flate2-zlib-rs"]
+}

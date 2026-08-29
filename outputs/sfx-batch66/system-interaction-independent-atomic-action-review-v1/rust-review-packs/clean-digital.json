@@ -1,0 +1,28 @@
+{
+  "contract": "timbre_system_interaction_candidate_review_pack_v1",
+  "packageId": "system_review_60a59ff555cfe756",
+  "packageSha256": "60a59ff555cfe7566488d086a40243d983265ff0eecb19dd9373ce813cc0579c",
+  "themeId": "clean_digital",
+  "anchorEventId": "data_sync_completed",
+  "productionTarget": {
+    "eventId": "confirm",
+    "styleId": "crystal_tech--balanced"
+  },
+  "productionReachable": false,
+  "items": [
+    {
+      "slotId": "candidate_01",
+      "candidateEventId": "checksum_settle",
+      "candidateScoreSha256": "4cc06d450d47f464580def17964a07cf1c150f287693ffbc14d8e8476c243324",
+      "candidateWavSha256": "0ab03a8f40f275807ddb94ce13e77f19c976a385077ae0db633afe4682bb5737",
+      "preflightReceiptSha256": "4cc39bc1236e1a9d6eed3e7ab42b1d148b58a45337a338c4ceebc6375aa4757e"
+    },
+    {
+      "slotId": "candidate_02",
+      "candidateEventId": "data_register",
+      "candidateScoreSha256": "79fc744631dceca767b0b16d77a5e6c544d0a71455f9256ab819ccde3418a624",
+      "candidateWavSha256": "002cf0826a3e08a7708ccf792cd78bcdedf49ea7570273db4ffb56f9fe876982",
+      "preflightReceiptSha256": "6c4f98bda64c202dde1dc9d3f73c38c1b8e923da3c9c89788985091812e25a94"
+    }
+  ]
+}

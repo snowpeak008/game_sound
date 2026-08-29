@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-required-profile.v1.schema.json",
+  "title": "System Interaction Required Profile V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract", "profileId", "catalogVersion", "sourceApprovalManifest", "requiredSlots", "minimumAudibleSlots", "slotClosurePolicy", "reuseTargets", "closureJustifications", "completenessRule"],
+  "properties": {
+    "contract": { "const": "timbre_system_interaction_required_profile_v1" },
+    "profileId": { "const": "flagship_general_system_v1" },
+    "catalogVersion": { "const": "1.0.0" },
+    "sourceApprovalManifest": { "const": "system-interaction-standard-stage0-approval-2026-08-23" },
+    "requiredSlots": {
+      "const": ["confirm_light", "action_commit", "toggle_on", "toggle_off", "notify", "warning", "error_blocked", "complete", "select", "deselect", "drag_pickup", "drag_drop", "dismiss", "delete_commit", "cancel_abort", "notify_priority", "message_sent", "message_received", "connect", "disconnect"]
+    },
+    "minimumAudibleSlots": { "const": ["confirm_light", "notify", "warning", "error_blocked", "complete"] },
+    "slotClosurePolicy": {
+      "type": "object", "additionalProperties": false,
+      "required": ["requiredExplicitClosure", "allowedBySlot"],
+      "properties": {
+        "requiredExplicitClosure": { "const": true },
+        "allowedBySlot": {
+          "type": "object", "additionalProperties": false,
+          "required": ["confirm_light", "action_commit", "toggle_on", "toggle_off", "notify", "warning", "error_blocked", "complete", "select", "deselect", "drag_pickup", "drag_drop", "dismiss", "delete_commit", "cancel_abort", "notify_priority", "message_sent", "message_received", "connect", "disconnect"],
+          "properties": {
+            "confirm_light": { "$ref": "#/$defs/audible" }, "action_commit": { "$ref": "#/$defs/all" },
+            "toggle_on": { "$ref": "#/$defs/all" }, "toggle_off": { "$ref": "#/$defs/all" },
+            "notify": { "$ref": "#/$defs/audible" }, "warning": { "$ref": "#/$defs/audible" },
+            "error_blocked": { "$ref": "#/$defs/audible" }, "complete": { "$ref": "#/$defs/audible" },
+            "select": { "$ref": "#/$defs/all" }, "deselect": { "$ref": "#/$defs/all" },
+            "drag_pickup": { "$ref": "#/$defs/all" }, "drag_drop": { "$ref": "#/$defs/all" },
+            "dismiss": { "$ref": "#/$defs/all" }, "delete_commit": { "$ref": "#/$defs/all" },
+            "cancel_abort": { "$ref": "#/$defs/all" }, "notify_priority": { "$ref": "#/$defs/all" },
+            "message_sent": { "$ref": "#/$defs/all" }, "message_received": { "$ref": "#/$defs/all" },
+            "connect": { "$ref": "#/$defs/all" }, "disconnect": { "$ref": "#/$defs/all" }
+          }
+        }
+      }
+    },
+    "reuseTargets": {
+      "type": "array", "minItems": 1, "maxItems": 20, "uniqueItems": true,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["slotId", "allowedTargetSlotIds", "condition"],
+        "properties": {
+          "slotId": { "const": "complete" },
+          "allowedTargetSlotIds": { "const": ["confirm_light"] },
+          "condition": { "const": "exact_cell_reuse_only_when_product_semantics_do_not_require_a_distinct_completion_role" }
+        }
+      }
+    },
+    "closureJustifications": {
+      "type": "object", "additionalProperties": false,
+      "required": ["requiredFor", "minimumCharacters", "budgetOnlyReasonForbidden"],
+      "properties": {
+        "requiredFor": { "const": ["reuse", "silent", "unsupported"] },
+        "minimumCharacters": { "const": 12 },
+        "budgetOnlyReasonForbidden": { "const": true }
+      }
+    },
+    "completenessRule": {
+      "type": "object", "additionalProperties": false,
+      "required": ["allRequiredSlotsExplicitlyClosed", "minimumAudibleSlotCount", "minimumPerceptualRoleCount", "attentionSlotsMayShareOneCell"],
+      "properties": {
+        "allRequiredSlotsExplicitlyClosed": { "const": true },
+        "minimumAudibleSlotCount": { "const": 5 },
+        "minimumPerceptualRoleCount": { "const": 4 },
+        "attentionSlotsMayShareOneCell": { "const": false }
+      }
+    }
+  },
+  "$defs": {
+    "audible": { "const": ["native", "reuse"] },
+    "all": { "const": ["native", "reuse", "silent", "unsupported"] }
+  }
+}

@@ -1,0 +1,126 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Woosh 完整模型与蒸馏模型盲测（固定 6 组）</title><style>
+:root{color-scheme:dark}body{font:16px system-ui;max-width:1180px;margin:28px auto;padding:0 20px;background:#0e1014;color:#edf0f5}.notice,section{border:1px solid #3a414c;background:#15181e;border-radius:12px;padding:18px;margin:16px 0}.variants{display:grid;grid-template-columns:1fr 1fr;gap:16px}.variant{border:1px solid #505966;border-radius:10px;padding:14px}audio,textarea{display:block;width:100%;margin:12px 0}fieldset{margin:12px 0;border-color:#3a414c}label{display:inline-block;margin:6px 16px 6px 0}button{padding:12px 22px;font-weight:700}textarea{min-height:64px}#progress{position:sticky;top:0;background:#0e1014;padding:10px 0;color:#9fc1ea;z-index:2}@media(max-width:760px){.variants{grid-template-columns:1fr}}
+</style></head><body><h1>完整模型与蒸馏模型盲测（固定 6 组）</h1>
+<div class="notice"><p>两侧使用完全相同的需求、prompt、seed、时长和 mastering。页面不显示模型身份，A/B 位置各三次。</p><p>这是一次封顶验证：完成 6 组后直接形成结论，不追 seed、不追加样本。请只按实际项目可用性判断。</p><p>提交会直接保存到项目输出目录，不经过浏览器下载。</p></div>
+<div id="progress">已完成 0 / 6</div>
+<section data-pair="pair-01"><h2>01. 奥术施法</h2>
+<p><strong>目标：</strong>一次清晰的奥术能量聚集、绽放并干净衰减；不能有人声、音乐或重复循环。</p>
+<div class="variants">
+<div class="variant"><h3>音频 A</h3>
+<audio controls preload="metadata" src="audio/pair-01-a.wav"></audio>
+<fieldset><legend>语义是否符合目标？</legend><label><input type="radio" name="pair-01-A-semantic" value="pass"> 符合</label><label><input type="radio" name="pair-01-A-semantic" value="fail"> 不符合</label></fieldset>
+<fieldset><legend>起落、次数或持续结构是否正确？</legend><label><input type="radio" name="pair-01-A-structure" value="pass"> 正确</label><label><input type="radio" name="pair-01-A-structure" value="fail"> 错误</label></fieldset>
+<label>听感舒适度（1 差—5 好）<select name="pair-01-A-comfort"><option value="">请选择</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<fieldset><legend>无需重做，能否作为项目候选？</legend><label><input type="radio" name="pair-01-A-usable" value="pass"> 能</label><label><input type="radio" name="pair-01-A-usable" value="fail"> 不能</label></fieldset>
+</div>
+<div class="variant"><h3>音频 B</h3>
+<audio controls preload="metadata" src="audio/pair-01-b.wav"></audio>
+<fieldset><legend>语义是否符合目标？</legend><label><input type="radio" name="pair-01-B-semantic" value="pass"> 符合</label><label><input type="radio" name="pair-01-B-semantic" value="fail"> 不符合</label></fieldset>
+<fieldset><legend>起落、次数或持续结构是否正确？</legend><label><input type="radio" name="pair-01-B-structure" value="pass"> 正确</label><label><input type="radio" name="pair-01-B-structure" value="fail"> 错误</label></fieldset>
+<label>听感舒适度（1 差—5 好）<select name="pair-01-B-comfort"><option value="">请选择</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<fieldset><legend>无需重做，能否作为项目候选？</legend><label><input type="radio" name="pair-01-B-usable" value="pass"> 能</label><label><input type="radio" name="pair-01-B-usable" value="fail"> 不能</label></fieldset>
+</div></div>
+<fieldset><legend>总体结论</legend><label><input type="radio" name="pair-01-preference" value="A"> A 更好</label><label><input type="radio" name="pair-01-preference" value="B"> B 更好</label><label><input type="radio" name="pair-01-preference" value="both"> 两者都可用</label><label><input type="radio" name="pair-01-preference" value="neither"> 两者都不可用</label></fieldset>
+<textarea maxlength="500" placeholder="可选：最明显的差异或问题"></textarea></section>
+<section data-pair="pair-02"><h2>03. 传送裂隙</h2>
+<p><strong>目标：</strong>空间裂隙打开、穿越并关闭，具有吸入和空间扭曲感；不能只是爆炸或连续噪声。</p>
+<div class="variants">
+<div class="variant"><h3>音频 A</h3>
+<audio controls preload="metadata" src="audio/pair-02-a.wav"></audio>
+<fieldset><legend>语义是否符合目标？</legend><label><input type="radio" name="pair-02-A-semantic" value="pass"> 符合</label><label><input type="radio" name="pair-02-A-semantic" value="fail"> 不符合</label></fieldset>
+<fieldset><legend>起落、次数或持续结构是否正确？</legend><label><input type="radio" name="pair-02-A-structure" value="pass"> 正确</label><label><input type="radio" name="pair-02-A-structure" value="fail"> 错误</label></fieldset>
+<label>听感舒适度（1 差—5 好）<select name="pair-02-A-comfort"><option value="">请选择</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<fieldset><legend>无需重做，能否作为项目候选？</legend><label><input type="radio" name="pair-02-A-usable" value="pass"> 能</label><label><input type="radio" name="pair-02-A-usable" value="fail"> 不能</label></fieldset>
+</div>
+<div class="variant"><h3>音频 B</h3>
+<audio controls preload="metadata" src="audio/pair-02-b.wav"></audio>
+<fieldset><legend>语义是否符合目标？</legend><label><input type="radio" name="pair-02-B-semantic" value="pass"> 符合</label><label><input type="radio" name="pair-02-B-semantic" value="fail"> 不符合</label></fieldset>
+<fieldset><legend>起落、次数或持续结构是否正确？</legend><label><input type="radio" name="pair-02-B-structure" value="pass"> 正确</label><label><input type="radio" name="pair-02-B-structure" value="fail"> 错误</label></fieldset>
+<label>听感舒适度（1 差—5 好）<select name="pair-02-B-comfort"><option value="">请选择</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<fieldset><legend>无需重做，能否作为项目候选？</legend><label><input type="radio" name="pair-02-B-usable" value="pass"> 能</label><label><input type="radio" name="pair-02-B-usable" value="fail"> 不能</label></fieldset>
+</div></div>
+<fieldset><legend>总体结论</legend><label><input type="radio" name="pair-02-preference" value="A"> A 更好</label><label><input type="radio" name="pair-02-preference" value="B"> B 更好</label><label><input type="radio" name="pair-02-preference" value="both"> 两者都可用</label><label><input type="radio" name="pair-02-preference" value="neither"> 两者都不可用</label></fieldset>
+<textarea maxlength="500" placeholder="可选：最明显的差异或问题"></textarea></section>
+<section data-pair="pair-03"><h2>05. UI 正向提示</h2>
+<p><strong>目标：</strong>短促、友好、两音上行的正向 UI 提示；不能刺耳、音乐化或重复。</p>
+<div class="variants">
+<div class="variant"><h3>音频 A</h3>
+<audio controls preload="metadata" src="audio/pair-03-a.wav"></audio>
+<fieldset><legend>语义是否符合目标？</legend><label><input type="radio" name="pair-03-A-semantic" value="pass"> 符合</label><label><input type="radio" name="pair-03-A-semantic" value="fail"> 不符合</label></fieldset>
+<fieldset><legend>起落、次数或持续结构是否正确？</legend><label><input type="radio" name="pair-03-A-structure" value="pass"> 正确</label><label><input type="radio" name="pair-03-A-structure" value="fail"> 错误</label></fieldset>
+<label>听感舒适度（1 差—5 好）<select name="pair-03-A-comfort"><option value="">请选择</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<fieldset><legend>无需重做，能否作为项目候选？</legend><label><input type="radio" name="pair-03-A-usable" value="pass"> 能</label><label><input type="radio" name="pair-03-A-usable" value="fail"> 不能</label></fieldset>
+</div>
+<div class="variant"><h3>音频 B</h3>
+<audio controls preload="metadata" src="audio/pair-03-b.wav"></audio>
+<fieldset><legend>语义是否符合目标？</legend><label><input type="radio" name="pair-03-B-semantic" value="pass"> 符合</label><label><input type="radio" name="pair-03-B-semantic" value="fail"> 不符合</label></fieldset>
+<fieldset><legend>起落、次数或持续结构是否正确？</legend><label><input type="radio" name="pair-03-B-structure" value="pass"> 正确</label><label><input type="radio" name="pair-03-B-structure" value="fail"> 错误</label></fieldset>
+<label>听感舒适度（1 差—5 好）<select name="pair-03-B-comfort"><option value="">请选择</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<fieldset><legend>无需重做，能否作为项目候选？</legend><label><input type="radio" name="pair-03-B-usable" value="pass"> 能</label><label><input type="radio" name="pair-03-B-usable" value="fail"> 不能</label></fieldset>
+</div></div>
+<fieldset><legend>总体结论</legend><label><input type="radio" name="pair-03-preference" value="A"> A 更好</label><label><input type="radio" name="pair-03-preference" value="B"> B 更好</label><label><input type="radio" name="pair-03-preference" value="both"> 两者都可用</label><label><input type="radio" name="pair-03-preference" value="neither"> 两者都不可用</label></fieldset>
+<textarea maxlength="500" placeholder="可选：最明显的差异或问题"></textarea></section>
+<section data-pair="pair-04"><h2>07. 规则违规警报</h2>
+<p><strong>目标：</strong>两次受控的低电子警示音并以短促停止音结束；严肃但不刺耳，不能成为长警笛。</p>
+<div class="variants">
+<div class="variant"><h3>音频 A</h3>
+<audio controls preload="metadata" src="audio/pair-04-a.wav"></audio>
+<fieldset><legend>语义是否符合目标？</legend><label><input type="radio" name="pair-04-A-semantic" value="pass"> 符合</label><label><input type="radio" name="pair-04-A-semantic" value="fail"> 不符合</label></fieldset>
+<fieldset><legend>起落、次数或持续结构是否正确？</legend><label><input type="radio" name="pair-04-A-structure" value="pass"> 正确</label><label><input type="radio" name="pair-04-A-structure" value="fail"> 错误</label></fieldset>
+<label>听感舒适度（1 差—5 好）<select name="pair-04-A-comfort"><option value="">请选择</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<fieldset><legend>无需重做，能否作为项目候选？</legend><label><input type="radio" name="pair-04-A-usable" value="pass"> 能</label><label><input type="radio" name="pair-04-A-usable" value="fail"> 不能</label></fieldset>
+</div>
+<div class="variant"><h3>音频 B</h3>
+<audio controls preload="metadata" src="audio/pair-04-b.wav"></audio>
+<fieldset><legend>语义是否符合目标？</legend><label><input type="radio" name="pair-04-B-semantic" value="pass"> 符合</label><label><input type="radio" name="pair-04-B-semantic" value="fail"> 不符合</label></fieldset>
+<fieldset><legend>起落、次数或持续结构是否正确？</legend><label><input type="radio" name="pair-04-B-structure" value="pass"> 正确</label><label><input type="radio" name="pair-04-B-structure" value="fail"> 错误</label></fieldset>
+<label>听感舒适度（1 差—5 好）<select name="pair-04-B-comfort"><option value="">请选择</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<fieldset><legend>无需重做，能否作为项目候选？</legend><label><input type="radio" name="pair-04-B-usable" value="pass"> 能</label><label><input type="radio" name="pair-04-B-usable" value="fail"> 不能</label></fieldset>
+</div></div>
+<fieldset><legend>总体结论</legend><label><input type="radio" name="pair-04-preference" value="A"> A 更好</label><label><input type="radio" name="pair-04-preference" value="B"> B 更好</label><label><input type="radio" name="pair-04-preference" value="both"> 两者都可用</label><label><input type="radio" name="pair-04-preference" value="neither"> 两者都不可用</label></fieldset>
+<textarea maxlength="500" placeholder="可选：最明显的差异或问题"></textarea></section>
+<section data-pair="pair-05"><h2>09. 木材持续燃烧</h2>
+<p><strong>目标：</strong>自然木柴稳定燃烧，带不规则细小爆裂和余烬声；不能变成爆炸、机械噪声或节奏。</p>
+<div class="variants">
+<div class="variant"><h3>音频 A</h3>
+<audio controls preload="metadata" src="audio/pair-05-a.wav"></audio>
+<fieldset><legend>语义是否符合目标？</legend><label><input type="radio" name="pair-05-A-semantic" value="pass"> 符合</label><label><input type="radio" name="pair-05-A-semantic" value="fail"> 不符合</label></fieldset>
+<fieldset><legend>起落、次数或持续结构是否正确？</legend><label><input type="radio" name="pair-05-A-structure" value="pass"> 正确</label><label><input type="radio" name="pair-05-A-structure" value="fail"> 错误</label></fieldset>
+<label>听感舒适度（1 差—5 好）<select name="pair-05-A-comfort"><option value="">请选择</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<fieldset><legend>无需重做，能否作为项目候选？</legend><label><input type="radio" name="pair-05-A-usable" value="pass"> 能</label><label><input type="radio" name="pair-05-A-usable" value="fail"> 不能</label></fieldset>
+</div>
+<div class="variant"><h3>音频 B</h3>
+<audio controls preload="metadata" src="audio/pair-05-b.wav"></audio>
+<fieldset><legend>语义是否符合目标？</legend><label><input type="radio" name="pair-05-B-semantic" value="pass"> 符合</label><label><input type="radio" name="pair-05-B-semantic" value="fail"> 不符合</label></fieldset>
+<fieldset><legend>起落、次数或持续结构是否正确？</legend><label><input type="radio" name="pair-05-B-structure" value="pass"> 正确</label><label><input type="radio" name="pair-05-B-structure" value="fail"> 错误</label></fieldset>
+<label>听感舒适度（1 差—5 好）<select name="pair-05-B-comfort"><option value="">请选择</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<fieldset><legend>无需重做，能否作为项目候选？</legend><label><input type="radio" name="pair-05-B-usable" value="pass"> 能</label><label><input type="radio" name="pair-05-B-usable" value="fail"> 不能</label></fieldset>
+</div></div>
+<fieldset><legend>总体结论</legend><label><input type="radio" name="pair-05-preference" value="A"> A 更好</label><label><input type="radio" name="pair-05-preference" value="B"> B 更好</label><label><input type="radio" name="pair-05-preference" value="both"> 两者都可用</label><label><input type="radio" name="pair-05-preference" value="neither"> 两者都不可用</label></fieldset>
+<textarea maxlength="500" placeholder="可选：最明显的差异或问题"></textarea></section>
+<section data-pair="pair-06"><h2>11. 强劲自然风</h2>
+<p><strong>目标：</strong>强风持续吹过高草和稀疏树枝，阵风自然起伏；不能变成引擎或合成掠过声。</p>
+<div class="variants">
+<div class="variant"><h3>音频 A</h3>
+<audio controls preload="metadata" src="audio/pair-06-a.wav"></audio>
+<fieldset><legend>语义是否符合目标？</legend><label><input type="radio" name="pair-06-A-semantic" value="pass"> 符合</label><label><input type="radio" name="pair-06-A-semantic" value="fail"> 不符合</label></fieldset>
+<fieldset><legend>起落、次数或持续结构是否正确？</legend><label><input type="radio" name="pair-06-A-structure" value="pass"> 正确</label><label><input type="radio" name="pair-06-A-structure" value="fail"> 错误</label></fieldset>
+<label>听感舒适度（1 差—5 好）<select name="pair-06-A-comfort"><option value="">请选择</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<fieldset><legend>无需重做，能否作为项目候选？</legend><label><input type="radio" name="pair-06-A-usable" value="pass"> 能</label><label><input type="radio" name="pair-06-A-usable" value="fail"> 不能</label></fieldset>
+</div>
+<div class="variant"><h3>音频 B</h3>
+<audio controls preload="metadata" src="audio/pair-06-b.wav"></audio>
+<fieldset><legend>语义是否符合目标？</legend><label><input type="radio" name="pair-06-B-semantic" value="pass"> 符合</label><label><input type="radio" name="pair-06-B-semantic" value="fail"> 不符合</label></fieldset>
+<fieldset><legend>起落、次数或持续结构是否正确？</legend><label><input type="radio" name="pair-06-B-structure" value="pass"> 正确</label><label><input type="radio" name="pair-06-B-structure" value="fail"> 错误</label></fieldset>
+<label>听感舒适度（1 差—5 好）<select name="pair-06-B-comfort"><option value="">请选择</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<fieldset><legend>无需重做，能否作为项目候选？</legend><label><input type="radio" name="pair-06-B-usable" value="pass"> 能</label><label><input type="radio" name="pair-06-B-usable" value="fail"> 不能</label></fieldset>
+</div></div>
+<fieldset><legend>总体结论</legend><label><input type="radio" name="pair-06-preference" value="A"> A 更好</label><label><input type="radio" name="pair-06-preference" value="B"> B 更好</label><label><input type="radio" name="pair-06-preference" value="both"> 两者都可用</label><label><input type="radio" name="pair-06-preference" value="neither"> 两者都不可用</label></fieldset>
+<textarea maxlength="500" placeholder="可选：最明显的差异或问题"></textarea></section><button id="submit">提交并保存到项目</button>
+<script>const manifest={"schema_version": "1.0.0", "package_id": "sfx-batch13-model-blind-six-v1", "purpose": "bounded_same_input_model_blind_quality_comparison", "selection_rule": "canonical_ordinals_1_and_3_per_group", "selected_ordinals": [1, 3, 5, 7, 9, 11], "pair_count": 6, "pairs": [{"pair_id": "pair-01", "source_ordinal": 1, "scenario_id": "arcane-spell-cast", "label_zh": "奥术施法", "expectation_zh": "一次清晰的奥术能量聚集、绽放并干净衰减；不能有人声、音乐或重复循环。", "variants": [{"side": "A", "audio": "audio/pair-01-a.wav", "sha256": "6e2e9185b6fd7e83ebb6af8e6e808d53a59d6152eb022f86f7ec28b122fc12d8"}, {"side": "B", "audio": "audio/pair-01-b.wav", "sha256": "d1ee2b15a727b81c89be53f13fce973ed52e8cf3f89660de332155977cde6eaa"}]}, {"pair_id": "pair-02", "source_ordinal": 3, "scenario_id": "teleport-rift", "label_zh": "传送裂隙", "expectation_zh": "空间裂隙打开、穿越并关闭，具有吸入和空间扭曲感；不能只是爆炸或连续噪声。", "variants": [{"side": "A", "audio": "audio/pair-02-a.wav", "sha256": "3cdc2c39448ed9f506a73ba6dca0d6c990de97054959fbcddfda28d9da16b095"}, {"side": "B", "audio": "audio/pair-02-b.wav", "sha256": "b01adad64aba144da62168c42072dc994fb08813a19502b5e9d836d5d9f4f677"}]}, {"pair_id": "pair-03", "source_ordinal": 5, "scenario_id": "ui-positive-notification", "label_zh": "UI 正向提示", "expectation_zh": "短促、友好、两音上行的正向 UI 提示；不能刺耳、音乐化或重复。", "variants": [{"side": "A", "audio": "audio/pair-03-a.wav", "sha256": "821510b983e6a94c722372802d0bbc4535d01742605af9e1c78a8e215d483c65"}, {"side": "B", "audio": "audio/pair-03-b.wav", "sha256": "d2e89a423c91ee70bae7a4232228c8a3260a1d9de968465a11fcd6ab6872a05d"}]}, {"pair_id": "pair-04", "source_ordinal": 7, "scenario_id": "rule-violation-warning", "label_zh": "规则违规警报", "expectation_zh": "两次受控的低电子警示音并以短促停止音结束；严肃但不刺耳，不能成为长警笛。", "variants": [{"side": "A", "audio": "audio/pair-04-a.wav", "sha256": "81d7432324a94bd2e59a8f377fea95c4a760e72ed81f72987b47b0aa92e531e0"}, {"side": "B", "audio": "audio/pair-04-b.wav", "sha256": "e1acc8505286a19268c83c8db8a7cdf63ce0fa2263837bd9233e72f6c794e1ab"}]}, {"pair_id": "pair-05", "source_ordinal": 9, "scenario_id": "wood-fire-burning", "label_zh": "木材持续燃烧", "expectation_zh": "自然木柴稳定燃烧，带不规则细小爆裂和余烬声；不能变成爆炸、机械噪声或节奏。", "variants": [{"side": "A", "audio": "audio/pair-05-a.wav", "sha256": "c465436c91ffb588703e6172aa9e699263c179f820f7903bd2520af3921052fe"}, {"side": "B", "audio": "audio/pair-05-b.wav", "sha256": "c1e5fd11ab84d01ab8007ba7c3561614de4e034de3dc83488c2b87606bd8512d"}]}, {"pair_id": "pair-06", "source_ordinal": 11, "scenario_id": "strong-natural-wind", "label_zh": "强劲自然风", "expectation_zh": "强风持续吹过高草和稀疏树枝，阵风自然起伏；不能变成引擎或合成掠过声。", "variants": [{"side": "A", "audio": "audio/pair-06-a.wav", "sha256": "c70123c5ee3b47c662431720ea09bcf5e7b4a28cb0c4f05c76129c403b1e1d52"}, {"side": "B", "audio": "audio/pair-06-b.wav", "sha256": "7d5ee14aca8ddc79bc1ac8ba2f9abfcf5b48bd5e55a385d04097e1b26b743330"}]}], "human_review_complete": false, "internal_stable_quality_granted": false};const sections=[...document.querySelectorAll('section')];
+function radio(name){return document.querySelector(`input[name="${name}"]:checked`)?.value||null}
+function decision(section){const id=section.dataset.pair;const variants={};for(const side of ['A','B']){variants[side]={semantic_identity:radio(`${id}-${side}-semantic`),event_structure:radio(`${id}-${side}-structure`),timbre_comfort:Number(document.querySelector(`select[name="${id}-${side}-comfort"]`).value)||null,production_usable:radio(`${id}-${side}-usable`)==='pass'}}return {pair_id:id,variants,preference:radio(`${id}-preference`),notes:section.querySelector('textarea').value.trim()}}
+function complete(value){return ['A','B'].every(side=>value.variants[side].semantic_identity&&value.variants[side].event_structure&&value.variants[side].timbre_comfort&&radio(`${value.pair_id}-${side}-usable`))&&value.preference}
+function update(){document.querySelector('#progress').textContent=`已完成 ${sections.map(decision).filter(complete).length} / 6`}document.addEventListener('change',update);
+document.querySelector('#submit').onclick=async()=>{const decisions=sections.map(decision);const missing=decisions.findIndex(value=>!complete(value));if(missing>=0){alert('请完成全部 6 组必选项');sections[missing].scrollIntoView();return}if(!['http:','https:'].includes(location.protocol)){alert('请使用项目提供的 http://127.0.0.1 本地评审地址，不能直接打开 file 页面提交。');return}const payload={schema_version:'1.0.0',package_id:manifest.package_id,purpose:manifest.purpose,reviewer:{kind:'human',reviewed_at_utc:new Date().toISOString()},decisions,human_review_complete:true,internal_stable_quality_granted:false};const button=document.querySelector('#submit');button.disabled=true;button.textContent='正在保存…';try{const response=await fetch('/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const body=await response.json();if(!response.ok)throw new Error(body.message||body.error||'保存失败');button.textContent='已保存到项目';alert('验收结果已直接保存到项目：'+body.responseFile)}catch(error){button.disabled=false;button.textContent='提交并保存到项目';alert('保存失败：'+error.message)}};</script></body></html>

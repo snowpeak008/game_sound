@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/qualification/system-interaction-sound-expression-authority.v1.schema.json",
+  "title": "System Interaction Sound Expression Authority V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "authority_id", "ai_role", "production_synthesis_policy", "new_mapping_max_candidate_count", "same_hypothesis_extension_allowed", "human_review_required_for_new_mapping", "generalization_from_exact_anchor_allowed", "anchors", "retired_select_architectures", "machine_scores_can_promote", "qualification_granted_for_unlisted_cells"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "authority_id": { "const": "system-interaction-sound-expression-authority-v1" },
+    "ai_role": { "const": "classification_only" },
+    "production_synthesis_policy": { "const": "qualified_anchor_only" },
+    "new_mapping_max_candidate_count": { "const": 3 },
+    "same_hypothesis_extension_allowed": { "const": false },
+    "human_review_required_for_new_mapping": { "const": true },
+    "generalization_from_exact_anchor_allowed": { "const": false },
+    "anchors": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 1,
+      "prefixItems": [{ "$ref": "#/$defs/selectNeutral" }],
+      "items": false
+    },
+    "retired_select_architectures": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "prefixItems": [
+        { "const": "broadband_contact_plus_modal_body" },
+        { "const": "generic_click_plus_body" },
+        { "const": "material_foley_hybrid" },
+        { "const": "pressed_release_curve" }
+      ],
+      "items": false
+    },
+    "machine_scores_can_promote": { "const": false },
+    "qualification_granted_for_unlisted_cells": { "const": false }
+  },
+  "$defs": {
+    "selectNeutral": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["event_id", "style_id", "status", "renderer_version", "reviewed_candidate_sha256", "human_response_sha256", "human_analysis_sha256", "architecture", "generalization_proven"],
+      "properties": {
+        "event_id": { "const": "select" },
+        "style_id": { "const": "neutral_clear--balanced" },
+        "status": { "const": "production_ready" },
+        "renderer_version": { "const": "select-designed-earcon-dsp-v1" },
+        "reviewed_candidate_sha256": { "const": "81d185083ca248848a74e1d7412e5e822a2882ddef9418de721f551a4d635d1f" },
+        "human_response_sha256": { "const": "b4fc746b301aec68b783b3814142d3a180e636e8701cd4aa7a34ba6ca9602007" },
+        "human_analysis_sha256": { "const": "58f235a96398bc6dd05420969b89ce644829c72fa9953b66d7c11fdc2f05dfe6" },
+        "architecture": { "const": "rounded_upward_focus" },
+        "generalization_proven": { "const": false }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/local-model-capability/v1.json",
+  "title": "LocalModelCapability v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "model_pack", "route", "expected_model_path", "status", "checks", "capability_enabled"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "model_pack": { "enum": ["turbo", "lm_0_6b", "base"] },
+    "route": { "enum": ["turbo_text2music", "turbo_sectioned_assembly", "turbo_repaint", "lm_thinking", "base_extract", "base_lego", "base_complete"] },
+    "expected_model_path": { "type": "string", "pattern": "^offline-cache/models/ACE-Step1\\.5/[A-Za-z0-9._-]+/[A-Za-z0-9._-]+$" },
+    "status": { "enum": ["ready_for_admission", "blocked_missing_local_modelpack", "blocked_hash_closure", "blocked_missing_license_receipt", "blocked_missing_sbom", "blocked_missing_dependency_lock", "blocked_missing_runtime", "blocked_missing_runner", "blocked_insufficient_capacity"] },
+    "checks": { "type": "object", "additionalProperties": false, "required": ["offline", "source_stage_authorization", "model_exists", "revision", "bytes", "sha256", "license_receipt", "sbom", "dependency_lock", "runtime", "runner", "capacity"], "properties": { "offline": { "type": "boolean" }, "source_stage_authorization": { "type": "boolean" }, "model_exists": { "type": "boolean" }, "revision": { "type": "boolean" }, "bytes": { "type": "boolean" }, "sha256": { "type": "boolean" }, "license_receipt": { "type": "boolean" }, "sbom": { "type": "boolean" }, "dependency_lock": { "type": "boolean" }, "runtime": { "type": "boolean" }, "runner": { "type": "boolean" }, "capacity": { "type": "boolean" } } },
+    "capability_enabled": { "type": "boolean" }
+  }
+}

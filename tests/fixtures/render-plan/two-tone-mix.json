@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "sample_rate_hz": 48000,
+  "channels": 1,
+  "inputs": [
+    {
+      "input_id": "tone-a",
+      "path": "输入 音频/input-a.wav",
+      "source_start_frame": 4800,
+      "source_end_frame": 43200,
+      "fade_in_frames": 2400,
+      "fade_out_frames": 2400,
+      "gain_linear": 0.5
+    },
+    {
+      "input_id": "tone-b",
+      "path": "输入 音频/input-b.wav",
+      "source_start_frame": 4800,
+      "source_end_frame": 43200,
+      "fade_in_frames": 2400,
+      "fade_out_frames": 2400,
+      "gain_linear": 0.5
+    }
+  ],
+  "output": {
+    "path": "输出 音频/rendered.wav",
+    "codec": "pcm_s24le"
+  }
+}

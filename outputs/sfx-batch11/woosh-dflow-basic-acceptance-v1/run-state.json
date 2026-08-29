@@ -1,0 +1,409 @@
+{
+  "created_at_utc": "2026-08-16T04:37:01Z",
+  "expected_trial_count": 12,
+  "items": {
+    "woosh-dflow-acceptance-01": {
+      "audit": {
+        "path": "audits/woosh-dflow-acceptance-01.json",
+        "sha256": "4657dc76030c59f97c9ecbc1bc018d788f7571b0521df17d3c30681431d9752f"
+      },
+      "generation_seconds": 4.366,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/woosh-dflow-acceptance-01.mastered.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "6e2e9185b6fd7e83ebb6af8e6e808d53a59d6152eb022f86f7ec28b122fc12d8"
+      },
+      "ordinal": 1,
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/woosh-dflow-acceptance-01.raw.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "d4bf4d9fd22da3bb124bf230a6b897646794fc3d8d90eb1bcd50c97816145af0"
+      },
+      "state": "generated",
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "woosh-dflow-acceptance-01"
+    },
+    "woosh-dflow-acceptance-02": {
+      "audit": {
+        "path": "audits/woosh-dflow-acceptance-02.json",
+        "sha256": "0d76ec7dfb367ac11046c84d38f2abc8bd32db13da7fa15edf14ce080a931a28"
+      },
+      "generation_seconds": 2.803,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/woosh-dflow-acceptance-02.mastered.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "382b7eb58b2c0cf73d313ad23c4f99aadf2df262ffd584f4db46ed8803b58c89"
+      },
+      "ordinal": 2,
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/woosh-dflow-acceptance-02.raw.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "46d1bc364738bb053877722fecf0e56bc2e63b6248ca08b0dcbe8f43e562d237"
+      },
+      "state": "generated",
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "woosh-dflow-acceptance-02"
+    },
+    "woosh-dflow-acceptance-03": {
+      "audit": {
+        "path": "audits/woosh-dflow-acceptance-03.json",
+        "sha256": "92305275354fb2a3d2c27e80b2e48e0bc8ac4385dc6f70abc4d8c0ce61a6880f"
+      },
+      "generation_seconds": 2.529,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/woosh-dflow-acceptance-03.mastered.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "3cdc2c39448ed9f506a73ba6dca0d6c990de97054959fbcddfda28d9da16b095"
+      },
+      "ordinal": 3,
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/woosh-dflow-acceptance-03.raw.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "50aac77a31e725c16fb309fb3400d1205d075631fada60443d1971d07409db3c"
+      },
+      "state": "generated",
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "woosh-dflow-acceptance-03"
+    },
+    "woosh-dflow-acceptance-04": {
+      "audit": {
+        "path": "audits/woosh-dflow-acceptance-04.json",
+        "sha256": "81d560a5e7bbb65fb99cf47a1b69e8f08b36768d9e31c39f2f8f4437e0506954"
+      },
+      "generation_seconds": 2.274,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/woosh-dflow-acceptance-04.mastered.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "452a592cc331076a70e19ab79c3ff1909e8d4f9603269bd4a3b79b0a7e04fd4b"
+      },
+      "ordinal": 4,
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/woosh-dflow-acceptance-04.raw.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "c72caf0b3353f4aa49f432130fbcffa1f12add08721db6d06c1902be83bcd810"
+      },
+      "state": "generated",
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "woosh-dflow-acceptance-04"
+    },
+    "woosh-dflow-acceptance-05": {
+      "audit": {
+        "path": "audits/woosh-dflow-acceptance-05.json",
+        "sha256": "28b1b2a5f4e78a3f99aa583a18af5fcec71dd0a7c7c56e34814979e14fff8cf0"
+      },
+      "generation_seconds": 2.503,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/woosh-dflow-acceptance-05.mastered.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "d2e89a423c91ee70bae7a4232228c8a3260a1d9de968465a11fcd6ab6872a05d"
+      },
+      "ordinal": 5,
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/woosh-dflow-acceptance-05.raw.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "bca325445ad5cb198b2d75e2c1958efbd81d0af053276c85a91ba17c634462da"
+      },
+      "state": "generated",
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "woosh-dflow-acceptance-05"
+    },
+    "woosh-dflow-acceptance-06": {
+      "audit": {
+        "path": "audits/woosh-dflow-acceptance-06.json",
+        "sha256": "80cc0408ee83d08ebbc073bb06270af1e2adb9e3fb1ec446184371441dc0e9ae"
+      },
+      "generation_seconds": 2.378,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/woosh-dflow-acceptance-06.mastered.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "c59e0ad7195387d61e20eba189874aa230979df316411df57a13494b876ed792"
+      },
+      "ordinal": 6,
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/woosh-dflow-acceptance-06.raw.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "bd831b2dd556957622c4529badd00b81ec6950ec272e34d44c8df7d4263dacf2"
+      },
+      "state": "generated",
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "woosh-dflow-acceptance-06"
+    },
+    "woosh-dflow-acceptance-07": {
+      "audit": {
+        "path": "audits/woosh-dflow-acceptance-07.json",
+        "sha256": "4e000ef5b8c528d5d1369e089a38c8ea342500675d36f8ac7ac450aa8fa3dac2"
+      },
+      "generation_seconds": 2.604,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/woosh-dflow-acceptance-07.mastered.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "e1acc8505286a19268c83c8db8a7cdf63ce0fa2263837bd9233e72f6c794e1ab"
+      },
+      "ordinal": 7,
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/woosh-dflow-acceptance-07.raw.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "80ffefcac7d0b3a670c7385c4b8682ebe88528abd7f02cb19ed3605d666be66e"
+      },
+      "state": "generated",
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "woosh-dflow-acceptance-07"
+    },
+    "woosh-dflow-acceptance-08": {
+      "audit": {
+        "path": "audits/woosh-dflow-acceptance-08.json",
+        "sha256": "9f2ca0af051d81b868d5238dc446e75454be01191691e57f2a4d7e348a8b23bc"
+      },
+      "generation_seconds": 2.272,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/woosh-dflow-acceptance-08.mastered.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "351a3ba1d1ab38049de115df357478fbf099e0bca0f5a5d0e498f6fb823b0e50"
+      },
+      "ordinal": 8,
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/woosh-dflow-acceptance-08.raw.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "17a9ab64ee5b77f1a29d7d38e2b9b4d676fc34f4df68a4cdf2e3d4b065155aa5"
+      },
+      "state": "generated",
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "woosh-dflow-acceptance-08"
+    },
+    "woosh-dflow-acceptance-09": {
+      "audit": {
+        "path": "audits/woosh-dflow-acceptance-09.json",
+        "sha256": "f54add9c4a29b72a768011bf5794767e80e381c680f26e7014755be4290969c4"
+      },
+      "generation_seconds": 2.285,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/woosh-dflow-acceptance-09.mastered.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "c465436c91ffb588703e6172aa9e699263c179f820f7903bd2520af3921052fe"
+      },
+      "ordinal": 9,
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/woosh-dflow-acceptance-09.raw.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "41cd538c38200842c7c535758c7a497cedcc6db6c378e28800e4e6628a272db2"
+      },
+      "state": "generated",
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "woosh-dflow-acceptance-09"
+    },
+    "woosh-dflow-acceptance-10": {
+      "audit": {
+        "path": "audits/woosh-dflow-acceptance-10.json",
+        "sha256": "4e29a73320d951622ca084d339c9d2ca7eeda59e626e11e716e0b14dfd3a1728"
+      },
+      "generation_seconds": 2.292,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/woosh-dflow-acceptance-10.mastered.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "89144e31748ce282ed5f8960e83ce73fd6bdeadcec2a6caf8d66f1d97c861e28"
+      },
+      "ordinal": 10,
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/woosh-dflow-acceptance-10.raw.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "fb2b00c80b5da124399f0a5b7b2526ca227561eb2f93fd16e95fa6ae7badaa36"
+      },
+      "state": "generated",
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "woosh-dflow-acceptance-10"
+    },
+    "woosh-dflow-acceptance-11": {
+      "audit": {
+        "path": "audits/woosh-dflow-acceptance-11.json",
+        "sha256": "c8b25d64b64010912bb94bf9ca35571072a13fbafc8df33d1191baee83149386"
+      },
+      "generation_seconds": 2.307,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/woosh-dflow-acceptance-11.mastered.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "7d5ee14aca8ddc79bc1ac8ba2f9abfcf5b48bd5e55a385d04097e1b26b743330"
+      },
+      "ordinal": 11,
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/woosh-dflow-acceptance-11.raw.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "b53660dfbbdb4d994343f3062433292f12919511e85b898870d43397d40e73f6"
+      },
+      "state": "generated",
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "woosh-dflow-acceptance-11"
+    },
+    "woosh-dflow-acceptance-12": {
+      "audit": {
+        "path": "audits/woosh-dflow-acceptance-12.json",
+        "sha256": "356ac70178bb01dfabd52641a5abc1ccd79b1243cc87fdeac5dca519387352f2"
+      },
+      "generation_seconds": 2.323,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/woosh-dflow-acceptance-12.mastered.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "589c24eea7d97d27be74178d7e7c0dc7fd9fc95961395a374220af4a5c26c30c"
+      },
+      "ordinal": 12,
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/woosh-dflow-acceptance-12.raw.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "7de3ffa07c66153b729cee57ad2280232fce15c6f7a25c0a8dbb9821b8759199"
+      },
+      "state": "generated",
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "woosh-dflow-acceptance-12"
+    }
+  },
+  "plan_sha256": "c662885f66421da670fbb7faa825aad4aabf09f3b4d8c9619f0f99e442b0555f",
+  "qualification_granted": false,
+  "runner_version": "timbre-sfx-woosh-dflow-acceptance-runner-v1",
+  "schema_version": "1.0.0",
+  "status": "generation_complete",
+  "terminal_trial_count": 12,
+  "updated_at_utc": "2026-08-16T04:39:02Z"
+}

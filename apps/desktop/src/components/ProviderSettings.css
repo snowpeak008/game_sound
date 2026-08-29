@@ -1,0 +1,108 @@
+.provider-settings {
+  min-height: calc(100vh - 128px);
+  display: grid;
+  grid-template-columns: minmax(520px, 1fr) minmax(360px, 440px);
+  gap: 16px;
+}
+
+.provider-list-panel,
+.provider-form-panel {
+  padding: 20px;
+}
+
+.provider-list {
+  margin-top: 18px;
+  display: grid;
+  gap: 10px;
+}
+
+.provider-empty {
+  padding: 28px 16px;
+  color: var(--text-secondary);
+  background: var(--surface-raised);
+  border: 1px dashed var(--surface-border);
+  border-radius: 10px;
+  font-size: 0.76rem;
+  text-align: center;
+}
+
+.provider-card {
+  padding: 13px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  background: var(--surface-raised);
+  border: 1px solid var(--surface-border);
+  border-radius: 10px;
+}
+
+.provider-card[data-default="true"] {
+  border-color: color-mix(in srgb, var(--status-safe) 56%, var(--surface-border));
+}
+
+.provider-card-copy {
+  min-width: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.provider-card-copy > div {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.provider-card-copy strong {
+  font-size: 0.82rem;
+}
+
+.provider-card-copy span {
+  padding: 2px 6px;
+  color: var(--status-safe);
+  border: 1px solid color-mix(in srgb, var(--status-safe) 42%, transparent);
+  border-radius: 999px;
+  font-size: 0.58rem;
+}
+
+.provider-card-copy code,
+.provider-card-copy small {
+  min-width: 0;
+  overflow: hidden;
+  color: var(--text-secondary);
+  font-size: 0.66rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.provider-card-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.provider-form {
+  margin-top: 18px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.provider-form-message,
+.provider-save {
+  grid-column: 1 / -1;
+}
+
+.provider-form-message.success {
+  color: var(--status-safe);
+  font-size: 0.72rem;
+}
+
+@media (max-width: 1180px) {
+  .provider-settings {
+    grid-template-columns: minmax(480px, 1fr) 360px;
+  }
+
+  .provider-card {
+    grid-template-columns: 1fr;
+  }
+}

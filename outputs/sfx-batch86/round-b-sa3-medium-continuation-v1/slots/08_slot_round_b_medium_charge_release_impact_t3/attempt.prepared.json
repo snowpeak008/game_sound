@@ -1,0 +1,32 @@
+{
+  "attemptId": "attempt_round_b_medium_charge_release_impact_t3",
+  "audioBytesObserved": false,
+  "authority": {
+    "generationAuthorized": false,
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false,
+    "trainingAuthorized": false
+  },
+  "benchmarkRunId": "model_generated_sfx_round_b_continuation_batch86_v1",
+  "contract": "timbre_model_generated_sfx_attempt_ledger_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_medium_post_trained",
+    "roundId": "round_b",
+    "taskId": "charge_release_impact",
+    "trialIndex": 3
+  },
+  "failure": null,
+  "fsyncReceipt": null,
+  "inferenceStartedDurable": false,
+  "outputDirectoryId": "output_round_b_medium_charge_release_impact_t3",
+  "overwriteAllowed": false,
+  "predecessorAttemptId": null,
+  "requestClosureSha256": "39197e7e0a445fbe6c54881d69166e1cd56c54034ca436a883be667c2bac40ba",
+  "requestFingerprint": "edf4d681fbf77629ab28ff580ff01d9510f90c54edcfd89132c21beaec83f033",
+  "runtimeClosureSha256": "4ff514fc3cbc921927c8834313dbf30f9431b75dbe1fe0c7934913ae7d5f7815",
+  "scopeId": "game_magic_skill",
+  "seed": 663869671,
+  "state": "prepared",
+  "writeOnce": true
+}

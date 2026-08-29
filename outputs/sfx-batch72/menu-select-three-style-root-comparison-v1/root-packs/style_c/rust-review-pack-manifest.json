@@ -1,0 +1,29 @@
+{
+  "contract": "timbre_system_interaction_root_anchor_review_pack_v1",
+  "packageId": "system_root_review_5cf1d27962153f8c",
+  "packageSha256": "5cf1d27962153f8c101eef1342adc0889491665c8ba683fbccb52746c623c932",
+  "rootTarget": {
+    "contract": "timbre_system_interaction_root_anchor_review_target_v1",
+    "bindingId": "raster_logic_menu_item_selected_root_to_select_v1",
+    "bindingSha256": "0358cb63b2cf0f4840e58343ba0bc06b28a1cbdbb1598f4a5c88d707b85abc7e",
+    "approvalManifestId": "system-interaction-standard-stage0-approval-2026-08-23",
+    "catalogId": "system_interaction_default_28",
+    "catalogVersion": "1.0.0",
+    "requiredProfileId": "flagship_general_system_v1",
+    "slotId": "select",
+    "themeId": "raster_logic",
+    "eventId": "menu_item_selected",
+    "scoreSha256": "c10e0a2a8def6a9c9c249f500a5b384491b990c2145f67d26b55f90d0e3b316d",
+    "briefId": "raster_logic_menu_item_selected_root_v1",
+    "briefSha256": "c3882b108fbcf7361ea639f54c77b4bc0bdc11c62654b549879736fbb9c2cf28",
+    "styleId": "retro_pixel--balanced"
+  },
+  "productionReachable": false,
+  "item": {
+    "slotId": "candidate_01",
+    "eventId": "menu_item_selected",
+    "scoreSha256": "c10e0a2a8def6a9c9c249f500a5b384491b990c2145f67d26b55f90d0e3b316d",
+    "wavSha256": "4bb041aa48d292d043a0eba8afefa53d2b9909d743df3adc2c7d6b4b4a9b735f",
+    "preflightReceiptSha256": "5d8cc57d725ef709b07a0c8c6f66613220ac8a6abd625c78a6f6c777bdefbe2a"
+  }
+}

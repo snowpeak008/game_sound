@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/sfx/sfx-provider-planning-profile/v1.json",
+  "title": "SFX Provider Planning Profile v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "profile_id",
+    "capability_id",
+    "provider_id",
+    "display_name",
+    "adapter_id",
+    "planning_policy_version",
+    "prompt_adapter_id",
+    "model",
+    "runtime",
+    "output",
+    "prompt",
+    "category_routes"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "profile_id": { "$ref": "#/$defs/id" },
+    "capability_id": { "$ref": "#/$defs/id" },
+    "provider_id": { "$ref": "#/$defs/id" },
+    "display_name": { "$ref": "#/$defs/safeText" },
+    "adapter_id": { "$ref": "#/$defs/id" },
+    "planning_policy_version": { "$ref": "#/$defs/id" },
+    "prompt_adapter_id": { "$ref": "#/$defs/id" },
+    "model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "pack_id",
+        "revision",
+        "model_artifact_sha256",
+        "approved_manifest_sha256"
+      ],
+      "properties": {
+        "pack_id": { "$ref": "#/$defs/id" },
+        "revision": { "$ref": "#/$defs/revision" },
+        "model_artifact_sha256": { "$ref": "#/$defs/sha256" },
+        "approved_manifest_sha256": { "type": "null" }
+      }
+    },
+    "runtime": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "profile_id",
+        "revision",
+        "code_revision",
+        "steps",
+        "cfg_milli",
+        "precision",
+        "batch_size",
+        "chunked_decode",
+        "device",
+        "network",
+        "implicit_fallback"
+      ],
+      "properties": {
+        "profile_id": { "$ref": "#/$defs/id" },
+        "revision": { "$ref": "#/$defs/revision" },
+        "code_revision": { "$ref": "#/$defs/revision" },
+        "steps": { "const": 8 },
+        "cfg_milli": { "const": 1000 },
+        "precision": { "const": "fp16" },
+        "batch_size": { "const": 1 },
+        "chunked_decode": { "const": true },
+        "device": { "const": "cuda" },
+        "network": { "const": "disabled" },
+        "implicit_fallback": { "const": false }
+      }
+    },
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "native_sample_rate_hz",
+        "native_channels",
+        "native_sample_format",
+        "delivery_sample_rate_hz",
+        "delivery_sample_format"
+      ],
+      "properties": {
+        "native_sample_rate_hz": { "const": 44100 },
+        "native_channels": { "const": 2 },
+        "native_sample_format": { "const": "float32" },
+        "delivery_sample_rate_hz": { "const": 48000 },
+        "delivery_sample_format": { "const": "pcm_s24le" }
+      }
+    },
+    "prompt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["strategies", "negative_prompt", "duration_control", "deterministic_seed"],
+      "properties": {
+        "strategies": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/strategy" }
+        },
+        "negative_prompt": { "const": "unsupported_no_effect" },
+        "duration_control": { "const": "approximate" },
+        "deterministic_seed": { "const": "supported_internal_only" }
+      }
+    },
+    "category_routes": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "prefixItems": [
+        { "$ref": "#/$defs/uiRoute" },
+        { "$ref": "#/$defs/actionRoute" },
+        { "$ref": "#/$defs/skillRoute" },
+        { "$ref": "#/$defs/weaponRoute" },
+        { "$ref": "#/$defs/impactRoute" },
+        { "$ref": "#/$defs/foleyRoute" },
+        { "$ref": "#/$defs/ambienceRoute" }
+      ],
+      "items": false
+    }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "revision": { "type": "string", "pattern": "^[0-9a-z][0-9a-z._-]{0,127}$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "safeText": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 240,
+      "pattern": "^(?=.*\\S)(?![A-Za-z]:[\\\\/])(?!/)(?!\\\\\\\\)(?!.*(?:https?:\\/\\/|[;&|`$<>]|(?:^|\\s)\\.\\.[\\\\/]))[^\\u0000-\\u001F\\u007F]+$"
+    },
+    "routeStatus": { "enum": ["unqualified", "diagnostic_only"] },
+    "uiRoute": { "type": "object", "$ref": "#/$defs/categoryRoute", "properties": { "category": { "const": "ui" } } },
+    "actionRoute": { "type": "object", "$ref": "#/$defs/categoryRoute", "properties": { "category": { "const": "action" } } },
+    "skillRoute": { "type": "object", "$ref": "#/$defs/categoryRoute", "properties": { "category": { "const": "skill" } } },
+    "weaponRoute": { "type": "object", "$ref": "#/$defs/categoryRoute", "properties": { "category": { "const": "weapon" } } },
+    "impactRoute": { "type": "object", "$ref": "#/$defs/categoryRoute", "properties": { "category": { "const": "impact" } } },
+    "foleyRoute": { "type": "object", "$ref": "#/$defs/categoryRoute", "properties": { "category": { "const": "foley" } } },
+    "ambienceRoute": { "type": "object", "$ref": "#/$defs/categoryRoute", "properties": { "category": { "const": "ambience" } } },
+    "categoryRoute": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["category", "status"],
+      "properties": {
+        "category": { "$ref": "#/$defs/category" },
+        "status": { "$ref": "#/$defs/routeStatus" }
+      }
+    },
+    "category": { "enum": ["ui", "action", "skill", "weapon", "impact", "foley", "ambience"] },
+    "strategy": { "enum": ["official_caption_short", "structured_physical_event", "isolated_layer"] }
+  }
+}

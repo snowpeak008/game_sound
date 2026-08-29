@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-list-music-candidates-v2"
+description = "Enables the list_music_candidates_v2 command without any pre-configured scope."
+commands.allow = ["list_music_candidates_v2"]
+
+[[permission]]
+identifier = "deny-list-music-candidates-v2"
+description = "Denies the list_music_candidates_v2 command without any pre-configured scope."
+commands.deny = ["list_music_candidates_v2"]

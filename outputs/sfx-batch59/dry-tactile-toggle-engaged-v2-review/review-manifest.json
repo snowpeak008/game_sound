@@ -1,0 +1,27 @@
+{
+  "accepted_anchor_wav_sha256": "cf780365b3b37917165556fb9eb75367b261a0202fcf609de053e3917cada44b",
+  "anchor_event_id": "item_docked",
+  "human_review_complete": false,
+  "internal_stable_quality_granted": false,
+  "items": [
+    {
+      "candidate_event_id": "toggle_engaged",
+      "candidate_score_sha256": "8d3bfc1f22db7383fe8b60c7d67d38a56a1e5c599ad08261c51a878ca3594e93",
+      "candidate_wav_sha256": "0fa7f62eef57f0061b423c4942687bb2df1332e0c7fc1c1f2b8e52ffc9d4eb18",
+      "preflight_receipt_sha256": "4781a9c4dbd41d4294861c038eb79b152f879588159d1f44c12c6582c13b7a72",
+      "slot_id": "candidate_01"
+    }
+  ],
+  "machine_preflight_passed": true,
+  "package_id": "system_review_05b5f3b57b88650a",
+  "production_reachable": false,
+  "production_target": {
+    "eventId": "toggle_on",
+    "styleId": "mechanical_tactile--balanced"
+  },
+  "purpose": "system_interaction_candidate_human_review",
+  "review_contract": "system_interaction_candidate_v1",
+  "review_pack_allowed": true,
+  "schema_version": "1.0.0",
+  "theme_id": "dry_tactile"
+}

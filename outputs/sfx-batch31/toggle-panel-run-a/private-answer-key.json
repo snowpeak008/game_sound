@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch31-system-interaction-toggle-panel-repair-v1",
+  "purpose": "single_bounded_toggle_panel_material_repair_review",
+  "public_manifest_payload_sha256": "bc2afc093b201761873c0e476b9067b493933dc03dfc25ff806dca2134aac252",
+  "pairs": [
+    {
+      "pair_id": "toggle_on-material-repair",
+      "variants": {
+        "A": {
+          "event_id": "toggle_on",
+          "architecture": "frozen_low_comfort_baseline",
+          "source_identity": "05-toggle_on.wav",
+          "audio_sha256": "37f5137abd0b694f7d20187921d58f750b3d562a512e6b6c22d1fd75775d2306"
+        },
+        "B": {
+          "event_id": "toggle_on",
+          "architecture": "deterministic_material_first_dsp_v1",
+          "source_identity": "system-interaction-material-dsp-v1:toggle_on",
+          "audio_sha256": "8ee8be902aeadb7ef9cd85741907dbd2f9120f3b3f6a8b674034555b7af10d6e"
+        }
+      }
+    },
+    {
+      "pair_id": "toggle_off-material-repair",
+      "variants": {
+        "A": {
+          "event_id": "toggle_off",
+          "architecture": "frozen_low_comfort_baseline",
+          "source_identity": "04-toggle_off.wav",
+          "audio_sha256": "488d9f8e271c46d1cab7ed54444450539d387e953f0f938b7ec910c28c76de3a"
+        },
+        "B": {
+          "event_id": "toggle_off",
+          "architecture": "deterministic_material_first_dsp_v1",
+          "source_identity": "system-interaction-material-dsp-v1:toggle_off",
+          "audio_sha256": "1537ae91c5a2295a0cb4f885e70a6e37d247d3081804d5d9673b2e598698c6e4"
+        }
+      }
+    },
+    {
+      "pair_id": "panel_open-material-repair",
+      "variants": {
+        "A": {
+          "event_id": "panel_open",
+          "architecture": "frozen_low_comfort_baseline",
+          "source_identity": "05-panel_open.wav",
+          "audio_sha256": "95c3fdc28a1299a2cc63ccd1a65df3fa6736fb03199a54de8af1fab4b67c0903"
+        },
+        "B": {
+          "event_id": "panel_open",
+          "architecture": "deterministic_material_first_dsp_v1",
+          "source_identity": "system-interaction-material-dsp-v1:panel_open",
+          "audio_sha256": "bdf8dfec326010434d2406d7e73d5ec165d76f5b5d0728c0aa6973a274f95a32"
+        }
+      }
+    }
+  ],
+  "qualification_granted": false,
+  "answer_key_payload_sha256": "bdc19136b3d709db11196fa2a292cce614d34118b8ec8931af39e9e6ed79d832"
+}

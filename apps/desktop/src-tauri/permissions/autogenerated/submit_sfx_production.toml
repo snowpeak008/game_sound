@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-submit-sfx-production"
+description = "Enables the submit_sfx_production command without any pre-configured scope."
+commands.allow = ["submit_sfx_production"]
+
+[[permission]]
+identifier = "deny-submit-sfx-production"
+description = "Denies the submit_sfx_production command without any pre-configured scope."
+commands.deny = ["submit_sfx_production"]

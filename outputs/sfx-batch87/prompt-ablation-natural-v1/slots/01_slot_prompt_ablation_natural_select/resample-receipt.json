@@ -1,0 +1,12 @@
+{
+  "algorithm": "torchaudio_functional_resample_default_44100_to_48000_torch_2_7_1_v1",
+  "amplificationAllowed": false,
+  "channels": 2,
+  "contract": "timbre_model_generated_sfx_resample_receipt_v1",
+  "inputFrames": 9702,
+  "inputSampleRateHz": 44100,
+  "inputSha256": "9a2790018d045036e7a7b40d94bd96ab30b91605d6b68cca0b9b8d1ef58a1c8e",
+  "outputFrames": 10560,
+  "outputSampleRateHz": 48000,
+  "outputSha256": "cc129d6f83329e620cff0716d3cf90e1a9ae7e4761fe777e6cada4f86abb1271"
+}

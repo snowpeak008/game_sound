@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0.0",
+  "qualification_id": "system-interaction-style-qualification-v1",
+  "registry_payload_sha256": "dd736db8174550479e0582182b019254fb51c1ff5284b662fa98005f4b9a2774",
+  "human_observation_file_sha256": "2d0376a3ff34c6bcfe914f89cec87750c2e45bfae4b3ebe45ca064c06d73a2cd",
+  "formal_matrix_manifest_payload_sha256": "a0742e4280b06a0cd224429ddcbcd0ca896cbe0945cb1fd41f913c65b0c88249",
+  "qualification_scope": {
+    "category": "ui",
+    "use_case": "system_interaction",
+    "event_ids": [
+      "confirm",
+      "error",
+      "warning",
+      "notification"
+    ],
+    "palette_ids": [
+      "balanced"
+    ]
+  },
+  "qualified_profiles": [
+    {
+      "style_id": "neutral_clear--balanced",
+      "archetype_id": "neutral_clear",
+      "profile_fingerprint": "41ea9212a750f67cbac1c9ac6ce4f2ba5a58912e7e94c121b4bca1ed5d7d888e",
+      "effective_design_fingerprint": "b57ebcb3ea6792ba8318e9b017e3c875bbb7b6bda09525678993240897de4604",
+      "production_ready": true
+    },
+    {
+      "style_id": "soft_round--balanced",
+      "archetype_id": "soft_round",
+      "profile_fingerprint": "52f37a93a831ee24fae31e48ab10dbda316bdeb0d02177ff9171467ade003073",
+      "effective_design_fingerprint": "6a6ebc80c3da321d3565cbd3496e5c3c4f61a13e24aadf95a698d936e96030df",
+      "production_ready": true
+    },
+    {
+      "style_id": "crystal_tech--balanced",
+      "archetype_id": "crystal_tech",
+      "profile_fingerprint": "b145b3f94039c5dbc9b1190b0555380c1626f5fc7d4ca5640ae6798b31169818",
+      "effective_design_fingerprint": "0d6a4d9cceb3195c043f2cfb3a73a35d0074d0b4ef2abcac5b91e6acfc24b0a9",
+      "production_ready": true
+    },
+    {
+      "style_id": "mechanical_tactile--balanced",
+      "archetype_id": "mechanical_tactile",
+      "profile_fingerprint": "ed2333511a270db65a8fb621ddcf395a7fc99c29ba05e48c4b7db61b128938ec",
+      "effective_design_fingerprint": "955d6d7b3b7441d3b85fc81dabd30466290f89b923b010d3b24ace74112d9078",
+      "production_ready": true
+    },
+    {
+      "style_id": "retro_pixel--balanced",
+      "archetype_id": "retro_pixel",
+      "profile_fingerprint": "659c05cc9797534457c2ee99da4e07305f9ec5f21a596c1ad924e6c986f877f4",
+      "effective_design_fingerprint": "e574545edf7e5b23ee03b2d7b9372ed318ef9918ca6246dba83605265f3961d0",
+      "production_ready": true
+    },
+    {
+      "style_id": "playful_bubble--balanced",
+      "archetype_id": "playful_bubble",
+      "profile_fingerprint": "189574a838b088717579824c3329fd3deb47e27225bf883d4263fddbe9a9c717",
+      "effective_design_fingerprint": "963737a20ff8dca243e277fa212a2db78b9e21ac6e67d1c8a4f42b9571240bcf",
+      "production_ready": true
+    },
+    {
+      "style_id": "dark_cinematic--balanced",
+      "archetype_id": "dark_cinematic",
+      "profile_fingerprint": "6c4f7a4cf51ccd4d4b3518f055da553faffeb8e80941cb89ac0d6aadf86d051a",
+      "effective_design_fingerprint": "9a3876b690952fbaf87f93de26011180e74c963ad3efc27ab2265abc45f00b30",
+      "production_ready": true
+    },
+    {
+      "style_id": "luxury_glass--balanced",
+      "archetype_id": "luxury_glass",
+      "profile_fingerprint": "02e63d05b3c6aea0bbeaabf357cc3db01a5f05178882bd0de691bd13764fadd5",
+      "effective_design_fingerprint": "74457773de46b4af057a8995de5cc0c9a43826ac9521e9e4ef183069a7a2ee89",
+      "production_ready": true
+    },
+    {
+      "style_id": "warm_analog--balanced",
+      "archetype_id": "warm_analog",
+      "profile_fingerprint": "110b23d5cd39789603b81c825dd7dd81c5167535c79a44e6693a862ab61a01fa",
+      "effective_design_fingerprint": "c31566d25b81487615911e1ddad0569198de73916854f291c8982cdd94a9ffcd",
+      "production_ready": true
+    },
+    {
+      "style_id": "minimal_zen--balanced",
+      "archetype_id": "minimal_zen",
+      "profile_fingerprint": "78b87802e1ab6bf8367daa9d8c22a4a382d1e289f28df0da8a83b7bd6c3b54f5",
+      "effective_design_fingerprint": "8b4ad65ec438ae524285326edb5e829e5883421a10f981c4efaabe3402af2013",
+      "production_ready": true
+    },
+    {
+      "style_id": "arcade_punch--balanced",
+      "archetype_id": "arcade_punch",
+      "profile_fingerprint": "735fceb8a0f762c5a2aa812361f09147464795aa3c064b91602424a41ba086c5",
+      "effective_design_fingerprint": "554cee0cf00b0d40588dbf56f327883e4ef7900b486b56144dfce46b01d15e75",
+      "production_ready": true
+    },
+    {
+      "style_id": "holographic_air--balanced",
+      "archetype_id": "holographic_air",
+      "profile_fingerprint": "8771a114a96d3693a340fc0e3be409ab10e8d94a79805fcfb74abd95be157666",
+      "effective_design_fingerprint": "080b12f1ebd3179c977d6f14d35edcc0bc929f44fd4c1387d684b04cad92c725",
+      "production_ready": true
+    },
+    {
+      "style_id": "industrial_rugged--balanced",
+      "archetype_id": "industrial_rugged",
+      "profile_fingerprint": "697e6179b81887a705fd5a5404f15789a3cf1469af52e162f56ecf4927639662",
+      "effective_design_fingerprint": "cac7088b3fa33586880cd6b9906f514a930ab602527a150fb6cdc9293a1410dc",
+      "production_ready": true
+    },
+    {
+      "style_id": "fantasy_rune--balanced",
+      "archetype_id": "fantasy_rune",
+      "profile_fingerprint": "8852daf73b83c803f8a6e5b3c9e791ae24e444064397feff7efec2ff97e6d39c",
+      "effective_design_fingerprint": "969ae06ff75693231fb2939070a0ff1d94c655e718596eff55145df9dee836d6",
+      "production_ready": true
+    },
+    {
+      "style_id": "bio_organic--balanced",
+      "archetype_id": "bio_organic",
+      "profile_fingerprint": "02acbf7052d0ad8941b10c14a17077d00b9fceff434c4d1b81b0232b739bce80",
+      "effective_design_fingerprint": "6e179e5edbbc71008eda3927a5940cd740ebf169b5fdc120e0c2b6595f1cdffc",
+      "production_ready": true
+    },
+    {
+      "style_id": "cyber_glitch--balanced",
+      "archetype_id": "cyber_glitch",
+      "profile_fingerprint": "3fe35279d604c28ae3e7071ba1c1ed16dc6fb9d25243b3ae9e4e09ffa71ca204",
+      "effective_design_fingerprint": "a4b28a1eff1ad67f3e7596c66e8c3c2db12d691a30ddd04bfe186b6a7b0ebcee",
+      "production_ready": true
+    }
+  ],
+  "production_ready_profile_count": 16,
+  "registered_but_unqualified_profile_count": 112,
+  "full_128_profile_standard_granted": false,
+  "raw_parameter_controls_publicly_exposed": false,
+  "qualification_payload_sha256": "b99ba13ec1d6cdec0d63cf9f450742aedd74e79ea8bca6c904ee7d7a60f959e1"
+}

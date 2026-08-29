@@ -1,0 +1,86 @@
+{
+  "contract": "timbre_system_interaction_causal_audibility_registry_v1",
+  "records": [
+    {
+      "theme_id": "polymer_dimple",
+      "event_id": "menu_item_selected",
+      "engine_render_function": "render_polymer_dimple_menu_item_selected",
+      "active_duration_ms": { "minimum": 45, "maximum": 75 },
+      "phases": [
+        {
+          "phase_id": "membrane_dimple_seat",
+          "minimum_energy_share_milli": 900,
+          "minimum_active_duration_ms": 35,
+          "minimum_peak_rms_relative_milli": 700
+        }
+      ],
+      "transitions": [],
+      "radiation": {
+        "minimum_highpass_300_energy_share_milli": 250,
+        "minimum_crest_millidb": 4000
+      }
+    },
+    {
+      "theme_id": "porcelain_point",
+      "event_id": "menu_item_selected",
+      "engine_render_function": "render_porcelain_point_menu_item_selected",
+      "active_duration_ms": { "minimum": 60, "maximum": 95 },
+      "phases": [
+        {
+          "phase_id": "porcelain_pin_contact",
+          "minimum_energy_share_milli": 40,
+          "minimum_active_duration_ms": 5,
+          "minimum_peak_rms_relative_milli": 400
+        },
+        {
+          "phase_id": "porcelain_plate_settle",
+          "minimum_energy_share_milli": 650,
+          "minimum_active_duration_ms": 40,
+          "minimum_peak_rms_relative_milli": 300
+        }
+      ],
+      "transitions": [
+        {
+          "from": "porcelain_pin_contact",
+          "to": "porcelain_plate_settle",
+          "rms_contrast_millidb": { "minimum": 500, "maximum": 15000 }
+        }
+      ],
+      "radiation": {
+        "minimum_highpass_300_energy_share_milli": 700,
+        "minimum_crest_millidb": 6000
+      }
+    },
+    {
+      "theme_id": "raster_logic",
+      "event_id": "menu_item_selected",
+      "engine_render_function": "render_raster_logic_menu_item_selected",
+      "active_duration_ms": { "minimum": 38, "maximum": 65 },
+      "phases": [
+        {
+          "phase_id": "gray_cell_address",
+          "minimum_energy_share_milli": 100,
+          "minimum_active_duration_ms": 7,
+          "minimum_peak_rms_relative_milli": 300
+        },
+        {
+          "phase_id": "latch_charge_quench",
+          "minimum_energy_share_milli": 650,
+          "minimum_active_duration_ms": 22,
+          "minimum_peak_rms_relative_milli": 500
+        }
+      ],
+      "transitions": [
+        {
+          "from": "gray_cell_address",
+          "to": "latch_charge_quench",
+          "rms_contrast_millidb": { "minimum": 500, "maximum": 14000 }
+        }
+      ],
+      "radiation": {
+        "minimum_highpass_300_energy_share_milli": 650,
+        "minimum_crest_millidb": 4500
+      }
+    }
+  ]
+}

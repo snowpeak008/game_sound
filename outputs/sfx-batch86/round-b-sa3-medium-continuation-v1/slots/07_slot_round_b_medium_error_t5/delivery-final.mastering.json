@@ -1,0 +1,71 @@
+{
+  "actions": [
+    {
+      "cutoff_hz": 25.0,
+      "type": "dc_remove_and_highpass"
+    },
+    {
+      "cutoff_hz": 19000.0,
+      "type": "lowpass"
+    },
+    {
+      "fade_in_frames": 96,
+      "fade_in_ms": 2.0,
+      "fade_out_frames": 3840,
+      "fade_out_ms": 80.0,
+      "type": "cosine_squared_fade"
+    }
+  ],
+  "engine": "sfx_provider",
+  "failure_reasons": [],
+  "final_metrics": {
+    "body_ratio": 0.00607757,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 5369.23,
+    "harsh_band_ratio": 0.643202603,
+    "harsh_center_hz": 5420.0,
+    "peak_dbfs": -19.604,
+    "presence_ratio": 0.926305354,
+    "rms_dbfs": -40.342,
+    "sub_bass_ratio": 2.7159e-05
+  },
+  "mastered_audio": {
+    "bytes": 149804,
+    "channels": 2,
+    "frames": 24960,
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "ba9873019088333afceaf9bf9d60246890e963c44180cd03fd35426fa7b85f4d"
+  },
+  "mastered_file_name": "delivery-final.wav",
+  "mastered_sha256": "ba9873019088333afceaf9bf9d60246890e963c44180cd03fd35426fa7b85f4d",
+  "model_revision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+  "passed": true,
+  "policy_version": "timbre-sfx-mastering-v1",
+  "profile": "general_transparent",
+  "profile_fingerprint": "0bf0d02e67fdb5b37777199f26f0fa28f371761c71e7972801d3d50a9ee76af3",
+  "raw_audio": {
+    "bytes": 149804,
+    "channels": 2,
+    "frames": 24960,
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "2083e177be7dbffbf863d575ed1aa80f35262a0650a1617ef513d73c6f70cdd1"
+  },
+  "raw_file_name": "delivery-final.raw.wav",
+  "raw_metrics": {
+    "body_ratio": 0.006063645,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 5369.23,
+    "harsh_band_ratio": 0.643051386,
+    "harsh_center_hz": 5420.0,
+    "peak_dbfs": -19.086,
+    "presence_ratio": 0.926047981,
+    "rms_dbfs": -39.686,
+    "sub_bass_ratio": 6.9289e-05
+  },
+  "raw_sha256": "2083e177be7dbffbf863d575ed1aa80f35262a0650a1617ef513d73c6f70cdd1",
+  "request_fingerprint": "ea1d47c6ccb9386adb1e2284129293aeef1a295175147ce4d3195b20f97d6e62",
+  "runtime_revision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+  "schema_version": "1.0.0"
+}

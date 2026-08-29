@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "title": "双声道",
+  "status": "candidate_c_selected_full_length_generated",
+  "human_selection": {
+    "label": "C",
+    "full_length_manifest": "full-length/manifest.json",
+    "full_length_artifact": "full-length/双声道_完整版_3分30秒.wav"
+  },
+  "quality_boundary": "All candidates passed local technical QA. Musical quality, vocal naturalness, lyric intelligibility, duet separation and preferred candidate require human listening.",
+  "generation": {
+    "provider": "ACE-Step 1.5 local offline",
+    "model_revision": "19671f406d603126926c1b7e2adc169acbcade22",
+    "dit_model": "acestep-v15-turbo",
+    "lm_model": "acestep-5Hz-lm-1.7B",
+    "thinking": true,
+    "lm_offload_to_cpu": true,
+    "use_cot_metas": true,
+    "use_cot_caption": true,
+    "use_cot_lyrics": false,
+    "use_cot_language": true,
+    "use_constrained_decoding": true,
+    "inference_steps": 8,
+    "duration_seconds": 60,
+    "bpm": 94,
+    "keyscale": "D minor",
+    "timesignature": "4",
+    "vocal_language": "zh",
+    "offline_only": true
+  },
+  "lyrics": {
+    "path": "lyrics.txt",
+    "sha256": "0d3108139b14ff605fd049eadfc70da0caa5d0ac94b3e0d670961bff09c6465d",
+    "lm_rewrite_enabled": false
+  },
+  "postprocess": {
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "codec": "pcm_s24le",
+    "loudness_target_lufs": -16,
+    "true_peak_target_dbfs": -3,
+    "loudness_range_target": 11
+  },
+  "candidates": [
+    {
+      "label": "A",
+      "seed": 2026080901,
+      "path": "双声道_候选A.wav",
+      "sha256": "cb8df863a1365d65200cb2cb3886a1aaf21a957f984163ce678ab316f48c46f3",
+      "bytes": 17280102,
+      "duration_seconds": 60.0,
+      "peak_dbfs": -2.9951991420624906,
+      "rms_dbfs": -16.403371583042077,
+      "generation_seconds": 626.4809298000037,
+      "technical_qa": "pass"
+    },
+    {
+      "label": "B",
+      "seed": 2026080902,
+      "path": "双声道_候选B.wav",
+      "sha256": "89c50b843c7c80f425a595bd524c08ae0e441d4ffa200d2598c154c4e2bfe0e0",
+      "bytes": 17280102,
+      "duration_seconds": 60.0,
+      "peak_dbfs": -2.9988105088369132,
+      "rms_dbfs": -17.290511586266536,
+      "generation_seconds": 456.30534920000355,
+      "technical_qa": "pass"
+    },
+    {
+      "label": "C",
+      "seed": 2026080903,
+      "path": "双声道_候选C.wav",
+      "sha256": "c57c9bf5071a440a42edcfd4e919fbfdfb3241ac62d2002236e620f15ffc9260",
+      "bytes": 17280102,
+      "duration_seconds": 60.0,
+      "peak_dbfs": -2.990518296892219,
+      "rms_dbfs": -17.041747774105627,
+      "generation_seconds": 541.4059255999891,
+      "technical_qa": "pass"
+    }
+  ]
+}

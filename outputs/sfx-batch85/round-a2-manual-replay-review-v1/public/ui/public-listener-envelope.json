@@ -1,0 +1,123 @@
+{
+  "authority": {
+    "generationAuthorized": false,
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false,
+    "trainingAuthorized": false
+  },
+  "benchmarkManifestSha256": "bde9fd8159759eaba961e6ca127df3f2968794d823909bbc6f66352e8c52c6c1",
+  "contract": "timbre_model_generated_sfx_review_public_envelope_v3",
+  "humanReviewComplete": false,
+  "items": [
+    {
+      "audioDurationMs": 220,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "ui_select_porcelain_v1",
+      "blindItemId": "blind_ui_01",
+      "order": 1,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "103fac261236fa931aacec870e1d0c1538c94f1c01af0da20a7c5239894d937c",
+      "successCriteria": [
+        "One light contact is heard as one object.",
+        "The selected state reads as immediately settled.",
+        "The porcelain identity remains clear without a bell-like ring.",
+        "Eight repeats remain comfortable and non-interrupting."
+      ],
+      "targetMaterialIds": [
+        "glazed_porcelain",
+        "internal_felt_damping"
+      ],
+      "taskId": "select"
+    },
+    {
+      "audioDurationMs": 480,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "ui_dismiss_porcelain_v1",
+      "blindItemId": "blind_ui_02",
+      "order": 2,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "f0f37a166a01de9ffdf79cb6d5f8d7e748b85aef8d2a235382393457928c5ea1",
+      "successCriteria": [
+        "A temporary element audibly leaves or closes.",
+        "The loss of presence is continuous rather than a second hit.",
+        "The final boundary is soft but clearly terminal.",
+        "It is not heard as delete, logout, confirmation, or application exit."
+      ],
+      "targetMaterialIds": [
+        "glazed_porcelain",
+        "internal_felt_damping"
+      ],
+      "taskId": "dismiss"
+    },
+    {
+      "audioDurationMs": 320,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "ui_confirm_light_porcelain_v1",
+      "blindItemId": "blind_ui_03",
+      "order": 3,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "f1680a44cc1858ef4df4ebda8eb5c772fc14235d4326ed2b012c6c067a217a5a",
+      "successCriteria": [
+        "Lightweight acceptance is immediately readable.",
+        "The settle is firmer than select without becoming heavy.",
+        "The same porcelain product identity remains audible.",
+        "It does not imply save, action commit, completion, or reward."
+      ],
+      "targetMaterialIds": [
+        "glazed_porcelain",
+        "internal_felt_damping"
+      ],
+      "taskId": "confirm"
+    },
+    {
+      "audioDurationMs": 520,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "ui_error_porcelain_v1",
+      "blindItemId": "blind_ui_04",
+      "order": 4,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "198afae71451e0c9b74ee36aa87454e79ad3089df683e101d99248c9b00f3ca3",
+      "successCriteria": [
+        "An error and failed normal settling are audible.",
+        "Exactly one porcelain mechanism remains identifiable.",
+        "The cue does not communicate refusal, denial, or blocking.",
+        "The ending is short, stable, and repeatable without reward tonality."
+      ],
+      "targetMaterialIds": [
+        "glazed_porcelain",
+        "internal_felt_damping"
+      ],
+      "taskId": "error"
+    }
+  ],
+  "orderPlanCommitmentSha256": "d4e57bdf0630153979f9ba24ba4bcc427bc2c3dbdd23468618cbebbaed2d4030",
+  "pairs": [],
+  "publicEnvelopeId": "public_a2_ui_batch85_manual_replay_v1",
+  "reviewSessionId": "review_a2_ui_batch85_manual_replay_v1",
+  "scopeId": "ui_system_interaction"
+}

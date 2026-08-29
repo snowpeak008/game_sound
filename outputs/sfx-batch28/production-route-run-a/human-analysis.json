@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch28-system-interaction-production-route-acceptance-v1",
+  "purpose": "single_bounded_production_route_human_acceptance",
+  "manifest_sha256": "1240ad8fb03f76a8980bdc425011cba9e93bc3c245edd6d9acdda9c17a4930d6",
+  "human_response_sha256": "d65f7ca8f6f879ae9f6cc5ac4e289414f01be505fca861d8579615d53625dfa3",
+  "item_count": 4,
+  "results": [
+    {
+      "item_id": "production-confirm",
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "timbre_comfort": 4,
+      "production_usable": true,
+      "notes": "",
+      "strict_pass": true
+    },
+    {
+      "item_id": "production-error",
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "timbre_comfort": 4,
+      "production_usable": true,
+      "notes": "",
+      "strict_pass": true
+    },
+    {
+      "item_id": "production-warning",
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "timbre_comfort": 3,
+      "production_usable": true,
+      "notes": "速度稍微慢了点，如果速度加快一些，会更有警告的感觉",
+      "strict_pass": true
+    },
+    {
+      "item_id": "production-notification",
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "timbre_comfort": 2,
+      "production_usable": true,
+      "notes": "声音不够干脆利落",
+      "strict_pass": false
+    }
+  ],
+  "summary": {
+    "strict_pass_count": 3,
+    "strict_pass_item_ids": [
+      "production-confirm",
+      "production-error",
+      "production-warning"
+    ],
+    "blocked_count": 1,
+    "blocked_item_ids": [
+      "production-notification"
+    ],
+    "all_four_production_events_stable": false,
+    "warning_tempo_advisory": true,
+    "notification_quality_blocked": true
+  },
+  "decision": "partial_pass_notification_quality_blocked",
+  "qualification_granted": false
+}

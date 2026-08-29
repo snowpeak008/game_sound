@@ -1,0 +1,231 @@
+{
+  "arrangement_policy": {
+    "all_stems_exposed_solo": false,
+    "deterministic_template": true,
+    "ensemble_or_bed_only": true,
+    "no_exposed_solo": true
+  },
+  "bpm": 72,
+  "duration_seconds": 12.0,
+  "engine": "instrument_layer",
+  "key": "D minor",
+  "license_gate": {
+    "all_selected_instruments_authorized": true,
+    "catalog": "workers/instrument-render/instrument-map.csv",
+    "inventory": "workers/instrument-render/license-inventory.csv"
+  },
+  "mix": {
+    "final_peak_guard_db": -0.380568,
+    "method": "per-stem RMS trim, equal-power pan, mono-safe mid-side width, linear sum, shared algorithmic reverb",
+    "metrics": {
+      "crest_db": 14.204834,
+      "duration_seconds": 12.0,
+      "peak_dbfs": -4.0,
+      "rms_dbfs": -18.204834,
+      "side_to_mid_db": -2.253421
+    },
+    "pre_reverb_peak_guard_db": 0.0,
+    "reverb": {
+      "algorithm": "FreeVerb-style algorithmic stereo reverb",
+      "external_ir": null,
+      "nominal_tail_seconds": 6.0,
+      "parameters": {
+        "damping": 0.68,
+        "dry_level": 0.68,
+        "freeze_mode": 0.0,
+        "room_size": 0.92,
+        "wet_level": 0.38,
+        "width": 1.0
+      },
+      "pedalboard_version": "0.9.24",
+      "post_reverb_peak_guard_db": 0.0,
+      "post_reverb_side_limit": {
+        "input_side_to_mid_db": -2.253421,
+        "limit_applied": false,
+        "maximum_side_to_mid_db": -1.723723,
+        "mono_sum_preserved": true,
+        "side_gain_db": 0.0
+      },
+      "preset": "ethereal_hall",
+      "processor": "pedalboard.Reverb",
+      "tail_policy": "rendered inside requested duration; final output is frame-exact"
+    }
+  },
+  "output": {
+    "bytes": 3456104,
+    "channels": 2,
+    "frames": 576000,
+    "path": "D:\\WorkWork\\Assist\\music_and_sound\\workers\\instrument-layer\\samples\\sacred-choral.wav",
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "700d08165b8ce14d5cd64f43883322f1a4586995fd273d9cba69abc056b72d3b"
+  },
+  "runtime_policy": {
+    "ace_step_access": false,
+    "caller_supplied_instrument_or_path": false,
+    "gpu_access": false,
+    "network_access": false
+  },
+  "schema_version": 1,
+  "seed": 1102,
+  "stems": [
+    {
+      "arrangement": {
+        "end_tick": 6912,
+        "max_simultaneous_notes": 6,
+        "meter": "4/4",
+        "note_on_count": 24,
+        "tempo_bpm": 72,
+        "velocity_range": [
+          38,
+          59
+        ]
+      },
+      "arrangement_note": "Quiet transposed six-voice organ chords sustain a two-octave foundation.",
+      "exposed_solo": false,
+      "instrument_family": "organ",
+      "instrument_id": "organ-quiet",
+      "license_gate": {
+        "instrument_family": "organ",
+        "library_name": "VSCO2 Community Edition",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VSCO-2-CE/tree/SFZ"
+      },
+      "metrics": {
+        "crest_db": 12.374589,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -16.69581,
+        "rms_dbfs": -29.070399,
+        "side_to_mid_db": -4.262545
+      },
+      "mix": {
+        "pan": -0.08,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 12.461446,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 1.18,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.18
+        },
+        "stereo_width": 1.18,
+        "target_rms_dbfs": -29.0
+      },
+      "render_evidence": {
+        "midi_sha256": "6dbe9e70f5f1b4d93264f8c8b94c31ad7117dbb4ad78fa1607f95af6a760e028",
+        "sfizz_log_sha256": "ff9be9a309bc7cbb7edf96adfa5b0cc55d8d52997d259715f2331c723f4ad0cb",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "quiet sustained foundation"
+    },
+    {
+      "arrangement": {
+        "end_tick": 6912,
+        "max_simultaneous_notes": 6,
+        "meter": "4/4",
+        "note_on_count": 24,
+        "tempo_bpm": 72,
+        "velocity_range": [
+          33,
+          56
+        ]
+      },
+      "arrangement_note": "Authorized SSO mixed chorus stays a non-lyrical six-voice background bed with no exposed singer.",
+      "exposed_solo": false,
+      "instrument_family": "choir_pad",
+      "instrument_id": "choir-pad",
+      "license_gate": {
+        "instrument_family": "choir_pad",
+        "library_name": "Sonatina Symphonic Orchestra",
+        "license": "CC Sampling Plus 1.0 · 仅用于 choir · 已获用户授权",
+        "source": "https://github.com/peastman/sso"
+      },
+      "metrics": {
+        "crest_db": 13.56184,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -14.522378,
+        "rms_dbfs": -28.084218,
+        "side_to_mid_db": -3.12173
+      },
+      "mix": {
+        "pan": 0.1,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 1.742813,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 0.838428,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.4
+        },
+        "stereo_width": 1.4,
+        "target_rms_dbfs": -28.0
+      },
+      "render_evidence": {
+        "midi_sha256": "5182e5565b63f9d6fc6f975220e889bd42196e21b795049a5f6ee38bb6f2434f",
+        "sfizz_log_sha256": "f4000bea33938f4df8f582ec6c3714f79654bf245825ea3ccea58044445f0746",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "non-lyrical sampled mixed-chorus bed"
+    },
+    {
+      "arrangement": {
+        "end_tick": 6912,
+        "max_simultaneous_notes": 6,
+        "meter": "4/4",
+        "note_on_count": 24,
+        "tempo_bpm": 72,
+        "velocity_range": [
+          33,
+          50
+        ]
+      },
+      "arrangement_note": "Restrained transposed string ensemble sustains beneath the organ and sampled choir.",
+      "exposed_solo": false,
+      "instrument_family": "strings_section",
+      "instrument_id": "strings-section-sustain",
+      "license_gate": {
+        "instrument_family": "strings_section",
+        "library_name": "VSCO2 Community Edition",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VSCO-2-CE/tree/SFZ"
+      },
+      "metrics": {
+        "crest_db": 17.795657,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -14.400059,
+        "rms_dbfs": -32.195716,
+        "side_to_mid_db": -3.113403
+      },
+      "mix": {
+        "pan": 0.18,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 9.304893,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 0.802628,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.34
+        },
+        "stereo_width": 1.34,
+        "target_rms_dbfs": -32.0
+      },
+      "render_evidence": {
+        "midi_sha256": "63641b1c4f4e349f4d121d3f0243287b8997a2260211a814cfbea062a6fdc523",
+        "sfizz_log_sha256": "a8dd397989bcbe3324f489ba35c38c49f6e000fca5ad8b66d6fecae0167cdc55",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "restrained ensemble body"
+    }
+  ],
+  "structure": "4",
+  "style_preset": "sacred-choral"
+}

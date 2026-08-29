@@ -1,0 +1,22 @@
+{
+  "contract": "timbre_model_generated_sfx_inference_start_record_v1",
+  "recordId": "inference_start_fixture_01",
+  "attemptId": "attempt_fixture_01",
+  "benchmarkRunId": "benchmark_run_fixture_01",
+  "scopeId": "ui_system_interaction",
+  "denominatorPosition": {
+    "roundId": "a1",
+    "taskId": "select",
+    "trialIndex": 1,
+    "modelSlotId": "model_slot_fixture_01"
+  },
+  "requestFingerprint": "1010101010101010101010101010101010101010101010101010101010101010",
+  "requestClosureSha256": "2020202020202020202020202020202020202020202020202020202020202020",
+  "runtimeClosureSha256": "3030303030303030303030303030303030303030303030303030303030303030",
+  "seed": 2026082501,
+  "outputDirectoryId": "output_attempt_fixture_01",
+  "state": "inference_started",
+  "persistedAtUtc": "2026-08-25T08:00:00.000Z",
+  "writeOnce": true,
+  "overwriteAllowed": false
+}

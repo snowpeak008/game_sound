@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0.0",
+  "manifest_id": "sfx-system-interaction-style-anchors-generation-v1",
+  "plan_file_sha256": "3d2ef94b234b953a4dcd183beafd55e34335812895b46d5d0502f0d30c476913",
+  "renderer_version": "procedural-system-interaction-renderer-v3",
+  "common_event": {
+    "event_id": "confirm",
+    "label_zh": "确认成功",
+    "semantic_pattern": "rising_pair",
+    "target_ms": 900,
+    "pulses": [
+      {
+        "start_ms": 70,
+        "frequency_hz": 523.25
+      },
+      {
+        "start_ms": 300,
+        "frequency_hz": 659.25
+      }
+    ]
+  },
+  "items": [
+    {
+      "anchor_id": "system-style-anchor-01",
+      "event_id": "confirm",
+      "style_id": "soft_round",
+      "audible_dimensions": [
+        "source_material",
+        "transient",
+        "envelope",
+        "spatial",
+        "tail"
+      ],
+      "audio": {
+        "path": "audio/confirm--soft_round.wav",
+        "sha256": "0682ef04e0325f5f308af9a1a7bcf215902ca1129e304057457ac539187c9283",
+        "bytes": 259244,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24,
+        "frames": 43200
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -20.45808,
+        "dc_offset_max": 7.182524108230544e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.07619483948679309,
+        "stereo_width_ratio": 0.09380677044980178,
+        "tail_energy_ratio": 0.23977510788340414
+      }
+    },
+    {
+      "anchor_id": "system-style-anchor-02",
+      "event_id": "confirm",
+      "style_id": "neutral_clear",
+      "audible_dimensions": [
+        "source_material",
+        "transient",
+        "envelope",
+        "spatial",
+        "tail"
+      ],
+      "audio": {
+        "path": "audio/confirm--neutral_clear.wav",
+        "sha256": "d22bd79eabd14181e29b21bd72b323311bb75a6b92a0eb8ec32a709341f27f24",
+        "bytes": 259244,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24,
+        "frames": 43200
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -22.144393,
+        "dc_offset_max": 4.924834794775604e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.08035670198328515,
+        "stereo_width_ratio": 0.0,
+        "tail_energy_ratio": 0.03513633783447883
+      }
+    },
+    {
+      "anchor_id": "system-style-anchor-03",
+      "event_id": "confirm",
+      "style_id": "crystal_tech",
+      "audible_dimensions": [
+        "source_material",
+        "transient",
+        "envelope",
+        "spatial",
+        "tail"
+      ],
+      "audio": {
+        "path": "audio/confirm--crystal_tech.wav",
+        "sha256": "6c26d1039849f5b43da05118d5529131070897e31d95895cd351b297d34bc2ed",
+        "bytes": 259244,
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24,
+        "frames": 43200
+      },
+      "metrics": {
+        "peak_dbfs": -8.0,
+        "rms_dbfs": -23.680138,
+        "dc_offset_max": 5.862258032139176e-19,
+        "clip_sample_count": 0,
+        "brightness_proxy": 0.08683711336356267,
+        "stereo_width_ratio": 0.22704462486623425,
+        "tail_energy_ratio": 0.11431700917910005
+      }
+    }
+  ],
+  "evaluation": {
+    "anchor_count": 3,
+    "technical_pass_count": 3,
+    "brightness_order": [
+      "soft_round",
+      "neutral_clear",
+      "crystal_tech"
+    ],
+    "brightness_values": [
+      0.07619483948679309,
+      0.08035670198328515,
+      0.08683711336356267
+    ],
+    "stereo_width_order": [
+      "neutral_clear",
+      "soft_round",
+      "crystal_tech"
+    ],
+    "stereo_width_values_by_style_order": [
+      0.09380677044980178,
+      0.0,
+      0.22704462486623425
+    ],
+    "tail_energy_order": [
+      "neutral_clear",
+      "crystal_tech",
+      "soft_round"
+    ],
+    "tail_energy_values_by_style_order": [
+      0.23977510788340414,
+      0.03513633783447883,
+      0.11431700917910005
+    ],
+    "pairwise_waveform": [
+      {
+        "left_style": "soft_round",
+        "right_style": "neutral_clear",
+        "waveform_correlation": 0.8130209753711966
+      },
+      {
+        "left_style": "soft_round",
+        "right_style": "crystal_tech",
+        "waveform_correlation": 0.702724036204863
+      },
+      {
+        "left_style": "neutral_clear",
+        "right_style": "crystal_tech",
+        "waveform_correlation": 0.7477046019978772
+      }
+    ],
+    "automatic_distinctness_passed": true,
+    "human_review_complete": false,
+    "style_anchor_granted": false
+  },
+  "manifest_payload_sha256": "6991be9898494e4ebeb32eb17c1a0ff4a327793a1d4b989ca05923020e8e7c0e"
+}

@@ -1,0 +1,231 @@
+{
+  "arrangement_policy": {
+    "all_stems_exposed_solo": false,
+    "deterministic_template": true,
+    "ensemble_or_bed_only": true,
+    "no_exposed_solo": true
+  },
+  "bpm": 96,
+  "duration_seconds": 12.0,
+  "engine": "instrument_layer",
+  "key": "C major",
+  "license_gate": {
+    "all_selected_instruments_authorized": true,
+    "catalog": "workers/instrument-render/instrument-map.csv",
+    "inventory": "workers/instrument-render/license-inventory.csv"
+  },
+  "mix": {
+    "final_peak_guard_db": -0.199363,
+    "method": "per-stem RMS trim, equal-power pan, mono-safe mid-side width, linear sum, shared algorithmic reverb",
+    "metrics": {
+      "crest_db": 15.738652,
+      "duration_seconds": 12.0,
+      "peak_dbfs": -4.000001,
+      "rms_dbfs": -19.738653,
+      "side_to_mid_db": -6.124191
+    },
+    "pre_reverb_peak_guard_db": 0.0,
+    "reverb": {
+      "algorithm": "FreeVerb-style algorithmic stereo reverb",
+      "external_ir": null,
+      "nominal_tail_seconds": 4.2,
+      "parameters": {
+        "damping": 0.54,
+        "dry_level": 0.76,
+        "freeze_mode": 0.0,
+        "room_size": 0.76,
+        "wet_level": 0.3,
+        "width": 1.0
+      },
+      "pedalboard_version": "0.9.24",
+      "post_reverb_peak_guard_db": 0.0,
+      "post_reverb_side_limit": {
+        "input_side_to_mid_db": -6.124191,
+        "limit_applied": false,
+        "maximum_side_to_mid_db": -1.723723,
+        "mono_sum_preserved": true,
+        "side_gain_db": 0.0
+      },
+      "preset": "scoring_stage",
+      "processor": "pedalboard.Reverb",
+      "tail_policy": "rendered inside requested duration; final output is frame-exact"
+    }
+  },
+  "output": {
+    "bytes": 3456104,
+    "channels": 2,
+    "frames": 576000,
+    "path": "D:\\WorkWork\\Assist\\music_and_sound\\workers\\instrument-layer\\samples\\organic-rhythm.wav",
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "c16e5beb92b7cd91eff10932a709559488cc3e80146df15c3c98c88bc361ef70"
+  },
+  "runtime_policy": {
+    "ace_step_access": false,
+    "caller_supplied_instrument_or_path": false,
+    "gpu_access": false,
+    "network_access": false
+  },
+  "schema_version": 1,
+  "seed": 1101,
+  "stems": [
+    {
+      "arrangement": {
+        "end_tick": 9216,
+        "max_simultaneous_notes": 6,
+        "meter": "4/4",
+        "note_on_count": 96,
+        "tempo_bpm": 96,
+        "velocity_range": [
+          42,
+          68
+        ]
+      },
+      "arrangement_note": "Six-voice transposed CP80 half-note comping forms a warm bed without a lead line.",
+      "exposed_solo": false,
+      "instrument_family": "electric_piano",
+      "instrument_id": "electric-piano-cp80",
+      "license_gate": {
+        "instrument_family": "electric_piano",
+        "library_name": "Greg Sullivan E-Pianos",
+        "license": "CC-BY 3.0",
+        "source": "https://github.com/sfzinstruments/GregSullivan.E-Pianos"
+      },
+      "metrics": {
+        "crest_db": 16.104416,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -9.542112,
+        "rms_dbfs": -25.646528,
+        "side_to_mid_db": -21.282444
+      },
+      "mix": {
+        "pan": -0.12,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 7.352427,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": true,
+          "effective_width_multiplier": 1.24,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.24
+        },
+        "stereo_width": 1.24,
+        "target_rms_dbfs": -25.5
+      },
+      "render_evidence": {
+        "midi_sha256": "d35dc14cb7ef4565997ecb085748c4244360ec731190427aa73556cf478a93ba",
+        "sfizz_log_sha256": "7fdd2536ba20e1f27573be738b05915c366022b102f6ae8608da9416c69e2c59",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "warm harmonic comping bed"
+    },
+    {
+      "arrangement": {
+        "end_tick": 9216,
+        "max_simultaneous_notes": 13,
+        "meter": "4/4",
+        "note_on_count": 128,
+        "tempo_bpm": 96,
+        "velocity_range": [
+          32,
+          66
+        ]
+      },
+      "arrangement_note": "Transposed marimba chord pulses add pitched ensemble rhythm; no note is exposed as a solo.",
+      "exposed_solo": false,
+      "instrument_family": "idiophone",
+      "instrument_id": "marimba-layer",
+      "license_gate": {
+        "instrument_family": "idiophone",
+        "library_name": "VCSL",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VCSL/tree/sfz"
+      },
+      "metrics": {
+        "crest_db": 16.282487,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -13.242013,
+        "rms_dbfs": -29.5245,
+        "side_to_mid_db": -2.952168
+      },
+      "mix": {
+        "pan": 0.2,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 4.965594,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 1.158409,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.26
+        },
+        "stereo_width": 1.26,
+        "target_rms_dbfs": -29.5
+      },
+      "render_evidence": {
+        "midi_sha256": "419e3340cadfcac4bfc915d1374d867fab310e57680cc877ddb14654ac2a2e9e",
+        "sfizz_log_sha256": "c6bafcc1de89f301b4721e93fc41656fb713294ee529b63359a0a497b1e320f3",
+        "sfizz_wav_bytes": 2306092
+      },
+      "role": "pitched rhythmic support"
+    },
+    {
+      "arrangement": {
+        "end_tick": 9216,
+        "max_simultaneous_notes": 1,
+        "meter": "4/4",
+        "note_on_count": 16,
+        "tempo_bpm": 96,
+        "velocity_range": [
+          28,
+          69
+        ]
+      },
+      "arrangement_note": "Varied backbeats, ghost notes, and short section rolls remain a grouped snare support layer.",
+      "exposed_solo": false,
+      "instrument_family": "membranophone",
+      "instrument_id": "snare-rhythm-layer",
+      "license_gate": {
+        "instrument_family": "membranophone",
+        "library_name": "VCSL",
+        "license": "CC0 1.0",
+        "source": "https://github.com/sgossner/VCSL/tree/sfz"
+      },
+      "metrics": {
+        "crest_db": 22.459106,
+        "duration_seconds": 12.0,
+        "peak_dbfs": -9.664644,
+        "rms_dbfs": -32.12375,
+        "side_to_mid_db": -11.556639
+      },
+      "mix": {
+        "pan": 0.04,
+        "peak_guard_db": 0.0,
+        "rms_trim_db": 10.922366,
+        "stereo_process": {
+          "decorrelation_delay_ms": 11.0,
+          "decorrelation_target_side_to_mid": 0.1,
+          "derived_side_used": false,
+          "effective_width_multiplier": 1.2,
+          "method": "mid_side_width_with_conditional_short_delay_decorrelation",
+          "mono_sum_preserved": true,
+          "requested_width_multiplier": 1.2
+        },
+        "stereo_width": 1.2,
+        "target_rms_dbfs": -32.0
+      },
+      "render_evidence": {
+        "midi_sha256": "d867a490d8d0a101658917ef53121ff96ac03974cb428886830c2ae859cb693a",
+        "sfizz_log_sha256": "87a3c6aa54a4c8c894a1673785e8958a219a4ea04e293e1ee8f26f2f1fe1fdc2",
+        "sfizz_wav_bytes": 2113580
+      },
+      "role": "backbeat and transition support"
+    }
+  ],
+  "structure": "4",
+  "style_preset": "organic-rhythm"
+}

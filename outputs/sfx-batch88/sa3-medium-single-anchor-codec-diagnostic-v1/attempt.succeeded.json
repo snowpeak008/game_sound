@@ -1,0 +1,16 @@
+{
+  "contract": "timbre_sa3_single_anchor_codec_attempt_succeeded_v1",
+  "diagnosticId": "sa3_medium_dry_tactile_item_docked_codec_batch88_v1",
+  "attemptOrdinal": 1,
+  "diagnosticManifestRawSha256": "6ecbffb541909f733dfb5db0bd509b5c04527324fb1659bce162c58ae09e3538",
+  "packageId": "sa3_codec_diagnostic_5f1a36d111e778fc",
+  "packageSha256": "5f1a36d111e778fce3c226cb8f70ba141ec2bac27ed94c9a3887165e7d4fb539",
+  "authority": {
+    "codecGateAuthorized": false,
+    "baseCheckpointDownloadAuthorized": false,
+    "trainingAuthorized": false,
+    "qualificationGranted": false,
+    "productionReachable": false,
+    "productionReady": false
+  }
+}

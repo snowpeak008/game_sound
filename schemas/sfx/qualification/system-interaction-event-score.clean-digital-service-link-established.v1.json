@@ -1,0 +1,29 @@
+{
+  "contract": "timbre_system_sound_event_score_v1",
+  "theme_id": "clean_digital",
+  "event_id": "service_link_established",
+  "anchor_event_id": "data_sync_completed",
+  "engine_render_function": "render_service_link_established",
+  "engine_source_sha256": "4b22c879b758c0ed967652adf996a9cc198c0ff0161e8f78b1a15642e3528a64",
+  "phase_topology": "single_continuous_action",
+  "phases": [
+    {
+      "phase_id": "endpoint_coupling",
+      "causal_role": "couple",
+      "source_kind": "fm_operator_graph",
+      "source_role": "primary_causal_body",
+      "entry_behavior": "onset",
+      "material_motion": "dual_endpoint_coupling",
+      "state_model_id": "service_link_coupling_state",
+      "start_ms": 26,
+      "duration_ms": 300,
+      "noise_weight_milli": 0,
+      "render_functions": ["_service_link_coupling_state"]
+    }
+  ],
+  "transitions": [],
+  "declared_topology_change_dimensions": [
+    "phase_count", "phase_topology", "source_mechanism", "energy_transfer", "material_motion"
+  ],
+  "frozen_noise_seed": null
+}

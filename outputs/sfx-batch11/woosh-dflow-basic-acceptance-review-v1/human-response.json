@@ -1,0 +1,147 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-woosh-dflow-basic-acceptance-review-v1",
+  "purpose": "bounded_noncommercial_basic_capability_acceptance_not_qualification",
+  "reviewer": {
+    "kind": "human",
+    "reviewed_at_utc": "2026-08-16T04:46:11.157Z"
+  },
+  "decisions": [
+    {
+      "token": "woosh-basic-01",
+      "semantic_identity": "pass",
+      "event_structure": "fail",
+      "unwanted_content": [
+        "wrong_event"
+      ],
+      "timbre_comfort": 4,
+      "production_usable": false,
+      "notes": "声音错误"
+    },
+    {
+      "token": "woosh-basic-02",
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "unwanted_content": [
+        "none"
+      ],
+      "timbre_comfort": 4,
+      "production_usable": true,
+      "notes": "能量罩听感不明显"
+    },
+    {
+      "token": "woosh-basic-03",
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "unwanted_content": [
+        "none"
+      ],
+      "timbre_comfort": 5,
+      "production_usable": true,
+      "notes": ""
+    },
+    {
+      "token": "woosh-basic-04",
+      "semantic_identity": "fail",
+      "event_structure": "fail",
+      "unwanted_content": [
+        "wrong_event"
+      ],
+      "timbre_comfort": 2,
+      "production_usable": false,
+      "notes": ""
+    },
+    {
+      "token": "woosh-basic-05",
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "unwanted_content": [
+        "none"
+      ],
+      "timbre_comfort": 4,
+      "production_usable": true,
+      "notes": ""
+    },
+    {
+      "token": "woosh-basic-06",
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "unwanted_content": [
+        "wrong_event",
+        "harshness"
+      ],
+      "timbre_comfort": 3,
+      "production_usable": false,
+      "notes": ""
+    },
+    {
+      "token": "woosh-basic-07",
+      "semantic_identity": "fail",
+      "event_structure": "fail",
+      "unwanted_content": [
+        "wrong_event"
+      ],
+      "timbre_comfort": 1,
+      "production_usable": false,
+      "notes": ""
+    },
+    {
+      "token": "woosh-basic-08",
+      "semantic_identity": "fail",
+      "event_structure": "fail",
+      "unwanted_content": [
+        "noise",
+        "wrong_event"
+      ],
+      "timbre_comfort": 1,
+      "production_usable": false,
+      "notes": ""
+    },
+    {
+      "token": "woosh-basic-09",
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "unwanted_content": [
+        "none"
+      ],
+      "timbre_comfort": 3,
+      "production_usable": false,
+      "notes": "燃烧的强度不够，很微弱"
+    },
+    {
+      "token": "woosh-basic-10",
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "unwanted_content": [
+        "none"
+      ],
+      "timbre_comfort": 5,
+      "production_usable": true,
+      "notes": ""
+    },
+    {
+      "token": "woosh-basic-11",
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "unwanted_content": [
+        "none"
+      ],
+      "timbre_comfort": 5,
+      "production_usable": true,
+      "notes": ""
+    },
+    {
+      "token": "woosh-basic-12",
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "unwanted_content": [
+        "none"
+      ],
+      "timbre_comfort": 5,
+      "production_usable": true,
+      "notes": ""
+    }
+  ],
+  "human_review_complete": true,
+  "qualification_granted": false
+}

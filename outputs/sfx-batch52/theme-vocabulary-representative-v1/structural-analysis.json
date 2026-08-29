@@ -1,0 +1,74 @@
+{
+  "contract": "timbre_theme_native_structural_diagnostics_v1",
+  "automatic_quality_qualification": false,
+  "items": [
+    {
+      "file": "01-soft_resonant-quiet_message_received.wav",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_ms": 640.0,
+      "active_start_ms": 35.0,
+      "active_duration_ms": 375.0,
+      "onset_count": 1,
+      "onset_times_ms": [
+        35
+      ],
+      "sample_peak_dbfs": -6.6,
+      "rms_dbfs": -21.21,
+      "spectral_centroid_hz_median": 490.1,
+      "spectral_rolloff85_hz_median": 675.0,
+      "high_band_ratio_median": 0.0
+    },
+    {
+      "file": "02-clean_digital-data_sync_completed.wav",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_ms": 700.0,
+      "active_start_ms": 30.0,
+      "active_duration_ms": 500.0,
+      "onset_count": 2,
+      "onset_times_ms": [
+        35,
+        195
+      ],
+      "sample_peak_dbfs": -6.37,
+      "rms_dbfs": -21.28,
+      "spectral_centroid_hz_median": 645.8,
+      "spectral_rolloff85_hz_median": 650.0,
+      "high_band_ratio_median": 0.0
+    },
+    {
+      "file": "03-dry_tactile-item_docked.wav",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_ms": 460.0,
+      "active_start_ms": 30.0,
+      "active_duration_ms": 245.0,
+      "onset_count": 2,
+      "onset_times_ms": [
+        35,
+        165
+      ],
+      "sample_peak_dbfs": -5.89,
+      "rms_dbfs": -23.55,
+      "spectral_centroid_hz_median": 224.8,
+      "spectral_rolloff85_hz_median": 300.0,
+      "high_band_ratio_median": 0.0
+    },
+    {
+      "file": "04-warm_analog-session_ready.wav",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "duration_ms": 900.0,
+      "active_start_ms": 50.0,
+      "active_duration_ms": 725.0,
+      "onset_count": 0,
+      "onset_times_ms": [],
+      "sample_peak_dbfs": -10.36,
+      "rms_dbfs": -21.13,
+      "spectral_centroid_hz_median": 244.7,
+      "spectral_rolloff85_hz_median": 350.0,
+      "high_band_ratio_median": 0.0
+    }
+  ]
+}

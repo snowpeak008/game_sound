@@ -1,0 +1,10 @@
+{
+  "contract": "timbre_clean_digital_pacing_repair_review_v1",
+  "response": {
+    "item_id": "setting_applied--clean_digital--pacing_v3",
+    "pacing": "right",
+    "repetition": "suitable",
+    "production_usability": "usable",
+    "notes": ""
+  }
+}

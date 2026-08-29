@@ -1,0 +1,372 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/provider/sfx-provider-result/v1.json",
+  "title": "SfxProviderResult v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "job_id",
+    "brief_id",
+    "provider_id",
+    "adapter_kind",
+    "status",
+    "candidate_count",
+    "audio_contract",
+    "provenance",
+    "candidates"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "job_id": { "type": "string", "pattern": "^[a-zA-Z0-9._-]{1,128}$" },
+    "brief_id": { "type": "string", "minLength": 1 },
+    "provider_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]+$" },
+    "adapter_kind": { "enum": ["fake", "fixture_dsp", "modelpack"] },
+    "status": { "const": "succeeded" },
+    "candidate_count": { "type": "integer", "minimum": 1, "maximum": 8 },
+    "audio_contract": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sample_rate_hz", "format", "channels", "output_mode"],
+      "properties": {
+        "sample_rate_hz": { "const": 48000 },
+        "format": { "const": "wav_pcm24" },
+        "channels": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "items": { "enum": [1, 2] },
+          "uniqueItems": true
+        },
+        "output_mode": { "enum": ["descriptor_only", "modelpack_generated_audio"] }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "input_sha256",
+        "normalized_input_sha256",
+        "parameters_sha256",
+        "provider_id",
+        "modelpack_ref",
+        "policy_version",
+        "external_source_assets",
+        "model_artifacts"
+      ],
+      "properties": {
+        "input_sha256": { "$ref": "#/$defs/sha256" },
+        "normalized_input_sha256": { "$ref": "#/$defs/sha256" },
+        "parameters_sha256": { "$ref": "#/$defs/sha256" },
+        "provider_id": { "type": "string" },
+        "modelpack_ref": {
+          "anyOf": [
+            { "type": "string" },
+            { "type": "null" }
+          ]
+        },
+        "modelpack_revision": {
+          "anyOf": [
+            { "type": "string", "minLength": 1, "maxLength": 180 },
+            { "type": "null" }
+          ]
+        },
+        "modelpack_bytes": {
+          "anyOf": [
+            { "type": "integer", "minimum": 1 },
+            { "type": "null" }
+          ]
+        },
+        "modelpack_sha256": {
+          "anyOf": [
+            { "$ref": "#/$defs/sha256" },
+            { "type": "null" }
+          ]
+        },
+        "modelpack_provenance": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["pack_id", "runtime_entrypoint", "bridge_kind", "verified_local_pack"],
+              "properties": {
+                "pack_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+                "runtime_entrypoint": { "type": "string", "pattern": "^(?![A-Za-z]:)(?!/)(?!\\\\)(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9._/-]+$" },
+                "bridge_kind": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+                "verified_local_pack": { "type": "boolean" }
+              }
+            },
+            { "type": "null" }
+          ]
+        },
+        "policy_version": { "const": "phase2.sfx-provider-result.v1" },
+        "external_source_assets": { "const": 0 },
+        "model_artifacts": { "type": "integer", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "candidates": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": { "$ref": "#/$defs/candidate" }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "required": ["adapter_kind"],
+        "properties": {
+          "adapter_kind": { "const": "modelpack" }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "audio_contract": {
+            "type": "object",
+            "properties": {
+              "output_mode": { "const": "modelpack_generated_audio" }
+            }
+          },
+          "provenance": {
+            "type": "object",
+            "properties": {
+              "modelpack_ref": { "type": "string", "minLength": 1 },
+              "modelpack_revision": { "type": "string", "minLength": 1 },
+              "modelpack_bytes": { "type": "integer", "minimum": 1 },
+              "modelpack_sha256": { "$ref": "#/$defs/sha256" },
+              "modelpack_provenance": { "type": "object", "properties": { "verified_local_pack": { "const": true } }, "required": ["verified_local_pack"] },
+              "model_artifacts": { "const": 1 }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "required": ["adapter_kind"],
+        "properties": {
+          "adapter_kind": { "enum": ["fake", "fixture_dsp"] }
+        }
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "audio_contract": {
+            "type": "object",
+            "properties": {
+              "output_mode": { "const": "descriptor_only" }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate_id",
+        "brief_id",
+        "unity_event_key",
+        "display_name",
+        "duration_frames",
+        "sample_rate_hz",
+        "channels",
+        "seed",
+        "descriptor_sha256",
+        "source_kind",
+        "editable",
+        "layers",
+        "render_plan",
+        "outputs",
+        "approval",
+        "provenance"
+      ],
+      "properties": {
+        "candidate_id": { "type": "string", "pattern": "^[a-zA-Z0-9._-]{1,128}$" },
+        "brief_id": { "type": "string", "minLength": 1 },
+        "unity_event_key": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$" },
+        "display_name": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "duration_frames": { "type": "integer", "minimum": 1 },
+        "sample_rate_hz": { "const": 48000 },
+        "channels": { "enum": [1, 2] },
+        "seed": { "type": "integer" },
+        "descriptor_sha256": { "$ref": "#/$defs/sha256" },
+        "source_kind": { "enum": ["fake_descriptor", "procedural_dsp_fixture", "modelpack_generated_audio"] },
+        "editable": { "type": "boolean" },
+        "layers": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 16,
+          "items": { "$ref": "#/$defs/layer" }
+        },
+        "render_plan": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["plan_kind", "codec", "sample_rate_hz", "channels", "duration_frames", "layer_count"],
+          "properties": {
+            "plan_kind": { "enum": ["layered_dsp_descriptor", "modelpack_generated_audio_file"] },
+            "codec": { "const": "pcm_s24le" },
+            "sample_rate_hz": { "const": 48000 },
+            "channels": { "enum": [1, 2] },
+            "duration_frames": { "type": "integer", "minimum": 1 },
+            "layer_count": { "type": "integer", "minimum": 0, "maximum": 16 }
+          }
+        },
+        "outputs": {
+          "type": "array",
+          "minItems": 0,
+          "maxItems": 4,
+          "items": { "$ref": "#/$defs/output" }
+        },
+        "approval": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "human_approved", "reason"],
+          "properties": {
+            "status": { "const": "candidate" },
+            "human_approved": { "const": false },
+            "reason": { "const": "requires_human_review" }
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "provider_id",
+            "adapter_kind",
+            "source_kind",
+            "algorithm",
+            "seed",
+            "input_sha256",
+            "normalized_input_sha256",
+            "external_source_assets",
+            "model_artifacts",
+            "release_status"
+          ],
+          "properties": {
+            "provider_id": { "type": "string" },
+            "adapter_kind": { "enum": ["fake", "fixture_dsp", "modelpack"] },
+            "source_kind": { "enum": ["fake_descriptor", "procedural_dsp_fixture", "modelpack_generated_audio"] },
+            "algorithm": { "type": "string", "minLength": 1 },
+            "seed": { "type": "integer" },
+            "input_sha256": { "$ref": "#/$defs/sha256" },
+            "normalized_input_sha256": { "$ref": "#/$defs/sha256" },
+            "external_source_assets": { "const": 0 },
+            "model_artifacts": { "type": "integer", "minimum": 0, "maximum": 1 },
+            "release_status": { "const": "technical_candidate_not_human_approved" }
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "type": "object",
+            "required": ["source_kind"],
+            "properties": {
+              "source_kind": { "const": "modelpack_generated_audio" }
+            }
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "editable": { "const": false },
+              "layers": { "type": "array", "maxItems": 0 },
+              "outputs": { "type": "array", "minItems": 1 },
+              "render_plan": {
+                "type": "object",
+                "properties": {
+                  "plan_kind": { "const": "modelpack_generated_audio_file" },
+                  "layer_count": { "const": 0 }
+                }
+              },
+              "provenance": {
+                "type": "object",
+                "properties": {
+                  "adapter_kind": { "const": "modelpack" },
+                  "source_kind": { "const": "modelpack_generated_audio" },
+                  "model_artifacts": { "const": 1 }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "required": ["source_kind"],
+            "properties": {
+              "source_kind": { "enum": ["fake_descriptor", "procedural_dsp_fixture"] }
+            }
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "editable": { "const": true },
+              "layers": { "type": "array", "minItems": 1 },
+              "outputs": { "type": "array", "maxItems": 0 },
+              "render_plan": {
+                "type": "object",
+                "properties": {
+                  "plan_kind": { "const": "layered_dsp_descriptor" },
+                  "layer_count": { "type": "integer", "minimum": 1 }
+                }
+              },
+              "provenance": {
+                "type": "object",
+                "properties": {
+                  "adapter_kind": { "enum": ["fake", "fixture_dsp"] },
+                  "model_artifacts": { "const": 0 }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["role", "relative_path", "sha256", "bytes", "sample_rate_hz", "channels", "format", "duration_frames"],
+      "properties": {
+        "role": { "enum": ["candidate_wav"] },
+        "relative_path": { "type": "string", "pattern": "^(?![A-Za-z]:)(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9._/-]+\\.wav$" },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "bytes": { "type": "integer", "minimum": 1 },
+        "sample_rate_hz": { "const": 48000 },
+        "channels": { "enum": [1, 2] },
+        "format": { "const": "wav_pcm24" },
+        "duration_frames": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "layer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["layer_id", "kind", "start_frame", "end_frame", "gain_linear", "parameters"],
+      "properties": {
+        "layer_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$" },
+        "kind": { "enum": ["noise", "tone", "clicks"] },
+        "start_frame": { "type": "integer", "minimum": 0 },
+        "end_frame": { "type": "integer", "minimum": 1 },
+        "gain_linear": { "type": "number", "exclusiveMinimum": 0, "maximum": 2 },
+        "parameters": {
+          "type": "object",
+          "additionalProperties": {
+            "anyOf": [
+              { "type": "string" },
+              { "type": "number" },
+              { "type": "integer" },
+              { "type": "boolean" },
+              { "type": "null" }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/music-remediation-taxonomy/v1.json",
+  "title": "MusicRemediationTaxonomy v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "taxonomy_id", "categories"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "taxonomy_id": { "const": "music-quality-remediation-v1" },
+    "categories": { "type": "array", "minItems": 8, "maxItems": 8, "items": { "type": "object", "additionalProperties": false, "required": ["category", "evidence_fields", "allowed_actions", "human_relisten_focus"], "properties": { "category": { "enum": ["lyrics_semantics", "lyrics_singability", "vocal_expression", "vocal_timbre", "arrangement_density", "structure_progression", "mix_dynamics", "distortion_artifact"] }, "evidence_fields": { "type": "array", "minItems": 1, "maxItems": 8, "items": { "type": "string", "minLength": 1, "maxLength": 80 } }, "allowed_actions": { "type": "array", "minItems": 1, "maxItems": 8, "items": { "type": "string", "minLength": 1, "maxLength": 120 } }, "human_relisten_focus": { "type": "array", "minItems": 1, "maxItems": 8, "items": { "type": "string", "minLength": 1, "maxLength": 120 } } } } }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "component": "uv 0.11.8",
+  "use": "development package and Python manager",
+  "distribution": false,
+  "license_summary": ["MIT", "Apache-2.0"],
+  "evidence_url": "https://github.com/astral-sh/uv/releases/tag/0.11.8",
+  "status": "approved_for_development",
+  "release_review_required": true
+}

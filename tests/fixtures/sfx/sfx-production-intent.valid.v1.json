@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "intent_id": "sfx-intent-ui-enter-01",
+  "event_key": "ui.system.enter",
+  "locale": "zh-CN",
+  "category": "ui",
+  "use_case": "one_shot",
+  "design": {
+    "source": "A compact two-note interface confirmation",
+    "action": "A gentle upward opening gesture played once",
+    "object": "Game system interface",
+    "materials": [
+      "soft electronic tone",
+      "warm muted bell"
+    ],
+    "energy_character": "calm and confident",
+    "temporal": {
+      "onset": "clean rounded onset",
+      "body": "two clearly separated rising notes",
+      "tail": "short controlled decay",
+      "target_ms": 900,
+      "loop": false
+    },
+    "perspective": "close centered interface perspective",
+    "space": "dry with only a very short refined room tail",
+    "desired_timbre": [
+      "warm",
+      "clear",
+      "non-piercing"
+    ],
+    "recognition_cues": [
+      "lower first note",
+      "higher second note",
+      "single enter gesture"
+    ]
+  },
+  "constraints": {
+    "forbidden_artifacts": [
+      "speech",
+      "music bed",
+      "harsh whistle",
+      "repeated loop"
+    ],
+    "speech": "forbidden",
+    "music": "forbidden"
+  },
+  "layer_roles": [
+    "transient",
+    "body",
+    "tail"
+  ],
+  "mastering_profile": "ui_tonal_soft",
+  "human_review_required": true
+}

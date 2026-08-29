@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-get-sfx-mastering-variant-audio"
+description = "Enables the get_sfx_mastering_variant_audio command without any pre-configured scope."
+commands.allow = ["get_sfx_mastering_variant_audio"]
+
+[[permission]]
+identifier = "deny-get-sfx-mastering-variant-audio"
+description = "Denies the get_sfx_mastering_variant_audio command without any pre-configured scope."
+commands.deny = ["get_sfx_mastering_variant_audio"]

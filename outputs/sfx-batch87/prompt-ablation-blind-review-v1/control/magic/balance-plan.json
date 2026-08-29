@@ -1,0 +1,19 @@
+{
+  "algorithmId": "nonce_sha256_slot_order_v1",
+  "contract": "timbre_model_generated_sfx_prompt_ablation_balance_plan_v1",
+  "entries": [
+    {
+      "blindItemId": "blind_magic_01",
+      "order": 1,
+      "slotId": "slot_prompt_ablation_natural_charge_release_impact",
+      "taskId": "charge_release_impact"
+    },
+    {
+      "blindItemId": "blind_magic_02",
+      "order": 2,
+      "slotId": "slot_round_b_medium_charge_release_impact_t3",
+      "taskId": "charge_release_impact"
+    }
+  ],
+  "reviewSessionId": "review_prompt_ablation_magic_batch87_v1"
+}

@@ -1,0 +1,108 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch23-system-interaction-material-first-diagnostic-v1",
+  "purpose": "bounded_material_first_architecture_diagnostic",
+  "reviewer": {
+    "kind": "human",
+    "reviewed_at_utc": "2026-08-21T15:44:55.592Z"
+  },
+  "decisions": [
+    {
+      "pair_id": "hover-architecture",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        }
+      },
+      "preference": "neither",
+      "notes": "A是音调很高，B是有明显的声音错误，像是弹了一下一个薄片"
+    },
+    {
+      "pair_id": "select-architecture",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 3,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 3,
+          "production_usable": false
+        }
+      },
+      "preference": "neither",
+      "notes": "A像是否定的某个声音，B像是一个弹了一个鼓的声音，"
+    },
+    {
+      "pair_id": "progress_tick-architecture",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 2,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 1,
+          "production_usable": false
+        }
+      },
+      "preference": "neither",
+      "notes": "内容逻辑错误"
+    },
+    {
+      "pair_id": "toggle_on-architecture",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        },
+        "B": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 2,
+          "production_usable": false
+        }
+      },
+      "preference": "A",
+      "notes": ""
+    },
+    {
+      "pair_id": "notification-architecture",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 3,
+          "production_usable": true
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 5,
+          "production_usable": true
+        }
+      },
+      "preference": "both",
+      "notes": "A的声音稍微有点怪，但是还算好"
+    }
+  ],
+  "human_review_complete": true,
+  "qualification_granted": false
+}

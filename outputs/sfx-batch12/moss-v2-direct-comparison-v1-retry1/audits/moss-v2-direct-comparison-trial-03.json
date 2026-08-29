@@ -1,0 +1,82 @@
+{
+  "actions": [
+    {
+      "cutoff_hz": 45.0,
+      "type": "dc_remove_and_highpass"
+    },
+    {
+      "cutoff_hz": 14000.0,
+      "type": "lowpass"
+    },
+    {
+      "fade_in_frames": 144,
+      "fade_in_ms": 3.0,
+      "fade_out_frames": 3840,
+      "fade_out_ms": 80.0,
+      "type": "cosine_squared_fade"
+    },
+    {
+      "linear_gain": 0.707946,
+      "target_dbfs": -3.0,
+      "type": "attenuation_only_peak_cap"
+    }
+  ],
+  "audit_type": "moss_v2_qualification_diagnostic_only",
+  "cfg_milli": 4000,
+  "engine": "moss-soundeffect-v2",
+  "final_metrics": {
+    "body_ratio": 0.776248157,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 581.909,
+    "harsh_band_ratio": 0.009755693,
+    "harsh_center_hz": 2000.0,
+    "peak_dbfs": -3.0,
+    "presence_ratio": 0.044901207,
+    "rms_dbfs": -21.318,
+    "sub_bass_ratio": 0.161419854
+  },
+  "gpu_peak_allocated_bytes": 4002326016,
+  "gpu_peak_reserved_bytes": 4051697664,
+  "human_review_required": false,
+  "intent_sha256": "3e8ff9fd54c4d12f29a7d47c2ad00971af5fd62803f3f1b4364f941c6ee9a3d5",
+  "mastered": {
+    "bytes": 1440044,
+    "channels": 2,
+    "frames": 240000,
+    "path": "mastered/moss-v2-direct-comparison-trial-03.mastered.wav",
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "e1daef43e84d951d3ba89f2ce8a8c075fc046f865fa72f942d30d81f1be047a9"
+  },
+  "model_revision": "e35df4d82fbe87fcd5d14e5d100e349c0c3c076d",
+  "prompt_sha256": "ec08b355fc22861c8a75c362ba351e432b1f3c96708aec778e7f7b7ea2f94586",
+  "qualification_granted": false,
+  "raw": {
+    "bytes": 1440044,
+    "channels": 2,
+    "frames": 240000,
+    "path": "raw/moss-v2-direct-comparison-trial-03.raw.wav",
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "fa9d099bb61b0c35dc6661968cd37dfebc48bd5f2fb670ee600dbf0e2fe243a5"
+  },
+  "raw_metrics": {
+    "body_ratio": 0.691832721,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 581.909,
+    "harsh_band_ratio": 0.00869014,
+    "harsh_center_hz": 2000.0,
+    "peak_dbfs": -0.011,
+    "presence_ratio": 0.040203951,
+    "rms_dbfs": -17.915,
+    "sub_bass_ratio": 0.251972556
+  },
+  "runtime_revision": "58b20a0d5fcc6766658d50967a90a9d890009a46",
+  "schema_version": "1.0.0",
+  "seed": 155921,
+  "sigma_shift_milli": 5000,
+  "steps": 100,
+  "technical_failure_reasons": [],
+  "technical_passed": true,
+  "trial_id": "moss-v2-direct-comparison-trial-03"
+}

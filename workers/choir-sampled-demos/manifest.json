@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "status": "complete",
+  "generated_at": "2026-08-07T15:39:24.722527+00:00",
+  "summary": {
+    "segment_count": 3,
+    "dry_file_count": 3,
+    "wet_file_count": 3
+  },
+  "policy": {
+    "cpu_only": true,
+    "gpu_used": false,
+    "acestep_used": false,
+    "only_sso_mixed_chorus_samples": true,
+    "group_ensemble_only": true,
+    "exposed_solo_forbidden": true,
+    "sample_rate_hz": 48000
+  },
+  "source": {
+    "instrument_id": "choir-pad",
+    "library_name": "Sonatina Symphonic Orchestra",
+    "library_revision": "b5b5542364c6cb5a23a9e6d0a79deb7c46404ee4",
+    "sfz": "workers/instrument-render/vendor/SSO-Choir/Sonatina Symphonic Orchestra/Chorus - Performance/Mixed Chorus.sfz",
+    "license": "CC Sampling Plus 1.0; choir-only use explicitly authorized",
+    "license_inventory": "workers/instrument-render/license-inventory.csv",
+    "new_sample_library_introduced": false
+  },
+  "renderer": {
+    "wrapper": "workers/instrument-render/sfizz_render.py",
+    "executable": "spike/instrument-track-v2/vendor/sfizz-1.2.3-win64/bin/Release/sfizz_render.exe",
+    "executable_bytes": 1874432,
+    "executable_sha256": "655a7a0da623bedbe67687b2d9f6fc7d257406733160e1b3bca13a09d6e496fd"
+  },
+  "reverb": {
+    "selected_fallback": "pedalboard.Reverb",
+    "pedalboard_version": "0.9.24",
+    "external_ir_used": false,
+    "ir_source": null,
+    "ir_license": null
+  },
+  "segments": [
+    {
+      "segment_id": "01-sustained-harmony-pad",
+      "name_zh": "持续和声 pad",
+      "context": "静态叙事、场景转换或管弦配乐下方的长音元音群奏铺底。",
+      "harmonic_plan": "C major -> A minor -> D minor -> G major；每个和声持续八拍。",
+      "bpm": 72,
+      "group_ensemble_only": true,
+      "exposed_solo": false,
+      "midi": "midi/01-sustained-harmony-pad.mid",
+      "dry": {
+        "path": "generated/01-sustained-harmony-pad-dry.wav",
+        "bytes": 5087276,
+        "sha256": "86b72cef528f1e04aed6dfd7a885c650e6e7e89a26fed3f8838a0b019b61eebe",
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "frames": 1271808,
+        "duration_seconds": 26.496,
+        "file_dtype": "int16",
+        "peak_dbfs": -17.84,
+        "rms_dbfs": -32.185
+      },
+      "wet": {
+        "path": "generated/01-sustained-harmony-pad-wet.wav",
+        "bytes": 8782952,
+        "sha256": "c8e64ea004ce189ad1696fa1832aab1f5253114f9feeacf15a820cc16ee9878d",
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "frames": 1463808,
+        "duration_seconds": 30.496,
+        "file_dtype": "int24",
+        "peak_dbfs": -17.96,
+        "rms_dbfs": -32.788
+      },
+      "sfizz_log": "generated/01-sustained-harmony-pad-dry.sfizz.log",
+      "reverb_parameters": {
+        "room_size": 0.88,
+        "damping": 0.62,
+        "wet_level": 0.34,
+        "dry_level": 1.0,
+        "width": 0.95,
+        "freeze_mode": 0.0,
+        "tail_seconds": 4.0,
+        "common_window_rms_delta_db": 0.0
+      },
+      "reverb_result": {
+        "method": "pedalboard.Reverb",
+        "implementation": "FreeVerb-style algorithmic stereo reverb",
+        "package_version": "0.9.24",
+        "external_ir_used": false,
+        "ab_loudness_match": "common dry-duration RMS",
+        "ab_loudness_match_gain_db": -7.17521,
+        "post_reverb_peak_gain_db": 0.0
+      },
+      "fallback_chain": [
+        {
+          "order": 1,
+          "method": "pedalboard.Reverb",
+          "status": "used"
+        },
+        {
+          "order": 2,
+          "method": "NumPy/SciPy hall IR convolution",
+          "status": "not_needed"
+        },
+        {
+          "order": 3,
+          "method": "sfizz reverb opcode",
+          "status": "not_needed"
+        },
+        {
+          "order": 4,
+          "method": "dry-only output",
+          "status": "not_needed"
+        }
+      ]
+    },
+    {
+      "segment_id": "02-slow-harmony-swell",
+      "name_zh": "缓进和声",
+      "context": "段落式渐入、情绪抬升或过场呼应中的渐强混声合唱铺底。",
+      "harmonic_plan": "D minor -> B-flat major -> C major -> A minor；CC1 分段渐强。",
+      "bpm": 68,
+      "group_ensemble_only": true,
+      "exposed_solo": false,
+      "midi": "midi/02-slow-harmony-swell.mid",
+      "dry": {
+        "path": "generated/02-slow-harmony-swell-dry.wav",
+        "bytes": 5423148,
+        "sha256": "f190b7206056838fabef8470fca7f64ab7e774fb55efd08a148dfd8a69c11ff2",
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "frames": 1355776,
+        "duration_seconds": 28.245333,
+        "file_dtype": "int16",
+        "peak_dbfs": -12.938,
+        "rms_dbfs": -33.033
+      },
+      "wet": {
+        "path": "generated/02-slow-harmony-swell-wet.wav",
+        "bytes": 9430760,
+        "sha256": "4a050da206b493f0b5a29bafed031f8e2e53ee9673b1cf21af6787cec8de506f",
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "frames": 1571776,
+        "duration_seconds": 32.745333,
+        "file_dtype": "int24",
+        "peak_dbfs": -13.472,
+        "rms_dbfs": -33.568
+      },
+      "sfizz_log": "generated/02-slow-harmony-swell-dry.sfizz.log",
+      "reverb_parameters": {
+        "room_size": 0.92,
+        "damping": 0.56,
+        "wet_level": 0.39,
+        "dry_level": 1.0,
+        "width": 1.0,
+        "freeze_mode": 0.0,
+        "tail_seconds": 4.5,
+        "common_window_rms_delta_db": 0.0
+      },
+      "reverb_result": {
+        "method": "pedalboard.Reverb",
+        "implementation": "FreeVerb-style algorithmic stereo reverb",
+        "package_version": "0.9.24",
+        "external_ir_used": false,
+        "ab_loudness_match": "common dry-duration RMS",
+        "ab_loudness_match_gain_db": -7.891429,
+        "post_reverb_peak_gain_db": 0.0
+      },
+      "fallback_chain": [
+        {
+          "order": 1,
+          "method": "pedalboard.Reverb",
+          "status": "used"
+        },
+        {
+          "order": 2,
+          "method": "NumPy/SciPy hall IR convolution",
+          "status": "not_needed"
+        },
+        {
+          "order": 3,
+          "method": "sfizz reverb opcode",
+          "status": "not_needed"
+        },
+        {
+          "order": 4,
+          "method": "dry-only output",
+          "status": "not_needed"
+        }
+      ]
+    },
+    {
+      "segment_id": "03-wide-cadence-bed",
+      "name_zh": "宽音域终止式铺底",
+      "context": "电影化合奏段落中的宽音域混声层；低声部先入、女声层稍后叠入，始终为群奏。",
+      "harmonic_plan": "G minor -> E-flat major -> B-flat major -> F major -> G minor；同一 SSO patch 分层进入。",
+      "bpm": 76,
+      "group_ensemble_only": true,
+      "exposed_solo": false,
+      "midi": "midi/03-wide-cadence-bed.mid",
+      "dry": {
+        "path": "generated/03-wide-cadence-bed-dry.wav",
+        "bytes": 4825132,
+        "sha256": "465c3c295cee6dd9050a28ce10ba2a84656799e3392a6ad9a2269c6dd4e0fcd4",
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "frames": 1206272,
+        "duration_seconds": 25.130667,
+        "file_dtype": "int16",
+        "peak_dbfs": -17.112,
+        "rms_dbfs": -32.546
+      },
+      "wet": {
+        "path": "generated/03-wide-cadence-bed-wet.wav",
+        "bytes": 8332136,
+        "sha256": "f8ad0fecdc1ed90e569f9a27709376dfb23f347731f8e284a059307101ebb84c",
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "frames": 1388672,
+        "duration_seconds": 28.930667,
+        "file_dtype": "int24",
+        "peak_dbfs": -17.045,
+        "rms_dbfs": -33.147
+      },
+      "sfizz_log": "generated/03-wide-cadence-bed-dry.sfizz.log",
+      "reverb_parameters": {
+        "room_size": 0.84,
+        "damping": 0.66,
+        "wet_level": 0.31,
+        "dry_level": 1.0,
+        "width": 0.92,
+        "freeze_mode": 0.0,
+        "tail_seconds": 3.8,
+        "common_window_rms_delta_db": 0.0
+      },
+      "reverb_result": {
+        "method": "pedalboard.Reverb",
+        "implementation": "FreeVerb-style algorithmic stereo reverb",
+        "package_version": "0.9.24",
+        "external_ir_used": false,
+        "ab_loudness_match": "common dry-duration RMS",
+        "ab_loudness_match_gain_db": -7.025345,
+        "post_reverb_peak_gain_db": 0.0
+      },
+      "fallback_chain": [
+        {
+          "order": 1,
+          "method": "pedalboard.Reverb",
+          "status": "used"
+        },
+        {
+          "order": 2,
+          "method": "NumPy/SciPy hall IR convolution",
+          "status": "not_needed"
+        },
+        {
+          "order": 3,
+          "method": "sfizz reverb opcode",
+          "status": "not_needed"
+        },
+        {
+          "order": 4,
+          "method": "dry-only output",
+          "status": "not_needed"
+        }
+      ]
+    }
+  ],
+  "assessment_boundary": "The SSO source is a real sampled mixed chorus and should remove the synthesized vocal character of the prior electronic route. Final realism and mix fitness remain a human A/B listening decision; the single wordless looped patch can still reveal repetition."
+}

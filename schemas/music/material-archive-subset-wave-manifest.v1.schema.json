@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/material-archive-subset-wave-manifest/v1.json",
+  "title": "Frozen read-only material archive subset inspection manifest v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "wave_id",
+    "purpose",
+    "inspector_version",
+    "limits_version",
+    "sources"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "wave_id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "purpose": { "const": "read_only_safe_archive_subset_proposal" },
+    "inspector_version": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "limits_version": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "sources": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/source" }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "archive_sha256",
+        "archive_bytes",
+        "wave01a_proposal_file",
+        "wave01a_proposal_sha256"
+      ],
+      "properties": {
+        "source_id": { "type": "string", "minLength": 1, "maxLength": 96, "pattern": "^[a-z0-9][a-z0-9._-]{0,95}$" },
+        "archive_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "archive_bytes": { "type": "integer", "minimum": 1, "maximum": 2147483647 },
+        "wave01a_proposal_file": { "type": "string", "minLength": 1, "maxLength": 255, "pattern": "^[a-z0-9][a-z0-9._-]{0,95}--[a-f0-9]{16}--[a-f0-9]{16}\\.v1\\.json$" },
+        "wave01a_proposal_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+      }
+    }
+  }
+}

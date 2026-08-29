@@ -1,0 +1,54 @@
+{
+  "contract": "timbre_system_theme_vocabulary_review_status_v2",
+  "source_response_sha256": "59343bdeb43a5399719e74a72f07851995aae92a2cb699aa050765093c6be5c9",
+  "policy_correction": "theme_native_anchor_replaces_common_anchor_requirement",
+  "qualified_complete_theme_count": 0,
+  "accepted_native_anchor_count": 2,
+  "accepted_native_anchors": [
+    {
+      "theme_id": "clean_digital",
+      "event_id": "data_sync_completed",
+      "quality_tier": "exceptional",
+      "decision_confidence": "high",
+      "disposition": "retain_as_theme_native_anchor"
+    },
+    {
+      "theme_id": "dry_tactile",
+      "event_id": "item_docked",
+      "quality_tier": "solid",
+      "decision_confidence": "high",
+      "disposition": "retain_as_theme_native_anchor"
+    }
+  ],
+  "themes": [
+    {
+      "theme_id": "soft_resonant",
+      "status": "paused_after_two_failed_architectures",
+      "rejected_event_bindings": ["quiet_message_received"],
+      "blockers": ["metallic_following_noise", "uncomfortable", "production_usability_uncertain"],
+      "next_authorized_action": "reference_and_material_research_only"
+    },
+    {
+      "theme_id": "clean_digital",
+      "status": "native_anchor_accepted_theme_incomplete",
+      "native_anchor_event_id": "data_sync_completed",
+      "unsupported_event_bindings": ["setting_applied"],
+      "blockers": ["needs_additional_solid_native_event"]
+    },
+    {
+      "theme_id": "dry_tactile",
+      "status": "native_anchor_accepted_theme_incomplete",
+      "native_anchor_event_id": "item_docked",
+      "unsupported_event_bindings": ["setting_applied"],
+      "blockers": ["needs_additional_solid_native_event"]
+    },
+    {
+      "theme_id": "warm_analog",
+      "status": "paused_after_two_failed_architectures",
+      "rejected_event_bindings": ["session_ready"],
+      "blockers": ["causal_logic_incoherent", "uncomfortable", "unsuitable_for_repetition", "electronic_tail_noise"],
+      "next_authorized_action": "reference_and_event_vocabulary_research_only"
+    }
+  ],
+  "human_review_required_now": false
+}

@@ -1,0 +1,158 @@
+{
+  "cfg_milli": 1000,
+  "expected_trial_count": 8,
+  "model_identity": {
+    "engine": "sfx_provider",
+    "model_revision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+    "model_sha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+    "model_variant": "medium",
+    "runtime_revision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+    "text_encoder_sha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3"
+  },
+  "negative_prompt": "",
+  "package_id": "sfx-batch20-stable-audio-3-medium-category-blind-v1",
+  "plan_payload_sha256": "cd5f0e78ef6409fe118b43d63269d8ba81bfdbe1b84abc427817c96a8b78d814",
+  "purpose": "bounded_medium_category_capability_blind_review",
+  "qualification_granted": false,
+  "schema_version": "1.0.0",
+  "selection_rule": "four_predeclared_categories_two_frozen_seeds_each_no_extension",
+  "steps": 8,
+  "trials": [
+    {
+      "category": "simple_single_source_foley",
+      "ordinal": 1,
+      "pair_id": "simple-foley-mug-on-wood",
+      "parameters": {
+        "cfg_scale": 1.0,
+        "duration_seconds": 2.0,
+        "mastering_profile": "foley_natural",
+        "negative_prompt": "",
+        "prompt": "TrackType: SFX, One ceramic coffee mug is set down once on a solid dry wooden tabletop, producing a crisp ceramic contact, a short warm wooden resonance, and a tiny handle rattle. Close-miked realistic dry Foley in a quiet room, no sliding, no repeated taps, no other dishes. Length: 2 seconds",
+        "seed": 2026082001,
+        "steps": 8
+      },
+      "request_fingerprint": "405fbbfb605366966b9994eef57c9d5fce7e53a5a01b6f1eaccc23a6cb98d4f3",
+      "seed": 2026082001,
+      "trial_id": "batch20-trial-01"
+    },
+    {
+      "category": "simple_single_source_foley",
+      "ordinal": 2,
+      "pair_id": "simple-foley-mug-on-wood",
+      "parameters": {
+        "cfg_scale": 1.0,
+        "duration_seconds": 2.0,
+        "mastering_profile": "foley_natural",
+        "negative_prompt": "",
+        "prompt": "TrackType: SFX, One ceramic coffee mug is set down once on a solid dry wooden tabletop, producing a crisp ceramic contact, a short warm wooden resonance, and a tiny handle rattle. Close-miked realistic dry Foley in a quiet room, no sliding, no repeated taps, no other dishes. Length: 2 seconds",
+        "seed": 2026082002,
+        "steps": 8
+      },
+      "request_fingerprint": "fa1ccd7b04b5a63f198ef572fd249f658fb93e59cf2258219dcfd785bf1a1efe",
+      "seed": 2026082002,
+      "trial_id": "batch20-trial-02"
+    },
+    {
+      "category": "single_energy_skill",
+      "ordinal": 3,
+      "pair_id": "single-electric-arc-pulse",
+      "parameters": {
+        "cfg_scale": 1.0,
+        "duration_seconds": 3.0,
+        "mastering_profile": "general_transparent",
+        "negative_prompt": "",
+        "prompt": "TrackType: SFX, One compact science-fiction device releases a single electrical arc pulse: a brief tight rising charge, one broad high-voltage crack with a firm low pressure hit, and a short controlled buzzing decay. Isolated clean game sound effect, one discharge only, no alarm, no music. Length: 3 seconds",
+        "seed": 2026082003,
+        "steps": 8
+      },
+      "request_fingerprint": "80550c7157fcd5886e9bf7294c4f9158f7d839126d95d46a04d44657af307239",
+      "seed": 2026082003,
+      "trial_id": "batch20-trial-03"
+    },
+    {
+      "category": "single_energy_skill",
+      "ordinal": 4,
+      "pair_id": "single-electric-arc-pulse",
+      "parameters": {
+        "cfg_scale": 1.0,
+        "duration_seconds": 3.0,
+        "mastering_profile": "general_transparent",
+        "negative_prompt": "",
+        "prompt": "TrackType: SFX, One compact science-fiction device releases a single electrical arc pulse: a brief tight rising charge, one broad high-voltage crack with a firm low pressure hit, and a short controlled buzzing decay. Isolated clean game sound effect, one discharge only, no alarm, no music. Length: 3 seconds",
+        "seed": 2026082004,
+        "steps": 8
+      },
+      "request_fingerprint": "3b5ce754504eb4bee21dbb21ad2458ae4f4ec4eafd6e300249378b6da1b667f4",
+      "seed": 2026082004,
+      "trial_id": "batch20-trial-04"
+    },
+    {
+      "category": "continuous_natural_ambience",
+      "ordinal": 5,
+      "pair_id": "steady-wind-through-pines",
+      "parameters": {
+        "cfg_scale": 1.0,
+        "duration_seconds": 8.0,
+        "mastering_profile": "ambience_natural",
+        "negative_prompt": "",
+        "prompt": "TrackType: SFX, Steady moderate natural wind passes continuously through dense pine needles and flexible evergreen branches, forming a soft broad air hiss with irregular fine needle rustle. Fixed close field recording, stable intensity throughout, no rain, no birds, no voices, no dramatic gust. Length: 8 seconds",
+        "seed": 2026082005,
+        "steps": 8
+      },
+      "request_fingerprint": "1f6543bd4461260df795d3f810e3eab06d4ac4febab558a45520573eff800deb",
+      "seed": 2026082005,
+      "trial_id": "batch20-trial-05"
+    },
+    {
+      "category": "continuous_natural_ambience",
+      "ordinal": 6,
+      "pair_id": "steady-wind-through-pines",
+      "parameters": {
+        "cfg_scale": 1.0,
+        "duration_seconds": 8.0,
+        "mastering_profile": "ambience_natural",
+        "negative_prompt": "",
+        "prompt": "TrackType: SFX, Steady moderate natural wind passes continuously through dense pine needles and flexible evergreen branches, forming a soft broad air hiss with irregular fine needle rustle. Fixed close field recording, stable intensity throughout, no rain, no birds, no voices, no dramatic gust. Length: 8 seconds",
+        "seed": 2026082006,
+        "steps": 8
+      },
+      "request_fingerprint": "b300a0d96424dfaf92178296c2f9e7669156e97b239ccd242fe76f65a432a1e5",
+      "seed": 2026082006,
+      "trial_id": "batch20-trial-06"
+    },
+    {
+      "category": "concrete_material_transformation",
+      "ordinal": 7,
+      "pair_id": "single-aluminum-can-crush",
+      "parameters": {
+        "cfg_scale": 1.0,
+        "duration_seconds": 3.0,
+        "mastering_profile": "foley_natural",
+        "negative_prompt": "",
+        "prompt": "TrackType: SFX, One empty aluminum drink can is crushed once in a single continuous hand squeeze, beginning with one initial dent, continuing as the same thin metal body folds and crinkles inward, and ending with one compact snap and a very short metallic ring. Close-miked realistic dry Foley, no repeated impacts. Length: 3 seconds",
+        "seed": 2026082007,
+        "steps": 8
+      },
+      "request_fingerprint": "a749ed8661ffc933a1caef3355cad68edc4ac5b83f2537985602f49c65ff8cd4",
+      "seed": 2026082007,
+      "trial_id": "batch20-trial-07"
+    },
+    {
+      "category": "concrete_material_transformation",
+      "ordinal": 8,
+      "pair_id": "single-aluminum-can-crush",
+      "parameters": {
+        "cfg_scale": 1.0,
+        "duration_seconds": 3.0,
+        "mastering_profile": "foley_natural",
+        "negative_prompt": "",
+        "prompt": "TrackType: SFX, One empty aluminum drink can is crushed once in a single continuous hand squeeze, beginning with one initial dent, continuing as the same thin metal body folds and crinkles inward, and ending with one compact snap and a very short metallic ring. Close-miked realistic dry Foley, no repeated impacts. Length: 3 seconds",
+        "seed": 2026082008,
+        "steps": 8
+      },
+      "request_fingerprint": "ef1bd3c8607906a3c5b599970fee02d77c494ebd1e28d86a08970bcb1088e247",
+      "seed": 2026082008,
+      "trial_id": "batch20-trial-08"
+    }
+  ]
+}

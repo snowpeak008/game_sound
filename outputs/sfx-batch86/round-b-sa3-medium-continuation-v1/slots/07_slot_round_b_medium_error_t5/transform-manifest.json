@@ -1,0 +1,17 @@
+{
+  "contract": "timbre_model_generated_sfx_transform_manifest_v1",
+  "deliveryFinalSha256": "ba9873019088333afceaf9bf9d60246890e963c44180cd03fd35426fa7b85f4d",
+  "deliveryInputSha256": "2083e177be7dbffbf863d575ed1aa80f35262a0650a1617ef513d73c6f70cdd1",
+  "deliveryTransformProfile": {
+    "attenuationOnly": true,
+    "forbiddenStructuralProcessingAbsent": true,
+    "masteringPolicyVersion": "timbre-sfx-mastering-v1",
+    "masteringProfile": "general_transparent",
+    "masteringProfileFingerprint": "0bf0d02e67fdb5b37777199f26f0fa28f371761c71e7972801d3d50a9ee76af3",
+    "modelNativeCapture": "before_first_44100_to_48000_resample",
+    "resampleAlgorithm": "torchaudio_functional_resample_default_44100_to_48000_torch_2_7_1_v1"
+  },
+  "masteringAuditRawSha256": "b44f349fa495b6d55d864d47e5b0ee958b8c4c37ba361de576f0f6805ece104a",
+  "modelNativeRawSha256": "e9a6c4975d8fd96a50d8a953e57f9fb4801733f57c71fccf57e83facddb05a18",
+  "resampleReceiptRawSha256": "effa31b73ef7ba6a6d77b65a9e2442bfac9d1e1658d9ce2da10a15d76ea3592f"
+}

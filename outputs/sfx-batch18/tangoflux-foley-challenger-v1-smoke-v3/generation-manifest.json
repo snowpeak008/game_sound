@@ -1,0 +1,112 @@
+{
+  "created_at_utc": "2026-08-16T12:11:09Z",
+  "cuda_version": "12.4",
+  "dtype": "torch.bfloat16",
+  "expected_trial_count": 1,
+  "gpu_name": "NVIDIA GeForce RTX 3060 Ti",
+  "human_review_item_count": 0,
+  "items": [
+    {
+      "cfg_milli": 4000,
+      "duration_millis": 5000,
+      "generation_seconds": 12.325,
+      "gpu_peak_allocated_bytes": 6473488896,
+      "gpu_peak_reserved_bytes": 9594470400,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/cargo-case-opening-a.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "a255f698a95cc09743c895c87677b26776f26ed6b00e056401e1f26e4661b3e3"
+      },
+      "ordinal": 1,
+      "pair_id": "cargo-case-opening",
+      "prompt_sha256": "b89db766682d177bf6976d47dc7b737b7728aeb34db1cf7ad103697af27f13d2",
+      "prompt_text": "Close-miked heavy military aluminum cargo case opening: two thick metal latches snap open, followed by a short pneumatic hiss, a motorized metal lid sliding upward, and one deep mechanical stop. Dry isolated game Foley, no music, no voices, no gunfire, no vehicle, no background ambience.",
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/cargo-case-opening-a.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "08090c1f3bdd27358aa6ef845d4d5d587720eff5c6ac9339894162633a5c8796"
+      },
+      "seed": 510007,
+      "side": "A",
+      "steps": 50,
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "cargo-case-opening-a"
+    }
+  ],
+  "license_scope": "internal_noncommercial_research_only",
+  "load_seconds": 13.641,
+  "manifest_payload_sha256": "025ecea855f565ccdca0968df7ee9483cce73c8c17febd50e6366c7a71d83b30",
+  "model_revision": "367005e963cb3a9fb2e03a46104d7de23e34ceea",
+  "package_id": "sfx-tangoflux-foley-challenger-v1-smoke",
+  "profile_registry_sha256": "691641fd3f68c8ba10ab13d3a4cc8c832e3c11ed7fbc03076bb8d4bdd5b9153d",
+  "provider": "declare-lab-tangoflux",
+  "purpose": "bounded_noncommercial_tangoflux_foley_challenger_not_qualification_technical_smoke",
+  "qualification_granted": false,
+  "runtime_artifacts": [
+    {
+      "bytes": 252,
+      "path": "models/TangoFlux/config.json",
+      "sha256": "78cd6ee6a99d8e94dbc2b6d3bedd7e5046fcef1b7bbb062b06d43802a6bdbc4a"
+    },
+    {
+      "bytes": 3437051960,
+      "path": "models/TangoFlux/tangoflux.safetensors",
+      "sha256": "720ae39607a6aa95c2c8f6a49457268b0ce2a5cd4ef0b34d2eea756553cdb588"
+    },
+    {
+      "bytes": 624490208,
+      "path": "models/TangoFlux/vae.safetensors",
+      "sha256": "d73619a1d1e1dc48e606632931ffce440b4959ce2a4ed5a3522c3bb573b103be"
+    },
+    {
+      "bytes": 662,
+      "path": "models/flan-t5-large/config.json",
+      "sha256": "bfa5beeb5a4630a97f043f071b9b5d858c842604cff5db874680f33b56090c8c"
+    },
+    {
+      "bytes": 147,
+      "path": "models/flan-t5-large/generation_config.json",
+      "sha256": "f5a1c7e2be8092018d8835128987edf0111637dd98e90599cc80310fef75d95a"
+    },
+    {
+      "bytes": 3132668804,
+      "path": "models/flan-t5-large/model.safetensors",
+      "sha256": "a9dd06ce490f139af36e9eb77dd3758b4fd07a08a73d5a1abe5ff2591e2d388e"
+    },
+    {
+      "bytes": 2201,
+      "path": "models/flan-t5-large/special_tokens_map.json",
+      "sha256": "5c87151ef0f72a99d1f766a4c418bd2a1f90aaa30a8e22fe5eca9641daebb64f"
+    },
+    {
+      "bytes": 791656,
+      "path": "models/flan-t5-large/spiece.model",
+      "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+    },
+    {
+      "bytes": 2424064,
+      "path": "models/flan-t5-large/tokenizer.json",
+      "sha256": "fe2ebbbbde2985be723e0ce18217853e4020c5e9d35bd07be2c27ab9d3ead57a"
+    },
+    {
+      "bytes": 2539,
+      "path": "models/flan-t5-large/tokenizer_config.json",
+      "sha256": "5d19985330a9123285cc583fc60616d083aa9df7435812b5d8bb3e749f435d56"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "source_revision": "164420faa2b3f8a28bb013ccde7006422a616fc7",
+  "terminal_trial_count": 1,
+  "text_encoder_revision": "0613663d0d48ea86ba8cb3d7a44f0f65dc596a2a",
+  "torch_version": "2.4.0+cu124"
+}

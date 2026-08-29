@@ -1,0 +1,115 @@
+{
+  "contract": "timbre_system_theme_vocabularies_v1",
+  "status": "development_only_pending_representative_review",
+  "production_reachable": false,
+  "themes": [
+    {
+      "theme_id": "soft_resonant",
+      "display_name": "柔和共鸣",
+      "semantic_domain": ["低打扰消息", "后台完成", "温和确认"],
+      "material_palette": ["绒面短触发", "圆润阻尼模态", "极轻空气释放"],
+      "action_lexicon": [
+        {"action": "soft_arrival", "meaning": "新内容轻柔到达，不要求立即处理"},
+        {"action": "rounded_settle", "meaning": "状态稳定且不继续占据注意力"}
+      ],
+      "envelope_family": "softened attack, readable compact body, short rounded decay",
+      "spatial_behavior": "near-center, shallow depth, no moving source",
+      "repetition_policy": "low peak, no hard high-frequency attack, maximum two actions",
+      "pollution_boundaries": ["玻璃", "弹珠", "提示铃旋律", "长混响", "连续三段展开"],
+      "anchor_evidence": {
+        "event_id": "setting_applied",
+        "wav_sha256": "4bc9a542b6c967a98cf5f1179a8aaf167adb4c77e4ebd1b302c8adeb7a655783",
+        "usability": "usable",
+        "quality_tier": "unmeasured",
+        "decision_confidence": "unmeasured"
+      },
+      "representative_native_event": {
+        "event_id": "quiet_message_received",
+        "outcome": "一条不要求立即处理的新消息已经到达。",
+        "score": ["soft_arrival", "rounded_settle"],
+        "why_native": "低打扰到达与柔和阻尼材质天然一致。"
+      }
+    },
+    {
+      "theme_id": "clean_digital",
+      "display_name": "清晰数字",
+      "semantic_domain": ["数据同步", "数字连接", "验证完成"],
+      "material_palette": ["低调制 FM 核心", "短数字纹理", "稳定校验尾部"],
+      "action_lexicon": [
+        {"action": "data_register", "meaning": "数字状态被读取并登记"},
+        {"action": "checksum_settle", "meaning": "校验完成且结果稳定"}
+      ],
+      "envelope_family": "precise attack, legible medium body, clean non-piercing release",
+      "spatial_behavior": "narrow stereo precision, no scan across the listener",
+      "repetition_policy": "no harsh sideband dwell, no melody, maximum two data actions",
+      "pollution_boundaries": ["激光", "魔法", "警报", "高频刺痛", "连续扫描", "电子游戏技能"],
+      "anchor_evidence": {
+        "event_id": "setting_applied",
+        "wav_sha256": "d5a9475c00d37c38d9a5a4002d5ad68d5186b14a367327eb709e0416fb2ee5d2",
+        "usability": "usable",
+        "quality_tier": "marginal",
+        "decision_confidence": "low"
+      },
+      "representative_native_event": {
+        "event_id": "data_sync_completed",
+        "outcome": "本地内容已经与目标端同步一致。",
+        "score": ["data_register", "checksum_settle"],
+        "why_native": "同步完成需要可辨的数据登记与稳定校验，而不是普通成功铃。"
+      }
+    },
+    {
+      "theme_id": "dry_tactile",
+      "display_name": "干爽触感",
+      "semantic_domain": ["控件闩锁", "对象停靠", "物理承诺"],
+      "material_palette": ["阻尼聚合物触点", "短质量体共振", "单次轻闩锁"],
+      "action_lexicon": [
+        {"action": "muted_contact", "meaning": "对象已经接触目标位置"},
+        {"action": "latch_commit", "meaning": "对象被约束并完成放置"}
+      ],
+      "envelope_family": "dry transient, short low-mid body, rapidly damped closure",
+      "spatial_behavior": "close and centered with tiny physical asymmetry",
+      "repetition_policy": "no loose debris, no bounce chain, no ringing metal",
+      "pollution_boundaries": ["翅膀", "陶瓷", "抽屉摩擦", "枪械", "散落物", "鼓点节奏"],
+      "anchor_evidence": {
+        "event_id": "setting_applied",
+        "wav_sha256": "4f5e8a580cb8ab6cdfef4478e3d3be561ed907b825e8634a5d3260c6942dd85d",
+        "usability": "usable",
+        "quality_tier": "unmeasured",
+        "decision_confidence": "unmeasured"
+      },
+      "representative_native_event": {
+        "event_id": "item_docked",
+        "outcome": "被拖动的对象已经准确停靠在目标槽位。",
+        "score": ["muted_contact", "latch_commit"],
+        "why_native": "停靠事件具有真实接触与锁定因果，适合干爽触感但不需要滑轨。"
+      }
+    },
+    {
+      "theme_id": "warm_analog",
+      "display_name": "温暖模拟",
+      "semantic_domain": ["会话就绪", "温和唤醒", "平静状态转换"],
+      "material_palette": ["带限谐波呼吸", "缓慢滤波开合", "柔和饱和尾部"],
+      "action_lexicon": [
+        {"action": "warm_wake", "meaning": "系统从静止进入可交互状态"},
+        {"action": "ready_rest", "meaning": "能量稳定在安静的就绪状态"}
+      ],
+      "envelope_family": "rounded medium attack, warm readable body, quiet settled decay",
+      "spatial_behavior": "moderate stable width, no moving or widening sweep",
+      "repetition_policy": "no hum, no low-frequency mud, no chord progression",
+      "pollution_boundaries": ["钢琴演奏", "合成器旋律", "科幻扫频", "嗡声", "浑浊长尾"],
+      "anchor_evidence": {
+        "event_id": "setting_applied",
+        "wav_sha256": "ae1e0daa6986ec7954952bbf49af50b19c9f5757c1aa2a4a9fac760396f404a5",
+        "usability": "usable",
+        "quality_tier": "unmeasured",
+        "decision_confidence": "unmeasured"
+      },
+      "representative_native_event": {
+        "event_id": "session_ready",
+        "outcome": "应用会话已经完成准备，可以开始操作。",
+        "score": ["warm_wake", "ready_rest"],
+        "why_native": "从静止到温和就绪需要连续但不音乐化的模拟能量变化。"
+      }
+    }
+  ]
+}

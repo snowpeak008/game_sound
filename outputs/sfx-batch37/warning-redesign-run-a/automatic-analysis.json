@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "analysis_id": "sfx-batch37-warning-semantic-architecture-difference-gate-v1",
+  "package_id": "sfx-batch37-warning-semantic-architecture-redesign-v1",
+  "guardrail_sha256": "2f9a9ee102a5b7f203d120d582c0c4edffae0b41c081ec93d4db7cec6e3fa570",
+  "run_a_index_sha256": "d9c5c9c7bfb0a1d7f4157a10f39b028fda8daa8553ac063780ae5db87ee27d8c",
+  "run_b_index_sha256": "d9c5c9c7bfb0a1d7f4157a10f39b028fda8daa8553ac063780ae5db87ee27d8c",
+  "historical_warning_audio_count": 6,
+  "items": [
+    {
+      "architecture_family": "alternating_dissonant_alarm_pairs",
+      "architecture_signature": {
+        "closure_behavior": "final_low_alarm_gate_without_new_motif",
+        "envelope_topology": "six_hard_attack_short_gates",
+        "event_grouping": "three_high_low_pairs",
+        "onset_count": 6,
+        "pitch_contour_topology": "high_low_alternation_repeated_three_times",
+        "source_layer_topology": "dissonant_dyad_gated_pulses"
+      },
+      "candidate_id": "warning-redesign-a",
+      "changed_dimensions_from_failed_batch36": [
+        "event_grouping",
+        "onset_count",
+        "source_layer_topology",
+        "pitch_contour_topology",
+        "envelope_topology",
+        "closure_behavior"
+      ],
+      "relative_path": "01-warning-redesign-a.wav",
+      "target_ms": 940,
+      "audio_sha256": "ddad4b42a74822622f12bfd96218d40ad175a23d17babe9c7734d247790f3038",
+      "audio_contract": {
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24,
+        "frames": 45120,
+        "duration_ms": 940.0
+      },
+      "peak_dbfs": -13.010299,
+      "whole_file_rms_dbfs": -22.359014,
+      "active_region_count": 6,
+      "architecture_dimensions_changed_from_batch36": [
+        "event_grouping",
+        "onset_count",
+        "source_layer_topology",
+        "pitch_contour_topology",
+        "envelope_topology",
+        "closure_behavior"
+      ],
+      "architecture_dimension_change_count": 6,
+      "max_absolute_waveform_correlation_to_batch35_36": 0.0830427476670056,
+      "byte_stable": true,
+      "technical_passed": true,
+      "architecture_difference_gate_passed": true
+    },
+    {
+      "architecture_family": "rising_tension_double_burst",
+      "architecture_signature": {
+        "closure_behavior": "unresolved_high_gate_hard_stop",
+        "envelope_topology": "transient_led_triplet_gates",
+        "event_grouping": "two_rising_triplet_bursts",
+        "onset_count": 6,
+        "pitch_contour_topology": "ascending_triplet_repeated_with_higher_energy",
+        "source_layer_topology": "noise_transient_plus_tonal_dyad_body"
+      },
+      "candidate_id": "warning-redesign-b",
+      "changed_dimensions_from_failed_batch36": [
+        "event_grouping",
+        "onset_count",
+        "source_layer_topology",
+        "pitch_contour_topology",
+        "envelope_topology",
+        "closure_behavior"
+      ],
+      "relative_path": "02-warning-redesign-b.wav",
+      "target_ms": 1020,
+      "audio_sha256": "495f00059ffd3383b911642e629ec7cc7b89121b958044480fa60312556c078e",
+      "audio_contract": {
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24,
+        "frames": 48960,
+        "duration_ms": 1020.0
+      },
+      "peak_dbfs": -13.010299,
+      "whole_file_rms_dbfs": -24.079492,
+      "active_region_count": 3,
+      "architecture_dimensions_changed_from_batch36": [
+        "event_grouping",
+        "onset_count",
+        "source_layer_topology",
+        "pitch_contour_topology",
+        "envelope_topology",
+        "closure_behavior"
+      ],
+      "architecture_dimension_change_count": 6,
+      "max_absolute_waveform_correlation_to_batch35_36": 0.022614171694883927,
+      "byte_stable": true,
+      "technical_passed": true,
+      "architecture_difference_gate_passed": true
+    },
+    {
+      "architecture_family": "interrupted_rough_siren_arcs",
+      "architecture_signature": {
+        "closure_behavior": "second_arc_abrupt_cut",
+        "envelope_topology": "two_sustained_tremolo_swells",
+        "event_grouping": "two_sustained_arcs_with_silence_gap",
+        "onset_count": 2,
+        "pitch_contour_topology": "rise_fall_arc_repeated_higher",
+        "source_layer_topology": "detuned_rough_pair_plus_subtle_noise"
+      },
+      "candidate_id": "warning-redesign-c",
+      "changed_dimensions_from_failed_batch36": [
+        "event_grouping",
+        "onset_count",
+        "source_layer_topology",
+        "pitch_contour_topology",
+        "envelope_topology",
+        "closure_behavior"
+      ],
+      "relative_path": "03-warning-redesign-c.wav",
+      "target_ms": 1220,
+      "audio_sha256": "14aaadf5cb494771a46be978f62aa95f23f92544bb95d70df7fb5d8af4c6c018",
+      "audio_contract": {
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24,
+        "frames": 58560,
+        "duration_ms": 1220.0
+      },
+      "peak_dbfs": -13.010299,
+      "whole_file_rms_dbfs": -22.218258,
+      "active_region_count": 2,
+      "architecture_dimensions_changed_from_batch36": [
+        "event_grouping",
+        "onset_count",
+        "source_layer_topology",
+        "pitch_contour_topology",
+        "envelope_topology",
+        "closure_behavior"
+      ],
+      "architecture_dimension_change_count": 6,
+      "max_absolute_waveform_correlation_to_batch35_36": 0.1245243808041015,
+      "byte_stable": true,
+      "technical_passed": true,
+      "architecture_difference_gate_passed": true
+    }
+  ],
+  "pairwise": [
+    {
+      "first_candidate_id": "warning-redesign-a",
+      "second_candidate_id": "warning-redesign-b",
+      "architecture_dimension_distance": 5,
+      "absolute_waveform_correlation": 0.03352356450907818,
+      "passed": true
+    },
+    {
+      "first_candidate_id": "warning-redesign-a",
+      "second_candidate_id": "warning-redesign-c",
+      "architecture_dimension_distance": 6,
+      "absolute_waveform_correlation": 0.004165691097400249,
+      "passed": true
+    },
+    {
+      "first_candidate_id": "warning-redesign-b",
+      "second_candidate_id": "warning-redesign-c",
+      "architecture_dimension_distance": 6,
+      "absolute_waveform_correlation": 0.0026223574164425966,
+      "passed": true
+    }
+  ],
+  "summary": {
+    "candidate_count": 3,
+    "byte_stable_count": 3,
+    "historical_audio_non_repeat_count": 3,
+    "technical_pass_count": 3,
+    "architecture_difference_pass_count": 3,
+    "pairwise_material_difference_pass_count": 3,
+    "retired_renderer_reused": false,
+    "parameter_only_candidate_count": 0,
+    "architecture_difference_gate_passed": true,
+    "eligible_for_at_most_one_bounded_human_review": true,
+    "semantic_identity_machine_proven": false
+  },
+  "human_review_package_created": false,
+  "machine_scores_can_promote": false,
+  "qualification_granted": false
+}

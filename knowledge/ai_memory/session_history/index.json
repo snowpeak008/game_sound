@@ -1,0 +1,1024 @@
+{
+  "sessions": [
+    {
+      "id": "2026-07-12-001",
+      "file": "2026-07-12-001.md",
+      "summary": "首次同步项目到本地 AI 记忆系统：记录 D 盘迁移、Phase 0 当前状态、P0-020 阻塞点、开发规则和后续恢复步骤。"
+    },
+    {
+      "id": "2026-07-13-001",
+      "file": "2026-07-13-001.md",
+      "summary": "重启前记录 P0-020 恢复状态：用户已完成 D 盘 pagefile 配置，下一步重启后验证并继续 ACE-Step BGM spike。"
+    },
+    {
+      "id": "2026-07-13-002",
+      "file": "2026-07-13-002.md",
+      "summary": "P0-020 ACE-Step BGM spike 技术跑通，并记录用户听审反馈：节奏可用但质量 yellow，不进入开放式音乐优化。"
+    },
+    {
+      "id": "2026-07-14-001",
+      "file": "2026-07-14-001.md",
+      "summary": "P0-021 盲听包生成器完成但 MG-003 仍 blocked；P0-022 app-level 安全夹具通过；P0-023 Brief→Render→Bundle schema 薄切片通过。"
+    },
+    {
+      "id": "2026-07-14-002",
+      "file": "2026-07-14-002.md",
+      "summary": "P1-002 桌面 i18n registry 完成，zh-CN 默认、缺键/参数错误 fail closed、qps-PLOC 伪本地化通过。"
+    },
+    {
+      "id": "2026-07-14-003",
+      "file": "2026-07-14-003.md",
+      "summary": "P1-003 ThemePack schema、versioned dark-neutral、runtime fallback 和裸颜色扫描完成。"
+    },
+    {
+      "id": "2026-07-14-004",
+      "file": "2026-07-14-004.md",
+      "summary": "P1-004 工作台 shell、路由、pane、任务/错误抽屉、键盘 smoke 和 1280x720/200%DPI 约束完成。"
+    },
+    {
+      "id": "2026-07-14-005",
+      "file": "2026-07-14-005.md",
+      "summary": "P1-005 Domain IDs、FrameRange、Asset/Clip/Track 值对象和 Rust 不变量完成。"
+    },
+    {
+      "id": "2026-07-14-006",
+      "file": "2026-07-14-006.md",
+      "summary": "P1-006 application edit command、inverse/memento、undo round-trip 和单命令单 revision 完成。"
+    },
+    {
+      "id": "2026-07-14-007",
+      "file": "2026-07-14-007.md",
+      "summary": "P1-007 read model projection、stable stale revision error 和 no-write stale safety 完成。"
+    },
+    {
+      "id": "2026-07-14-008",
+      "file": "2026-07-14-008.md",
+      "summary": "P1-008 ProjectDocument codec 完成：canonical JSON、future-major read-only 和 failed staging preserve。"
+    },
+    {
+      "id": "2026-07-14-009",
+      "file": "2026-07-14-009.md",
+      "summary": "P1-009 ProjectDocument store 完成：atomic save、backup rotation、recovery candidates 和故障回滚夹具。"
+    },
+    {
+      "id": "2026-07-14-010",
+      "file": "2026-07-14-010.md",
+      "summary": "P1-010 SQLite derived DB 完成：migration、WAL/FK/busy timeout、Unit of Work、删除/损坏重建和 future version fail-closed。"
+    },
+    {
+      "id": "2026-07-14-011",
+      "file": "2026-07-14-011.md",
+      "summary": "P1-011 derived index rebuild 完成：从 ProjectDocument/manifest/job manifest 恢复 search/export/cache/job 派生数据且不回写 ProjectDocument。"
+    },
+    {
+      "id": "2026-07-14-012",
+      "file": "2026-07-14-012.md",
+      "summary": "P1-012 BlobStore 完成：SHA-256 内容寻址、去重、per-reference rights、引用保护和可恢复延迟垃圾区。"
+    },
+    {
+      "id": "2026-07-14-013",
+      "file": "2026-07-14-013.md",
+      "summary": "P1-013 safe import 完成：allowed root 路径校验、WAV 探测、项目内 workcopy、BlobStore 注册和原文件只读。"
+    },
+    {
+      "id": "2026-07-14-014",
+      "file": "2026-07-14-014.md",
+      "summary": "P1-014 peak cache 完成：流式多级 peaks、版本化 cache key、30min chunked 测试和删除缓存可重建。"
+    },
+    {
+      "id": "2026-07-14-015",
+      "file": "2026-07-14-015.md",
+      "summary": "P1-015 Web Audio transport clock 完成：seek/loop/10min drift、timecode 和 worklet 失败 fallback。"
+    },
+    {
+      "id": "2026-07-14-016",
+      "file": "2026-07-14-016.md",
+      "summary": "P1-016 虚拟化 Timeline/Waveform viewport 完成：10k clips 查询、长 BGM peak 层级降级和 App timeline 接入。"
+    },
+    {
+      "id": "2026-07-14-017",
+      "file": "2026-07-14-017.md",
+      "summary": "P1-017 preview ghost→commit bridge 完成：sample-frame 精确 MoveClip DTO、取消和 stale rollback。"
+    },
+    {
+      "id": "2026-07-14-018",
+      "file": "2026-07-14-018.md",
+      "summary": "P1-018 timeline interactions 完成：选择、拖移释放、trim/split DTO、undo envelope、失败回滚和 App clip 选择入口。"
+    },
+    {
+      "id": "2026-07-14-019",
+      "file": "2026-07-14-019.md",
+      "summary": "P1-019 clip parameter controls 完成：gain/fade command DTO，pan/mute/solo/loop/crossfade preview-only 和 Inspector 控件。"
+    },
+    {
+      "id": "2026-07-14-020",
+      "file": "2026-07-14-020.md",
+      "summary": "P1-020 RenderPlan builder 和节点缓存完成：确定性 builder、target 裁剪、tool/builder fingerprint、clip/mix/plan cache key 和旧 RenderPlan JSON 兼容。"
+    },
+    {
+      "id": "2026-07-15-001",
+      "file": "2026-07-15-001.md",
+      "summary": "P1-021 FFmpeg runner 完成：staging、取消、两遍 loudnorm、ffprobe 校验、hash 后提升和 render-probe 接入。"
+    },
+    {
+      "id": "2026-07-15-002",
+      "file": "2026-07-15-002.md",
+      "summary": "P1-022 ExportProfile 完成：SFX/BGM/Dialogue schema、内置 profile、非法 target、fingerprint 和 rerender/reexport 判定。"
+    },
+    {
+      "id": "2026-07-15-003",
+      "file": "2026-07-15-003.md",
+      "summary": "P1-023 Unity Bundle builder 完成：v1 schema、manifest/hash/path/audio/rights 校验、diff 和不写 Unity 项目边界。"
+    },
+    {
+      "id": "2026-07-15-004",
+      "file": "2026-07-15-004.md",
+      "summary": "P1-024 desktop core E2E 完成：导入、编辑、原子保存、codec 恢复、Unity bundle manifest 导出和失败诊断保留。"
+    },
+    {
+      "id": "2026-07-15-005",
+      "file": "2026-07-15-005.md",
+      "summary": "P1-025 Phase 1 regression gate 完成：kill recovery、DB 损坏、30min peaks、10k viewport/search 和超阈值阻断。"
+    },
+    {
+      "id": "2026-07-15-006",
+      "file": "2026-07-15-006.md",
+      "summary": "P1-026 Phase 1 traceability/ADR/操作文档完成：50 个 MUST 映射证据或显式 gap，内部核心基线不等于发布基线。"
+    },
+    {
+      "id": "2026-07-15-007",
+      "file": "2026-07-15-007.md",
+      "summary": "P1-027 Phase 1 gate/internal baseline 完成：no-AI core thin slice passed，可继续 Phase 2，不发布不关人工门禁。"
+    },
+    {
+      "id": "2026-07-15-008",
+      "file": "2026-07-15-008.md",
+      "summary": "P2-001 AudioBrief v1 schema, normalizer, validator, representative/conflict/malicious fixtures, and JS tests completed; npm ci passed 164 JS tests."
+    },
+    {
+      "id": "2026-07-15-009",
+      "file": "2026-07-15-009.md",
+      "summary": "P2-002 PlannerProvider adapter and prompt v1 completed; default fake fallback while planner ModelPack is pending; npm ci passed 169 JS tests."
+    },
+    {
+      "id": "2026-07-15-010",
+      "file": "2026-07-15-010.md",
+      "summary": "P2-003 AudioBrief bounded repair and structured manual fallback completed; npm ci passed 174 JS tests."
+    },
+    {
+      "id": "2026-07-15-011",
+      "file": "2026-07-15-011.md",
+      "summary": "P2-004 ModelPack registry/install/uninstall/probe completed; tamper, unknown license, gated MG-002, and active lease uninstall blockers tested; npm ci passed 179 JS tests."
+    },
+    {
+      "id": "2026-07-15-012",
+      "file": "2026-07-15-012.md",
+      "summary": "P2-005 resource scheduler completed: GPU/CPU leases, priority queue, estimates, OOM/cancel/project-close, and no silent provider switch; npm ci passed 185 JS tests."
+    },
+    {
+      "id": "2026-07-15-013",
+      "file": "2026-07-15-013.md",
+      "summary": "P2-006 generation job ledger completed: state/events, startup interrupted recovery, explicit retry, provenance hashes, staging trash cleanup, and derived DB replay; npm ci passed 192 JS tests."
+    },
+    {
+      "id": "2026-07-15-014",
+      "file": "2026-07-15-014.md",
+      "summary": "P2-007 SfxProvider adapter and standard DTO completed: result schema, fake descriptor provider, fixture DSP provider, SFX-only validation, provider uninstall, and 197 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-015",
+      "file": "2026-07-15-015.md",
+      "summary": "P2-008 SFX Brief taxonomy parser and boundary validation completed: SfxBriefIntent schema, unknown taxonomy preservation, spatial/loop/duration guards, and 202 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-016",
+      "file": "2026-07-15-016.md",
+      "summary": "P2-009 SFX candidate batch workflow completed: 2-8 candidates, seed/reason/provenance tracking, A/B compare events, explicit approve/reject, and 208 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-017",
+      "file": "2026-07-15-017.md",
+      "summary": "P2-010 SFX layer composition completed: parent layer refs, rights closure, per-layer render keys, precise rerender diff, non-destructive delete, and 213 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-018",
+      "file": "2026-07-15-018.md",
+      "summary": "P2-011 SFX variant metadata completed: Unity sidecar contract, weight normalization, pitch/volume/concurrency playback metadata, non-baked audio boundary, and 219 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-019",
+      "file": "2026-07-15-019.md",
+      "summary": "P2-012 SFX postprocess batch completed: frame trim/fade, peak/RMS category loudness, staging-first promotion, rollback on failure, and 225 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-020",
+      "file": "2026-07-15-020.md",
+      "summary": "P2-013 MusicProvider adapter completed: standard BGM DTO, fake/fixture providers, ACE-Step blocked boundary, cancellation/resource limit/MG-002 checks, and 231 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-021",
+      "file": "2026-07-15-021.md",
+      "summary": "P2-014 MusicBriefIntent parser completed: mood/tempo/meter/key/structure/duration parsing, actionable conflicts, provider capability requirements, and 236 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-022",
+      "file": "2026-07-15-022.md",
+      "summary": "P2-015 Music candidate batch workflow completed: playable ranges, loop handles, seed/provenance tracking, invalid intent/provider handle blocking, and 241 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-023",
+      "file": "2026-07-15-023.md",
+      "summary": "P2-016 Music marker editor completed: integer-frame Intro/Loop/Outro marker sessions, non-overlap validation, undo, source candidate immutability, and 245 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-024",
+      "file": "2026-07-15-024.md",
+      "summary": "P2-017 Music loop metrics completed: waveform, energy, and spectral loop difference analysis, known seamless/bad fixture classification, MG-003 preserved, and 249 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-025",
+      "file": "2026-07-15-025.md",
+      "summary": "P2-018 Music stem alignment completed: 48 kHz sample grid, exact BPM beat frames, meter, length, downbeat, marker beat-grid checks, and 254 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-026",
+      "file": "2026-07-15-026.md",
+      "summary": "P2-019 MusicGraph bundle data completed: BGM ExportProfile, passed loop/stem gates, PCM/Vorbis metadata consistency, Phase 4 runtime boundary, and 258 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-027",
+      "file": "2026-07-15-027.md",
+      "summary": "P2-020 unified candidate review UI completed: summary refs only, keyboard focus/A-B/cancel, annotations, partial-success decisions, desktop build, and 262 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-028",
+      "file": "2026-07-15-028.md",
+      "summary": "P2-021 SFX/BGM offline E2E completed: zh-CN briefs, local providers, SFX postprocess, Unity rights closure, BGM marker/loop/stem/MusicGraph, candidate review refs, and 266 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-029",
+      "file": "2026-07-15-029.md",
+      "summary": "P2-022 failure injection completed: crash/OOM/disk-full/cancel deterministic states, no formal half-products, staging cleanup, same-cause diagnostic pause, and 270 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-030",
+      "file": "2026-07-15-030.md",
+      "summary": "P2-023 performance gate completed: P0-026 hardware thresholds, BGM RTF/VRAM budget, peak cache reuse, 30min/10k response regression, threshold blocking, and 273 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-031",
+      "file": "2026-07-15-031.md",
+      "summary": "P2-024 listening review pack ready but MG-003 remains blocked: SFX/BGM hash-linked review pack, AI approval blocked, human decisions supported, and 276 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-032",
+      "file": "2026-07-15-032.md",
+      "summary": "P2-025 Phase 2 gate artifacts completed: phase2 traceability, provider fallback decisions, blocked gate review, P0/P1=0, release_ready_provider_count=0, and 279 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-033",
+      "file": "2026-07-15-033.md",
+      "summary": "P3-001 Dialogue corpus schema completed: Character/DialogueLine/Take contract, zh-CN/en-US-only locales, stable cross-language line IDs, take reference checks, and 284 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-034",
+      "file": "2026-07-15-034.md",
+      "summary": "P3-002 CharacterVoiceAssignment SSOT completed: root ProjectDocument assignment source, character+locale uniqueness, shadow source rejection, legacy migration rollback, and 290 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-035",
+      "file": "2026-07-15-035.md",
+      "summary": "P3-003 dialogue CSV/JSON import preview completed: quoted Chinese/multiline parsing, diff preview, partial failures, explicit confirmation apply, stale take diagnostics, and 295 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-036",
+      "file": "2026-07-15-036.md",
+      "summary": "P3-004 dialogue read model completed: rebuildable SQLite status/filter/pagination/batch selection, 1000-row paging, no audio preload, corrupt rebuild, and 302 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-037",
+      "file": "2026-07-15-037.md",
+      "summary": "P3-005 VoicePreset registry completed: MG-003 human approval visibility, select/generate/export fail-closed for unapproved presets, AI review blocked, and 307 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-038",
+      "file": "2026-07-15-038.md",
+      "summary": "P3-006 zh-CN text normalizer completed: deterministic date/number/unit/English mixed-token normalization, dictionary pinyin overrides, provenance hashes, and 312 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-039",
+      "file": "2026-07-15-039.md",
+      "summary": "P3-007 English tokenizer/G2P/OOV preflight completed: fallback=None policy, exact OOV spans, override formats, runtime no eSpeak/GPL audit, and 318 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-040",
+      "file": "2026-07-15-040.md",
+      "summary": "P3-008 pronunciation override editing, preview, versioning and undo completed: explicit line/character/project scopes, zh/en preview integration, no corpus mutation, and 323 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-041",
+      "file": "2026-07-15-041.md",
+      "summary": "P3-009 TtsProvider adapter contract completed: fake/worker adapters, MG-003 voice gate, approved ModelPack gate, preflight reuse, timeout/cancel/resource errors, and 328 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-042",
+      "file": "2026-07-15-042.md",
+      "summary": "P3-010 single-line multi-take generation completed: deterministic seeds, take/text/provider hashes, stale text guard, candidate-only approval state, and 332 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-043",
+      "file": "2026-07-15-043.md",
+      "summary": "P3-011 dialogue batch generation completed: queue builder, resumable manifest, request-hash reuse, single-line failure isolation, cancellation staging cleanup, 1000-line resume fixture, and 337 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-044",
+      "file": "2026-07-15-044.md",
+      "summary": "P3-012 dialogue take review completed: A/B win-loss stats, explicit reject reasons, one active approved take per line+locale, explicit supersede, retained asset refs, no blob deletion, and 342 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-045",
+      "file": "2026-07-15-045.md",
+      "summary": "P3-013 dialogue postprocess completed: breath-aware trim, peak loudness gain, mono 48 kHz PCM24 contract, staging-first promotion, batch rollback, no FFmpeg/worker boundary, and 347 JS tests passed."
+    },
+    {
+      "id": "2026-07-15-046",
+      "file": "2026-07-15-046.md",
+      "summary": "P3-014 dialogue consistency report completed: locale/assignment/preset/rights/take/audio gaps, precise identifiers, fallback_used=false, read-only gate behavior, and npm.cmd run ci passed 351 JS tests."
+    },
+    {
+      "id": "2026-07-15-047",
+      "file": "2026-07-15-047.md",
+      "summary": "P3-015 DialogueBank builder completed: passed consistency report gate, unique line+locale bank entries, version/source/entry/content/bank hashes, integer frame durations, staging rollback writer, and npm.cmd run ci passed 356 JS tests."
+    },
+    {
+      "id": "2026-07-15-048",
+      "file": "2026-07-15-048.md",
+      "summary": "P3-016 DialogueBank index completed: locale load groups, partitioned sub-bank payloads, 1000-entry lightweight pages, bank version mismatch rejection, no full runtime preload metadata, and npm.cmd run ci passed 361 JS tests."
+    },
+    {
+      "id": "2026-07-15-049",
+      "file": "2026-07-15-049.md",
+      "summary": "P3-017 dialogue workbench UI completed: local UI state machine, import/pronunciation/generation/approval panel, independent UI/dialogue locales, keyboard handling, partial failure recovery, desktop build, and npm.cmd run ci passed 366 JS tests."
+    },
+    {
+      "id": "2026-07-15-050",
+      "file": "2026-07-15-050.md",
+      "summary": "P3-018 DialogueBank E2E completed: same-character zh/en corpus through consistency, DialogueBank, partition index, fixed assignments, no fallback, rights closure, real-voice MG-003 enforcement, and npm.cmd run ci passed 371 JS tests."
+    },
+    {
+      "id": "2026-07-15-051",
+      "file": "2026-07-15-051.md",
+      "summary": "P3-019 dialogue failure injection completed: worker crash, OOM/resource gate, disk-full promotion rollback, 1000-line resume, no orphan/half-products, no fallback, and npm.cmd run ci passed 375 JS tests."
+    },
+    {
+      "id": "2026-07-15-052",
+      "file": "2026-07-15-052.md",
+      "summary": "P3-020 dialogue listening review pack engineering completed: blinded reviewer pack, separate answer key, score sheet, human-only pass/restricted/fail decisions, missing-audio blocker, and npm.cmd run ci passed 379 JS tests."
+    },
+    {
+      "id": "2026-07-15-053",
+      "file": "2026-07-15-053.md",
+      "summary": "P3-021 voice preset review application completed: applies passed P3-020 human decisions to registry, preserves preset/provider/modelpack identity, handles restricted export, blocks source changes, and npm.cmd run ci passed 382 JS tests."
+    },
+    {
+      "id": "2026-07-15-054",
+      "file": "2026-07-15-054.md",
+      "summary": "P3-022 dialogue security/license review completed: raw dialogue text log redaction, SBOM/GPL/eSpeak checks, provider fallback policy, rights and reviewed registry closure, evidence report, and npm.cmd run ci passed 386 JS tests."
+    },
+    {
+      "id": "2026-07-15-055",
+      "file": "2026-07-15-055.md",
+      "summary": "P3-023 Phase 3 traceability completed: all 50 MUST requirements mapped once, FR-TTS/LOC expanded to real P3 evidence, operator guide and P3 evidence report generated, and npm.cmd run ci passed 392 JS tests."
+    },
+    {
+      "id": "2026-07-15-056",
+      "file": "2026-07-15-056.md",
+      "summary": "P3-024 Phase 3 internal baseline completed: gate review and phase3-internal-baseline archived, 92 files hashed, release/manual gates preserved, and npm.cmd run ci passed 396 JS tests."
+    },
+    {
+      "id": "2026-07-15-057",
+      "file": "2026-07-15-057.md",
+      "summary": "P4-001/MG-001 readiness checkpoint added: current Unity 2022.3.62f3c1 fixture is blocked against required 6000.3 family, gate evidence written, and npm.cmd run ci passed 400 JS tests."
+    },
+    {
+      "id": "2026-07-15-058",
+      "file": "2026-07-15-058.md",
+      "summary": "MG-001 evidence verifier added: validates Unity 6000.3 editor, Windows Build Support and empty StandaloneWindows64 build evidence, readiness regenerated as blocked_missing_evidence, and npm.cmd run ci passed 404 JS tests."
+    },
+    {
+      "id": "2026-07-15-059",
+      "file": "2026-07-15-059.md",
+      "summary": "MG-001 evidence collection automation added: Invoke-MG001.ps1 and Mg001EmptyProjectBuild.cs generate Unity 6000.3/Windows Build Support empty-project evidence under the gate directory, readiness regenerated, and npm.cmd run ci passed 406 JS tests."
+    },
+    {
+      "id": "2026-07-15-060",
+      "file": "2026-07-15-060.md",
+      "summary": "Unity production target retargeted by ADR-003 to 2022.3.62f3c1 (1623fc0bbb97); plans, MG-001/P4-001 verifiers, environment report, tests and memory updated, readiness now only blocked by windows_build_support_evidence, and npm.cmd run ci passed 406 JS tests."
+    },
+    {
+      "id": "2026-07-15-061",
+      "file": "2026-07-15-061.md",
+      "summary": "MG-001 retargeted to the existing sound_unity_editor/sound Unity project; StandaloneWindows64 build evidence succeeded with Unity 2022.3.62f3c1, verifier is satisfied, P4-001 readiness is ready_for_p4_001, and npm.cmd run ci passed 406 JS tests."
+    },
+    {
+      "id": "2026-07-15-062",
+      "file": "2026-07-15-062.md",
+      "summary": "P4-001 completed: Unity target lock report verifies exact Unity 2022.3.62f3c1, UPM manifest, local package dependency, runtime/editor asmdefs, MG-001 build evidence, can_continue_to_p4_002=true, and npm.cmd run ci passed 410 JS tests."
+    },
+    {
+      "id": "2026-07-15-063",
+      "file": "2026-07-15-063.md",
+      "summary": "P4-002 completed: schema generator now emits UnityBundle.g.cs from unity-bundle.v1, canonical/future-major/malicious-path fixtures and JS tests were added, C# compile probe includes the generated contract, and npm.cmd run ci passed 414 JS tests."
+    },
+    {
+      "id": "2026-07-15-064",
+      "file": "2026-07-15-064.md",
+      "summary": "P4-003 completed: Unity editor inbox watcher/manual import entry added, incomplete bundles wait, duplicate events are idempotent, watcher can be disabled, Unity build passed, and npm.cmd run ci passed 418 JS tests."
+    },
+    {
+      "id": "2026-07-15-065",
+      "file": "2026-07-15-065.md",
+      "summary": "P4-004 completed: Unity bundle preflight added for path, duplicate keys, bytes, SHA-256, and RIFF/WAV pcm_s24le audio contract checks; Unity build passed and npm.cmd run ci passed 422 JS tests."
+    },
+    {
+      "id": "2026-07-15-066",
+      "file": "2026-07-15-066.md",
+      "summary": "P4-005 completed: Unity ownership baseline and takeover preview added, unknown non-empty generated roots require import-action confirmation, non-tool assets are excluded, Unity build passed, and npm.cmd run ci passed 426 JS tests."
+    },
+    {
+      "id": "2026-07-15-067",
+      "file": "2026-07-15-067.md",
+      "summary": "P4-006 completed: Unity staging copy with stable meta/GUID handling added, ownership baseline applies after verified copy with rollback snapshot, Unity build passed, and npm.cmd run ci passed 430 JS tests."
+    },
+    {
+      "id": "2026-07-15-068",
+      "file": "2026-07-15-068.md",
+      "summary": "P4-007 completed: Unity AudioImporter profiles and ForceUpdate added for SFX/BGM/Dialogue, profile-only reapply supported, user AudioMixer untouched, Unity build passed, and npm.cmd run ci passed 434 JS tests."
+    },
+    {
+      "id": "2026-07-15-069",
+      "file": "2026-07-15-069.md",
+      "summary": "P4-008 completed: runtime GameAudioCatalog ScriptableObject and editor generator added with deterministic event/variant/bus/AudioClip refs, catalog rollback snapshot, Unity build passed, and npm.cmd run ci passed 438 JS tests."
+    },
+    {
+      "id": "2026-07-15-070",
+      "file": "2026-07-15-070.md",
+      "summary": "P4-009 completed: runtime GameAudioMusicGraph ScriptableObject and editor generator added with BPM/segment/loop/stem metadata validation, AudioClip refs, rollback snapshot, Unity build passed, and npm.cmd run ci passed 442 JS tests."
+    },
+    {
+      "id": "2026-07-15-071",
+      "file": "2026-07-15-071.md",
+      "summary": "P4-010 completed: runtime GameAudioDialogueBank and GameAudioDialogueSubBank ScriptableObjects plus editor generator added with exact line+locale/load-group validation, AudioClip refs, rollback snapshot, Unity build passed, and npm.cmd run ci passed 446 JS tests."
+    },
+    {
+      "id": "2026-07-15-072",
+      "file": "2026-07-15-072.md",
+      "summary": "P4-011 completed: Unity import receipt, tombstone planning and guarded safe-delete support added, previous-owned/current-live/referenced protections covered, Unity build passed, and npm.cmd run ci passed 450 JS tests."
+    },
+    {
+      "id": "2026-07-15-073",
+      "file": "2026-07-15-073.md",
+      "summary": "P4-012 completed: Unity full import transaction coordinator added for staging copy, ownership apply, AudioImporter profile, ForceUpdate and receipt rollback; non-tool assets protected by hash/GUID; Unity build passed and npm.cmd run ci passed 455 JS tests."
+    },
+    {
+      "id": "2026-07-15-074",
+      "file": "2026-07-15-074.md",
+      "summary": "P4-013 completed: runtime GameAudioSfxPlayer added with AudioSource pooling, weighted variants, max voices, cooldown, priority stealing and cleanup; Unity build passed and npm.cmd run ci passed 460 JS tests."
+    },
+    {
+      "id": "2026-07-15-075",
+      "file": "2026-07-15-075.md",
+      "summary": "P4-014 completed: runtime GameAudioMusicDirector added with GameAudioMusicGraph primary variant resolution, DSP-time PlayScheduled/SetScheduledEndTime scheduling, state/report handling, Unity build passed and npm.cmd run ci passed 465 JS tests."
+    },
+    {
+      "id": "2026-07-15-076",
+      "file": "2026-07-15-076.md",
+      "summary": "P4-015 completed: GameAudioMusicDirector now supports Intro/Loop/Outro segment scheduling, bar/beat-quantized outro transitions, PCM/Vorbis seam tolerance checks, fail-safe stop reporting, Unity build passed and npm.cmd run ci passed 470 JS tests."
+    },
+    {
+      "id": "2026-07-15-077",
+      "file": "2026-07-15-077.md",
+      "summary": "P4-016 completed: MusicGraph stems now carry internal bus/intensity metadata; GameAudioMusicDirector prepares/reuses stem AudioSources, validates sample alignment, schedules stems with DSP time, applies intensity state, Unity build passed and npm.cmd run ci passed 475 JS tests."
+    },
+    {
+      "id": "2026-07-15-078",
+      "file": "2026-07-15-078.md",
+      "summary": "P4-017 completed: runtime GameAudioDialoguePlayer added with bank load/unload/refcount, loaded-entry-only exact line+locale playback, BankVersionMismatch/SubBankVersionMismatch fail-closed behavior, Unity build passed and npm.cmd run ci passed 480 JS tests."
+    },
+    {
+      "id": "2026-07-15-079",
+      "file": "2026-07-15-079.md",
+      "summary": "P4-018 completed: runtime GameAudioDialoguePlayer now supports explicit zh-CN/en-US locale selection, locale load/unload helpers, active-locale playback, LocaleUnavailable and per-locale BankNotLoaded errors; Unity build passed and npm.cmd run ci passed 485 JS tests."
+    },
+    {
+      "id": "2026-07-15-080",
+      "file": "2026-07-15-080.md",
+      "summary": "P4-019 completed: added runtime GameAudioDemoController, no-media Unity sample scene and stable ID API docs; SFX/Music/Dialogue trigger independently by stable IDs, Unity build passed and npm.cmd run ci passed 490 JS tests."
+    },
+    {
+      "id": "2026-07-15-081",
+      "file": "2026-07-15-081.md",
+      "summary": "P4-020 completed: added desktop-side Unity sync preview and receipt reading for no-change/add/replace/delete, large-delete confirmation guard, P4-012 transaction environment planning, Unity build passed and npm.cmd run ci passed 495 JS tests."
+    },
+    {
+      "id": "2026-07-15-082",
+      "file": "2026-07-15-082.md",
+      "summary": "P4-021 completed: added Unity Editor batchmode EditMode suite for full/incremental/corrupt/rollback import transaction tests, fixed receipt/tombstone ownership metadata classification, Unity suite/MG-001 passed and npm.cmd run ci passed 500 JS tests."
+    },
+    {
+      "id": "2026-07-15-083",
+      "file": "2026-07-15-083.md",
+      "summary": "P4-022 completed: added Unity Test Framework PlayMode suite for SFX concurrency/cooldown/priority, Music DSP scheduling/stems, Dialogue locale load/play/unload lifecycle, Unity PlayMode/MG-001 passed and npm.cmd run ci passed 505 JS tests."
+    },
+    {
+      "id": "2026-07-15-084",
+      "file": "2026-07-15-084.md",
+      "summary": "P4-023 completed: added StandaloneWindows64 development-build player smoke for SFX/Music/Dialogue stable ID playback with no model/Python/network surface, P4-023 smoke/MG-001 passed and npm.cmd run ci passed 511 JS tests."
+    },
+    {
+      "id": "2026-07-15-085",
+      "file": "2026-07-15-085.md",
+      "summary": "P4-024 completed: added StandaloneWindows64 runtime soak for SFX/Music/Dialogue with memory/DSP/seam/underrun proxy thresholds, P4-024 soak/MG-001 passed and npm.cmd run ci passed 517 JS tests."
+    },
+    {
+      "id": "2026-07-15-086",
+      "file": "2026-07-15-086.md",
+      "summary": "P4-025 completed: added UPM usage, upgrade, rollback and compatibility docs for Unity 2022.3.62f3c1 StandaloneWindows64, P4-025 docs gate/MG-001 passed and npm.cmd run ci passed 522 JS tests."
+    },
+    {
+      "id": "2026-07-15-087",
+      "file": "2026-07-15-087.md",
+      "summary": "P4-026 completed: generated Phase 4 traceability, SBOM, risk register and evidence review; FR-010/011/012 and UNI-001..007 are covered, P4-026 gate/MG-001 passed and npm.cmd run ci passed 527 JS tests."
+    },
+    {
+      "id": "2026-07-15-088",
+      "file": "2026-07-15-088.md",
+      "summary": "P4-027 completed: archived Phase 4 internal baseline, Windows Player/EditMode/PlayMode/traceability/SBOM passed, release_candidate=false, git_tag_created=false, and npm.cmd run ci passed 531 JS tests."
+    },
+    {
+      "id": "2026-07-15-089",
+      "file": "2026-07-15-089.md",
+      "summary": "P5-001 completed: RC schema/protocol/compatibility freeze manifest generated, 42 schema contracts and 27 fixtures hashed, generated consumers aligned, and npm.cmd run ci passed 536 JS tests."
+    },
+    {
+      "id": "2026-07-15-090",
+      "file": "2026-07-15-090.md",
+      "summary": "P5-002 completed: release-source dependency/secret/binary/SBOM scan generated 541 components with zero secrets, unknown, unapproved or GPL blockers, and npm.cmd run ci passed 541 JS tests."
+    },
+    {
+      "id": "2026-07-15-091",
+      "file": "2026-07-15-091.md",
+      "summary": "P5-003 completed: FFmpeg binary/config/license/replacement review passed with matching archive/exe hashes, no GPL/nonfree flags, ffplay excluded, and npm.cmd run ci passed 546 JS tests."
+    },
+    {
+      "id": "2026-07-15-092",
+      "file": "2026-07-15-092.md",
+      "summary": "P5-004 completed: ModelPack/voice/asset rights closure review passed with zero release ModelPacks, voices, user media, Unity bundle assets or payload findings, and npm.cmd run ci passed 552 JS tests."
+    },
+    {
+      "id": "2026-07-15-093",
+      "file": "2026-07-15-093.md",
+      "summary": "P5-005 completed: path/archive/schema/media fuzz hardening review passed with 18/18 controlled cases, media byte/frame budgets added, npm.cmd run ci passed 559 JS tests, and ModelPack native probe passed."
+    },
+    {
+      "id": "2026-07-16-001",
+      "file": "2026-07-16-001.md",
+      "summary": "P5-006 completed: Tauri capability tightened to zero permissions, CSP/capability/IPC security audit passed with no remote/devtools/IPC/plugin findings, npm.cmd run ci passed 565 JS tests, and desktop crate check passed."
+    },
+    {
+      "id": "2026-07-16-002",
+      "file": "2026-07-16-002.md",
+      "summary": "P5-007 completed: Job Object process tree and loopback listener cleanup passed, ModelPack directory symlink guard added, worker red-team audit passed 12/12 scenarios, npm.cmd run ci passed 571 JS tests with 1 symlink-permission skip, and cargo check --workspace passed."
+    },
+    {
+      "id": "2026-07-16-003",
+      "file": "2026-07-16-003.md",
+      "summary": "P5-008 completed: fault injection matrix passed 14/14 power-loss, DB, disk-full, worker and Unity cases; last successful revision/output and non-tool asset integrity were preserved; npm.cmd run ci passed 577 JS tests with 1 existing symlink-permission skip."
+    },
+    {
+      "id": "2026-07-16-004",
+      "file": "2026-07-16-004.md",
+      "summary": "P5-009 checkpoint implemented: network deny review, MG-004 manual canary script with real child PowerShell probe, tests and blocked evidence artifacts were generated; npm.cmd run ci passed 582 JS tests with 1 existing symlink-permission skip, but MG-004 administrator firewall evidence remains required."
+    },
+    {
+      "id": "2026-07-16-005",
+      "file": "2026-07-16-005.md",
+      "summary": "P5-010 checkpoint implemented: performance regression review covers startup bundle, P2-023 10k/30min/generation budgets and P4-023/P4-024 Unity runtime evidence; npm.cmd run ci passed 587 JS tests with 1 existing symlink-permission skip, but release-grade TTS/SFX measurements and recommended hardware evidence or scope ADR remain required."
+    },
+    {
+      "id": "2026-07-16-006",
+      "file": "2026-07-16-006.md",
+      "summary": "Source-development network scope accepted in ADR-004: P5-009 is now OS-firewall deferred with no current user firewall action; P5-010 scope placeholder moved to ADR-005, P2-023 cache rerun isolation fixed, and npm.cmd run ci passed 588 JS tests with 1 existing symlink-permission skip."
+    },
+    {
+      "id": "2026-07-16-007",
+      "file": "2026-07-16-007.md",
+      "summary": "P5-010/P5-011 source-development scope ADRs accepted, P5-011 soak readiness and P5-012 offline runtime empty ModelPack profile completed, can_continue_to_p5_013=true, and npm.cmd run ci passed 599 JS tests with 1 existing symlink-permission skip."
+    },
+    {
+      "id": "2026-07-16-008",
+      "file": "2026-07-16-008.md",
+      "summary": "P5-013 source-development installer/data isolation profile completed under ADR-007; actual installer and clean VM evidence remain deferred, can_continue_to_p5_014=true, and npm.cmd run ci passed 605 JS tests with 1 existing symlink-permission skip."
+    },
+    {
+      "id": "2026-07-16-009",
+      "file": "2026-07-16-009.md",
+      "summary": "P5-014 source-development install/uninstall policy profile completed under ADR-007; projects and ModelPacks are preserved by default, cache deletion requires explicit opt-in, can_continue_to_p5_015=true, and npm.cmd run ci passed 611 JS tests with 1 existing symlink-permission skip."
+    },
+    {
+      "id": "2026-07-16-010",
+      "file": "2026-07-16-010.md",
+      "summary": "P5-015 source-development offline upgrade readiness profile completed under ADR-007; signed offline update, pre-write disk budget, 20 percent safety margin, backups and on-open ProjectDocument migration are captured, can_continue_to_p5_016=true, and npm.cmd run ci passed 618 JS tests with 1 existing symlink-permission skip."
+    },
+    {
+      "id": "2026-07-16-011",
+      "file": "2026-07-16-011.md",
+      "summary": "P5-016 source-development rollback readiness profile completed under ADR-008; application, ModelPack and UPM rollback readiness passed, release package rollback evidence remains deferred, can_continue_to_p5_017=true, and npm.cmd run ci passed 625 JS tests with 1 existing symlink-permission skip."
+    },
+    {
+      "id": "2026-07-16-012",
+      "file": "2026-07-16-012.md",
+      "summary": "P5-017 source-development reproducible build readiness profile completed under ADR-009; 21 pinned build inputs matched across two canonical manifest passes with zero unexplained differences, cache pollution requires clean rebuild, can_continue_to_p5_018=true, and npm.cmd run ci passed 632 JS tests with 1 existing symlink-permission skip."
+    },
+    {
+      "id": "2026-07-16-013",
+      "file": "2026-07-16-013.md",
+      "summary": "P5-018 source-development clean-machine offline smoke readiness profile completed under ADR-010; desktop save/restore, SFX, BGM, Dialogue, Unity Player smoke and runtime soak readiness passed, MG-001 satisfied, MG-004 and clean Windows release smoke remain deferred, can_continue_to_p5_019=true, and npm.cmd run ci passed 639 JS tests with 1 existing symlink-permission skip."
+    },
+    {
+      "id": "2026-07-16-014",
+      "file": "2026-07-16-014.md",
+      "summary": "P5-019 source-development RC materials readiness package completed; RC-SBOM, notices and compatibility/migration/support materials hash-align with the manifest, MG-005/MG-006/MG-007 remain manual, can_continue_to_p5_020=true, and npm.cmd run ci passed 645 JS tests with 1 existing symlink-permission skip."
+    },
+    {
+      "id": "2026-07-17-001",
+      "file": "2026-07-17-001.md",
+      "summary": "Source-development scope clarified: P5-020..P5-027 and MG-005/MG-006/MG-007 are future release-stage deferred items; no current user signing, publishing or legal/commercial approval action is required."
+    },
+    {
+      "id": "2026-07-17-002",
+      "file": "2026-07-17-002.md",
+      "summary": "PX-001 procedural BGM preview renderer added for usable product experience: deterministic offline PCM24 BGM with piano pluck, pizzicato pulse, soft bass and light percussion; P2-021 E2E now uses rendered BGM audio; npm ci passed 648 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-003",
+      "file": "2026-07-17-003.md",
+      "summary": "PX-002 audition queue UX added: candidate review now summarizes ready/render/blocked/MG-003 readiness and recommended actions; dialogue workbench now summarizes visible/ready/review/blocked rows and next action; npm ci passed 650 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-004",
+      "file": "2026-07-17-004.md",
+      "summary": "PX-003 local audio preview session added: summary-only preview targets, play/pause/stop/seek/loop state, transport strip target picker/scrub/timecode/status, desktop build passed, and npm ci passed 655 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-005",
+      "file": "2026-07-17-005.md",
+      "summary": "PX-004 local procedural audition engine added: summary-only SFX/BGM/Dialogue/Timeline targets synthesize deterministic Web Audio previews with offset/loop playback, desktop build passed, and npm ci passed 660 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-006",
+      "file": "2026-07-17-006.md",
+      "summary": "PX-005 audio preview progress projection added: playback anchors advance scrub/timecode during Web Audio previews, non-loop playback stops at the end frame, loops wrap inside the active range, desktop build passed, and npm ci passed 664 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-007",
+      "file": "2026-07-17-007.md",
+      "summary": "PX-006 workbench preview target link added: candidate, dialogue and timeline focus refs map to summary-only preview targets, App selection now switches the transport target when available, desktop build passed, and npm ci passed 668 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-008",
+      "file": "2026-07-17-008.md",
+      "summary": "PX-007 preview status summary added: transport and inspector now show readiness, progress, loop, engine, next action and MG-003 boundary for local audition state, desktop build passed, and npm ci passed 672 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-009",
+      "file": "2026-07-17-009.md",
+      "summary": "PX-008 candidate A/B audition compare added: summary-only compare deck maps A/B slots to local preview targets, exposes ready/blocked/missing state, keeps MG-003 boundary, desktop build passed, and npm ci passed 676 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-010",
+      "file": "2026-07-17-010.md",
+      "summary": "PX-009 BGM preview profiles added: local piano/pizzicato, bell synth and pluck marimba profile candidates are exposed in the desktop candidate panel, desktop build passed, and npm ci passed 680 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-011",
+      "file": "2026-07-17-011.md",
+      "summary": "PX-010 local audition feedback added: source-stage score/tag/disposition records v3=3, v2=2 and v1=1 BGM feedback without approving MG-003 or final quality; targeted tests and desktop build passed."
+    },
+    {
+      "id": "2026-07-17-012",
+      "file": "2026-07-17-012.md",
+      "summary": "PX-011 feedback triage added: optimize/hold/reference/reject/unmarked lanes and next target are derived from local feedback; adjacent tests passed, desktop build passed, and npm ci passed 686 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-013",
+      "file": "2026-07-17-013.md",
+      "summary": "PX-012 remediation plan added: local feedback now derives remediation priority, issues and steps in the candidate panel without changing assets or approving quality; adjacent tests passed, desktop build passed, and npm ci passed 689 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-014",
+      "file": "2026-07-17-014.md",
+      "summary": "PX-013 remediation preview added: actionable music repair plans map to local music_remediation_sparse_piano preview targets; adjacent tests passed, desktop build passed, and npm ci passed 692 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-015",
+      "file": "2026-07-17-015.md",
+      "summary": "PX-014 remediation before-after compare added: original/remediation preview slots can switch the transport target with disabled/missing/blocked fail-closed states; adjacent tests passed, desktop build passed, and npm ci passed 695 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-016",
+      "file": "2026-07-17-016.md",
+      "summary": "PX-015 remediation parameter draft added: layer density, attack separation, timbre softening, rhythm anchor and loop guard drafts are shown for actionable repair plans; adjacent tests passed, desktop build passed, and npm ci passed 698 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-017",
+      "file": "2026-07-17-017.md",
+      "summary": "PX-016 remediation metrics comparison added: original/remediation procedural preview buffer stats now show peak, RMS, crest, stereo and fingerprint differences in the candidate remediation panel; targeted and adjacent tests passed, desktop build passed, and npm ci passed 701 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-018",
+      "file": "2026-07-17-018.md",
+      "summary": "PX-017 remediation readiness summary added: feedback direction, repair preview, before-after compare, parameter draft, local metrics and MG-003 boundary now roll up into an action checklist and next source-development action; targeted and adjacent tests passed, desktop build passed, and npm ci passed 705 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-019",
+      "file": "2026-07-17-019.md",
+      "summary": "PX-018 remediation variant audition added: sparse piano, pizzicato pulse and soft bell local repair variants now appear in the candidate remediation panel with recommended-first selection; targeted and adjacent tests passed, desktop build passed, and npm ci passed 709 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-020",
+      "file": "2026-07-17-020.md",
+      "summary": "PX-019 remediation variant scorecard added: local preview stats now rank sparse piano, pizzicato pulse and soft bell repair variants with signal score, RMS/crest/stereo/headroom metrics and attention states; targeted and adjacent tests passed, desktop build passed, and npm ci passed 713 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-021",
+      "file": "2026-07-17-021.md",
+      "summary": "PX-020 remediation listening session added: the variant scorecard now becomes a ranked local audition checklist with first-listen target, per-variant checks, attention review and fail-closed states; targeted and adjacent tests passed, desktop build passed, and npm ci passed 717 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-022",
+      "file": "2026-07-17-022.md",
+      "summary": "PX-021 remediation listening notes added: each repair variant can be marked locally as promising, unclear, tone issue, loop issue or rejected, deriving the next source-development repair action without persistence or MG-003 approval; targeted and adjacent tests passed, desktop build passed, and npm ci passed 720 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-023",
+      "file": "2026-07-17-023.md",
+      "summary": "PX-022 remediation iteration plan added: local listening notes and parameter drafts now produce next tuning steps with base, target and delta values without applying provider changes or approving MG-003; targeted and adjacent tests passed, desktop build passed, and npm ci passed 723 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-024",
+      "file": "2026-07-17-024.md",
+      "summary": "PX-023 remediation iteration preview added: next tuning plans now map to selectable local tone, clarity and loop preview targets without applying provider changes or approving MG-003; targeted and adjacent tests passed, desktop build passed, and npm ci passed 727 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-025",
+      "file": "2026-07-17-025.md",
+      "summary": "PX-024/PX-025 remediation iteration compare and local review added: original/current/next slots can be compared locally, next iteration outcomes can be marked without persistence or MG-003 approval; targeted and adjacent tests passed, desktop build passed, and npm ci passed 734 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-026",
+      "file": "2026-07-17-026.md",
+      "summary": "PX-026 remediation iteration handoff added: next-iteration review marks now derive a local keep/revise/try-new action card without persistence or MG-003 approval; targeted and adjacent tests passed, desktop build passed, and npm ci passed 738 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-027",
+      "file": "2026-07-17-027.md",
+      "summary": "Release line is indefinitely deferred by user direction; PX-027 BGM v4 clear piano pulse local quality candidate added with sparse layers and stronger clarity proxies; targeted and adjacent preview tests passed, desktop build passed, and npm.cmd run ci passed 740 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-028",
+      "file": "2026-07-17-028.md",
+      "summary": "PX-028 candidate-level music quality scorecard added: local preview stats plus priority/clarity flags rank v4/v3/v2/v1 with v4 first, fail closed for missing or attention metrics, targeted and adjacent tests passed, desktop build passed, and npm.cmd run ci passed 743 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-029",
+      "file": "2026-07-17-029.md",
+      "summary": "PX-029 warm piano pulse candidate added: music_warm_piano_pulse_v5 and music-candidate-warm-v5 preserve rhythm while reducing noise/bright bell emphasis; scorecard now recommends v5 first, adjacent tests passed 16/16, desktop build passed, and npm.cmd run ci passed 745 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-030",
+      "file": "2026-07-17-030.md",
+      "summary": "PX-030 timbre roughness proxy added: procedural preview stats now expose roughnessProxyDb, candidate quality scorecard displays and scores lower roughness, adjacent tests passed 18/18, desktop build passed, and npm.cmd run ci passed 747 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-031",
+      "file": "2026-07-17-031.md",
+      "summary": "PX-031 natural felt piano candidate added: music_natural_felt_piano_v6 and music-candidate-natural-v6 use felt piano, round bass and muted pluck without noise/bell layers; adjacent tests passed 20/20, desktop build passed, and npm.cmd run ci passed 749 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-032",
+      "file": "2026-07-17-032.md",
+      "summary": "PX-032 low-mid masking proxy added: procedural preview stats expose maskingProxyDb and candidate quality scorecard displays muddiness/masking alongside roughness; adjacent tests passed 22/22, desktop build passed, and npm.cmd run ci passed 751 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-033",
+      "file": "2026-07-17-033.md",
+      "summary": "PX-033 open felt piano candidate added: music_open_felt_piano_v7 and music-candidate-open-v7 lower low-mid masking against v6 while keeping the pulse; adjacent tests passed 24/24, desktop build passed, and npm.cmd run ci passed 753 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-034",
+      "file": "2026-07-17-034.md",
+      "summary": "PX-034 separated felt piano candidate added: music_separated_felt_piano_v8, presenceProxyDb and music-candidate-separated-v8 increase high-mid presence against v7 while lowering masking; adjacent tests passed 26/26, desktop build passed, and npm.cmd run ci passed 755 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-035",
+      "file": "2026-07-17-035.md",
+      "summary": "PX-035 focused felt piano candidate added: music_focused_felt_piano_v9, transientFocusProxyDb and music-candidate-focused-v9 improve onset focus against v8 while keeping masking lower; adjacent tests passed 28/28, desktop build passed, and npm.cmd run ci passed 757 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-036",
+      "file": "2026-07-17-036.md",
+      "summary": "PX-036 cohesive felt piano candidate added: music_cohesive_felt_piano_v10, timbreCohesionProxyDb and music-candidate-cohesive-v10 reduce mixed-instrument color while preserving rhythm and onset focus; adjacent tests passed 30/30, desktop build passed, and npm.cmd run ci passed 759 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-037",
+      "file": "2026-07-17-037.md",
+      "summary": "PX-037 consonant felt piano candidate added: music_consonant_felt_piano_v11 and music-candidate-consonant-v11 replace tense color intervals with fifth/octave-family tones while improving roughness, transient focus and timbre cohesion against v10; adjacent tests passed 32/32, desktop build passed, and npm.cmd run ci passed 761 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-038",
+      "file": "2026-07-17-038.md",
+      "summary": "PX-038 open consonant felt piano candidate added: music_open_consonant_felt_piano_v12 and music-candidate-open-consonant-v12 lower low-mid masking below v11/v10 while improving roughness, transient focus and timbre cohesion against v11; adjacent tests passed 34/34, desktop build passed, and npm.cmd run ci passed 763 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-039",
+      "file": "2026-07-17-039.md",
+      "summary": "PX-039 local longform listening pack added: procedural BGM renderer now supports three 60s style profiles and build-px-039-listening-pack generated open consonant felt piano, bright pizzicato clockwork and deep felt bass pulse WAVs under .project-evidence/tests/PX-039/listening-pack; targeted tests passed 2/2 and PX-001 renderer regression passed 3/3."
+    },
+    {
+      "id": "2026-07-17-040",
+      "file": "2026-07-17-040.md",
+      "summary": "PX-040 best-effort short music pack added: procedural renderer now supports three 24s premium-short styles, build-px-040-best-short-pack generated soft felt piano nocturne, crystal pluck arpeggio and warm analog bass pulse WAVs under .project-evidence/tests/PX-040/best-short-pack; PX-040/PX-039/PX-001 tests passed 7/7."
+    },
+    {
+      "id": "2026-07-17-041",
+      "file": "2026-07-17-041.md",
+      "summary": "PX-041 melodic groove music pack added after user rejected PX-040 as fixed instrument hits: renderer now supports three 32s melodic_groove styles with 16th-note grid, melody motifs, backbeat drums and syncopated bass; WAVs generated under .project-evidence/tests/PX-041/melodic-groove-pack; PX-041/PX-040/PX-039/PX-001 tests passed 9/9 and full CI passed 769 tests with 1 existing skip."
+    },
+    {
+      "id": "2026-07-17-042",
+      "file": "2026-07-17-042.md",
+      "summary": "User rejected PX-041 as 3/100 unusable music with no rhythm, content, feeling or creative value; hand-written procedural DSP BGM is stopped as the primary music-quality route, with next viable decisions narrowed to MIDI composition plus real sound-source rendering or a real local AI BGM model provider path."
+    },
+    {
+      "id": "2026-07-19-001",
+      "file": "2026-07-19-001.md",
+      "summary": "PX-042 real ACE-Step vocal listening pack generated after user accepted local model preparation: two 60s Chinese vocal songs were produced from 3 seeds per theme, normalized to 48 kHz stereo PCM24, QA-passed, and left for user listening judgment; no quality or MG-003 approval is implied."
+    },
+    {
+      "id": "2026-07-19-002",
+      "file": "2026-07-19-002.md",
+      "summary": "PX-042 user review accepted source-development progress but not high quality; PX-043 quality iteration plan, PX-044 six-preset/48-attempt vocal optimization batch, PX-045 instrumental presets, and PX-046 structure contract were prepared without running new model generations or approving MG-003."
+    },
+    {
+      "id": "2026-07-19-003",
+      "file": "2026-07-19-003.md",
+      "summary": "PX-044 48-candidate ACE-Step optimization batch was executed locally; PX-047 screening report was added and selected top technical candidates for each song, while keeping final quality, MG-003 and provider green unapproved."
+    },
+    {
+      "id": "2026-07-19-004",
+      "file": "2026-07-19-004.md",
+      "summary": "PX-048 through PX-056 source-stage audio quality chain completed: vocal listening pack/source review, ACE-Step source-pack DTOs, instrumental 16-candidate batch/screening, structure postprocess evidence, blocked SFX modelpack route planning, SFX brief suite, adapter DTO contract, and blocked batch entrypoint."
+    },
+    {
+      "id": "2026-07-19-005",
+      "file": "2026-07-19-005.md",
+      "summary": "PX-057/PX-058 completed for source-stage 2-15 continuation: local audio fingerprint/duplicate/risk audit, SFX generated-audio blocked status, generated music asset dry-run ProjectDocument intake, ExportProfile metadata, and Unity Bundle blockers without writing user project or approving final quality."
+    },
+    {
+      "id": "2026-07-19-006",
+      "file": "2026-07-19-006.md",
+      "summary": "PX-059 instrumental loop repair completed: four risky PX-051 loop candidates were rewritten as loop-only PCM24 WAVs with repaired machine loop proxy, while keeping final quality, MG-003 and provider green unapproved."
+    },
+    {
+      "id": "2026-07-19-007",
+      "file": "2026-07-19-007.md",
+      "summary": "PX-060 repaired music asset intake completed: PX-058 vocal drafts and PX-059 wrapped-crossfade instrumental loop listening WAVs were combined into an 8-asset source-stage ProjectDocument dry-run without project writes, audio copy, final quality approval, MG-003 or provider green."
+    },
+    {
+      "id": "2026-07-19-008",
+      "file": "2026-07-19-008.md",
+      "summary": "PX-061/PX-062 SFX ModelPack readiness and install/probe guards completed: Stable Audio 3 Small SFX remains blocked without a local pack and MG-002 receipt, default runs do not install or run models, and generated_audio_count remains 0."
+    },
+    {
+      "id": "2026-07-19-009",
+      "file": "2026-07-19-009.md",
+      "summary": "PX-064 SFX technical quality screen completed: local WAV contract/hash/metrics/transient/loop/human-review analysis is available, default evidence remains blocked with no real SFX audio, and no model, worker, FFmpeg, network, final quality, MG-003 or provider green is implied."
+    },
+    {
+      "id": "2026-07-19-010",
+      "file": "2026-07-19-010.md",
+      "summary": "PX-065 SFX human review pack completed: PX-064 technical-pass candidates can be turned into a human-only review manifest/template/score sheet, AI reviewers are rejected, default evidence remains blocked with no technical-pass real SFX audio, and no audio copy, model, worker, FFmpeg, network, final quality, MG-003 or provider green is implied."
+    },
+    {
+      "id": "2026-07-19-011",
+      "file": "2026-07-19-011.md",
+      "summary": "PX-067 SFX reviewed asset intake dry-run completed: human-promoted PX-065 items can become deterministic SFX ProjectDocument asset drafts and ExportProfile bundle blockers, default evidence remains blocked with no human-promoted real SFX audio, and no project write, audio copy, model, worker, FFmpeg, Unity, network, final quality, MG-003 or provider green is implied."
+    },
+    {
+      "id": "2026-07-19-012",
+      "file": "2026-07-19-012.md",
+      "summary": "PX-068 ACE-Step provider admission completed: the PX-048 existing-audio source-pack route is admitted into a source-stage provider catalog with two MusicProviderResult smoke DTOs, while active ACE-Step generation remains blocked and no model, worker, FFmpeg, network, audio copy, final quality, MG-003, release readiness or provider green is implied."
+    },
+    {
+      "id": "2026-07-19-013",
+      "file": "2026-07-19-013.md",
+      "summary": "PX-069 ACE-Step source-development gate completed: user source-stage review now allows an 8-item local generation queue for continued 2-15 iteration while keeping model execution, final quality, MG-003 and provider green unapproved."
+    },
+    {
+      "id": "2026-07-19-014",
+      "file": "2026-07-19-014.md",
+      "summary": "PX-070 ACE-Step generation recovery matrix completed: PX-044/PX-050/PX-069 evidence yields 64 ready candidates and explicit timeout/OOM/cancel/runtime/CUDA/normalize/QA recovery actions without rerunning models or copying full logs."
+    },
+    {
+      "id": "2026-07-19-015",
+      "file": "2026-07-19-015.md",
+      "summary": "PX-071 ACE-Step lyrics UTF-8 hardening completed: runner child env and Python stdio/integrity evidence now preserve lyrics/caption input hashes, 64/64 inputs pass, and legacy vocal log mojibake warnings remain diagnostic only."
+    },
+    {
+      "id": "2026-07-19-016",
+      "file": "2026-07-19-016.md",
+      "summary": "PX-073 music representative quality pack completed: 48 vocal, 16 instrumental, 4 repaired loop and PX-071 evidence produce a 3 vocal + 3 instrumental blind listening index with SHA-matched audio, while SFX remains blocked with generated_audio_count=0 and no final quality, MG-003 or provider green is implied."
+    },
+    {
+      "id": "2026-07-19-017",
+      "file": "2026-07-19-017.md",
+      "summary": "PX-074 music listening review recorder completed: the PX-073 pack hash and six MUSIC item hashes are now bound to a human-only review input contract with guards against AI reviewers, stale packs, incomplete complete reviews and missing notes, while no human review has been applied yet and SFX remains blocked."
+    },
+    {
+      "id": "2026-07-19-018",
+      "file": "2026-07-19-018.md",
+      "summary": "PX-075 source internal baseline preflight completed: current source-stage evidence is fail-closed with 5 passed and 6 blocked conditions, mainly missing human music review and all real SFX audio/review/intake gates, while release, signing, public distribution, final quality and provider green remain false."
+    },
+    {
+      "id": "2026-07-19-019",
+      "file": "2026-07-19-019.md",
+      "summary": "PX-076 SFX ModelPack intake kit completed: Stable Audio 3 Small SFX template and MG-002 acceptance template are generated, optional local source-dir scanning can produce a hash-linked modelpack draft, and current evidence remains template-only with no source dir, install, terms acceptance, inference, generated SFX, final quality or provider green."
+    },
+    {
+      "id": "2026-07-19-020",
+      "file": "2026-07-19-020.md",
+      "summary": "PX-077 requested song and SFX check pack completed: a 60s ACE-Step heartbreak electronic vocal song was generated and a procedural SFX combined check file was produced, while the SFX file is explicitly procedural fallback and not real modelpack output."
+    },
+    {
+      "id": "2026-07-19-021",
+      "file": "2026-07-19-021.md",
+      "summary": "PX-078 MOSS SoundEffect v2 local deployment completed: local code, weights and venv are prepared, a real model-generated snow-step smoke WAV was produced, packaged as modelpack_generated_audio SfxProviderResult, and PX-064 technical screen passes with human listening still required."
+    },
+    {
+      "id": "2026-07-19-022",
+      "file": "2026-07-19-022.md",
+      "summary": "PX-079 requested MOSS SFX pack completed: snow footsteps, bear roar, tiger roar and sword clash rhythm were generated by local MOSS-SoundEffect v2.0, aligned, combined with 2s gaps into a 20.6s PCM24 WAV, packaged as 4 modelpack_generated_audio candidates, and PX-064 technical screen passes 4/4 with human listening still required."
+    },
+    {
+      "id": "2026-07-19-023",
+      "file": "2026-07-19-023.md",
+      "summary": "PX-080 world cup China theme song completed: a 120s Mandarin ACE-Step stadium anthem titled 同一个球 was generated locally as 48 kHz stereo PCM24, runner task/duration scoring was fixed, and local source-stage music risk check passed with human listening still required."
+    },
+    {
+      "id": "2026-07-19-024",
+      "file": "2026-07-19-024.md",
+      "summary": "PX-081 war tension sorrow instrumental completed: a 300s ACE-Step pure instrumental titled 灰烬上的旌旗 was generated locally as 48 kHz stereo PCM24 with source-stage risk check passed and human listening still required."
+    },
+    {
+      "id": "2026-07-19-025",
+      "file": "2026-07-19-025.md",
+      "summary": "PX-082 deterministic multitrack war score completed: PX-081 blank-gap failure was converted into local arrangement notes and an 8-stem synthetic multitrack renderer, producing a 300s PCM24 full mix with no near-silence gaps and source-stage risk check passed."
+    },
+    {
+      "id": "2026-07-19-026",
+      "file": "2026-07-19-026.md",
+      "summary": "PX-082 hand-written multitrack route was rejected for final music quality; PX-083 ACE advanced probe confirmed 8GB tier3, missing 0.6B LM, turbo repaint/cover support and base-only lego/complete/extract, while a local music design experience pack and MusicDesignPlan route were added."
+    },
+    {
+      "id": "2026-07-20-001",
+      "file": "2026-07-20-001.md",
+      "summary": "User instructed implementing current music-quality items 1-4 only while deferring SFX model and UI/workflow items; MusicDesignPlan schema/tool/prompt, ACE-Step advanced segmented/repaint plan, runner task_type/src_audio/LM parameters, and MusicPlanQualityReport gates were added with 9 targeted tests passing."
+    },
+    {
+      "id": "2026-07-20-002",
+      "file": "2026-07-20-002.md",
+      "summary": "SFX replacement model research synced: keep Stable Audio 3 Small SFX, add Stable Audio 3 Medium, Stable Audio Open 1.0 and Dasheng-AudioGen to the next probe set; treat Woosh/AudioLDM2/TangoFlux/ThinkSound as research-only due to non-commercial or unsuitable boundaries, and preserve SoundDesignSpec provider-adapter abstraction."
+    },
+    {
+      "id": "2026-07-29-001",
+      "file": "2026-07-29-001.md",
+      "summary": "Reviewed the local AI memory and synchronized five high-value project memories to the CC-Panes project pool: architecture/SSOT, safety gates, source-development scope, audio-quality blockers, and engineering conventions."
+    },
+    {
+      "id": "2026-08-09-001",
+      "file": "2026-08-09-001.md",
+      "summary": "Timbre external orchestration V1 completed: idempotent professional/expert music submission, workflow correlation, structured MCP results, safe managed WAV delivery, interrupted-job recovery, shared runtime paths, single-data-root ownership, controller docs/client, and release smoke verification."
+    },
+    {
+      "id": "2026-08-09-002",
+      "file": "2026-08-09-002.md",
+      "summary": "Future output definition recorded: one model-free portable software RAR, one independent RAR per versioned ModelPack, manifest/hash compatibility, pre-generation missing-model blocking, and deferred staging under BBBBILD_SOUND with no packaging performed now."
+    },
+    {
+      "id": "2026-08-23-001",
+      "file": "2026-08-23-001.md",
+      "summary": "Project cleanup and model retirement completed: 92.549 GiB removed across build garbage, duplicate downloads and rejected MOSS/Woosh/TangoFlux staging; ACE-Step, Stable Audio 3 Medium/runtime, the still-referenced Small compatibility slot, evaluators and human evidence remain, while the next bounded system-sound task is an offline clean-digital credential topology redesign before any human review."
+    }
+  ]
+}

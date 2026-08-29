@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "authority_id": "system-interaction-sound-expression-authority-v1",
+  "ai_role": "classification_only",
+  "production_synthesis_policy": "qualified_anchor_only",
+  "new_mapping_max_candidate_count": 3,
+  "same_hypothesis_extension_allowed": false,
+  "human_review_required_for_new_mapping": true,
+  "generalization_from_exact_anchor_allowed": false,
+  "anchors": [
+    {
+      "event_id": "select",
+      "style_id": "neutral_clear--balanced",
+      "status": "production_ready",
+      "renderer_version": "select-designed-earcon-dsp-v1",
+      "reviewed_candidate_sha256": "81d185083ca248848a74e1d7412e5e822a2882ddef9418de721f551a4d635d1f",
+      "human_response_sha256": "b4fc746b301aec68b783b3814142d3a180e636e8701cd4aa7a34ba6ca9602007",
+      "human_analysis_sha256": "58f235a96398bc6dd05420969b89ce644829c72fa9953b66d7c11fdc2f05dfe6",
+      "architecture": "rounded_upward_focus",
+      "generalization_proven": false
+    }
+  ],
+  "retired_select_architectures": [
+    "broadband_contact_plus_modal_body",
+    "generic_click_plus_body",
+    "material_foley_hybrid",
+    "pressed_release_curve"
+  ],
+  "machine_scores_can_promote": false,
+  "qualification_granted_for_unlisted_cells": false
+}

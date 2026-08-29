@@ -1,0 +1,66 @@
+{
+  "contract": "timbre_system_interaction_action_ontology_record_v1",
+  "ontologyId": "action_ontology_clean_digital_service_link_established_v1",
+  "ontologyVersion": 1,
+  "themeId": "clean_digital",
+  "actionId": "service_link_established",
+  "definitionSource": "independent_product_outcome",
+  "observableTrigger": "The user explicitly requests a test of one configured Prompt Provider and that test succeeds.",
+  "precondition": "The selected Prompt Provider has not yet been proven reachable and text-contract compatible in this interaction.",
+  "causalStateTransition": "The selected service changes once from unverified to currently reachable and contract compatible.",
+  "completedOutcome": "The user knows the selected Prompt Provider can accept a conforming text request now.",
+  "standaloneMeaning": "One external service link has been established and is ready for the user's next request.",
+  "scheduling": {
+    "schedulerOwner": "application_event",
+    "coherentWithoutParentEvent": true,
+    "useCases": [
+      {
+        "eventId": "prompt_provider_link_verified",
+        "triggerMoment": "Schedule once after testPromptProvider resolves successfully and before the visible success message is committed.",
+        "expectedResult": "The listener receives one self-contained acknowledgement that the selected service link is usable."
+      }
+    ]
+  },
+  "audibleStructure": {
+    "onsetRole": "A restrained appearance cue marks that the remote endpoint has answered the explicit test.",
+    "bodyRole": "One continuous coupling gesture conveys that the local request and remote service are now linked.",
+    "closureRole": "A compact stable release leaves the connection present without implying transfer, scan, or task completion.",
+    "completeArcWithoutParentContext": true
+  },
+  "reuseScope": {
+    "allowedEventIds": ["prompt_provider_link_verified"],
+    "forbiddenEventIds": ["data_sync_completed", "credential_verified", "prompt_provider_test_failed"]
+  },
+  "anchorContrasts": [
+    {
+      "anchorEventId": "data_sync_completed",
+      "anchorScoreSha256": "7a83ac3bc6f0c2bdac66e1fb42fa60b395ad9b18715b1db8e812ab29be536ff1",
+      "forbiddenPhaseIds": ["data_register", "checksum_settle"],
+      "distinctionRationale": "This action establishes service presence through one coupling gesture; it cannot reuse data registration, checksum settling, or a completed-transfer cadence."
+    }
+  ],
+  "lineage": {
+    "derivedFromEventPhase": false,
+    "copiedPhaseParameters": false,
+    "requiresParentContext": false,
+    "sourceEventId": null,
+    "sourcePhaseId": null,
+    "sourceRendererFunction": null,
+    "sourceWavSha256": null
+  },
+  "evidenceRequirements": {
+    "requiredKinds": ["product_behavior_reference", "scheduling_integration_reference"],
+    "evidenceRefs": [
+      {
+        "kind": "product_behavior_reference",
+        "evidenceSha256": "6d384b84b1ed783a1421889e0a8033adef5d8f85ffea9fb229c5ee131ec59e69",
+        "description": "Canonical hash of the product behavior and official restraint evidence for this action."
+      },
+      {
+        "kind": "scheduling_integration_reference",
+        "evidenceSha256": "ed33838f8f49d9e507c5cae369819b5d04471a374df8280495cdebe2ff51a3cc",
+        "description": "Canonical hash of the exact IPC and Desktop scheduling-boundary evidence for this action."
+      }
+    ]
+  }
+}

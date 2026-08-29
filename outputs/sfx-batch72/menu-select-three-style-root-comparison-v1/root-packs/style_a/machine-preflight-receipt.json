@@ -1,0 +1,17 @@
+{
+  "contract": "timbre_system_interaction_root_anchor_preflight_v1",
+  "theme_id": "polymer_dimple",
+  "event_id": "menu_item_selected",
+  "score_sha256": "205f54f0c1207b81928867386a7df6dddaf54e8049551e1636139e2ae956ae0d",
+  "engine_source_sha256": "a1206b9535e4a377c1be7b84dce5fe9121ea6faf38943e8c7e6040886bd57bcd",
+  "wav_sha256": "8e8ab1e1d30be958f9ff14e506985246009f5a18773b144b90d1aacf92b7c5ec",
+  "causal_audibility_registry_sha256": "7940bcb33ff58fa3aa9079ab25d6e3ecc42f689722ded1085476b09d851cd134",
+  "causal_phase_legibility_passed": true,
+  "causal_radiation_passed": true,
+  "detected_onset_times_ms": [
+    0
+  ],
+  "passed": true,
+  "review_pack_allowed": true,
+  "error_codes": []
+}

@@ -1,0 +1,577 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/arrangement-intent/v1.json",
+  "title": "ArrangementIntent v1",
+  "description": "The normalized, product-authorized arrangement request. It deliberately separates vocal delivery from arrangement density.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "intent_id",
+    "product_mode",
+    "style_profile_id",
+    "quality_policy",
+    "render_scope",
+    "render_target",
+    "density_profile_id",
+    "intentional_minimal_reason",
+    "vocal_performance",
+    "structural_requirements",
+    "reference_use"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "intent_id": {
+      "type": "string",
+      "pattern": "^arrangement-intent-[a-f0-9]{16}$"
+    },
+    "product_mode": {
+      "enum": [
+        "simple",
+        "advanced",
+        "expert"
+      ]
+    },
+    "style_profile_id": {
+      "$ref": "#/$defs/style_profile_id"
+    },
+    "quality_policy": {
+      "enum": [
+        "arrangement_guarded",
+        "candidate_only"
+      ]
+    },
+    "render_scope": {
+      "enum": [
+        "full_song",
+        "section",
+        "layer"
+      ]
+    },
+    "render_target": {
+      "$ref": "#/$defs/render_target"
+    },
+    "density_profile_id": {
+      "enum": [
+        "balanced-v1",
+        "intentional-minimal-v1"
+      ]
+    },
+    "intentional_minimal_reason": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "vocal_performance": {
+      "$ref": "#/$defs/vocal_performance"
+    },
+    "structural_requirements": {
+      "$ref": "#/$defs/structural_requirements"
+    },
+    "reference_use": {
+      "$ref": "#/$defs/reference_use"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "product_mode": {
+            "enum": [
+              "simple",
+              "advanced"
+            ]
+          }
+        },
+        "required": [
+          "product_mode"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "quality_policy": {
+            "const": "arrangement_guarded"
+          },
+          "render_scope": {
+            "const": "full_song"
+          },
+          "density_profile_id": {
+            "const": "balanced-v1"
+          },
+          "intentional_minimal_reason": {
+            "type": "null"
+          }
+        },
+        "required": [
+          "quality_policy",
+          "render_scope",
+          "density_profile_id",
+          "intentional_minimal_reason"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "render_scope": {
+            "const": "full_song"
+          }
+        },
+        "required": [
+          "render_scope"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "render_target": {
+            "type": "null"
+          }
+        },
+        "required": [
+          "render_target"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "render_scope": {
+            "const": "section"
+          }
+        },
+        "required": [
+          "render_scope"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "render_target": {
+            "$ref": "#/$defs/section_render_target"
+          }
+        },
+        "required": [
+          "render_target"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "render_scope": {
+            "const": "layer"
+          }
+        },
+        "required": [
+          "render_scope"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "render_target": {
+            "$ref": "#/$defs/layer_render_target"
+          }
+        },
+        "required": [
+          "render_target"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "product_mode": {
+            "const": "expert"
+          }
+        },
+        "required": [
+          "product_mode"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "quality_policy": {
+                "const": "candidate_only"
+              }
+            },
+            "required": [
+              "quality_policy"
+            ]
+          },
+          {
+            "type": "object",
+            "properties": {
+              "quality_policy": {
+                "const": "arrangement_guarded"
+              },
+              "render_scope": {
+                "const": "full_song"
+              }
+            },
+            "required": [
+              "quality_policy",
+              "render_scope"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "density_profile_id": {
+            "const": "intentional-minimal-v1"
+          }
+        },
+        "required": [
+          "density_profile_id"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "product_mode": {
+            "const": "expert"
+          },
+          "intentional_minimal_reason": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          }
+        },
+        "required": [
+          "product_mode",
+          "intentional_minimal_reason"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "density_profile_id": {
+            "const": "balanced-v1"
+          }
+        },
+        "required": [
+          "density_profile_id"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "intentional_minimal_reason": {
+            "type": "null"
+          }
+        },
+        "required": [
+          "intentional_minimal_reason"
+        ]
+      }
+    }
+  ],
+  "$defs": {
+    "style_profile_id": {
+      "enum": [
+        "rock-balanced-v1",
+        "rnb-balanced-v1",
+        "folk-balanced-v1",
+        "rap-balanced-v1",
+        "edm-balanced-v1",
+        "mainstream-pop-balanced-v1",
+        "pop-ballad-balanced-v1"
+      ]
+    },
+    "safe_section_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_-]{1,63}$"
+    },
+    "arrangement_role": {
+      "enum": [
+        "rhythm",
+        "bass",
+        "harmony",
+        "motif_countermelody",
+        "texture_space",
+        "transition_fill"
+      ]
+    },
+    "render_target": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "$ref": "#/$defs/section_render_target"
+        },
+        {
+          "$ref": "#/$defs/layer_render_target"
+        }
+      ]
+    },
+    "section_render_target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "section_id",
+        "role"
+      ],
+      "properties": {
+        "section_id": {
+          "$ref": "#/$defs/safe_section_id"
+        },
+        "role": {
+          "type": "null"
+        }
+      }
+    },
+    "layer_render_target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "section_id",
+        "role"
+      ],
+      "properties": {
+        "section_id": {
+          "$ref": "#/$defs/safe_section_id"
+        },
+        "role": {
+          "$ref": "#/$defs/arrangement_role"
+        }
+      }
+    },
+    "vocal_performance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "presence",
+        "delivery",
+        "foreground_priority"
+      ],
+      "properties": {
+        "presence": {
+          "enum": [
+            "instrumental",
+            "lead_vocal",
+            "lead_duet"
+          ]
+        },
+        "delivery": {
+          "anyOf": [
+            {
+              "enum": [
+                "restrained",
+                "intimate",
+                "breathy",
+                "clear",
+                "powerful",
+                "belting"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "foreground_priority": {
+          "enum": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      },
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "presence": {
+              "const": "instrumental"
+            },
+            "delivery": {
+              "type": "null"
+            },
+            "foreground_priority": {
+              "const": "none"
+            }
+          },
+          "required": [
+            "presence",
+            "delivery",
+            "foreground_priority"
+          ]
+        },
+        {
+          "type": "object",
+          "properties": {
+            "presence": {
+              "enum": [
+                "lead_vocal",
+                "lead_duet"
+              ]
+            },
+            "delivery": {
+              "enum": [
+                "restrained",
+                "intimate",
+                "breathy",
+                "clear",
+                "powerful",
+                "belting"
+              ]
+            },
+            "foreground_priority": {
+              "enum": [
+                "low",
+                "medium",
+                "high"
+              ]
+            }
+          },
+          "required": [
+            "presence",
+            "delivery",
+            "foreground_priority"
+          ]
+        }
+      ]
+    },
+    "structural_requirements": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "required_structural_contrast",
+        "final_chorus_lift"
+      ],
+      "properties": {
+        "required_structural_contrast": {
+          "enum": [
+            "sectional",
+            "continuous",
+            "minimal_evolving"
+          ]
+        },
+        "final_chorus_lift": {
+          "enum": [
+            "required",
+            "not_applicable"
+          ]
+        }
+      }
+    },
+    "reference_use": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset_id",
+        "scope"
+      ],
+      "properties": {
+        "asset_id": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/uuid"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scope": {
+          "enum": [
+            "none",
+            "timbre_only",
+            "vocal_character",
+            "groove",
+            "arrangement",
+            "full_acoustic"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "scope": {
+                "const": "none"
+              }
+            },
+            "required": [
+              "scope"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "asset_id": {
+                "type": "null"
+              }
+            },
+            "required": [
+              "asset_id"
+            ]
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "scope": {
+                "enum": [
+                  "timbre_only",
+                  "vocal_character",
+                  "groove",
+                  "arrangement",
+                  "full_acoustic"
+                ]
+              }
+            },
+            "required": [
+              "scope"
+            ]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "asset_id": {
+                "$ref": "#/$defs/uuid"
+              }
+            },
+            "required": [
+              "asset_id"
+            ]
+          }
+        }
+      ]
+    },
+    "uuid": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89aAbB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+    }
+  }
+}

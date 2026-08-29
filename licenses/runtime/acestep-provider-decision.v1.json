@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "source_tag": "pre-cleanup-2026-08-02",
+  "decisions": [
+    {
+      "provider_id": "bgm.ace_step_1_5",
+      "category": "bgm",
+      "decision": "blocked",
+      "approval_scope": "none",
+      "reasons": [
+        "P0-020 proved a local technical run, but the user-rated listening quality remains yellow.",
+        "P0-026 classifies the minimum 16GB RAM/8GB VRAM tier as yellow_not_provider_green.",
+        "CPU-only or no dedicated GPU is red for ACE-Step BGM generation.",
+        "OOM and cancellation recovery gates remain pending."
+      ],
+      "blockers": [
+        "BGM quality approval across more durations and loop cases.",
+        "Wider hardware benchmark or revised minimum tier.",
+        "Repeated OOM and cancellation recovery fault injection."
+      ],
+      "alternatives": [
+        "Import user-owned BGM.",
+        "Ship editor/export workflows with BGM generation disabled."
+      ],
+      "evidence": [
+        "licenses/candidates/license-matrix.v1.json",
+        "licenses/runtime/P0-020_FINDINGS.md",
+        "licenses/runtime/acestep-p0-020-runtime.v1.json",
+        ".project-evidence/tests/P0-026/hardware-resource-report.json"
+      ],
+      "matrix_lanes": {
+        "code": "approved",
+        "weights": "approved",
+        "voices": "not_applicable",
+        "dependencies": "blocked",
+        "outputs": "approved"
+      },
+      "next_tasks": ["P0-029", "P2-005"]
+    }
+  ]
+}

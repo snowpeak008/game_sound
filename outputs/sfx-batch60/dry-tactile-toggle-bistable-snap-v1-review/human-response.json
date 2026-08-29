@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "system_review_91a746f8c14320c3",
+  "purpose": "system_interaction_candidate_human_review",
+  "reviewer": {
+    "kind": "human",
+    "reviewed_at_utc": "2026-08-23T02:43:56.641Z"
+  },
+  "decisions": [
+    {
+      "slot_id": "candidate_01",
+      "event_clarity": false,
+      "causal_coherence": false,
+      "comfort": true,
+      "repetition_suitable": false,
+      "production_usable": false,
+      "theme_cohesive": false,
+      "quality_tier": "reject",
+      "decision_confidence": "high",
+      "notes": "只有被关”拨到“开”。到达开的那一瞬间的，触发声，或者简单直接说，只有一声，其他的声音都没有了，"
+    }
+  ],
+  "human_review_complete": true,
+  "internal_stable_quality_granted": false
+}

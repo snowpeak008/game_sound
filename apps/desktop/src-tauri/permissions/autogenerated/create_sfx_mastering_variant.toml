@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-create-sfx-mastering-variant"
+description = "Enables the create_sfx_mastering_variant command without any pre-configured scope."
+commands.allow = ["create_sfx_mastering_variant"]
+
+[[permission]]
+identifier = "deny-create-sfx-mastering-variant"
+description = "Denies the create_sfx_mastering_variant command without any pre-configured scope."
+commands.deny = ["create_sfx_mastering_variant"]

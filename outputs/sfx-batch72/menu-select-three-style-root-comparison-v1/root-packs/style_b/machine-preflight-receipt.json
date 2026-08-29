@@ -1,0 +1,17 @@
+{
+  "contract": "timbre_system_interaction_root_anchor_preflight_v1",
+  "theme_id": "porcelain_point",
+  "event_id": "menu_item_selected",
+  "score_sha256": "c4dd8c2cbcfe823b7f3b94877d21f9a93d858e5163e8a4654639dd46ee6d9e8e",
+  "engine_source_sha256": "efc4e41dc36eabf46e540fc62672d6f09e5a05847a2443e15f43aa22bdf5a7dd",
+  "wav_sha256": "86ab13e433ff14e48e6e1312ce9f2361feec344af928bf9a9d8890a9e87ddbff",
+  "causal_audibility_registry_sha256": "7940bcb33ff58fa3aa9079ab25d6e3ecc42f689722ded1085476b09d851cd134",
+  "causal_phase_legibility_passed": true,
+  "causal_radiation_passed": true,
+  "detected_onset_times_ms": [
+    0
+  ],
+  "passed": true,
+  "review_pack_allowed": true,
+  "error_codes": []
+}

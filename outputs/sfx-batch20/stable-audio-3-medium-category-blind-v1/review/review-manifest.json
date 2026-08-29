@@ -1,0 +1,88 @@
+{
+  "generation_manifest_sha256": "eabe38563d80260a472769c285cc2f2488133460eb6232236c192a282af0bdd3",
+  "human_review_complete": false,
+  "package_id": "sfx-batch20-stable-audio-3-medium-category-blind-v1",
+  "pair_count": 4,
+  "pairs": [
+    {
+      "expectation_zh": "一个陶瓷杯只放下一次；应听到清晰杯底接触、短促木桌共振和极轻杯把振动，不应出现滑动、重复敲击或其他餐具。",
+      "label_zh": "简单拟音：陶瓷杯放到木桌",
+      "pair_id": "simple-foley-mug-on-wood",
+      "variants": {
+        "A": {
+          "audio_path": "simple-foley-mug-on-wood-a.wav",
+          "audio_sha256": "2b7d178cfe257e605d1abc57923c84c18f35dc212e00865d22a3254fd67d030f",
+          "technical_passed": true,
+          "token": "simple-foley-mug-on-wood-a"
+        },
+        "B": {
+          "audio_path": "simple-foley-mug-on-wood-b.wav",
+          "audio_sha256": "240141ab0157f2746771430b5bf332f20448e334787c718df12345972e63201b",
+          "technical_passed": true,
+          "token": "simple-foley-mug-on-wood-b"
+        }
+      }
+    },
+    {
+      "expectation_zh": "同一设备完成一次短暂蓄能、一次清晰电弧爆裂和短促电流衰减；应有开始、主体、结束，不应变成警报、音乐或连续重复射击。",
+      "label_zh": "一次性技能：电弧脉冲",
+      "pair_id": "single-electric-arc-pulse",
+      "variants": {
+        "A": {
+          "audio_path": "single-electric-arc-pulse-a.wav",
+          "audio_sha256": "ec3d403f54aa2f7353e7bf658db4b65e15af736ac0677ea1f6668d68fc83934d",
+          "technical_passed": true,
+          "token": "single-electric-arc-pulse-a"
+        },
+        "B": {
+          "audio_path": "single-electric-arc-pulse-b.wav",
+          "audio_sha256": "94cdaa4165123b61db971634c6aebd0defa484603e4f5de72e362382ca258f6e",
+          "technical_passed": true,
+          "token": "single-electric-arc-pulse-b"
+        }
+      }
+    },
+    {
+      "expectation_zh": "中等强度自然风持续穿过松针和树枝，强度整体稳定；应有宽阔风噪和不规则松针摩擦，不应出现雨、人声、鸟叫或突然戏剧性增强。",
+      "label_zh": "持续声景：风吹松林",
+      "pair_id": "steady-wind-through-pines",
+      "variants": {
+        "A": {
+          "audio_path": "steady-wind-through-pines-a.wav",
+          "audio_sha256": "0a37a7640e37bd25b9b570d8dde4938117725274f032ee29a279881b1a4ec24d",
+          "technical_passed": true,
+          "token": "steady-wind-through-pines-a"
+        },
+        "B": {
+          "audio_path": "steady-wind-through-pines-b.wav",
+          "audio_sha256": "e2010ca4cd397c6d2d6b75bf63156f95670dfa74b782cc7a0cefb7704ae85f92",
+          "technical_passed": true,
+          "token": "steady-wind-through-pines-b"
+        }
+      }
+    },
+    {
+      "expectation_zh": "同一个空铝饮料罐被一次连续压扁；应从初始凹陷进入薄金属连续折叠皱缩，并以压实弹响和极短金属余振结束，不应变成多次独立撞击。",
+      "label_zh": "材质事件：空铝罐被压扁",
+      "pair_id": "single-aluminum-can-crush",
+      "variants": {
+        "A": {
+          "audio_path": "single-aluminum-can-crush-a.wav",
+          "audio_sha256": "551c545eb646a45f022ed04d377a73ebd31deea5dbb3596ddee1851509184ad8",
+          "technical_passed": true,
+          "token": "single-aluminum-can-crush-a"
+        },
+        "B": {
+          "audio_path": "single-aluminum-can-crush-b.wav",
+          "audio_sha256": "ffd47b1e6a117ae9ef6a67fe382da31eb55ff1a08145e1c59ee8f73871604563",
+          "technical_passed": true,
+          "token": "single-aluminum-can-crush-b"
+        }
+      }
+    }
+  ],
+  "purpose": "bounded_medium_category_capability_blind_review",
+  "qualification_granted": false,
+  "schema_version": "1.0.0",
+  "selection_rule": "four_predeclared_categories_two_frozen_seeds_each_no_extension"
+}

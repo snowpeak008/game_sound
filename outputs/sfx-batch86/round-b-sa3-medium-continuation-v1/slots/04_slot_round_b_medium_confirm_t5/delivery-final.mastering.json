@@ -1,0 +1,71 @@
+{
+  "actions": [
+    {
+      "cutoff_hz": 25.0,
+      "type": "dc_remove_and_highpass"
+    },
+    {
+      "cutoff_hz": 19000.0,
+      "type": "lowpass"
+    },
+    {
+      "fade_in_frames": 96,
+      "fade_in_ms": 2.0,
+      "fade_out_frames": 3840,
+      "fade_out_ms": 80.0,
+      "type": "cosine_squared_fade"
+    }
+  ],
+  "engine": "sfx_provider",
+  "failure_reasons": [],
+  "final_metrics": {
+    "body_ratio": 0.006067489,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 5806.25,
+    "harsh_band_ratio": 0.440288365,
+    "harsh_center_hz": 5780.0,
+    "peak_dbfs": -13.368,
+    "presence_ratio": 0.976143956,
+    "rms_dbfs": -38.903,
+    "sub_bass_ratio": 7.26e-06
+  },
+  "mastered_audio": {
+    "bytes": 92204,
+    "channels": 2,
+    "frames": 15360,
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "8435e6bce69493da28ea4170b234e5e2f410dd36d7ae2af22c540df0ffd1a4e2"
+  },
+  "mastered_file_name": "delivery-final.wav",
+  "mastered_sha256": "8435e6bce69493da28ea4170b234e5e2f410dd36d7ae2af22c540df0ffd1a4e2",
+  "model_revision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+  "passed": true,
+  "policy_version": "timbre-sfx-mastering-v1",
+  "profile": "general_transparent",
+  "profile_fingerprint": "0bf0d02e67fdb5b37777199f26f0fa28f371761c71e7972801d3d50a9ee76af3",
+  "raw_audio": {
+    "bytes": 92204,
+    "channels": 2,
+    "frames": 15360,
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "c52e1b30b07ad411e03684e2488df1ffc8e0c95649327c4387ac7ff1099ff1b3"
+  },
+  "raw_file_name": "delivery-final.raw.wav",
+  "raw_metrics": {
+    "body_ratio": 0.006064383,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 5806.25,
+    "harsh_band_ratio": 0.440174818,
+    "harsh_center_hz": 5780.0,
+    "peak_dbfs": -13.43,
+    "presence_ratio": 0.976102173,
+    "rms_dbfs": -38.9,
+    "sub_bass_ratio": 1.5828e-05
+  },
+  "raw_sha256": "c52e1b30b07ad411e03684e2488df1ffc8e0c95649327c4387ac7ff1099ff1b3",
+  "request_fingerprint": "7ea13abd6a570b39845eec477fed8193e8ef1452d4b6a37a44f3566055cbf45b",
+  "runtime_revision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+  "schema_version": "1.0.0"
+}

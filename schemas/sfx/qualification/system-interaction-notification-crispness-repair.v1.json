@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_id": "system-interaction-notification-crispness-repair-v1",
+  "renderer_version": "notification-crisp-dsp-v1",
+  "event_id": "notification",
+  "style_id": "neutral_clear--balanced",
+  "baseline_sha256": "b74784058fa64a6f63e91342e068460075efc9c46cc1498bc2e7d204be01095b",
+  "generation_backend": "deterministic_rust_dsp",
+  "model_generation_allowed": false,
+  "external_asset_allowed": false,
+  "candidate_count": 1,
+  "target_ms_min": 240,
+  "target_ms_max": 320,
+  "target_peak_dbfs": -9.5,
+  "active_rms_min_dbfs": -24.0,
+  "active_rms_max_dbfs": -16.0,
+  "onset_advance_min_ms": 45.0,
+  "energy_95_advance_min_ms": 55.0,
+  "spectral_centroid_ratio_max": 1.15,
+  "human_review_pair_count": 1,
+  "allow_extension": false,
+  "qualification_granted": false
+}

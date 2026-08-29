@@ -1,0 +1,37 @@
+{
+  "schema": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "array",
+    "minItems": 2,
+    "prefixItems": [
+      { "const": "head" },
+      { "type": "integer" }
+    ],
+    "items": { "const": "tail" }
+  },
+  "instances": [
+    { "id": "empty-prefix-is-rejected-by-min-items", "value": [], "valid": false },
+    { "id": "first-prefix-only-is-rejected-by-min-items", "value": ["head"], "valid": false },
+    { "id": "all-prefix-items-without-remainder", "value": ["head", 7], "valid": true },
+    { "id": "one-valid-remainder", "value": ["head", 7, "tail"], "valid": true },
+    { "id": "two-valid-remainders", "value": ["head", 7, "tail", "tail"], "valid": true },
+    { "id": "wrong-first-prefix", "value": ["tail", 7], "valid": false },
+    { "id": "wrong-second-prefix", "value": ["head", "tail"], "valid": false },
+    { "id": "wrong-first-remainder", "value": ["head", 7, "wrong"], "valid": false },
+    { "id": "wrong-later-remainder", "value": ["head", 7, "tail", 9], "valid": false }
+  ],
+  "malformed_schemas": [
+    {
+      "id": "prefix-items-not-array",
+      "schema": { "type": "array", "prefixItems": { "const": "head" } }
+    },
+    {
+      "id": "prefix-child-not-schema",
+      "schema": { "type": "array", "prefixItems": [7] }
+    },
+    {
+      "id": "prefix-child-unknown-keyword",
+      "schema": { "type": "array", "prefixItems": [{ "timbreUnknownKeyword": true }] }
+    }
+  ]
+}

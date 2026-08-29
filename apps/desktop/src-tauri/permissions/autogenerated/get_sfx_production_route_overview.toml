@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-get-sfx-production-route-overview"
+description = "Enables the get_sfx_production_route_overview command without any pre-configured scope."
+commands.allow = ["get_sfx_production_route_overview"]
+
+[[permission]]
+identifier = "deny-get-sfx-production-route-overview"
+description = "Denies the get_sfx_production_route_overview command without any pre-configured scope."
+commands.deny = ["get_sfx_production_route_overview"]

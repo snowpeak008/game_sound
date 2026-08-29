@@ -1,0 +1,714 @@
+{
+  "arrangement_intent": {
+    "schema_version": "1.0.0",
+    "intent_id": "arrangement-intent-0123456789abcdef",
+    "product_mode": "expert",
+    "style_profile_id": "mainstream-pop-balanced-v1",
+    "quality_policy": "candidate_only",
+    "render_scope": "full_song",
+    "render_target": null,
+    "density_profile_id": "balanced-v1",
+    "intentional_minimal_reason": null,
+    "vocal_performance": {
+      "presence": "lead_vocal",
+      "delivery": "restrained",
+      "foreground_priority": "high"
+    },
+    "structural_requirements": {
+      "required_structural_contrast": "sectional",
+      "final_chorus_lift": "required"
+    },
+    "reference_use": {
+      "asset_id": null,
+      "scope": "none"
+    }
+  },
+  "section_arrangement_plan": {
+    "schema_version": "1.0.0",
+    "plan_id": "section-arrangement-plan-0123456789abcdef",
+    "arrangement_intent_ref": {
+      "intent_id": "arrangement-intent-0123456789abcdef",
+      "canonical_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    "compiler_version": "popular-music-arranger-v1",
+    "sample_rate_hz": 48000,
+    "sections": [
+      {
+        "section_id": "verse_1",
+        "section_function": "verse",
+        "start_frame": 0,
+        "end_frame": 48000,
+        "density_band": "medium",
+        "active_role_floor": 3,
+        "active_role_ceiling": 6,
+        "contrast_from_previous": "opening_statement",
+        "roles": {
+          "rhythm": {
+            "presence": "enter",
+            "activity": "active",
+            "register": "mid",
+            "foreground_role": "support",
+            "entry_method": "pickup",
+            "exit_method": "fade_out"
+          },
+          "bass": {
+            "presence": "enter",
+            "activity": "supporting",
+            "register": "low",
+            "foreground_role": "support",
+            "entry_method": "layer_in",
+            "exit_method": "fade_out"
+          },
+          "harmony": {
+            "presence": "continue",
+            "activity": "supporting",
+            "register": "mid",
+            "foreground_role": "background",
+            "entry_method": "fade_in",
+            "exit_method": "tail"
+          },
+          "motif_countermelody": {
+            "presence": "thin",
+            "activity": "sparse",
+            "register": "high",
+            "foreground_role": "counterpoint",
+            "entry_method": "pickup",
+            "exit_method": "tail"
+          },
+          "texture_space": {
+            "presence": "continue",
+            "activity": "sparse",
+            "register": "full",
+            "foreground_role": "background",
+            "entry_method": "fade_in",
+            "exit_method": "fade_out"
+          },
+          "transition_fill": {
+            "presence": "absent",
+            "activity": "none",
+            "register": "mid",
+            "foreground_role": "none",
+            "entry_method": "none",
+            "exit_method": "none"
+          }
+        },
+        "vocal_space_budget": {
+          "lead_vocal_present": true,
+          "center_image_reserved": true,
+          "midrange_occupancy": "guarded",
+          "max_foreground_roles": 2
+        },
+        "transition_windows": [
+          {
+            "kind": "pickup",
+            "start_frame": 0,
+            "end_frame": 1200
+          }
+        ],
+        "motif_refs": [
+          {
+            "motif_id": "main-hook",
+            "relationship": "introduced"
+          }
+        ],
+        "expected_observable_evidence": [
+          {
+            "role": "rhythm",
+            "evidence_type": "worker_event_manifest",
+            "status": "planned",
+            "detail": "Role events are required before the route may claim execution."
+          }
+        ]
+      },
+      {
+        "section_id": "chorus_1",
+        "section_function": "chorus",
+        "start_frame": 48000,
+        "end_frame": 96000,
+        "density_band": "high",
+        "active_role_floor": 4,
+        "active_role_ceiling": 6,
+        "contrast_from_previous": "role_entry",
+        "roles": {
+          "rhythm": {
+            "presence": "continue",
+            "activity": "active",
+            "register": "mid",
+            "foreground_role": "support",
+            "entry_method": "layer_in",
+            "exit_method": "fade_out"
+          },
+          "bass": {
+            "presence": "continue",
+            "activity": "active",
+            "register": "low",
+            "foreground_role": "support",
+            "entry_method": "layer_in",
+            "exit_method": "fade_out"
+          },
+          "harmony": {
+            "presence": "enter",
+            "activity": "active",
+            "register": "mid",
+            "foreground_role": "support",
+            "entry_method": "layer_in",
+            "exit_method": "tail"
+          },
+          "motif_countermelody": {
+            "presence": "enter",
+            "activity": "active",
+            "register": "high",
+            "foreground_role": "counterpoint",
+            "entry_method": "pickup",
+            "exit_method": "tail"
+          },
+          "texture_space": {
+            "presence": "continue",
+            "activity": "supporting",
+            "register": "full",
+            "foreground_role": "background",
+            "entry_method": "fade_in",
+            "exit_method": "fade_out"
+          },
+          "transition_fill": {
+            "presence": "enter",
+            "activity": "sparse",
+            "register": "high_mid",
+            "foreground_role": "background",
+            "entry_method": "fill_in",
+            "exit_method": "fill_out"
+          }
+        },
+        "vocal_space_budget": {
+          "lead_vocal_present": true,
+          "center_image_reserved": true,
+          "midrange_occupancy": "moderate",
+          "max_foreground_roles": 3
+        },
+        "transition_windows": [
+          {
+            "kind": "fill",
+            "start_frame": 94800,
+            "end_frame": 96000
+          }
+        ],
+        "motif_refs": [
+          {
+            "motif_id": "main-hook",
+            "relationship": "restated"
+          }
+        ],
+        "expected_observable_evidence": [
+          {
+            "role": "harmony",
+            "evidence_type": "worker_event_manifest",
+            "status": "planned",
+            "detail": "Chorus role events are declared for later execution evidence."
+          }
+        ]
+      },
+      {
+        "section_id": "final_chorus",
+        "section_function": "final_chorus",
+        "start_frame": 96000,
+        "end_frame": 144000,
+        "density_band": "peak",
+        "active_role_floor": 5,
+        "active_role_ceiling": 6,
+        "contrast_from_previous": "return_lift",
+        "roles": {
+          "rhythm": {
+            "presence": "continue",
+            "activity": "featured",
+            "register": "high_mid",
+            "foreground_role": "support",
+            "entry_method": "layer_in",
+            "exit_method": "fade_out"
+          },
+          "bass": {
+            "presence": "continue",
+            "activity": "active",
+            "register": "low",
+            "foreground_role": "support",
+            "entry_method": "layer_in",
+            "exit_method": "layer_out"
+          },
+          "harmony": {
+            "presence": "continue",
+            "activity": "featured",
+            "register": "high_mid",
+            "foreground_role": "support",
+            "entry_method": "layer_in",
+            "exit_method": "tail"
+          },
+          "motif_countermelody": {
+            "presence": "continue",
+            "activity": "featured",
+            "register": "high",
+            "foreground_role": "counterpoint",
+            "entry_method": "pickup",
+            "exit_method": "tail"
+          },
+          "texture_space": {
+            "presence": "enter",
+            "activity": "active",
+            "register": "full",
+            "foreground_role": "background",
+            "entry_method": "filter_open",
+            "exit_method": "fade_out"
+          },
+          "transition_fill": {
+            "presence": "enter",
+            "activity": "active",
+            "register": "high_mid",
+            "foreground_role": "counterpoint",
+            "entry_method": "fill_in",
+            "exit_method": "fill_out"
+          }
+        },
+        "vocal_space_budget": {
+          "lead_vocal_present": true,
+          "center_image_reserved": true,
+          "midrange_occupancy": "moderate",
+          "max_foreground_roles": 3
+        },
+        "transition_windows": [
+          {
+            "kind": "tail",
+            "start_frame": 142800,
+            "end_frame": 144000
+          }
+        ],
+        "motif_refs": [
+          {
+            "motif_id": "main-hook",
+            "relationship": "varied"
+          }
+        ],
+        "expected_observable_evidence": [
+          {
+            "role": "motif_countermelody",
+            "evidence_type": "worker_event_manifest",
+            "status": "planned",
+            "detail": "Final-chorus role events are declared for later execution evidence."
+          }
+        ]
+      }
+    ]
+  },
+  "music_quality_disposition": {
+    "schema_version": "1.0.0",
+    "disposition_id": "music-disposition-0123456789abcdef",
+    "candidate_id": "music-candidate-0123456789abcdef",
+    "candidate_sha256": null,
+    "arrangement_intent_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "status": "planned",
+    "candidate_lineage": {
+      "attempt_id": "music-attempt-0123456789abcdef",
+      "attempt_number": 1,
+      "seed": 42,
+      "parent_candidate_sha256": null,
+      "supersedes_candidate_sha256": null,
+      "prior_candidates_retained": true
+    },
+    "proxy": {
+      "status": "not_run",
+      "analyzer_version": null,
+      "warning_codes": []
+    },
+    "reviewer": null,
+    "listened_complete": false,
+    "source_quality_review": null
+  },
+  "music_generation_request": {
+    "schema_version": "2.0.0",
+    "request_id": "music-request-v2-0123456789abcdef",
+    "project_id": "11111111-1111-4111-8111-111111111111",
+    "product_mode": "expert",
+    "style_profile_id": "mainstream-pop-balanced-v1",
+    "quality_policy": "candidate_only",
+    "render_scope": "full_song",
+    "render_target": null,
+    "density_profile_id": "balanced-v1",
+    "intentional_minimal_reason": null,
+    "vocal_performance": {
+      "presence": "lead_vocal",
+      "delivery": "restrained",
+      "foreground_priority": "high"
+    },
+    "advanced_controls": null,
+    "arrangement_contract_version": "1.0.0",
+    "duration_frames": 144000,
+    "description": "Restrained vocal delivery with a balanced mainstream-pop arrangement.",
+    "lyrics": null,
+    "reference_use": {
+      "asset_id": null,
+      "scope": "none"
+    },
+    "parent_candidate_sha256": null
+  },
+  "music_design_plan": {
+    "schema_version": "2.0.0",
+    "plan_id": "music-design-v2-0123456789abcdef",
+    "project_id": "11111111-1111-4111-8111-111111111111",
+    "title": "Minimal valid v2 plan",
+    "summary": "A strict contract fixture for a balanced candidate preview.",
+    "musical_form": {
+      "bpm_start": 112,
+      "bpm_end": 112,
+      "key_center": "C major",
+      "time_signature": "4/4",
+      "target_duration_frames": 144000,
+      "instrumental": false
+    },
+    "plan_sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+    "arrangement_intent": {
+      "schema_version": "1.0.0",
+      "intent_id": "arrangement-intent-0123456789abcdef",
+      "product_mode": "expert",
+      "style_profile_id": "mainstream-pop-balanced-v1",
+      "quality_policy": "candidate_only",
+      "render_scope": "full_song",
+      "render_target": null,
+      "density_profile_id": "balanced-v1",
+      "intentional_minimal_reason": null,
+      "vocal_performance": {
+        "presence": "lead_vocal",
+        "delivery": "restrained",
+        "foreground_priority": "high"
+      },
+      "structural_requirements": {
+        "required_structural_contrast": "sectional",
+        "final_chorus_lift": "required"
+      },
+      "reference_use": {
+        "asset_id": null,
+        "scope": "none"
+      }
+    },
+    "section_arrangement_plan": {
+      "schema_version": "1.0.0",
+      "plan_id": "section-arrangement-plan-0123456789abcdef",
+      "arrangement_intent_ref": {
+        "intent_id": "arrangement-intent-0123456789abcdef",
+        "canonical_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "compiler_version": "popular-music-arranger-v1",
+      "sample_rate_hz": 48000,
+      "sections": [
+        {
+          "section_id": "verse_1",
+          "section_function": "verse",
+          "start_frame": 0,
+          "end_frame": 48000,
+          "density_band": "medium",
+          "active_role_floor": 3,
+          "active_role_ceiling": 6,
+          "contrast_from_previous": "opening_statement",
+          "roles": {
+            "rhythm": {
+              "presence": "enter",
+              "activity": "active",
+              "register": "mid",
+              "foreground_role": "support",
+              "entry_method": "pickup",
+              "exit_method": "fade_out"
+            },
+            "bass": {
+              "presence": "enter",
+              "activity": "supporting",
+              "register": "low",
+              "foreground_role": "support",
+              "entry_method": "layer_in",
+              "exit_method": "fade_out"
+            },
+            "harmony": {
+              "presence": "continue",
+              "activity": "supporting",
+              "register": "mid",
+              "foreground_role": "background",
+              "entry_method": "fade_in",
+              "exit_method": "tail"
+            },
+            "motif_countermelody": {
+              "presence": "thin",
+              "activity": "sparse",
+              "register": "high",
+              "foreground_role": "counterpoint",
+              "entry_method": "pickup",
+              "exit_method": "tail"
+            },
+            "texture_space": {
+              "presence": "continue",
+              "activity": "sparse",
+              "register": "full",
+              "foreground_role": "background",
+              "entry_method": "fade_in",
+              "exit_method": "fade_out"
+            },
+            "transition_fill": {
+              "presence": "absent",
+              "activity": "none",
+              "register": "mid",
+              "foreground_role": "none",
+              "entry_method": "none",
+              "exit_method": "none"
+            }
+          },
+          "vocal_space_budget": {
+            "lead_vocal_present": true,
+            "center_image_reserved": true,
+            "midrange_occupancy": "guarded",
+            "max_foreground_roles": 2
+          },
+          "transition_windows": [
+            {
+              "kind": "pickup",
+              "start_frame": 0,
+              "end_frame": 1200
+            }
+          ],
+          "motif_refs": [
+            {
+              "motif_id": "main-hook",
+              "relationship": "introduced"
+            }
+          ],
+          "expected_observable_evidence": [
+            {
+              "role": "rhythm",
+              "evidence_type": "worker_event_manifest",
+              "status": "planned",
+              "detail": "Role events are required before the route may claim execution."
+            }
+          ]
+        },
+        {
+          "section_id": "chorus_1",
+          "section_function": "chorus",
+          "start_frame": 48000,
+          "end_frame": 96000,
+          "density_band": "high",
+          "active_role_floor": 4,
+          "active_role_ceiling": 6,
+          "contrast_from_previous": "role_entry",
+          "roles": {
+            "rhythm": {
+              "presence": "continue",
+              "activity": "active",
+              "register": "mid",
+              "foreground_role": "support",
+              "entry_method": "layer_in",
+              "exit_method": "fade_out"
+            },
+            "bass": {
+              "presence": "continue",
+              "activity": "active",
+              "register": "low",
+              "foreground_role": "support",
+              "entry_method": "layer_in",
+              "exit_method": "fade_out"
+            },
+            "harmony": {
+              "presence": "enter",
+              "activity": "active",
+              "register": "mid",
+              "foreground_role": "support",
+              "entry_method": "layer_in",
+              "exit_method": "tail"
+            },
+            "motif_countermelody": {
+              "presence": "enter",
+              "activity": "active",
+              "register": "high",
+              "foreground_role": "counterpoint",
+              "entry_method": "pickup",
+              "exit_method": "tail"
+            },
+            "texture_space": {
+              "presence": "continue",
+              "activity": "supporting",
+              "register": "full",
+              "foreground_role": "background",
+              "entry_method": "fade_in",
+              "exit_method": "fade_out"
+            },
+            "transition_fill": {
+              "presence": "enter",
+              "activity": "sparse",
+              "register": "high_mid",
+              "foreground_role": "background",
+              "entry_method": "fill_in",
+              "exit_method": "fill_out"
+            }
+          },
+          "vocal_space_budget": {
+            "lead_vocal_present": true,
+            "center_image_reserved": true,
+            "midrange_occupancy": "moderate",
+            "max_foreground_roles": 3
+          },
+          "transition_windows": [
+            {
+              "kind": "fill",
+              "start_frame": 94800,
+              "end_frame": 96000
+            }
+          ],
+          "motif_refs": [
+            {
+              "motif_id": "main-hook",
+              "relationship": "restated"
+            }
+          ],
+          "expected_observable_evidence": [
+            {
+              "role": "harmony",
+              "evidence_type": "worker_event_manifest",
+              "status": "planned",
+              "detail": "Chorus role events are declared for later execution evidence."
+            }
+          ]
+        },
+        {
+          "section_id": "final_chorus",
+          "section_function": "final_chorus",
+          "start_frame": 96000,
+          "end_frame": 144000,
+          "density_band": "peak",
+          "active_role_floor": 5,
+          "active_role_ceiling": 6,
+          "contrast_from_previous": "return_lift",
+          "roles": {
+            "rhythm": {
+              "presence": "continue",
+              "activity": "featured",
+              "register": "high_mid",
+              "foreground_role": "support",
+              "entry_method": "layer_in",
+              "exit_method": "fade_out"
+            },
+            "bass": {
+              "presence": "continue",
+              "activity": "active",
+              "register": "low",
+              "foreground_role": "support",
+              "entry_method": "layer_in",
+              "exit_method": "layer_out"
+            },
+            "harmony": {
+              "presence": "continue",
+              "activity": "featured",
+              "register": "high_mid",
+              "foreground_role": "support",
+              "entry_method": "layer_in",
+              "exit_method": "tail"
+            },
+            "motif_countermelody": {
+              "presence": "continue",
+              "activity": "featured",
+              "register": "high",
+              "foreground_role": "counterpoint",
+              "entry_method": "pickup",
+              "exit_method": "tail"
+            },
+            "texture_space": {
+              "presence": "enter",
+              "activity": "active",
+              "register": "full",
+              "foreground_role": "background",
+              "entry_method": "filter_open",
+              "exit_method": "fade_out"
+            },
+            "transition_fill": {
+              "presence": "enter",
+              "activity": "active",
+              "register": "high_mid",
+              "foreground_role": "counterpoint",
+              "entry_method": "fill_in",
+              "exit_method": "fill_out"
+            }
+          },
+          "vocal_space_budget": {
+            "lead_vocal_present": true,
+            "center_image_reserved": true,
+            "midrange_occupancy": "moderate",
+            "max_foreground_roles": 3
+          },
+          "transition_windows": [
+            {
+              "kind": "tail",
+              "start_frame": 142800,
+              "end_frame": 144000
+            }
+          ],
+          "motif_refs": [
+            {
+              "motif_id": "main-hook",
+              "relationship": "varied"
+            }
+          ],
+          "expected_observable_evidence": [
+            {
+              "role": "motif_countermelody",
+              "evidence_type": "worker_event_manifest",
+              "status": "planned",
+              "detail": "Final-chorus role events are declared for later execution evidence."
+            }
+          ]
+        }
+      ]
+    },
+    "generation_request": {
+      "schema_version": "2.0.0",
+      "request_id": "music-request-v2-0123456789abcdef",
+      "project_id": "11111111-1111-4111-8111-111111111111",
+      "product_mode": "expert",
+      "style_profile_id": "mainstream-pop-balanced-v1",
+      "quality_policy": "candidate_only",
+      "render_scope": "full_song",
+      "render_target": null,
+      "density_profile_id": "balanced-v1",
+      "intentional_minimal_reason": null,
+      "vocal_performance": {
+        "presence": "lead_vocal",
+        "delivery": "restrained",
+        "foreground_priority": "high"
+      },
+      "advanced_controls": null,
+      "arrangement_contract_version": "1.0.0",
+      "duration_frames": 144000,
+      "description": "Restrained vocal delivery with a balanced mainstream-pop arrangement.",
+      "lyrics": null,
+      "reference_use": {
+        "asset_id": null,
+        "scope": "none"
+      },
+      "parent_candidate_sha256": null
+    },
+    "initial_quality_disposition": {
+      "schema_version": "1.0.0",
+      "disposition_id": "music-disposition-0123456789abcdef",
+      "candidate_id": "music-candidate-0123456789abcdef",
+      "candidate_sha256": null,
+      "arrangement_intent_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "status": "planned",
+      "candidate_lineage": {
+        "attempt_id": "music-attempt-0123456789abcdef",
+        "attempt_number": 1,
+        "seed": 42,
+        "parent_candidate_sha256": null,
+        "supersedes_candidate_sha256": null,
+        "prior_candidates_retained": true
+      },
+      "proxy": {
+        "status": "not_run",
+        "analyzer_version": null,
+        "warning_codes": []
+      },
+      "reviewer": null,
+      "listened_complete": false,
+      "source_quality_review": null
+    }
+  }
+}

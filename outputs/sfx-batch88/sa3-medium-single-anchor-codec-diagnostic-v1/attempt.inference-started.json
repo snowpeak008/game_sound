@@ -1,0 +1,7 @@
+{
+  "contract": "timbre_sa3_single_anchor_codec_attempt_inference_started_v1",
+  "diagnosticId": "sa3_medium_dry_tactile_item_docked_codec_batch88_v1",
+  "attemptOrdinal": 1,
+  "retryAllowed": false,
+  "writeAheadDurableBeforeCodecInvocation": true
+}

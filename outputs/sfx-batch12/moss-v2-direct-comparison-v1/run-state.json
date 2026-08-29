@@ -1,0 +1,42 @@
+{
+  "created_at_utc": "2026-08-16T04:53:43Z",
+  "expected_trial_count": 12,
+  "human_review_required": false,
+  "items": {
+    "moss-v2-direct-comparison-trial-01": {
+      "failure_code": "TritonMissing",
+      "failure_message": "Cannot find a working triton installation. Either the package is not installed or it is too old. More information on installing Triton can be found at: https://github.com/triton-lang/triton\n\nSet TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS=\"+dynamo\"\n",
+      "generation_seconds": 46.861,
+      "human_review_required": false,
+      "ordinal": 1,
+      "qualification_granted": false,
+      "state": "runtime_failed",
+      "technical_failure_reasons": [
+        "runtime_failed"
+      ],
+      "technical_passed": false,
+      "trial_id": "moss-v2-direct-comparison-trial-01"
+    },
+    "moss-v2-direct-comparison-trial-02": {
+      "failure_code": "UnboundLocalError",
+      "failure_message": "cannot access local variable 'tracer_output' where it is not associated with a value",
+      "generation_seconds": 18.577,
+      "human_review_required": false,
+      "ordinal": 2,
+      "qualification_granted": false,
+      "state": "runtime_failed",
+      "technical_failure_reasons": [
+        "runtime_failed"
+      ],
+      "technical_passed": false,
+      "trial_id": "moss-v2-direct-comparison-trial-02"
+    }
+  },
+  "plan_sha256": "3ccda7d6c9751b0c8eeac6de7425ab5ee46c49973406b973f241efa0ef9a76ab",
+  "qualification_granted": false,
+  "runner_version": "timbre-sfx-moss-v2-qualification-runner-v1",
+  "schema_version": "1.0.0",
+  "status": "running",
+  "terminal_trial_count": 2,
+  "updated_at_utc": "2026-08-16T04:56:27Z"
+}

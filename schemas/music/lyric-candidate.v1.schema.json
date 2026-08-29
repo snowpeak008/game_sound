@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/lyric-candidate/v1.json",
+  "title": "LyricCandidate v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "candidate_id", "brief_id", "revision", "language", "sections", "content_source", "allowed_use_status", "source_sha256", "candidate_sha256"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "candidate_id": { "type": "string", "pattern": "^lyric-[a-z0-9-]{8,100}$" },
+    "brief_id": { "type": "string", "pattern": "^lyric-brief-[a-z0-9-]{8,80}$" },
+    "revision": { "type": "integer", "minimum": 1, "maximum": 999 },
+    "language": { "const": "zh-CN" },
+    "sections": { "type": "array", "minItems": 3, "maxItems": 12, "items": { "type": "object", "additionalProperties": false, "required": ["section_id", "lines", "narrative_progression", "core_imagery", "rhyme_hint", "estimated_phrase_count"], "properties": { "section_id": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9_-]{1,40}$" }, "lines": { "type": "array", "minItems": 1, "maxItems": 16, "items": { "type": "string", "minLength": 1, "maxLength": 120 } }, "narrative_progression": { "type": "string", "minLength": 1, "maxLength": 180 }, "core_imagery": { "type": "array", "minItems": 1, "maxItems": 8, "items": { "type": "string", "minLength": 1, "maxLength": 80 } }, "rhyme_hint": { "type": "string", "minLength": 1, "maxLength": 80 }, "estimated_phrase_count": { "type": "integer", "minimum": 1, "maximum": 32 } } } },
+    "content_source": { "type": "string", "minLength": 3, "maxLength": 180 },
+    "allowed_use_status": { "const": "source_development_authorized" },
+    "source_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "candidate_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+  }
+}

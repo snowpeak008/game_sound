@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-woosh-dflow-foley-optimization-probe-v1",
+  "purpose": "bounded_noncommercial_woosh_dflow_foley_optimization_probe_not_qualification",
+  "reviewer": {
+    "kind": "human",
+    "reviewed_at_utc": "2026-08-16T10:36:49.105Z"
+  },
+  "decisions": [
+    {
+      "pair_id": "cargo-case-opening",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 1,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 3,
+          "production_usable": false
+        }
+      },
+      "preference": "B",
+      "notes": ""
+    },
+    {
+      "pair_id": "snow-footsteps",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 3,
+          "production_usable": true
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 4,
+          "production_usable": true
+        }
+      },
+      "preference": "B",
+      "notes": ""
+    },
+    {
+      "pair_id": "steel-plate-footsteps",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": false
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 3,
+          "production_usable": true
+        }
+      },
+      "preference": "B",
+      "notes": ""
+    }
+  ],
+  "human_review_complete": true,
+  "qualification_granted": false
+}

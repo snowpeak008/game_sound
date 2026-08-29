@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0.0",
+  "operationId": "composition-operation-01",
+  "compositionId": "composition-01",
+  "revision": 1,
+  "supersedesCompositionSha256": null,
+  "layers": [
+    {
+      "layerId": "transient-01",
+      "requestId": "request-01",
+      "candidateFingerprintSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "artifactKind": "raw",
+      "role": "transient",
+      "gainDbMilli": 0,
+      "offsetFrames": 0,
+      "trimStartFrames": 0,
+      "trimEndFrames": 0
+    }
+  ]
+}

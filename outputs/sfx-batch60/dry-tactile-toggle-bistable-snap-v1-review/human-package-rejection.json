@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0.0",
+  "status": "human_rejected_not_promotable",
+  "package_id": "system_review_91a746f8c14320c3",
+  "package_sha256": "91a746f8c14320c3e9a1bbe86a2fc36d0615a0374099fb76c14f19700ad078cb",
+  "slot_id": "candidate_01",
+  "candidate_event_id": "toggle_engaged",
+  "candidate_wav_sha256": "c45b69d1c7f5399711a63a8c13f8bb74846e063acfcadf6f99cd526ee1c73570",
+  "human_response_sha256": "5dcd43475f6b9eff1907aae58b43c6ed4184dbe3bd95cec5c72a8794ac4b6d64",
+  "reviewed_at_utc": "2026-08-23T02:43:56.641Z",
+  "decision": {
+    "event_clarity": false,
+    "causal_coherence": false,
+    "comfort": true,
+    "repetition_suitable": false,
+    "production_usable": false,
+    "theme_cohesive": false,
+    "quality_tier": "reject",
+    "decision_confidence": "high",
+    "notes": "只有被关”拨到“开”。到达开的那一瞬间的，触发声，或者简单直接说，只有一声，其他的声音都没有了，"
+  },
+  "analysis": {
+    "successful_dimension": "The rejected pressure-release body was removed and the remaining transient is clean.",
+    "failed_dimension": "Only the instant-of-engagement trigger is perceptible; press, detent crossing, and seating are not a coherent audible sequence.",
+    "machine_gate_limit_exposed": "A single detected onset and declared continuous state do not prove that each causal phase is perceptually legible.",
+    "repair_class": "event_score_and_excitation_architecture_research_required",
+    "forbidden_repair": "gain_pitch_eq_or_tail_extension_only"
+  },
+  "stop_rule": {
+    "theme_id": "dry_tactile",
+    "event_id": "toggle_engaged",
+    "status": "paused_after_researched_architecture_rejection",
+    "reason": "bounded architecture attempts exhausted without event clarity",
+    "next_authorized_action": "reference_and_physical_event_research_only",
+    "additional_immediate_human_retry_allowed": false
+  },
+  "production_ready": false,
+  "internal_stable_quality_granted": false,
+  "automatic_retry_allowed": false
+}

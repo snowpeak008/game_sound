@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/model-generated-sfx-review-public-envelope.v3.schema.json",
+  "title": "Model-generated SFX Manual Replay Review Public Envelope V3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["contract", "reviewSessionId", "benchmarkManifestSha256", "scopeId", "publicEnvelopeId", "orderPlanCommitmentSha256", "items", "pairs", "humanReviewComplete", "authority"],
+  "properties": {
+    "contract": { "const": "timbre_model_generated_sfx_review_public_envelope_v3" },
+    "reviewSessionId": { "$ref": "#/$defs/token" },
+    "benchmarkManifestSha256": { "$ref": "#/$defs/sha256" },
+    "scopeId": { "enum": ["ui_system_interaction", "game_magic_skill"] },
+    "publicEnvelopeId": { "$ref": "#/$defs/token" },
+    "orderPlanCommitmentSha256": { "$ref": "#/$defs/sha256" },
+    "items": { "type": "array", "minItems": 1, "maxItems": 48, "items": { "$ref": "#/$defs/item" } },
+    "pairs": { "type": "array", "maxItems": 0 },
+    "humanReviewComplete": { "const": false },
+    "authority": { "$ref": "#/$defs/authority" }
+  },
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{2,95}$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["order", "blindItemId", "benchmarkId", "taskId", "targetMaterialIds", "successCriteria", "servedWavSha256", "auditionArtifactStage", "audioDurationMs", "playbackProtocol"],
+      "properties": {
+        "order": { "type": "integer", "minimum": 1, "maximum": 48 },
+        "blindItemId": { "$ref": "#/$defs/token" },
+        "benchmarkId": { "$ref": "#/$defs/token" },
+        "taskId": { "$ref": "#/$defs/token" },
+        "targetMaterialIds": { "type": "array", "minItems": 1, "maxItems": 8, "uniqueItems": true, "items": { "$ref": "#/$defs/token" } },
+        "successCriteria": { "type": "array", "minItems": 1, "maxItems": 16, "items": { "type": "string", "minLength": 1, "maxLength": 500 } },
+        "servedWavSha256": { "$ref": "#/$defs/sha256" },
+        "auditionArtifactStage": { "const": "delivery_final" },
+        "audioDurationMs": { "type": "integer", "minimum": 100, "maximum": 120000 },
+        "playbackProtocol": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["protocolId", "minimumCompletedPlayCount", "manualReplayAllowed", "scheduledRepeatRequirement", "digitalGain"],
+          "properties": {
+            "protocolId": { "const": "manual_single_play_replay_unbounded_v1" },
+            "minimumCompletedPlayCount": { "const": 1 },
+            "manualReplayAllowed": { "const": true },
+            "scheduledRepeatRequirement": { "const": false },
+            "digitalGain": { "const": 1 }
+          }
+        }
+      }
+    },
+    "authority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["generationAuthorized", "trainingAuthorized", "qualificationGranted", "productionReachable", "productionReady"],
+      "properties": {
+        "generationAuthorized": { "const": false },
+        "trainingAuthorized": { "const": false },
+        "qualificationGranted": { "const": false },
+        "productionReachable": { "const": false },
+        "productionReady": { "const": false }
+      }
+    }
+  }
+}

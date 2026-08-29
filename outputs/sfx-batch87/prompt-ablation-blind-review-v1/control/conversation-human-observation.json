@@ -1,0 +1,71 @@
+{
+  "adjudication": {
+    "dominantRootCauseUniquelyIdentified": false,
+    "humanStructuredFieldsInferred": false,
+    "outcome": "both_prompt_styles_failed_heard_task_requirements",
+    "promptWordingAloneWasSufficientRepair": false,
+    "qualificationGranted": false,
+    "trainingAuthorized": false,
+    "productionReachable": false
+  },
+  "blindOrderReveal": [
+    {
+      "blindItemId": "blind_ui_01",
+      "finalWavSha256": "7aedc4e2f14dd425167771094b7693aad41478652654cbbf46118027bea09fa1",
+      "promptVariant": "natural_description",
+      "slotId": "slot_prompt_ablation_natural_select"
+    },
+    {
+      "blindItemId": "blind_ui_02",
+      "finalWavSha256": "944193fedaba1f6aaec468da66502dba3758b204fc98852b881f406e3db49b4c",
+      "promptVariant": "structured_causal_description",
+      "slotId": "slot_round_b_medium_select_t3"
+    },
+    {
+      "blindItemId": "blind_magic_01",
+      "finalWavSha256": "b203b44cc9969132ff9d05ff0a1cc95ab4d8cf13d126f62b0e2df48cfc3e497d",
+      "promptVariant": "natural_description",
+      "slotId": "slot_prompt_ablation_natural_charge_release_impact"
+    },
+    {
+      "blindItemId": "blind_magic_02",
+      "finalWavSha256": "7553a28c853d1db0d04e070ddad73491c4301f3e9a0f0d954f1123c27a1e59d8",
+      "promptVariant": "structured_causal_description",
+      "slotId": "slot_round_b_medium_charge_release_impact_t3"
+    }
+  ],
+  "contract": "timbre_model_generated_sfx_prompt_ablation_conversation_observation_v1",
+  "experimentId": "prompt_ablation_batch87_v1",
+  "explicitFindings": {
+    "magic": {
+      "bothCandidatesIncomplete": true,
+      "bothCandidatesUnrelatedToMagic": true,
+      "firstCandidatePerceivedAsProgressBar": true,
+      "missingImpactStage": true,
+      "missingReleaseStage": true,
+      "secondCandidatePerceivedAsChargeOnly": true
+    },
+    "ui": {
+      "bothCandidatesUnsuitable": true,
+      "notQualifiedAsSelectSound": true,
+      "perceivedLevelSmall": true,
+      "textureGeneral": true
+    }
+  },
+  "recordId": "conversation_observation_prompt_ablation_batch87_v1",
+  "recordedAtUtc": "2026-08-26T01:16:50.118Z",
+  "reviewBindings": {
+    "magicOuterPackageRawSha256": "a55fd1e25f0275ad5bbe5beb891da7e7ea90ca215c341c515f37859347f67c41",
+    "magicPublicEnvelopeRawSha256": "9e1b3fd3255dbf07a69356ab6aa398746d402e7d22cd013edfe5171fda391628",
+    "magicSealedControlRawSha256": "6845d627f26842e2b8d6705b0e5e613632b4fb3776735f658365715cad0e4042",
+    "sourceClosureRawSha256": "ea0e13e9d0ab4380ec4ab5b9e952f2d890e21f89bc2af5ecc5c01b6395c4192a",
+    "uiOuterPackageRawSha256": "f50405b7c8c1dad5c03f0570c46d9bc5e9cbba7f6330fcaead9337b2998d41fa",
+    "uiPublicEnvelopeRawSha256": "06a4ca78c6e5a2bcfc6c5ff9669171d666eab490f6633bf6bbc434a396f79ddc",
+    "uiSealedControlRawSha256": "f579327b219624611e0849748c2499970526b07e28c0a73232263ce120060f00"
+  },
+  "source": {
+    "kind": "conversation_user_message",
+    "rawText": "UI选择里面都不太合适，不是合格的选择音效，声音小，质感一般，魔法音效，让我听起来和魔法毫无关系，A音效像是一个进度条一样的，B音效就是蓄力的，都是不完整流程的，只有蓄力阶段，没有释放阶段和命中阶段，",
+    "structuredPageResponsePresent": false
+  }
+}

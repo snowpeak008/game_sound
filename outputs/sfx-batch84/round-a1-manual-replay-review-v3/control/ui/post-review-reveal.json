@@ -1,0 +1,187 @@
+{
+  "authority": {
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false
+  },
+  "contract": "timbre_model_generated_sfx_review_post_reveal_v1",
+  "derivedItemOutcomes": [
+    {
+      "blindItemId": "blind_ui_01",
+      "humanHighQualityPass": true,
+      "reasonCodes": [],
+      "serverDerivedAllRequiredDomainFields": true
+    },
+    {
+      "blindItemId": "blind_ui_02",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_03",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_04",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_05",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_06",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_07",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_08",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "event_clarity",
+        "causal_coherence",
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    }
+  ],
+  "generatedAfterHumanResponse": true,
+  "humanResponseCanonicalSha256": "16aa432e26e91799c05f255abd1ed3683cf1e600427335562b010b152f71b2a2",
+  "humanResponseRawSha256": "0e5a2648871d641d46a322f538a12551e32ce76ee096c4c2c7857c87768a6a2f",
+  "itemMappings": [
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a1_medium_select",
+      "blindItemId": "blind_ui_01",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a1_small_sfx_select",
+      "blindItemId": "blind_ui_02",
+      "modelIdentitySha256": "63badb2bf5c93b29e1e3a5f93155b36e68ce11131373de255a150c2520b806e9",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a1_small_sfx_dismiss",
+      "blindItemId": "blind_ui_03",
+      "modelIdentitySha256": "63badb2bf5c93b29e1e3a5f93155b36e68ce11131373de255a150c2520b806e9",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a1_medium_dismiss",
+      "blindItemId": "blind_ui_04",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a1_medium_confirm",
+      "blindItemId": "blind_ui_05",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a1_small_sfx_confirm",
+      "blindItemId": "blind_ui_06",
+      "modelIdentitySha256": "63badb2bf5c93b29e1e3a5f93155b36e68ce11131373de255a150c2520b806e9",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a1_medium_error",
+      "blindItemId": "blind_ui_07",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a1_small_sfx_error",
+      "blindItemId": "blind_ui_08",
+      "modelIdentitySha256": "63badb2bf5c93b29e1e3a5f93155b36e68ce11131373de255a150c2520b806e9",
+      "role": "unpaired"
+    }
+  ],
+  "outerPackageCanonicalSha256": "d791d841a31572e22cfee2ef2a7266cf400561807d745097282c8aa8ac743129",
+  "pairAdjudications": [],
+  "revealReceiptId": "post_review_reveal_batch84_ui_manual_replay_v3",
+  "revealedControlCanonicalSha256": "70325dec6d9d5d4c0c6a24d818ab1709d234610a3a01276789d73dd98b0a8f19",
+  "revealedControlRawSha256": "074af4255130c5926cbb0a66d30257790a5ac907994743c200fde4e5909b3445",
+  "reviewSessionId": "review_a1_ui_batch84_manual_replay_v3",
+  "sealedControlRawCommitmentSha256": "074af4255130c5926cbb0a66d30257790a5ac907994743c200fde4e5909b3445"
+}

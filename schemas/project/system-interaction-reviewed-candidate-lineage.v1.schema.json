@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/project/system-interaction-reviewed-candidate-lineage.v1.schema.json",
+  "title": "System Interaction Reviewed Candidate Lineage V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion", "assetId", "mediaSha256", "themeId", "anchorEventId",
+    "candidateEventId", "anchorScoreSha256", "candidateScoreSha256", "engineSourceSha256",
+    "preflightReceiptSha256", "reviewPackSha256", "humanReviewSha256", "productionTarget",
+    "anchorScore", "candidateScore", "preflightReceipt", "reviewPackManifest",
+    "humanReview", "productionReady"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "assetId": { "$ref": "#/$defs/uuid" },
+    "mediaSha256": { "$ref": "#/$defs/sha256" },
+    "themeId": { "enum": ["clean_digital", "dry_tactile"] },
+    "anchorEventId": { "$ref": "#/$defs/token" },
+    "candidateEventId": { "$ref": "#/$defs/token" },
+    "anchorScoreSha256": { "$ref": "#/$defs/sha256" },
+    "candidateScoreSha256": { "$ref": "#/$defs/sha256" },
+    "engineSourceSha256": { "$ref": "#/$defs/sha256" },
+    "preflightReceiptSha256": { "$ref": "#/$defs/sha256" },
+    "reviewPackSha256": { "$ref": "#/$defs/sha256" },
+    "humanReviewSha256": { "$ref": "#/$defs/sha256" },
+    "productionTarget": { "$ref": "https://timbre.local/schemas/sfx/system-interaction-production-cell-target.v1.schema.json" },
+    "anchorScore": { "$ref": "https://timbre.local/schemas/sfx/system-interaction-event-score.v1.schema.json" },
+    "candidateScore": { "$ref": "https://timbre.local/schemas/sfx/system-interaction-event-score.v1.schema.json" },
+    "preflightReceipt": { "$ref": "https://timbre.local/schemas/sfx/system-interaction-candidate-preflight-receipt.v1.schema.json" },
+    "reviewPackManifest": { "$ref": "https://timbre.local/schemas/sfx/system-interaction-candidate-review-pack.v1.schema.json" },
+    "humanReview": { "$ref": "https://timbre.local/schemas/sfx/system-interaction-candidate-human-review.v1.schema.json" },
+    "productionReady": { "const": false }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "themeId": { "const": "clean_digital" } }, "required": ["themeId"] },
+      "then": { "properties": { "productionTarget": { "type": "object", "properties": { "styleId": { "const": "crystal_tech--balanced" } } } } }
+    },
+    {
+      "if": { "properties": { "themeId": { "const": "dry_tactile" } }, "required": ["themeId"] },
+      "then": { "properties": { "productionTarget": { "type": "object", "properties": { "styleId": { "const": "mechanical_tactile--balanced" } } } } }
+    }
+  ],
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "uuid": { "type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$" }
+  }
+}

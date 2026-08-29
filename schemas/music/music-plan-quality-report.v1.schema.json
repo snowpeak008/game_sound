@@ -1,0 +1,214 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/music-plan-quality-report/v1.json",
+  "title": "MusicPlanQualityReport v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "report_id",
+    "music_design_plan_id",
+    "music_design_plan_sha256",
+    "generated_at",
+    "source",
+    "plan_checks",
+    "audio_checks",
+    "repair_recommendations",
+    "classification",
+    "quality_gate",
+    "boundaries"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "report_id": { "type": "string", "pattern": "^music-plan-quality-[a-f0-9]{16}$" },
+    "music_design_plan_id": { "type": "string", "pattern": "^music-design-[a-f0-9]{16}$" },
+    "music_design_plan_sha256": { "$ref": "#/$defs/sha256" },
+    "generated_at": { "type": "string", "minLength": 1 },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["audio_path", "audio_sha256", "analysis_mode"],
+      "properties": {
+        "audio_path": {
+          "anyOf": [
+            { "type": "string", "minLength": 1 },
+            { "type": "null" }
+          ]
+        },
+        "audio_sha256": {
+          "anyOf": [
+            { "$ref": "#/$defs/sha256" },
+            { "type": "null" }
+          ]
+        },
+        "analysis_mode": { "enum": ["plan_only", "assembled_audio"] }
+      }
+    },
+    "plan_checks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "section_count",
+        "track_count",
+        "intensity_range",
+        "tension_range",
+        "layer_family_count",
+        "motif_recurrence_count",
+        "sections_with_too_few_layers",
+        "passed"
+      ],
+      "properties": {
+        "section_count": { "type": "integer", "minimum": 0 },
+        "track_count": { "type": "integer", "minimum": 0 },
+        "intensity_range": { "type": "number", "minimum": 0, "maximum": 1 },
+        "tension_range": { "type": "number", "minimum": 0, "maximum": 1 },
+        "layer_family_count": { "type": "integer", "minimum": 0 },
+        "motif_recurrence_count": { "type": "integer", "minimum": 0 },
+        "sections_with_too_few_layers": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "passed": { "type": "boolean" }
+      }
+    },
+    "audio_checks": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "available",
+        "sample_rate_hz",
+        "channels",
+        "duration_seconds",
+        "peak",
+        "peak_dbfs",
+        "rms_dbfs",
+        "clipped_sample_count",
+        "max_near_silence_span_seconds",
+        "section_rms_range_db",
+        "planned_intensity_audio_correlation",
+        "section_metrics",
+        "passed"
+      ],
+      "properties": {
+        "available": { "type": "boolean" },
+        "sample_rate_hz": {
+          "anyOf": [
+            { "type": "integer", "minimum": 1 },
+            { "type": "null" }
+          ]
+        },
+        "channels": {
+          "anyOf": [
+            { "type": "integer", "minimum": 1 },
+            { "type": "null" }
+          ]
+        },
+        "duration_seconds": {
+          "anyOf": [
+            { "type": "number", "minimum": 0 },
+            { "type": "null" }
+          ]
+        },
+        "peak": {
+          "anyOf": [
+            { "type": "number", "minimum": 0 },
+            { "type": "null" }
+          ]
+        },
+        "peak_dbfs": {
+          "anyOf": [
+            { "type": "number" },
+            { "type": "null" }
+          ]
+        },
+        "rms_dbfs": {
+          "anyOf": [
+            { "type": "number" },
+            { "type": "null" }
+          ]
+        },
+        "clipped_sample_count": { "type": "integer", "minimum": 0 },
+        "max_near_silence_span_seconds": {
+          "anyOf": [
+            { "type": "number", "minimum": 0 },
+            { "type": "null" }
+          ]
+        },
+        "section_rms_range_db": {
+          "anyOf": [
+            { "type": "number", "minimum": 0 },
+            { "type": "null" }
+          ]
+        },
+        "planned_intensity_audio_correlation": {
+          "anyOf": [
+            { "type": "number", "minimum": -1, "maximum": 1 },
+            { "type": "null" }
+          ]
+        },
+        "section_metrics": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/sectionMetric" }
+        },
+        "passed": { "type": "boolean" }
+      }
+    },
+    "repair_recommendations": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/repairRecommendation" }
+    },
+    "classification": { "enum": ["plan_ready_for_generation", "needs_plan_revision", "audio_candidate_needs_regeneration", "audio_candidate_machine_pass_needs_listening"] },
+    "quality_gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["machine_passed", "human_listening_required", "can_claim_final_quality"],
+      "properties": {
+        "machine_passed": { "type": "boolean" },
+        "human_listening_required": { "const": true },
+        "can_claim_final_quality": { "const": false }
+      }
+    },
+    "boundaries": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["model_generation_not_run_by_this_tool", "network_required", "final_quality_claim", "sfx_scope_deferred", "ui_scope_deferred"],
+      "properties": {
+        "model_generation_not_run_by_this_tool": { "const": true },
+        "network_required": { "const": false },
+        "final_quality_claim": { "const": false },
+        "sfx_scope_deferred": { "const": true },
+        "ui_scope_deferred": { "const": true }
+      }
+    }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "sectionMetric": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["section_id", "planned_start_seconds", "planned_end_seconds", "planned_intensity", "planned_tension", "rms_dbfs", "peak_dbfs", "near_silence_seconds"],
+      "properties": {
+        "section_id": { "type": "string", "minLength": 1 },
+        "planned_start_seconds": { "type": "number", "minimum": 0 },
+        "planned_end_seconds": { "type": "number", "minimum": 0 },
+        "planned_intensity": { "type": "number", "minimum": 0, "maximum": 1 },
+        "planned_tension": { "type": "number", "minimum": 0, "maximum": 1 },
+        "rms_dbfs": { "type": "number" },
+        "peak_dbfs": { "type": "number" },
+        "near_silence_seconds": { "type": "number", "minimum": 0 }
+      }
+    },
+    "repairRecommendation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["repair_id", "reason", "start_seconds", "end_seconds", "recommended_task_type"],
+      "properties": {
+        "repair_id": { "type": "string", "pattern": "^repair-[a-z0-9_-]{1,80}$" },
+        "reason": { "type": "string", "minLength": 1, "maxLength": 240 },
+        "start_seconds": { "type": "number", "minimum": 0 },
+        "end_seconds": { "type": "number", "minimum": 0 },
+        "recommended_task_type": { "const": "repaint" }
+      }
+    }
+  }
+}

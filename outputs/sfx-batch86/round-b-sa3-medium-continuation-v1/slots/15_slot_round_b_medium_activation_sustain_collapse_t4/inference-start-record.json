@@ -1,0 +1,22 @@
+{
+  "attemptId": "attempt_round_b_medium_activation_sustain_collapse_t4",
+  "benchmarkRunId": "model_generated_sfx_round_b_continuation_batch86_v1",
+  "contract": "timbre_model_generated_sfx_inference_start_record_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_medium_post_trained",
+    "roundId": "round_b",
+    "taskId": "activation_sustain_collapse",
+    "trialIndex": 4
+  },
+  "outputDirectoryId": "output_round_b_medium_activation_sustain_collapse_t4",
+  "overwriteAllowed": false,
+  "persistedAtUtc": "2026-08-25T16:09:57.230Z",
+  "recordId": "inference_start_round_b_medium_activation_sustain_collapse",
+  "requestClosureSha256": "f4360dd9ea4ce773988a01ba6d99aa37da968017d50052c2441aa30c66347aaa",
+  "requestFingerprint": "a9b4f95c42d64c8b7c765cd20ab07a168621568ac6b77e42847b7a13b176b864",
+  "runtimeClosureSha256": "4ff514fc3cbc921927c8834313dbf30f9431b75dbe1fe0c7934913ae7d5f7815",
+  "scopeId": "game_magic_skill",
+  "seed": 211842412,
+  "state": "inference_started",
+  "writeOnce": true
+}

@@ -1,0 +1,278 @@
+{
+  "contract": "timbre_system_theme_vocabularies_v2",
+  "based_on": "timbre_system_theme_vocabularies_v1",
+  "review_status_contract": "timbre_system_theme_vocabulary_review_status_v3",
+  "policy": "approved_slot_catalog_required_profile_and_theme_dag_no_automatic_qualification",
+  "status": "stage0_one_a_grade_anchor_chip_retro_root_human_rejected_no_complete_theme",
+  "production_reachable": false,
+  "slot_catalog_binding": {
+    "catalog_id": "system_interaction_default_28",
+    "catalog_version": "1.0.0",
+    "catalog_path": "schemas/sfx/qualification/system-interaction-slot-catalog.v1.json",
+    "required_profile_id": "flagship_general_system_v1",
+    "required_profile_path": "schemas/sfx/qualification/system-interaction-required-profile.flagship-general.v1.json",
+    "approval_manifest_id": "system-interaction-standard-stage0-approval-2026-08-23"
+  },
+  "validated_action_library": {
+    "path": "schemas/sfx/qualification/system-interaction-validated-action-library.v1.json",
+    "ontology_policy_path": "schemas/sfx/qualification/system-interaction-action-ontology-policy.v1.json",
+    "ontology_record_schema_path": "schemas/sfx/system-interaction-action-ontology-record.v1.schema.json",
+    "ontology_hash_required_for_entry": true,
+    "validated_entry_count": 0,
+    "legacy_action_names_grant_authority": false
+  },
+  "event_slot_mappings": [
+    { "event_id": "credential_verified", "slot_id": "confirm_light", "mapping_status": "semantic_mapping_only_no_qualified_cell" },
+    { "event_id": "data_sync_completed", "slot_id": "complete", "mapping_status": "historical_anchor_human_revoked_for_commercial_reference" },
+    { "event_id": "item_docked", "slot_id": "drag_drop", "mapping_status": "a_grade_legacy_anchor" },
+    { "event_id": "service_link_established", "slot_id": "connect", "mapping_status": "human_rejected_wrong_causal_logic" },
+    { "event_id": "menu_item_selected", "slot_id": "select", "mapping_status": "new_theme_root_human_rejected_not_qualified" }
+  ],
+  "themes": [
+    {
+      "theme_id": "soft_resonant",
+      "display_name": "柔和共鸣",
+      "development_status": "paused_after_two_failed_architectures",
+      "supported_event_inventory": [],
+      "rejected_event_bindings": ["setting_applied", "quiet_message_received"],
+      "next_authorized_action": "reference_and_material_research_only"
+    },
+    {
+      "theme_id": "clean_digital",
+      "display_name": "清晰数字",
+      "development_status": "native_anchor_revoked_service_link_human_rejected",
+      "semantic_domain": ["数据同步", "数字连接", "凭据校验"],
+      "material_palette": ["低调制 FM 核心", "短数字凭据标记", "稳定校验尾部"],
+      "legacy_unvalidated_action_hypotheses": [
+        { "action": "data_register", "meaning": "数字状态被读取并登记" },
+        { "action": "checksum_settle", "meaning": "校验完成且结果稳定" },
+        { "action": "credential_mark", "meaning": "提交的凭据形成一次清楚、短促的数字标记" },
+        { "action": "authorization_seal", "meaning": "校验结果被稳定接受，受保护操作可以继续" }
+      ],
+      "envelope_family": "precise attack, legible medium body, clean non-piercing release",
+      "spatial_behavior": "narrow stereo precision, no scan across the listener",
+      "repetition_policy": "no harsh sideband dwell, no melody, maximum two data actions",
+      "pollution_boundaries": ["激光", "魔法", "警报", "高频刺痛", "连续扫描", "电子游戏技能"],
+      "historical_anchor_evidence": {
+        "event_id": "data_sync_completed",
+        "slot_id": "complete",
+        "wav_sha256": "9cd341d9cbb4a56a679c5fe7cef6749299b26e27fe272bfe9fac66f190f062a2",
+        "legacy_quality_tier": "exceptional",
+        "former_regraded_standard_grade": "A",
+        "former_decision_confidence": "high",
+        "current_disposition": "human_revoked_for_commercial_reference_2026_08_23",
+        "authorizes_future_expansion": false
+      },
+      "supported_event_inventory": [],
+      "unsupported_event_bindings": ["setting_applied"],
+      "retired_candidate_evidence": {
+        "event_id": "credential_verified",
+        "mapped_slot_id": "confirm_light",
+        "quality_tier": "marginal",
+        "reason": "same_anchor_content_with_pitch_or_emphasis_variation",
+        "authorizes_new_cell": false
+      },
+      "human_rejected_candidate_evidence": {
+        "event_id": "service_link_established",
+        "mapped_slot_id": "connect",
+        "candidate_wav_sha256": "2763ce24a1c2d42879d8e3846dff38a7226456211b4f8ad099e752d4b6849c71",
+        "human_rejection_receipt_sha256": "96b131ede71f46b1835df9d89bc90683a8e4cfadb310f447c79d61b834050547",
+        "quality_tier": "reject",
+        "reason": "later_content_has_no_causal_logic_and_commercial_quality_not_met",
+        "authorizes_new_cell": false,
+        "retry_authorized": false
+      },
+      "next_authorized_action": "reference_and_material_research_before_any_new_clean_digital_audio"
+    },
+    {
+      "theme_id": "dry_tactile",
+      "display_name": "干爽触感",
+      "development_status": "a_grade_native_anchor_retained_theme_incomplete",
+      "semantic_domain": ["控件闩锁", "对象停靠", "物理承诺"],
+      "material_palette": ["阻尼聚合物触点", "短质量体共振", "单次轻闩锁"],
+      "legacy_unvalidated_action_hypotheses": [
+        { "action": "muted_contact", "meaning": "对象已经接触目标位置" },
+        { "action": "latch_commit", "meaning": "对象被约束并完成放置" },
+        { "action": "control_press", "meaning": "控件表面被按下并产生短促阻尼形变" },
+        { "action": "detent_engage", "meaning": "内部卡点越过中心并保持在开启位置" }
+      ],
+      "envelope_family": "dry transient, short low-mid body, rapidly damped closure",
+      "spatial_behavior": "close and centered with tiny physical asymmetry",
+      "repetition_policy": "no loose debris, no bounce chain, no ringing metal",
+      "pollution_boundaries": ["翅膀", "陶瓷", "抽屉摩擦", "枪械", "散落物", "鼓点节奏", "电子杂音"],
+      "native_anchor_evidence": {
+        "event_id": "item_docked",
+        "slot_id": "drag_drop",
+        "wav_sha256": "cf780365b3b37917165556fb9eb75367b261a0202fcf609de053e3917cada44b",
+        "legacy_quality_tier": "solid",
+        "regraded_standard_grade": "A",
+        "decision_confidence": "high"
+      },
+      "supported_event_inventory": ["item_docked"],
+      "unsupported_event_bindings": ["setting_applied"],
+      "retired_candidate_evidence": {
+        "event_id": "toggle_engaged",
+        "mapped_slot_id": "toggle_on",
+        "quality_tier": "reject",
+        "reason": "synthetic_noise_and_disconnected_detent_failed_causal_logic",
+        "authorizes_new_cell": false
+      },
+      "next_authorized_action": "intake_licensed_or_self_recorded_contact_source_and_research_product_action_then_write_ontology_record"
+    },
+    {
+      "theme_id": "chip_retro",
+      "display_name": "芯片复古",
+      "development_status": "root_anchor_human_rejected",
+      "rejected_root_design_hypothesis": {
+        "semantic_domain": ["菜单选择", "列表导航", "低干扰状态反馈"],
+        "material_palette": ["有限谐波脉冲通道", "四位量化增益包络", "离散占空比状态"],
+        "unvalidated_action_hypotheses": [
+          { "action": "selection_cell_claim", "meaning": "光标脉冲进入并占据一个选中单元，尚未执行该条目" }
+        ],
+        "envelope_family": "sub-170ms quantized one-shot with one onset and no decorative tail",
+        "spatial_behavior": "strict center mono identity, no stereo travel or room tail",
+        "intended_repetition_policy": "frequent navigation with no reward melody, second acknowledgement, or high-band dwell",
+        "human_repetition_safety_established": false,
+        "pollution_boundaries": ["任务完成", "奖励", "射击", "硬币", "警告", "第二次确认", "装饰尾音", "刺耳蜂鸣"]
+      },
+      "root_anchor_brief": {
+        "event_id": "menu_item_selected",
+        "slot_id": "select",
+        "brief_sha256": "f128db5491d2610718673e03a5315ec0b3b8cda90ae3dda806919cb1f10d200f",
+        "reference_policy": "new_root_no_audio_anchor_no_rejected_reference",
+        "current_disposition": "human_rejected_with_candidate"
+      },
+      "root_anchor_candidate_evidence": {
+        "event_id": "menu_item_selected",
+        "slot_id": "select",
+        "score_sha256": "a9b07f8608cd8afdb7160a72c9a88506c50b2b4e15486c96fa7429c5d839f4ff",
+        "wav_sha256": "913c9ce040394016324faee6f1e9a8230ea63d3c853a7dc085b35501cc7e00dd",
+        "preflight_receipt_sha256": "e9e4c4ad9b43bdc6b5a423783fd154434d20ea7fea35499058297a083fd4f7f3",
+        "package_sha256": "f526359ec35f3a6d7a9fd4177a24558dcc7f4d24801df7ed07bd198c04d98ee5",
+        "reference_audio_included": false,
+        "production_reachable": false,
+        "human_review": {
+          "response_sha256": "7656171346d0ac157f4ae05c358f655a7fcee32dc94f45b7e8730fef2ca482ba",
+          "event_clarity": false,
+          "causal_coherence": true,
+          "theme_identity_clear": false,
+          "comfort": false,
+          "repetition_suitable": false,
+          "production_usable": false,
+          "quality_tier": "reject",
+          "decision_confidence": "high",
+          "notes": "质量非常差的一声电子音，",
+          "authorizes_native_anchor": false,
+          "authorizes_supported_event": false,
+          "retry_authorized": false
+        }
+      },
+      "supported_event_inventory": [],
+      "next_authorized_action": "reference_product_grammar_and_material_research_before_any_new_chip_retro_audio"
+    },
+    {
+      "theme_id": "polymer_dimple",
+      "display_name": "聚合物陷扣",
+      "development_status": "batch72_root_comparison_pending_human_review",
+      "unvalidated_root_design_hypothesis": {
+        "semantic_domain": ["菜单选择", "列表导航", "低干扰状态反馈"],
+        "material_palette": ["双稳态聚合物薄膜", "高阻尼弯曲模态"],
+        "action": "膜面越过微型势垒后在同一状态中阻尼落稳",
+        "human_repetition_safety_established": false,
+        "pollution_boundaries": ["按钮执行", "气泡", "吸盘", "低频闷鼓", "第二次确认"]
+      },
+      "root_anchor_brief": {
+        "event_id": "menu_item_selected",
+        "slot_id": "select",
+        "brief_sha256": "aa036849685e410f91e958e139b177bc0c2cf2d1f29f85376a7d6232bfa3d4a9",
+        "reference_policy": "new_root_no_audio_anchor_no_rejected_reference",
+        "current_disposition": "pending_strict_human_review"
+      },
+      "root_anchor_candidate_evidence": {
+        "engine_source_sha256": "a1206b9535e4a377c1be7b84dce5fe9121ea6faf38943e8c7e6040886bd57bcd",
+        "score_sha256": "205f54f0c1207b81928867386a7df6dddaf54e8049551e1636139e2ae956ae0d",
+        "wav_sha256": "8e8ab1e1d30be958f9ff14e506985246009f5a18773b144b90d1aacf92b7c5ec",
+        "preflight_receipt_sha256": "1d914ad15d391a03903e9f37fd5319ad6b5a81a49f9bf9c9ba20406144e2abfa",
+        "package_sha256": "5a495163360f6dee87eab5d4cdbe35af2c238a6381970adb0092b1478172b16e",
+        "comparison_package_sha256": "2ef5e9ab902af0a668852af9e8ae90612ba593869ae766f8741c9430d3ebdbde",
+        "machine_preflight_passed": true,
+        "human_review_pending": true,
+        "production_reachable": false
+      },
+      "supported_event_inventory": [],
+      "next_authorized_action": "complete_batch72_strict_comparison_human_review_only"
+    },
+    {
+      "theme_id": "porcelain_point",
+      "display_name": "瓷点轻触",
+      "development_status": "batch72_root_comparison_pending_human_review",
+      "unvalidated_root_design_hypothesis": {
+        "semantic_domain": ["菜单选择", "列表导航", "精致低干扰反馈"],
+        "material_palette": ["带限点接触", "高阻尼瓷片非整数模态"],
+        "action": "触点把能量连续传入同一瓷片并短促衰减",
+        "human_repetition_safety_established": false,
+        "pollution_boundaries": ["铃铛", "消息通知", "玻璃杯", "硬币", "长高频振铃"]
+      },
+      "root_anchor_brief": {
+        "event_id": "menu_item_selected",
+        "slot_id": "select",
+        "brief_sha256": "64b8a3ae92da6ed8480e9921546e2e8e96c56960c8d81fb6a4a1595ad6003d6b",
+        "reference_policy": "new_root_no_audio_anchor_no_rejected_reference",
+        "current_disposition": "pending_strict_human_review"
+      },
+      "root_anchor_candidate_evidence": {
+        "engine_source_sha256": "efc4e41dc36eabf46e540fc62672d6f09e5a05847a2443e15f43aa22bdf5a7dd",
+        "score_sha256": "c4dd8c2cbcfe823b7f3b94877d21f9a93d858e5163e8a4654639dd46ee6d9e8e",
+        "wav_sha256": "86ab13e433ff14e48e6e1312ce9f2361feec344af928bf9a9d8890a9e87ddbff",
+        "preflight_receipt_sha256": "e083a99389bfdf795a9e0a6f5fa91bb8535a68f9309be854253921915bf538a0",
+        "package_sha256": "476022b2e3456f6c3b2f9276069bbd9405fee773c48d0ee6ce49bfc766a9d9f4",
+        "comparison_package_sha256": "2ef5e9ab902af0a668852af9e8ae90612ba593869ae766f8741c9430d3ebdbde",
+        "machine_preflight_passed": true,
+        "human_review_pending": true,
+        "production_reachable": false
+      },
+      "supported_event_inventory": [],
+      "next_authorized_action": "complete_batch72_strict_comparison_human_review_only"
+    },
+    {
+      "theme_id": "raster_logic",
+      "display_name": "栅格逻辑",
+      "development_status": "batch72_root_comparison_pending_human_review",
+      "unvalidated_root_design_hypothesis": {
+        "semantic_domain": ["菜单选择", "栅格导航", "离散逻辑状态反馈"],
+        "material_palette": ["Gray-code 地址边沿", "开关电容锁存耗散"],
+        "action": "地址写入连续转入同一电路状态的锁存耗散",
+        "human_repetition_safety_established": false,
+        "pollution_boundaries": ["普通电子哔声", "激光", "游戏硬币", "射击", "数据 chatter"]
+      },
+      "root_anchor_brief": {
+        "event_id": "menu_item_selected",
+        "slot_id": "select",
+        "brief_sha256": "c3882b108fbcf7361ea639f54c77b4bc0bdc11c62654b549879736fbb9c2cf28",
+        "reference_policy": "new_root_no_audio_anchor_no_rejected_reference",
+        "current_disposition": "pending_strict_human_review"
+      },
+      "root_anchor_candidate_evidence": {
+        "engine_source_sha256": "57f748346f2219c23feaf2e88bf6f1983850bae4ae7799bc6e50131ca4639e71",
+        "score_sha256": "c10e0a2a8def6a9c9c249f500a5b384491b990c2145f67d26b55f90d0e3b316d",
+        "wav_sha256": "4bb041aa48d292d043a0eba8afefa53d2b9909d743df3adc2c7d6b4b4a9b735f",
+        "preflight_receipt_sha256": "5d8cc57d725ef709b07a0c8c6f66613220ac8a6abd625c78a6f6c777bdefbe2a",
+        "package_sha256": "5cf1d27962153f8c101eef1342adc0889491665c8ba683fbccb52746c623c932",
+        "comparison_package_sha256": "2ef5e9ab902af0a668852af9e8ae90612ba593869ae766f8741c9430d3ebdbde",
+        "machine_preflight_passed": true,
+        "human_review_pending": true,
+        "production_reachable": false
+      },
+      "supported_event_inventory": [],
+      "next_authorized_action": "complete_batch72_strict_comparison_human_review_only"
+    },
+    {
+      "theme_id": "warm_analog",
+      "display_name": "温暖模拟",
+      "development_status": "paused_after_two_failed_architectures",
+      "supported_event_inventory": [],
+      "rejected_event_bindings": ["setting_applied", "session_ready"],
+      "next_authorized_action": "reference_and_event_vocabulary_research_only"
+    }
+  ]
+}

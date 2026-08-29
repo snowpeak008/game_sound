@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/model-generated-sfx-review-outer-package.v1.schema.json",
+  "title": "Model-generated SFX Outer Review Package V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "outerPackageId",
+    "reviewSessionId",
+    "benchmarkManifestSha256",
+    "publicEnvelopeCanonicalSha256",
+    "sealedControlCanonicalSha256",
+    "sealedControlRawCommitmentSha256",
+    "reviewSessionNonceSha256",
+    "itemCount",
+    "pairCount",
+    "productionReachable",
+    "productionReady"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_model_generated_sfx_review_outer_package_v1" },
+    "outerPackageId": { "$ref": "#/$defs/token" },
+    "reviewSessionId": { "$ref": "#/$defs/token" },
+    "benchmarkManifestSha256": { "$ref": "#/$defs/sha256" },
+    "publicEnvelopeCanonicalSha256": { "$ref": "#/$defs/sha256" },
+    "sealedControlCanonicalSha256": { "$ref": "#/$defs/sha256" },
+    "sealedControlRawCommitmentSha256": { "$ref": "#/$defs/sha256" },
+    "reviewSessionNonceSha256": { "$ref": "#/$defs/sha256" },
+    "itemCount": { "type": "integer", "minimum": 1, "maximum": 48 },
+    "pairCount": { "type": "integer", "minimum": 0, "maximum": 24 },
+    "productionReachable": { "const": false },
+    "productionReady": { "const": false }
+  },
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{2,95}$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+  }
+}

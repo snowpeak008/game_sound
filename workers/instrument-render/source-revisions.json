@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "libraries": [
+    {
+      "library_name": "VSCO2 Community Edition",
+      "source": "https://github.com/sgossner/VSCO-2-CE",
+      "branch": "SFZ",
+      "commit": "6dd651d55dde97fd4028699be9d4481f26917891",
+      "license_file": "vendor/VSCO-2-CE/LICENSE",
+      "selection": "root SFZ patches plus Violin Section susVib/Pizz, F Horn sus, Clarinet susLong, Organ Quiet, and Timpani sample directories"
+    },
+    {
+      "library_name": "VCSL",
+      "source": "https://github.com/sgossner/VCSL",
+      "branch": "sfz",
+      "commit": "dfcf4a4918771eee884b96ad4493de82ef84daf6",
+      "license_source_branch": "master",
+      "license_source_commit": "c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e",
+      "license_file": "vendor/VCSL/LICENSE",
+      "selection": "Concert Harp, Marimba, Glockenspiel, Vibraphone soft mallets, Timpani hit, Modern Snare 1, and Suspended Cymbal 1 closures"
+    },
+    {
+      "library_name": "Sonatina Symphonic Orchestra",
+      "source": "https://github.com/peastman/sso",
+      "branch": "master",
+      "commit": "b5b5542364c6cb5a23a9e6d0a79deb7c46404ee4",
+      "license_file": "vendor/SSO-Choir/LICENSE",
+      "selection": "Mixed Chorus performance patch, include file, and looped Chorus samples only"
+    },
+    {
+      "library_name": "Greg Sullivan E-Pianos",
+      "source": "https://github.com/sfzinstruments/GregSullivan.E-Pianos",
+      "branch": "master",
+      "commit": "8c3e581acda3594b553948ff0222d4f84a698376",
+      "license_file": "vendor/GregSullivan-E-Pianos/LICENSE",
+      "selection": "small complete upstream pack; CP80 is the only activated mapping"
+    },
+    {
+      "library_name": "Salamander Grand Piano",
+      "source": "https://github.com/sfzinstruments/SalamanderGrandPiano",
+      "commit": "3382bf9496bba2486f5ab0de55a264d1dfc38404",
+      "license_file": "../../spike/instrument-track-v2/vendor/SalamanderGrandPiano/LICENSE",
+      "selection": "existing Timbre subset; not downloaded again"
+    }
+  ]
+}

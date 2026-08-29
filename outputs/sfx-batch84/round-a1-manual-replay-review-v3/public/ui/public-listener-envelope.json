@@ -1,0 +1,227 @@
+{
+  "authority": {
+    "generationAuthorized": false,
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false,
+    "trainingAuthorized": false
+  },
+  "benchmarkManifestSha256": "9d5a4a7647e2644626bbbbc88f850121a1e69a830c5b80967b91135de839e606",
+  "contract": "timbre_model_generated_sfx_review_public_envelope_v3",
+  "humanReviewComplete": false,
+  "items": [
+    {
+      "audioDurationMs": 220,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "ui_select_porcelain_v1",
+      "blindItemId": "blind_ui_01",
+      "order": 1,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "e2b750defcf5eaec734c165472c149b9aa5681877ad2e85be413ac0998121997",
+      "successCriteria": [
+        "One light contact is heard as one object.",
+        "The selected state reads as immediately settled.",
+        "The porcelain identity remains clear without a bell-like ring.",
+        "Eight repeats remain comfortable and non-interrupting."
+      ],
+      "targetMaterialIds": [
+        "glazed_porcelain",
+        "internal_felt_damping"
+      ],
+      "taskId": "select"
+    },
+    {
+      "audioDurationMs": 220,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "ui_select_porcelain_v1",
+      "blindItemId": "blind_ui_02",
+      "order": 2,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "b8c235673ae7c1ba0e5e1a4d1882713991aed419c2ae03da216afa7bbfe40943",
+      "successCriteria": [
+        "One light contact is heard as one object.",
+        "The selected state reads as immediately settled.",
+        "The porcelain identity remains clear without a bell-like ring.",
+        "Eight repeats remain comfortable and non-interrupting."
+      ],
+      "targetMaterialIds": [
+        "glazed_porcelain",
+        "internal_felt_damping"
+      ],
+      "taskId": "select"
+    },
+    {
+      "audioDurationMs": 480,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "ui_dismiss_porcelain_v1",
+      "blindItemId": "blind_ui_03",
+      "order": 3,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "3cb368b148d9235107bfb03af3c41c57d0f664af97e00a1117d6bf7b5db31eb1",
+      "successCriteria": [
+        "A temporary element audibly leaves or closes.",
+        "The loss of presence is continuous rather than a second hit.",
+        "The final boundary is soft but clearly terminal.",
+        "It is not heard as delete, logout, confirmation, or application exit."
+      ],
+      "targetMaterialIds": [
+        "glazed_porcelain",
+        "internal_felt_damping"
+      ],
+      "taskId": "dismiss"
+    },
+    {
+      "audioDurationMs": 480,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "ui_dismiss_porcelain_v1",
+      "blindItemId": "blind_ui_04",
+      "order": 4,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "93bb055228e6aec9225379d8be8af39d98ca9737baec67e2969d6c19a69f832d",
+      "successCriteria": [
+        "A temporary element audibly leaves or closes.",
+        "The loss of presence is continuous rather than a second hit.",
+        "The final boundary is soft but clearly terminal.",
+        "It is not heard as delete, logout, confirmation, or application exit."
+      ],
+      "targetMaterialIds": [
+        "glazed_porcelain",
+        "internal_felt_damping"
+      ],
+      "taskId": "dismiss"
+    },
+    {
+      "audioDurationMs": 320,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "ui_confirm_light_porcelain_v1",
+      "blindItemId": "blind_ui_05",
+      "order": 5,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "6542a213d733e25336d481c9accdfe5a4d94dbf34968bec3b3b32b96233f0eb8",
+      "successCriteria": [
+        "Lightweight acceptance is immediately readable.",
+        "The settle is firmer than select without becoming heavy.",
+        "The same porcelain product identity remains audible.",
+        "It does not imply save, action commit, completion, or reward."
+      ],
+      "targetMaterialIds": [
+        "glazed_porcelain",
+        "internal_felt_damping"
+      ],
+      "taskId": "confirm"
+    },
+    {
+      "audioDurationMs": 320,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "ui_confirm_light_porcelain_v1",
+      "blindItemId": "blind_ui_06",
+      "order": 6,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "3d9ddeff9daf1f058bd83d03a4c7d9ff94cf02a24798c35c8b6c46c3c12b4786",
+      "successCriteria": [
+        "Lightweight acceptance is immediately readable.",
+        "The settle is firmer than select without becoming heavy.",
+        "The same porcelain product identity remains audible.",
+        "It does not imply save, action commit, completion, or reward."
+      ],
+      "targetMaterialIds": [
+        "glazed_porcelain",
+        "internal_felt_damping"
+      ],
+      "taskId": "confirm"
+    },
+    {
+      "audioDurationMs": 520,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "ui_error_porcelain_v1",
+      "blindItemId": "blind_ui_07",
+      "order": 7,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "0bc9a34f15fadc1ecf4c3e6c032bc479920eeddf201d06101e3edbd92ecea4f5",
+      "successCriteria": [
+        "An error and failed normal settling are audible.",
+        "Exactly one porcelain mechanism remains identifiable.",
+        "The cue does not communicate refusal, denial, or blocking.",
+        "The ending is short, stable, and repeatable without reward tonality."
+      ],
+      "targetMaterialIds": [
+        "glazed_porcelain",
+        "internal_felt_damping"
+      ],
+      "taskId": "error"
+    },
+    {
+      "audioDurationMs": 520,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "ui_error_porcelain_v1",
+      "blindItemId": "blind_ui_08",
+      "order": 8,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "b25a969aba13b771fae1811add214d00a7a63d8c23011eb49cfa7f3eed0b9b89",
+      "successCriteria": [
+        "An error and failed normal settling are audible.",
+        "Exactly one porcelain mechanism remains identifiable.",
+        "The cue does not communicate refusal, denial, or blocking.",
+        "The ending is short, stable, and repeatable without reward tonality."
+      ],
+      "targetMaterialIds": [
+        "glazed_porcelain",
+        "internal_felt_damping"
+      ],
+      "taskId": "error"
+    }
+  ],
+  "orderPlanCommitmentSha256": "ddb71c5d771fb97fd48585d03fe1a823bb5f16a57a21807fb873fb8b2897dba5",
+  "pairs": [],
+  "publicEnvelopeId": "public_a1_ui_batch84_manual_replay_v3",
+  "reviewSessionId": "review_a1_ui_batch84_manual_replay_v3",
+  "scopeId": "ui_system_interaction"
+}

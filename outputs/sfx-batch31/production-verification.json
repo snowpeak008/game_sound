@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0.0",
+  "status": "passed",
+  "item_count": 3,
+  "items": [
+    {
+      "event_id": "toggle_on",
+      "style_id": "neutral_clear--balanced",
+      "audio_sha256": "8ee8be902aeadb7ef9cd85741907dbd2f9120f3b3f6a8b674034555b7af10d6e",
+      "byte_exact_to_reviewed_candidate": true
+    },
+    {
+      "event_id": "toggle_off",
+      "style_id": "neutral_clear--balanced",
+      "audio_sha256": "1537ae91c5a2295a0cb4f885e70a6e37d247d3081804d5d9673b2e598698c6e4",
+      "byte_exact_to_reviewed_candidate": true
+    },
+    {
+      "event_id": "panel_open",
+      "style_id": "neutral_clear--balanced",
+      "audio_sha256": "bdf8dfec326010434d2406d7e73d5ec165d76f5b5d0728c0aa6973a274f95a32",
+      "byte_exact_to_reviewed_candidate": true
+    }
+  ],
+  "byte_stable": true,
+  "reviewed_candidate_exact": true,
+  "unlisted_cells_qualified": false,
+  "machine_scores_can_promote": false
+}

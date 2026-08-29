@@ -1,0 +1,411 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-12T08:21:20+08:00",
+  "policy": "This is a technical intake decision, not legal advice. Proprietary commercial distribution requires every lane to be approved or not_applicable; blocked and rejected candidates cannot enter the ready registry.",
+  "model_bytes_downloaded": 0,
+  "candidates": [
+    {
+      "candidate_id": "llama-cpp-b9963",
+      "capability": "planner-runtime",
+      "artifact": "ggml-org/llama.cpp",
+      "version": "b9963",
+      "revision": "3e706dd55f56f59126c053c3db9cfc219a0a7074",
+      "source": "https://github.com/ggml-org/llama.cpp/releases/tag/b9963",
+      "gated": false,
+      "download_authorized": true,
+      "lanes": {
+        "code": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "MIT",
+          "rationale": "The official repository grants use, modification, distribution, sublicensing and sale subject to preservation of the notice.",
+          "evidence_sources": ["https://github.com/ggml-org/llama.cpp/blob/master/LICENSE"]
+        },
+        "weights": {
+          "status": "not_applicable",
+          "commercial_use": "not_applicable",
+          "license_expression": "LicenseRef-NotApplicable",
+          "rationale": "This row evaluates the inference runtime only; model weights are evaluated separately.",
+          "evidence_sources": ["https://github.com/ggml-org/llama.cpp"]
+        },
+        "voices": {
+          "status": "not_applicable",
+          "commercial_use": "not_applicable",
+          "license_expression": "LicenseRef-NotApplicable",
+          "rationale": "A text planner runtime contains no voice assets.",
+          "evidence_sources": ["https://github.com/ggml-org/llama.cpp"]
+        },
+        "dependencies": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "MIT AND LicenseRef-Windows-System-Libraries",
+          "rationale": "The approved source build is static, disables RPC/server/downloader/GPU/OpenMP and imports only KERNEL32 and ADVAPI32.",
+          "evidence_sources": ["https://github.com/ggml-org/llama.cpp/tree/b9963"]
+        },
+        "outputs": {
+          "status": "not_applicable",
+          "commercial_use": "not_applicable",
+          "license_expression": "LicenseRef-NotApplicable",
+          "rationale": "Output rights follow the selected planner model and user input, not the runtime implementation.",
+          "evidence_sources": ["https://github.com/ggml-org/llama.cpp"]
+        }
+      },
+      "decision": "approved_for_spike",
+      "blockers": [],
+      "next_task": "P0-015"
+    },
+    {
+      "candidate_id": "qwen3-4b-instruct-2507-q4-k-m",
+      "capability": "planner-model",
+      "artifact": "Qwen/Qwen3-4B-Instruct-2507:self-converted-Q4_K_M",
+      "version": "Qwen3-4B-Instruct-2507-Q4_K_M",
+      "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554",
+      "gated": false,
+      "download_authorized": true,
+      "lanes": {
+        "code": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "Apache-2.0",
+          "rationale": "The official Qwen3 repository states that all open-weight models use Apache-2.0.",
+          "evidence_sources": ["https://github.com/QwenLM/Qwen3", "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/LICENSE"]
+        },
+        "weights": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "Apache-2.0",
+          "rationale": "The official non-gated Instruct-2507 repository declares Apache-2.0; P0-015 pinned and hashed all source files before locally converting Q4_K_M.",
+          "evidence_sources": ["https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507", "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/tree/cdbee75f17c01a7cc42f958dc650907174af0554"]
+        },
+        "voices": {
+          "status": "not_applicable",
+          "commercial_use": "not_applicable",
+          "license_expression": "LicenseRef-NotApplicable",
+          "rationale": "The planner model contains no voice preset assets.",
+          "evidence_sources": ["https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507"]
+        },
+        "dependencies": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "MIT",
+          "rationale": "P0-014 approved the exact b9963 core-only source build; P0-015 used a custom static runner with no server/RPC/downloader and only KERNEL32/ADVAPI32 imports.",
+          "evidence_sources": ["https://github.com/ggml-org/llama.cpp/tree/b9963"]
+        },
+        "outputs": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "LicenseRef-No-Model-Output-Restriction",
+          "rationale": "The artifact license adds no output-specific restriction; generated briefs remain subject to user-input and content policy checks.",
+          "evidence_sources": ["https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/LICENSE"]
+        }
+      },
+      "decision": "approved_for_spike",
+      "blockers": [],
+      "next_task": "P0-026"
+    },
+    {
+      "candidate_id": "kokoro-82m-v1-en",
+      "capability": "tts-en",
+      "artifact": "hexgrad/Kokoro-82M",
+      "version": "v1.0",
+      "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "source": "https://huggingface.co/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "gated": false,
+      "manual_gate": "MG-003",
+      "download_authorized": true,
+      "lanes": {
+        "code": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "Apache-2.0",
+          "rationale": "The official Kokoro inference package and repository declare Apache-2.0.",
+          "evidence_sources": ["https://github.com/hexgrad/kokoro", "https://pypi.org/project/kokoro/"]
+        },
+        "weights": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "Apache-2.0",
+          "rationale": "The official model repository declares Apache-2.0 for the model artifacts.",
+          "evidence_sources": ["https://huggingface.co/hexgrad/Kokoro-82M"]
+        },
+        "voices": {
+          "status": "blocked",
+          "commercial_use": "conditional",
+          "license_expression": "LicenseRef-Apache-2.0-Repository-Declaration",
+          "rationale": "P0-016 fixed IDs and SHA-256 for all 20 American-English candidates. The repository-level data claim does not map source/consent evidence to each preset, so all remain non-publishable pending identity-risk review and MG-003.",
+          "evidence_sources": ["https://huggingface.co/hexgrad/Kokoro-82M/tree/main/voices", "https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md"]
+        },
+        "dependencies": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "LicenseRef-P0-018-Audited-Dependency-Set",
+          "rationale": "P0-018 runs an ONNX/Misaki-en subset with fallback=None, a pinned local spaCy model and fixed dependencies. The runtime contains no eSpeak, phonemizer, GPL/AGPL, Torch, Transformers or Hugging Face Hub; num2words is the disclosed replaceable LGPL-2.1-only component.",
+          "evidence_sources": ["https://github.com/hexgrad/misaki", "https://github.com/espeak-ng/espeak-ng"]
+        },
+        "outputs": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "LicenseRef-No-Model-Output-Restriction",
+          "rationale": "The model license adds no output-specific restriction; dialogue still requires text, identity, performance and project-rights review.",
+          "evidence_sources": ["https://huggingface.co/hexgrad/Kokoro-82M"]
+        }
+      },
+      "decision": "blocked",
+      "blockers": ["Per-preset source/consent, identity-risk and MG-003 reviews are required before publication."],
+      "next_task": "P0-021"
+    },
+    {
+      "candidate_id": "kokoro-82m-v1.1-zh",
+      "capability": "tts-zh",
+      "artifact": "hexgrad/Kokoro-82M-v1.1-zh",
+      "version": "v1.1-zh",
+      "revision": "01e7505bd6a7a2ac4975463114c3a7650a9f7218",
+      "source": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh/tree/01e7505bd6a7a2ac4975463114c3a7650a9f7218",
+      "gated": false,
+      "manual_gate": "MG-003",
+      "download_authorized": true,
+      "lanes": {
+        "code": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "Apache-2.0",
+          "rationale": "The Kokoro and Misaki repositories declare Apache-2.0.",
+          "evidence_sources": ["https://github.com/hexgrad/kokoro", "https://github.com/hexgrad/misaki"]
+        },
+        "weights": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "Apache-2.0",
+          "rationale": "The official v1.1-zh repository declares Apache-2.0 and publishes the full model SHA-256.",
+          "evidence_sources": ["https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh"]
+        },
+        "voices": {
+          "status": "blocked",
+          "commercial_use": "conditional",
+          "license_expression": "LicenseRef-Apache-2.0-Repository-Declaration",
+          "rationale": "P0-016 fixed IDs and SHA-256 for all 100 Chinese candidates. The LongMaoData repository-level grant is not a per-preset source/consent mapping, so all remain non-publishable pending identity-risk review and MG-003.",
+          "evidence_sources": ["https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh"]
+        },
+        "dependencies": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "LicenseRef-P0-017-Permissive-Dependency-Set",
+          "rationale": "P0-017 exports the model in a preparation-only environment, then runs an ONNX/Misaki-zh subset with fixed permissive dependencies. Runtime and source scans contain no Torch, Transformers, Hugging Face downloader, phonemizer or eSpeak path; English spans fail with TTS_MIXED_ENGLISH_BLOCKED.",
+          "evidence_sources": ["https://github.com/hexgrad/misaki"]
+        },
+        "outputs": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "LicenseRef-No-Model-Output-Restriction",
+          "rationale": "The artifact license adds no output-specific restriction; dialogue still needs identity, content and project-rights review.",
+          "evidence_sources": ["https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh"]
+        }
+      },
+      "decision": "blocked",
+      "blockers": ["Per-preset source/consent, identity-risk and MG-003 reviews are required before publication."],
+      "next_task": "P0-021"
+    },
+    {
+      "candidate_id": "ace-step-1.5",
+      "capability": "music",
+      "artifact": "ACE-Step/Ace-Step1.5",
+      "version": "1.5",
+      "revision": "19671f406d603126926c1b7e2adc169acbcade22",
+      "source": "https://huggingface.co/ACE-Step/Ace-Step1.5/tree/19671f406d603126926c1b7e2adc169acbcade22",
+      "gated": false,
+      "download_authorized": false,
+      "lanes": {
+        "code": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "MIT",
+          "rationale": "The official ACE-Step 1.5 code repository is MIT licensed.",
+          "evidence_sources": ["https://github.com/ace-step/ACE-Step-1.5/blob/main/LICENSE"]
+        },
+        "weights": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "MIT",
+          "rationale": "The official model repository declares MIT for the released checkpoint.",
+          "evidence_sources": ["https://huggingface.co/ACE-Step/Ace-Step1.5"]
+        },
+        "voices": {
+          "status": "not_applicable",
+          "commercial_use": "not_applicable",
+          "license_expression": "LicenseRef-NotApplicable",
+          "rationale": "The selected use is instrumental BGM and does not install a voice preset pack.",
+          "evidence_sources": ["https://huggingface.co/ACE-Step/Ace-Step1.5"]
+        },
+        "dependencies": {
+          "status": "blocked",
+          "commercial_use": "conditional",
+          "license_expression": "LicenseRef-Pending-P0-020-Dependency-Closure",
+          "rationale": "The exact Python, CUDA and model-component dependency set is large and must be frozen and audited before installation.",
+          "evidence_sources": ["https://github.com/ace-step/ACE-Step-1.5"]
+        },
+        "outputs": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "LicenseRef-No-Model-Output-Restriction",
+          "rationale": "The released artifact license adds no output-specific restriction; similarity, prompt and third-party content checks remain release policy requirements.",
+          "evidence_sources": ["https://github.com/ace-step/ACE-Step-1.5/blob/main/LICENSE"]
+        }
+      },
+      "decision": "blocked",
+      "blockers": ["P0-020 must close the full dependency set, checkpoint hashes, output-risk policy and 8 GB VRAM benchmark."],
+      "next_task": "P0-020"
+    },
+    {
+      "candidate_id": "internal-dsp-sfx-baseline",
+      "capability": "sfx",
+      "artifact": "Music and Sound internal DSP plus FFmpeg",
+      "version": "phase0-v1",
+      "revision": "3ce593f58c344c1ed9721323fdd5519acc615fdc",
+      "source": "https://ffmpeg.org/legal.html",
+      "gated": false,
+      "download_authorized": false,
+      "lanes": {
+        "code": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "LicenseRef-Proprietary AND LGPL-3.0-or-later",
+          "rationale": "P0-019 generated ten deterministic four-layer editable candidates with product DSP code; the audited FFmpeg build is LGPL shared with GPL and nonfree components disabled.",
+          "evidence_sources": ["https://ffmpeg.org/legal.html"]
+        },
+        "weights": {
+          "status": "not_applicable",
+          "commercial_use": "not_applicable",
+          "license_expression": "LicenseRef-NotApplicable",
+          "rationale": "Procedural DSP synthesis uses no model weights.",
+          "evidence_sources": ["https://ffmpeg.org/ffmpeg-filters.html"]
+        },
+        "voices": {
+          "status": "not_applicable",
+          "commercial_use": "not_applicable",
+          "license_expression": "LicenseRef-NotApplicable",
+          "rationale": "Procedural game sound effects use no voice preset assets.",
+          "evidence_sources": ["https://ffmpeg.org/ffmpeg-filters.html"]
+        },
+        "dependencies": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "LGPL-3.0-or-later",
+          "rationale": "P0-008 verified the shared LGPL build, seven DLLs, build configuration and notice requirements.",
+          "evidence_sources": ["https://ffmpeg.org/legal.html"]
+        },
+        "outputs": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "LicenseRef-Project-Output-Policy",
+          "rationale": "Procedural output from product-authored algorithms is publishable when any imported source asset separately passes rights closure.",
+          "evidence_sources": ["https://ffmpeg.org/legal.html"]
+        }
+      },
+      "decision": "approved_for_spike",
+      "blockers": [],
+      "next_task": "P0-026"
+    },
+    {
+      "candidate_id": "stable-audio-open-1.0",
+      "capability": "sfx",
+      "artifact": "stabilityai/stable-audio-open-1.0",
+      "version": "1.0",
+      "revision": "f21265c1e2710b3bd2386596943f0007f55f802e",
+      "source": "https://huggingface.co/stabilityai/stable-audio-open-1.0/tree/f21265c1e2710b3bd2386596943f0007f55f802e",
+      "gated": true,
+      "manual_gate": "MG-002",
+      "download_authorized": false,
+      "lanes": {
+        "code": {
+          "status": "approved",
+          "commercial_use": "permitted",
+          "license_expression": "MIT",
+          "rationale": "The separate stable-audio-tools inference repository is MIT licensed.",
+          "evidence_sources": ["https://github.com/Stability-AI/stable-audio-tools"]
+        },
+        "weights": {
+          "status": "blocked",
+          "commercial_use": "conditional",
+          "license_expression": "LicenseRef-Stability-AI-Community",
+          "rationale": "The model is gated and commercial permission depends on the current Community or Enterprise terms, including the organization revenue boundary.",
+          "evidence_sources": ["https://huggingface.co/stabilityai/stable-audio-open-1.0", "https://stability.ai/news-updates/license-update"]
+        },
+        "voices": {
+          "status": "not_applicable",
+          "commercial_use": "not_applicable",
+          "license_expression": "LicenseRef-NotApplicable",
+          "rationale": "The SFX candidate does not ship voice presets.",
+          "evidence_sources": ["https://huggingface.co/stabilityai/stable-audio-open-1.0"]
+        },
+        "dependencies": {
+          "status": "blocked",
+          "commercial_use": "conditional",
+          "license_expression": "LicenseRef-Pending-MG-002-and-P0-019",
+          "rationale": "No model or dependency bytes may be acquired until terms are accepted and the dependency closure is reviewed.",
+          "evidence_sources": ["https://github.com/Stability-AI/stable-audio-tools"]
+        },
+        "outputs": {
+          "status": "blocked",
+          "commercial_use": "conditional",
+          "license_expression": "LicenseRef-Stability-AI-Community-Output-Terms",
+          "rationale": "Commercial output use is conditional on the applicable Stability terms and organization eligibility at release time.",
+          "evidence_sources": ["https://stability.ai/news-updates/license-update"]
+        }
+      },
+      "decision": "blocked",
+      "blockers": ["MG-002 terms acceptance has not occurred.", "Revenue-dependent commercial terms are unsuitable as the default unrestricted proprietary distribution baseline."],
+      "next_task": "P0-019"
+    },
+    {
+      "candidate_id": "espeak-ng-fallback",
+      "capability": "tts-fallback",
+      "artifact": "espeak-ng/espeak-ng",
+      "version": "1.52.0",
+      "revision": "4870adf",
+      "source": "https://github.com/espeak-ng/espeak-ng/releases/tag/1.52.0",
+      "gated": false,
+      "download_authorized": false,
+      "lanes": {
+        "code": {
+          "status": "rejected",
+          "commercial_use": "permitted",
+          "license_expression": "GPL-3.0-or-later",
+          "rationale": "GPL distribution obligations conflict with the approved proprietary-product dependency policy for this embedded fallback.",
+          "evidence_sources": ["https://github.com/espeak-ng/espeak-ng"]
+        },
+        "weights": {
+          "status": "not_applicable",
+          "commercial_use": "not_applicable",
+          "license_expression": "LicenseRef-NotApplicable",
+          "rationale": "The fallback is not evaluated as a neural model checkpoint.",
+          "evidence_sources": ["https://github.com/espeak-ng/espeak-ng"]
+        },
+        "voices": {
+          "status": "rejected",
+          "commercial_use": "conditional",
+          "license_expression": "LicenseRef-GPL-3.0-or-later-and-Data-Notices",
+          "rationale": "The associated language and voice data would enlarge the rejected copyleft distribution surface.",
+          "evidence_sources": ["https://github.com/espeak-ng/espeak-ng"]
+        },
+        "dependencies": {
+          "status": "rejected",
+          "commercial_use": "conditional",
+          "license_expression": "GPL-3.0-or-later",
+          "rationale": "The application explicitly requires Misaki English fallback=None and must not package or invoke eSpeak NG.",
+          "evidence_sources": ["https://github.com/hexgrad/misaki", "https://github.com/espeak-ng/espeak-ng"]
+        },
+        "outputs": {
+          "status": "not_applicable",
+          "commercial_use": "not_applicable",
+          "license_expression": "LicenseRef-NotApplicable",
+          "rationale": "The provider is rejected before output eligibility is considered.",
+          "evidence_sources": ["https://github.com/espeak-ng/espeak-ng"]
+        }
+      },
+      "decision": "rejected",
+      "blockers": ["Architectural policy rejects GPL fallback in the proprietary distribution."],
+      "next_task": "P0-018"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-11T09:55:00Z",
+  "platform": {
+    "os": "windows",
+    "architecture": "x86_64"
+  },
+  "tools": [
+    {
+      "id": "cargo",
+      "name": "Cargo",
+      "version": "1.96.1",
+      "source": "https://static.rust-lang.org/dist/channel-rust-1.96.1.toml",
+      "sha256": "AAA2A484C6D5C1DC145E8FB965A8803B2489CD3C8D9157EF7CF0608FCFF134C6",
+      "license_record": "licenses/toolchain/rust.json",
+      "archive_path": "rustup://1.96.1-x86_64-pc-windows-msvc/bin/cargo.exe",
+      "selected_at": "2026-07-11T07:19:53Z",
+      "selected_by": "P0-003",
+      "metadata": {
+        "hash_scope": "installed_executable"
+      }
+    },
+    {
+      "id": "cmake",
+      "name": "CMake portable for Windows",
+      "version": "4.3.4",
+      "source": "https://github.com/Kitware/CMake/releases/tag/v4.3.4",
+      "sha256": "86E5FCAFB38BDF58346A78B187C7B6B4F252AE5242CFFE24C463A92BBD2E77D1",
+      "license_record": "licenses/toolchain/cmake.json",
+      "archive_path": "offline-cache/toolchain/cmake-4.3.4-windows-x86_64.zip",
+      "selected_at": "2026-07-11T09:50:00Z",
+      "selected_by": "P0-014",
+      "metadata": {
+        "hash_scope": "official_github_release_archive",
+        "installation": "portable-no-system-path-change"
+      }
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg BtbN win64 LGPL shared build",
+      "version": "8.1.2-22-g94138f6973-20260710",
+      "source": "https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-07-10-13-44",
+      "sha256": "CD39114D50AD2D17D892571D896F67FBE8B25333958682430F095EEFFBB58598",
+      "license_record": "licenses/toolchain/ffmpeg.json",
+      "archive_path": "offline-cache/toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1.zip",
+      "selected_at": "2026-07-11T08:35:20Z",
+      "selected_by": "P0-008",
+      "metadata": {
+        "hash_scope": "github_release_archive",
+        "variant": "win64-lgpl-shared",
+        "ffmpeg_exe_sha256": "150A59FCEC879BC7B4C084AFA51657E0DEC29257A81CC01FD3595B6FE917367A",
+        "ffprobe_exe_sha256": "86427747D48175C22485950DBFEE4E883912DF583F0986E0070AC7CFF9C9F823"
+      }
+    },
+    {
+      "id": "git",
+      "name": "Git for Windows",
+      "version": "2.54.0.windows.1",
+      "source": "https://gitforwindows.org/",
+      "sha256": "81EF35AE005CA9318018D18E3327578CE939FB99FEAAD6B2D7C8AB15F3DE8DB5",
+      "license_record": "licenses/toolchain/git.json",
+      "archive_path": "system://git.exe",
+      "selected_at": "2026-07-11T07:19:53Z",
+      "selected_by": "P0-003",
+      "metadata": {
+        "hash_scope": "installed_executable",
+        "distribution": false
+      }
+    },
+    {
+      "id": "node",
+      "name": "Node.js",
+      "version": "24.18.0",
+      "source": "https://nodejs.org/dist/v24.18.0/",
+      "sha256": "0AE68406B42D7725661DA979B1403EC9926DA205C6770827F33AAC9D8F26E821",
+      "license_record": "licenses/toolchain/node.json",
+      "archive_path": "offline-cache/toolchain/node-v24.18.0-win-x64.zip",
+      "selected_at": "2026-07-11T07:19:53Z",
+      "selected_by": "P0-003",
+      "metadata": {
+        "hash_scope": "official_archive",
+        "lts_codename": "Krypton"
+      }
+    },
+    {
+      "id": "npm",
+      "name": "npm CLI",
+      "version": "11.16.0",
+      "source": "https://nodejs.org/dist/v24.18.0/",
+      "sha256": "3CE7CBA6F5128DD5F54C98B6A5036B0F850496878CC2E21044B675FE3C594E3E",
+      "license_record": "licenses/toolchain/node.json",
+      "archive_path": ".toolchain/node-v24.18.0-win-x64/node_modules/npm/bin/npm-cli.js",
+      "selected_at": "2026-07-11T07:19:53Z",
+      "selected_by": "P0-003",
+      "metadata": {
+        "hash_scope": "installed_file",
+        "bundled_with": "node-24.18.0"
+      }
+    },
+    {
+      "id": "python",
+      "name": "CPython managed by uv",
+      "version": "3.11.15",
+      "source": "https://github.com/astral-sh/python-build-standalone",
+      "sha256": "FEE5ED8687D7E24AC045D833ECD1963396357988BC1D741212B8F372D0CF327A",
+      "license_record": "licenses/toolchain/python.json",
+      "archive_path": "uv-managed://cpython-3.11.15-windows-x86_64-none/python.exe",
+      "selected_at": "2026-07-11T07:19:53Z",
+      "selected_by": "P0-003",
+      "metadata": {
+        "hash_scope": "installed_executable",
+        "upstream_series": "CPython 3.11 security-fixes-only"
+      }
+    },
+    {
+      "id": "rust",
+      "name": "Rust compiler",
+      "version": "1.96.1",
+      "source": "https://static.rust-lang.org/dist/channel-rust-1.96.1.toml",
+      "sha256": "16890077E256905165C66D49016EB318D6E5CA76A477E92007038CD259474697",
+      "license_record": "licenses/toolchain/rust.json",
+      "archive_path": "rustup://1.96.1-x86_64-pc-windows-msvc/bin/rustc.exe",
+      "selected_at": "2026-07-11T07:19:53Z",
+      "selected_by": "P0-003",
+      "metadata": {
+        "hash_scope": "installed_executable",
+        "host": "x86_64-pc-windows-msvc"
+      }
+    },
+    {
+      "id": "uv",
+      "name": "uv",
+      "version": "0.11.8",
+      "source": "https://github.com/astral-sh/uv/releases/tag/0.11.8",
+      "sha256": "C3F337907F233811954D96E0ECF2D46DF094413250EBDCD10D40D9B5C48FEBD2",
+      "license_record": "licenses/toolchain/uv.json",
+      "archive_path": "system://uv.exe",
+      "selected_at": "2026-07-11T07:19:53Z",
+      "selected_by": "P0-003",
+      "metadata": {
+        "hash_scope": "installed_executable"
+      }
+    },
+    {
+      "id": "webview2",
+      "name": "Microsoft Edge WebView2 Runtime",
+      "version": "150.0.4078.48",
+      "source": "https://developer.microsoft.com/microsoft-edge/webview2/",
+      "sha256": "30428A9075E5706B5E4A77E324B4331326566CDA027F49A8922089733C728859",
+      "license_record": "licenses/toolchain/webview2.json",
+      "archive_path": "system://msedgewebview2.exe",
+      "selected_at": "2026-07-11T07:19:53Z",
+      "selected_by": "P0-003",
+      "metadata": {
+        "hash_scope": "installed_executable",
+        "distribution": false
+      }
+    }
+  ]
+}

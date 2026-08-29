@@ -1,0 +1,29 @@
+{
+  "contract": "timbre_system_interaction_root_anchor_review_pack_v1",
+  "packageId": "system_root_review_476022b2e3456f6c",
+  "packageSha256": "476022b2e3456f6c3b2f9276069bbd9405fee773c48d0ee6ce49bfc766a9d9f4",
+  "rootTarget": {
+    "contract": "timbre_system_interaction_root_anchor_review_target_v1",
+    "bindingId": "porcelain_point_menu_item_selected_root_to_select_v1",
+    "bindingSha256": "5598f6ce8a1aea2131b38f00c65a4cbce4111f308321efe5d38c28cdf64df50d",
+    "approvalManifestId": "system-interaction-standard-stage0-approval-2026-08-23",
+    "catalogId": "system_interaction_default_28",
+    "catalogVersion": "1.0.0",
+    "requiredProfileId": "flagship_general_system_v1",
+    "slotId": "select",
+    "themeId": "porcelain_point",
+    "eventId": "menu_item_selected",
+    "scoreSha256": "c4dd8c2cbcfe823b7f3b94877d21f9a93d858e5163e8a4654639dd46ee6d9e8e",
+    "briefId": "porcelain_point_menu_item_selected_root_v1",
+    "briefSha256": "64b8a3ae92da6ed8480e9921546e2e8e96c56960c8d81fb6a4a1595ad6003d6b",
+    "styleId": "luxury_glass--balanced"
+  },
+  "productionReachable": false,
+  "item": {
+    "slotId": "candidate_01",
+    "eventId": "menu_item_selected",
+    "scoreSha256": "c4dd8c2cbcfe823b7f3b94877d21f9a93d858e5163e8a4654639dd46ee6d9e8e",
+    "wavSha256": "86ab13e433ff14e48e6e1312ce9f2361feec344af928bf9a9d8890a9e87ddbff",
+    "preflightReceiptSha256": "e083a99389bfdf795a9e0a6f5fa91bb8535a68f9309be854253921915bf538a0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/modelpack/timbre-sfx-model-identity/v1.json",
+  "title": "Timbre Stable Audio 3 Model Identity v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "model_variant",
+    "model_revision",
+    "runtime_revision",
+    "model_sha256",
+    "text_encoder_sha256"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "model_variant": { "enum": ["small-sfx", "medium"] },
+    "model_revision": { "$ref": "#/$defs/revision" },
+    "runtime_revision": { "$ref": "#/$defs/revision" },
+    "model_sha256": { "$ref": "#/$defs/sha256" },
+    "text_encoder_sha256": { "$ref": "#/$defs/sha256" }
+  },
+  "$defs": {
+    "revision": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^[0-9A-Za-z][0-9A-Za-z._-]{0,127}$"
+    },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+  }
+}

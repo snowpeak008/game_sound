@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "packageId": "sfx-review-package-111111111111111111111111",
+  "packageSha256": "1111111111111111111111111111111111111111111111111111111111111111",
+  "policyId": "timbre-sfx-technical-qa-v1",
+  "policySha256": "9c79700e8942642f8685d6af5868faf6165c14ff377c8776d79eb32cf75bc815",
+  "requestId": "sfx-request-fixture-01",
+  "requestFingerprintSha256": "2222222222222222222222222222222222222222222222222222222222222222",
+  "slots": [
+    {
+      "slotId": "slot-33333333333333333333",
+      "loopExpected": false,
+      "variantA": {
+        "label": "A",
+        "artifactSha256": "4444444444444444444444444444444444444444444444444444444444444444",
+        "artifactToken": "sfx-review-artifact-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      },
+      "variantB": {
+        "label": "B",
+        "artifactSha256": "5555555555555555555555555555555555555555555555555555555555555555",
+        "artifactToken": "sfx-review-artifact-bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+      },
+      "candidateFingerprintSha256": "6666666666666666666666666666666666666666666666666666666666666666",
+      "technicalAssessmentSha256": "7777777777777777777777777777777777777777777777777777777777777777"
+    }
+  ],
+  "humanReviewRequired": true,
+  "qualificationGranted": false
+}

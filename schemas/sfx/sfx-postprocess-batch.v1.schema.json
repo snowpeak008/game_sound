@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/sfx/sfx-postprocess-batch/v1.json",
+  "title": "SfxPostprocessBatchReport v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "batch_id",
+    "status",
+    "policy_version",
+    "generated_at",
+    "outputs",
+    "fingerprint"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "batch_id": { "type": "string", "pattern": "^sfx-post-[a-f0-9]{16}$" },
+    "status": { "const": "succeeded" },
+    "policy_version": { "const": "p2-012-sfx-postprocess-v1" },
+    "generated_at": { "type": "string", "minLength": 1 },
+    "outputs": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 32,
+      "items": { "$ref": "#/$defs/output" }
+    },
+    "fingerprint": { "$ref": "#/$defs/sha256" }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "dbfs": { "type": "number", "minimum": -120, "maximum": 12 },
+    "frameRange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start_frame", "end_frame"],
+      "properties": {
+        "start_frame": { "type": "integer", "minimum": 0 },
+        "end_frame": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "fade": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["in_frames", "out_frames"],
+      "properties": {
+        "in_frames": { "type": "integer", "minimum": 0 },
+        "out_frames": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "audio": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["container", "codec", "sample_rate_hz", "channels", "bits_per_sample", "frame_count"],
+      "properties": {
+        "container": { "const": "wav" },
+        "codec": { "const": "pcm_s24le" },
+        "sample_rate_hz": { "const": 48000 },
+        "channels": { "enum": [1, 2] },
+        "bits_per_sample": { "const": 24 },
+        "frame_count": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "loudnessPolicy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["category", "mode", "target_dbfs", "ceiling_peak_dbfs", "max_gain_db"],
+      "properties": {
+        "category": { "enum": ["ui", "impact", "foley", "ambience"] },
+        "mode": { "enum": ["peak_dbfs", "rms_dbfs"] },
+        "target_dbfs": { "$ref": "#/$defs/dbfs" },
+        "ceiling_peak_dbfs": { "$ref": "#/$defs/dbfs" },
+        "max_gain_db": { "type": "number", "minimum": 0, "maximum": 24 }
+      }
+    },
+    "analysis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["input_peak_dbfs", "input_rms_dbfs", "output_peak_dbfs", "output_rms_dbfs", "applied_gain_db"],
+      "properties": {
+        "input_peak_dbfs": { "$ref": "#/$defs/dbfs" },
+        "input_rms_dbfs": { "$ref": "#/$defs/dbfs" },
+        "output_peak_dbfs": { "$ref": "#/$defs/dbfs" },
+        "output_rms_dbfs": { "$ref": "#/$defs/dbfs" },
+        "applied_gain_db": { "type": "number", "minimum": -120, "maximum": 24 }
+      }
+    },
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item_id",
+        "candidate_id",
+        "composition_id",
+        "category",
+        "source_sha256",
+        "output_sha256",
+        "output_relative_path",
+        "audio",
+        "trim",
+        "fade",
+        "loudness_policy",
+        "analysis"
+      ],
+      "properties": {
+        "item_id": { "type": "string", "pattern": "^[a-zA-Z0-9._-]{1,128}$" },
+        "candidate_id": { "type": "string", "pattern": "^[a-zA-Z0-9._-]{1,128}$" },
+        "composition_id": { "type": "string", "pattern": "^[a-zA-Z0-9._-]{1,128}$" },
+        "category": { "enum": ["ui", "impact", "foley", "ambience"] },
+        "source_sha256": { "$ref": "#/$defs/sha256" },
+        "output_sha256": { "$ref": "#/$defs/sha256" },
+        "output_relative_path": { "type": "string", "pattern": "^(?!/)(?![A-Za-z]:)(?!.*\\.\\.)(?!.*\\\\)[A-Za-z0-9._/-]+\\.wav$" },
+        "audio": { "$ref": "#/$defs/audio" },
+        "trim": { "$ref": "#/$defs/frameRange" },
+        "fade": { "$ref": "#/$defs/fade" },
+        "loudness_policy": { "$ref": "#/$defs/loudnessPolicy" },
+        "analysis": { "$ref": "#/$defs/analysis" }
+      }
+    }
+  }
+}

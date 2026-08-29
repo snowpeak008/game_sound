@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/sfx/sfx-mastering-profiles/v1.json",
+  "title": "SfxMasteringProfileRegistry v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "policy_version", "sample_rate_hz", "profiles"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "policy_version": { "const": "timbre-sfx-mastering-v1" },
+    "sample_rate_hz": { "const": 48000 },
+    "profiles": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "items": { "$ref": "#/$defs/profile" }
+    }
+  },
+  "$defs": {
+    "hz": { "type": "number", "minimum": 0, "maximum": 24000 },
+    "ratio": { "type": "number", "minimum": 0, "maximum": 1 },
+    "range": {
+      "type": "array",
+      "prefixItems": [{ "$ref": "#/$defs/hz" }, { "$ref": "#/$defs/hz" }],
+      "items": false,
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "analysisBands": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sub_bass_hz", "body_hz", "presence_hz", "harsh_scan_hz", "harsh_window_hz", "harsh_step_hz", "dominant_hz"],
+      "properties": {
+        "sub_bass_hz": { "$ref": "#/$defs/range" },
+        "body_hz": { "$ref": "#/$defs/range" },
+        "presence_hz": { "$ref": "#/$defs/range" },
+        "harsh_scan_hz": { "$ref": "#/$defs/range" },
+        "harsh_window_hz": { "$ref": "#/$defs/hz" },
+        "harsh_step_hz": { "$ref": "#/$defs/hz" },
+        "dominant_hz": { "$ref": "#/$defs/range" }
+      }
+    },
+    "thresholds": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["minimum_rms_dbfs", "control_sub_bass_ratio", "max_sub_bass_ratio", "min_body_ratio", "control_presence_ratio", "max_presence_ratio", "control_harsh_ratio", "max_harsh_ratio"],
+      "properties": {
+        "minimum_rms_dbfs": { "type": "number", "minimum": -80, "maximum": -6 },
+        "control_sub_bass_ratio": { "$ref": "#/$defs/ratio" },
+        "max_sub_bass_ratio": { "$ref": "#/$defs/ratio" },
+        "min_body_ratio": { "$ref": "#/$defs/ratio" },
+        "control_presence_ratio": { "$ref": "#/$defs/ratio" },
+        "max_presence_ratio": { "$ref": "#/$defs/ratio" },
+        "control_harsh_ratio": { "$ref": "#/$defs/ratio" },
+        "max_harsh_ratio": { "$ref": "#/$defs/ratio" }
+      }
+    },
+    "adaptive": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["highpass_steps_hz", "max_resonance_cuts", "resonance_gain_db_min", "resonance_gain_db_max", "resonance_q_min", "resonance_q_max", "max_presence_cuts", "presence_center_hz", "presence_gain_db", "presence_q"],
+      "properties": {
+        "highpass_steps_hz": {
+          "type": "array",
+          "maxItems": 12,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/hz" }
+        },
+        "max_resonance_cuts": { "type": "integer", "minimum": 0, "maximum": 24 },
+        "resonance_gain_db_min": { "type": "number", "minimum": -12, "maximum": 0 },
+        "resonance_gain_db_max": { "type": "number", "minimum": -12, "maximum": 0 },
+        "resonance_q_min": { "type": "number", "exclusiveMinimum": 0, "maximum": 20 },
+        "resonance_q_max": { "type": "number", "exclusiveMinimum": 0, "maximum": 20 },
+        "max_presence_cuts": { "type": "integer", "minimum": 0, "maximum": 12 },
+        "presence_center_hz": { "$ref": "#/$defs/hz" },
+        "presence_gain_db": { "type": "number", "minimum": -12, "maximum": 0 },
+        "presence_q": { "type": "number", "exclusiveMinimum": 0, "maximum": 20 }
+      }
+    },
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "display_name", "description", "target_peak_dbfs", "base_highpass_hz", "lowpass_hz", "fade_in_ms", "fade_out_ms", "analysis_bands", "thresholds", "adaptive"],
+      "properties": {
+        "id": {
+          "enum": [
+            "general_transparent",
+            "ui_tonal_soft",
+            "magic_energy",
+            "projectile_whoosh",
+            "impact_heavy",
+            "material_bright",
+            "ambience_natural",
+            "foley_natural",
+            "low_frequency_cinematic"
+          ]
+        },
+        "display_name": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "description": { "type": "string", "minLength": 1, "maxLength": 240 },
+        "target_peak_dbfs": { "type": "number", "minimum": -12, "maximum": -1 },
+        "base_highpass_hz": { "$ref": "#/$defs/hz" },
+        "lowpass_hz": { "$ref": "#/$defs/hz" },
+        "fade_in_ms": { "type": "number", "minimum": 0, "maximum": 100 },
+        "fade_out_ms": { "type": "number", "minimum": 0, "maximum": 500 },
+        "analysis_bands": { "$ref": "#/$defs/analysisBands" },
+        "thresholds": { "$ref": "#/$defs/thresholds" },
+        "adaptive": { "$ref": "#/$defs/adaptive" }
+      }
+    }
+  }
+}

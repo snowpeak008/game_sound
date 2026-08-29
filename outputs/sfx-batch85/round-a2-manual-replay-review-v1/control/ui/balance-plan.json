@@ -1,0 +1,31 @@
+{
+  "algorithmId": "benchmark_order_single_candidate_v1",
+  "contract": "timbre_model_generated_sfx_round_a2_balance_plan_v1",
+  "entries": [
+    {
+      "blindItemId": "blind_ui_01",
+      "order": 1,
+      "slotId": "slot_a2_medium_select",
+      "taskId": "select"
+    },
+    {
+      "blindItemId": "blind_ui_02",
+      "order": 2,
+      "slotId": "slot_a2_medium_dismiss",
+      "taskId": "dismiss"
+    },
+    {
+      "blindItemId": "blind_ui_03",
+      "order": 3,
+      "slotId": "slot_a2_medium_confirm",
+      "taskId": "confirm"
+    },
+    {
+      "blindItemId": "blind_ui_04",
+      "order": 4,
+      "slotId": "slot_a2_medium_error",
+      "taskId": "error"
+    }
+  ],
+  "reviewSessionId": "review_a2_ui_batch85_manual_replay_v1"
+}

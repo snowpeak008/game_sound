@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/music/music-loop-metrics-report.v1.schema.json",
+  "title": "MusicLoopMetricsReport v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "report_id",
+    "algorithm_version",
+    "generated_at",
+    "source",
+    "marker",
+    "analysis_window",
+    "metrics",
+    "thresholds",
+    "classification",
+    "quality_gate",
+    "fingerprint"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "report_id": { "type": "string", "pattern": "^music-loop-metrics-[a-f0-9]{16}$" },
+    "algorithm_version": { "const": "p2-017-loop-metrics-v1" },
+    "generated_at": { "type": "string", "minLength": 20 },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "audio_sha256",
+        "relative_path",
+        "container",
+        "codec",
+        "sample_rate_hz",
+        "channels",
+        "bits_per_sample",
+        "frame_count"
+      ],
+      "properties": {
+        "audio_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "relative_path": { "type": "string", "minLength": 1 },
+        "container": { "const": "wav" },
+        "codec": { "enum": ["pcm_s16le", "pcm_s24le", "pcm_s32le", "pcm_f32le"] },
+        "sample_rate_hz": { "const": 48000 },
+        "channels": { "type": "integer", "minimum": 1, "maximum": 2 },
+        "bits_per_sample": { "type": "integer", "enum": [16, 24, 32] },
+        "frame_count": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "marker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "session_id",
+        "revision",
+        "source_candidate_id",
+        "source_descriptor_sha256",
+        "structure",
+        "segment_id",
+        "range",
+        "playable_range",
+        "handle_in_frames",
+        "handle_out_frames"
+      ],
+      "properties": {
+        "session_id": { "type": "string", "pattern": "^music-markers-[a-f0-9]{16}$" },
+        "revision": { "type": "integer", "minimum": 1 },
+        "source_candidate_id": { "type": "string", "minLength": 1 },
+        "source_descriptor_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "structure": { "enum": ["intro_loop_outro", "seamless_loop"] },
+        "segment_id": { "type": "string", "minLength": 1 },
+        "range": { "$ref": "#/$defs/frameRange" },
+        "playable_range": { "$ref": "#/$defs/frameRange" },
+        "handle_in_frames": { "type": "integer", "minimum": 0 },
+        "handle_out_frames": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "analysis_window": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "window_frames",
+        "head_start_frame",
+        "tail_start_frame",
+        "spectral_bins"
+      ],
+      "properties": {
+        "window_frames": { "type": "integer", "minimum": 32 },
+        "head_start_frame": { "type": "integer", "minimum": 0 },
+        "tail_start_frame": { "type": "integer", "minimum": 0 },
+        "spectral_bins": { "type": "integer", "minimum": 4, "maximum": 128 }
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "waveform_rms_delta",
+        "waveform_peak_delta",
+        "head_rms_dbfs",
+        "tail_rms_dbfs",
+        "energy_delta_db",
+        "spectral_flux",
+        "head_spectral_centroid_hz",
+        "tail_spectral_centroid_hz",
+        "spectral_centroid_delta_hz"
+      ],
+      "properties": {
+        "waveform_rms_delta": { "type": "number", "minimum": 0 },
+        "waveform_peak_delta": { "type": "number", "minimum": 0 },
+        "head_rms_dbfs": { "type": "number", "minimum": -120, "maximum": 12 },
+        "tail_rms_dbfs": { "type": "number", "minimum": -120, "maximum": 12 },
+        "energy_delta_db": { "type": "number", "minimum": 0 },
+        "spectral_flux": { "type": "number", "minimum": 0 },
+        "head_spectral_centroid_hz": { "type": "number", "minimum": 0, "maximum": 24000 },
+        "tail_spectral_centroid_hz": { "type": "number", "minimum": 0, "maximum": 24000 },
+        "spectral_centroid_delta_hz": { "type": "number", "minimum": 0, "maximum": 24000 }
+      }
+    },
+    "thresholds": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "waveform_rms_delta_max",
+        "waveform_peak_delta_max",
+        "energy_delta_db_max",
+        "spectral_flux_max",
+        "spectral_centroid_delta_hz_max"
+      ],
+      "properties": {
+        "waveform_rms_delta_max": { "type": "number", "minimum": 0 },
+        "waveform_peak_delta_max": { "type": "number", "minimum": 0 },
+        "energy_delta_db_max": { "type": "number", "minimum": 0 },
+        "spectral_flux_max": { "type": "number", "minimum": 0 },
+        "spectral_centroid_delta_hz_max": { "type": "number", "minimum": 0 }
+      }
+    },
+    "classification": { "enum": ["likely_seamless", "likely_bad"] },
+    "quality_gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "machine_metrics_passed",
+        "mg003_required",
+        "can_replace_listening_review",
+        "human_approved"
+      ],
+      "properties": {
+        "machine_metrics_passed": { "type": "boolean" },
+        "mg003_required": { "const": true },
+        "can_replace_listening_review": { "const": false },
+        "human_approved": { "const": false }
+      }
+    },
+    "fingerprint": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+  },
+  "$defs": {
+    "frameRange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start_frame", "end_frame"],
+      "properties": {
+        "start_frame": { "type": "integer", "minimum": 0 },
+        "end_frame": { "type": "integer", "minimum": 1 }
+      }
+    }
+  }
+}

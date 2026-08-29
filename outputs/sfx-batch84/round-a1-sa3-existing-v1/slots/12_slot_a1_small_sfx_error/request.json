@@ -1,0 +1,33 @@
+{
+  "attemptId": "attempt_a1_small_sfx_error",
+  "attemptOrdinal": 1,
+  "benchmarkId": "ui_error_porcelain_v1",
+  "benchmarkRunId": "model_generated_sfx_round_a1_batch84_v1",
+  "contract": "timbre_model_generated_sfx_round_a1_request_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_small_sfx_post_trained",
+    "roundId": "a1",
+    "taskId": "error",
+    "trialIndex": 1
+  },
+  "modelRevision": "ae12755283df9d62ca39a9b050a39a0b607b8c20",
+  "modelSha256": "ed9cf1b6172f1a8c2921a9560c21109ff3239524563ced9dce6dcdef41e2f515",
+  "parameters": {
+    "cfg_scale": 1.0,
+    "duration_seconds": 0.52,
+    "mastering_profile": "general_transparent",
+    "negative_prompt": "",
+    "prompt": "TrackType: SFX, small damped glazed porcelain ui tile. One misaligned contact leaves the same porcelain mechanism briefly unstable before damping without a normal seat. Close, centered, dry stereo UI perspective. A clear but restrained error onset followed by a short unstable decay.",
+    "seed": 2144435132,
+    "steps": 8
+  },
+  "providerId": "sa3_small_sfx_post_trained",
+  "requestFingerprint": "f4761765b9e4fbbabce4673661449c6d85a82817d1f2c24740b14487f807585c",
+  "retryAllowed": false,
+  "runtimeClosureSha256": "e2dfeffd4c35ea336a5c6b72e2ddcd90bace6b231847e099335baf6205ff4669",
+  "scopeId": "ui_system_interaction",
+  "semanticAndQualityNotMachineProven": true,
+  "slotId": "slot_a1_small_sfx_error",
+  "soundDesignSpecSha256": "86cfaa818cee0606916ae3a0148b184b35dacf39f598c9f8433278d2bd133e8d",
+  "textEncoderSha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3"
+}

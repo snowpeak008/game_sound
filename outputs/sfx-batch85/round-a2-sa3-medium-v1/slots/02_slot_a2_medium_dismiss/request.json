@@ -1,0 +1,33 @@
+{
+  "attemptId": "attempt_a2_medium_dismiss",
+  "attemptOrdinal": 1,
+  "benchmarkId": "ui_dismiss_porcelain_v1",
+  "benchmarkRunId": "model_generated_sfx_round_a2_batch85_v1",
+  "contract": "timbre_model_generated_sfx_round_a2_request_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_medium_post_trained",
+    "roundId": "a2",
+    "taskId": "dismiss",
+    "trialIndex": 2
+  },
+  "modelRevision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+  "modelSha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+  "parameters": {
+    "cfg_scale": 1.0,
+    "duration_seconds": 0.48,
+    "mastering_profile": "general_transparent",
+    "negative_prompt": "",
+    "prompt": "TrackType: SFX, small damped glazed porcelain ui tile. The same restrained porcelain mechanism releases and continuously recedes before meeting one soft terminal boundary. Close centered onset receding slightly within a dry stereo UI field. Presence and energy continuously reduce toward a clean soft stop.",
+    "seed": 124678330,
+    "steps": 8
+  },
+  "providerId": "sa3_medium_post_trained",
+  "requestFingerprint": "21598729db0acb14c88d73676b66dc6adadea9105533c8865a37afdd760ec7cf",
+  "retryAllowed": false,
+  "runtimeClosureSha256": "8bf4df8effe20d7ef13bfd3b7e1f0f579b907549b9ff0d0110b17f3846fe9fb0",
+  "scopeId": "ui_system_interaction",
+  "semanticAndQualityNotMachineProven": true,
+  "slotId": "slot_a2_medium_dismiss",
+  "soundDesignSpecSha256": "27b499edfa377bcf7a3d2cd8ef3c42a3d7630e97aa7415037609ceeb66cda03a",
+  "textEncoderSha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3"
+}

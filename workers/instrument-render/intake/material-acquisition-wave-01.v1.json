@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "wave_id": "pop-arrangement-wave01-cc0-github-release-v1",
+  "purpose": "pin_proposal_only",
+  "sources": [
+    {
+      "source_id": "virtuosity-drums",
+      "owner": "sfzinstruments",
+      "repository": "virtuosity_drums",
+      "release_tag": "v0.925",
+      "commit_short_prefix": "9f04cf9",
+      "expected_asset_name": "Virtuosity_Drums_v0.925.zip"
+    },
+    {
+      "source_id": "swirly-drums",
+      "owner": "sfzinstruments",
+      "repository": "karoryfer.swirly-drums",
+      "release_tag": "v1.104",
+      "commit_short_prefix": "c40dafe",
+      "expected_asset_name": "Swirly.Drums_1104.zip"
+    },
+    {
+      "source_id": "growlybass",
+      "owner": "sfzinstruments",
+      "repository": "karoryfer.growlybass",
+      "release_tag": "v1.002",
+      "commit_short_prefix": "4f48326",
+      "expected_asset_name": "Karoryfer.Growlybass.v1.002.zip"
+    },
+    {
+      "source_id": "swagbass",
+      "owner": "sfzinstruments",
+      "repository": "karoryfer.swagbass",
+      "release_tag": "v1.001",
+      "commit_short_prefix": "9d10fca",
+      "expected_asset_name": "Karoryfer.Swagbass.v1.001.zip"
+    },
+    {
+      "source_id": "dsmolken-double-bass",
+      "owner": "sfzinstruments",
+      "repository": "dsmolken.double-bass",
+      "release_tag": "v1.001",
+      "commit_short_prefix": "c2985eb",
+      "expected_asset_name": "DSmolken.double_bass.v1.001.zip"
+    },
+    {
+      "source_id": "emilyguitar",
+      "owner": "sfzinstruments",
+      "repository": "karoryfer.emilyguitar",
+      "release_tag": "v1.001",
+      "commit_short_prefix": "b4920dc",
+      "expected_asset_name": "Karoryfer.Emilyguitar.v1.001.zip"
+    }
+  ]
+}

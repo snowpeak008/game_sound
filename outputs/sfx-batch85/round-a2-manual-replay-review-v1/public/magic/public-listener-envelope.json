@@ -1,0 +1,125 @@
+{
+  "authority": {
+    "generationAuthorized": false,
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false,
+    "trainingAuthorized": false
+  },
+  "benchmarkManifestSha256": "bde9fd8159759eaba961e6ca127df3f2968794d823909bbc6f66352e8c52c6c1",
+  "contract": "timbre_model_generated_sfx_review_public_envelope_v3",
+  "humanReviewComplete": false,
+  "items": [
+    {
+      "audioDurationMs": 2400,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_arcane_crystal_charge_release_impact_v1",
+      "blindItemId": "blind_magic_01",
+      "order": 1,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "063f60e650614cff2f20c2abce116572a360d95503f9beb70ef940546cc2f869",
+      "successCriteria": [
+        "Charge continuously intensifies.",
+        "Release is distinct from charge.",
+        "Exactly one impact occurs.",
+        "The tail audibly derives from that impact."
+      ],
+      "targetMaterialIds": [
+        "arcane_energy",
+        "crystalline_resonance"
+      ],
+      "taskId": "charge_release_impact"
+    },
+    {
+      "audioDurationMs": 2200,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_firebolt_launch_travel_impact_v1",
+      "blindItemId": "blind_magic_02",
+      "order": 2,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "0fa8e172915ef7ce2e91ec0acd935739f503c80c91c2742ca714d10fd2d4e803",
+      "successCriteria": [
+        "Launch is immediately readable.",
+        "Travel is one continuous moving projectile.",
+        "Exactly one impact occurs after travel.",
+        "The ember tail belongs to the impact."
+      ],
+      "targetMaterialIds": [
+        "flame",
+        "air_turbulence",
+        "embers"
+      ],
+      "taskId": "launch_travel_impact"
+    },
+    {
+      "audioDurationMs": 2600,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_glass_energy_shield_activation_sustain_collapse_v1",
+      "blindItemId": "blind_magic_03",
+      "order": 3,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "763c4357141d6709000cb4c8caff393840e2e86499627783fe1e10d951e4e262",
+      "successCriteria": [
+        "Activation clearly opens the field.",
+        "Sustain is stable and non-musical.",
+        "Collapse reads as energy withdrawal rather than impact.",
+        "The short tail remains continuous with the collapse."
+      ],
+      "targetMaterialIds": [
+        "glasslike_energy_field",
+        "soft_electrical_texture"
+      ],
+      "taskId": "activation_sustain_collapse"
+    },
+    {
+      "audioDurationMs": 3000,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_stone_rune_summon_materialize_decay_v1",
+      "blindItemId": "blind_magic_04",
+      "order": 4,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "ae9cb9af5f723f7a151d070317175cee3c65c8eaec19d5503cb3e05d252f8f6d",
+      "successCriteria": [
+        "Summoning energy precedes physical material.",
+        "Stone weight and texture grow progressively.",
+        "The materialization completion point is readable.",
+        "Residual dust decays naturally from the same object."
+      ],
+      "targetMaterialIds": [
+        "stone_grit",
+        "low_arcane_energy",
+        "dust"
+      ],
+      "taskId": "summon_materialize_decay"
+    }
+  ],
+  "orderPlanCommitmentSha256": "262aa1bcda3bbe2bd084cd4d29d79c012e5e1452c51e70d97180b74e8dacaf07",
+  "pairs": [],
+  "publicEnvelopeId": "public_a2_magic_batch85_manual_replay_v1",
+  "reviewSessionId": "review_a2_magic_batch85_manual_replay_v1",
+  "scopeId": "game_magic_skill"
+}

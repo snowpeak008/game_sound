@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "profile_id": "sa3-small-sfx-posttrained-standard-8step",
+  "capability_id": "sa3-small-sfx-local-diagnostic-v1",
+  "provider_id": "sfx.candidate.stable_audio_3_small_sfx",
+  "display_name": "Stable Audio 3 Small SFX local diagnostic provider",
+  "adapter_id": "stable-audio-3-small-sfx-planning-v1",
+  "planning_policy_version": "sa3-small-sfx-candidate-policy-v1",
+  "prompt_adapter_id": "stable-audio-3-small-sfx-px097-v1",
+  "model": {
+    "pack_id": "stable-audio-3-small-sfx",
+    "revision": "ae12755283df9d62ca39a9b050a39a0b607b8c20",
+    "model_artifact_sha256": "ed9cf1b6172f1a8c2921a9560c21109ff3239524563ced9dce6dcdef41e2f515",
+    "approved_manifest_sha256": null
+  },
+  "runtime": {
+    "profile_id": "sa3-small-sfx-posttrained-standard-8step",
+    "revision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+    "code_revision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+    "steps": 8,
+    "cfg_milli": 1000,
+    "precision": "fp16",
+    "batch_size": 1,
+    "chunked_decode": true,
+    "device": "cuda",
+    "network": "disabled",
+    "implicit_fallback": false
+  },
+  "output": {
+    "native_sample_rate_hz": 44100,
+    "native_channels": 2,
+    "native_sample_format": "float32",
+    "delivery_sample_rate_hz": 48000,
+    "delivery_sample_format": "pcm_s24le"
+  },
+  "prompt": {
+    "strategies": [
+      "official_caption_short",
+      "structured_physical_event",
+      "isolated_layer"
+    ],
+    "negative_prompt": "unsupported_no_effect",
+    "duration_control": "approximate",
+    "deterministic_seed": "supported_internal_only"
+  },
+  "category_routes": [
+    { "category": "ui", "status": "diagnostic_only" },
+    { "category": "action", "status": "diagnostic_only" },
+    { "category": "skill", "status": "diagnostic_only" },
+    { "category": "weapon", "status": "diagnostic_only" },
+    { "category": "impact", "status": "diagnostic_only" },
+    { "category": "foley", "status": "diagnostic_only" },
+    { "category": "ambience", "status": "diagnostic_only" }
+  ]
+}

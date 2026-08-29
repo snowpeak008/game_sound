@@ -1,0 +1,278 @@
+{
+  "decisions": [
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-01",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-02",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-03",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-04",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-05",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-06",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-07",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-08",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-09",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-10",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-11",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-12",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-13",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-14",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-15",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-16",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-17",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-18",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-19",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-20",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-21",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-22",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-23",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    },
+    {
+      "audio_quality_a_1_to_5": null,
+      "audio_quality_b_1_to_5": null,
+      "notes": "",
+      "pair_id": "stage-a-pair-24",
+      "preference": null,
+      "target_match_a_1_to_5": null,
+      "target_match_b_1_to_5": null,
+      "unwanted_artifact_a": false,
+      "unwanted_artifact_b": false
+    }
+  ],
+  "human_review_complete": false,
+  "package_id": "sfx-stage-a-blind-review-v1",
+  "package_sha256": "ba8b274528df4b5bbc75a58e0c4bf668a01b78761beacaee4a58601d8a28fdc7",
+  "qualification_granted": false,
+  "reviewer": {
+    "display_name": "",
+    "kind": "human",
+    "reviewed_at_utc": ""
+  },
+  "schema_version": "1.0.0"
+}

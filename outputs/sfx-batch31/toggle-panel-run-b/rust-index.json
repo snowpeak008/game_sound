@@ -1,0 +1,68 @@
+{
+  "external_asset_used": false,
+  "generation_backend": "deterministic_rust_dsp",
+  "item_count": 6,
+  "items": [
+    {
+      "architecture": "frozen_low_comfort_baseline",
+      "event_id": "toggle_on",
+      "label_zh": "开关开启",
+      "pair_id": "toggle_on-material-repair",
+      "relative_path": "01-toggle_on-A.wav",
+      "side": "A",
+      "source_identity": "05-toggle_on.wav"
+    },
+    {
+      "architecture": "deterministic_material_first_dsp_v1",
+      "event_id": "toggle_on",
+      "label_zh": "开关开启",
+      "pair_id": "toggle_on-material-repair",
+      "relative_path": "02-toggle_on-B.wav",
+      "side": "B",
+      "source_identity": "system-interaction-material-dsp-v1:toggle_on"
+    },
+    {
+      "architecture": "frozen_low_comfort_baseline",
+      "event_id": "toggle_off",
+      "label_zh": "开关关闭",
+      "pair_id": "toggle_off-material-repair",
+      "relative_path": "03-toggle_off-A.wav",
+      "side": "A",
+      "source_identity": "04-toggle_off.wav"
+    },
+    {
+      "architecture": "deterministic_material_first_dsp_v1",
+      "event_id": "toggle_off",
+      "label_zh": "开关关闭",
+      "pair_id": "toggle_off-material-repair",
+      "relative_path": "04-toggle_off-B.wav",
+      "side": "B",
+      "source_identity": "system-interaction-material-dsp-v1:toggle_off"
+    },
+    {
+      "architecture": "frozen_low_comfort_baseline",
+      "event_id": "panel_open",
+      "label_zh": "面板打开",
+      "pair_id": "panel_open-material-repair",
+      "relative_path": "05-panel_open-A.wav",
+      "side": "A",
+      "source_identity": "05-panel_open.wav"
+    },
+    {
+      "architecture": "deterministic_material_first_dsp_v1",
+      "event_id": "panel_open",
+      "label_zh": "面板打开",
+      "pair_id": "panel_open-material-repair",
+      "relative_path": "06-panel_open-B.wav",
+      "side": "B",
+      "source_identity": "system-interaction-material-dsp-v1:panel_open"
+    }
+  ],
+  "model_generation_used": false,
+  "package_id": "sfx-batch31-system-interaction-toggle-panel-repair-v1",
+  "pair_count": 3,
+  "purpose": "single_bounded_toggle_panel_material_repair_review",
+  "qualification_granted": false,
+  "renderer_version": "system-interaction-material-dsp-v1",
+  "schema_version": "1.0.0"
+}

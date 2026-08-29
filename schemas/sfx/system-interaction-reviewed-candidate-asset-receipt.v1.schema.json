@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-reviewed-candidate-asset-receipt.v1.schema.json",
+  "title": "System Interaction Reviewed Candidate Asset Receipt V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion", "themeId", "anchorEventId", "candidateEventId", "assetId",
+    "mediaSha256", "anchorScoreSha256", "candidateScoreSha256", "engineSourceSha256",
+    "preflightReceiptSha256", "reviewPackSha256", "humanReviewSha256",
+    "projectRevision", "idempotentReplay", "productionReady",
+    "productionRegistryUpdateRequired"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "themeId": { "$ref": "#/$defs/token" },
+    "anchorEventId": { "$ref": "#/$defs/token" },
+    "candidateEventId": { "$ref": "#/$defs/token" },
+    "assetId": { "$ref": "#/$defs/uuid" },
+    "mediaSha256": { "$ref": "#/$defs/sha256" },
+    "anchorScoreSha256": { "$ref": "#/$defs/sha256" },
+    "candidateScoreSha256": { "$ref": "#/$defs/sha256" },
+    "engineSourceSha256": { "$ref": "#/$defs/sha256" },
+    "preflightReceiptSha256": { "$ref": "#/$defs/sha256" },
+    "reviewPackSha256": { "$ref": "#/$defs/sha256" },
+    "humanReviewSha256": { "$ref": "#/$defs/sha256" },
+    "projectRevision": { "type": "integer", "minimum": 0, "maximum": 9007199254740991 },
+    "idempotentReplay": { "type": "boolean" },
+    "productionReady": { "const": false },
+    "productionRegistryUpdateRequired": { "const": true }
+  },
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "uuid": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$"
+    }
+  }
+}

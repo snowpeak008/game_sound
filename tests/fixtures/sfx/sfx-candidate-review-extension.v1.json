@@ -1,0 +1,9 @@
+{
+  "schemaVersion": "1.0.0",
+  "policyId": "timbre-sfx-technical-qa-v1",
+  "policySha256": "9c79700e8942642f8685d6af5868faf6165c14ff377c8776d79eb32cf75bc815",
+  "batches": {},
+  "events": [],
+  "eventCount": 0,
+  "eventHeadSha256": null
+}

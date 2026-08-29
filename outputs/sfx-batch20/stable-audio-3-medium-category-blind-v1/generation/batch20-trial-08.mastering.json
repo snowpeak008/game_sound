@@ -1,0 +1,100 @@
+{
+  "actions": [
+    {
+      "cutoff_hz": 40.0,
+      "type": "dc_remove_and_highpass"
+    },
+    {
+      "center_hz": 4200.0,
+      "gain_db": -1.25,
+      "q": 0.8,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "center_hz": 4200.0,
+      "gain_db": -1.25,
+      "q": 0.8,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "center_hz": 4200.0,
+      "gain_db": -1.25,
+      "q": 0.8,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "center_hz": 4200.0,
+      "gain_db": -1.25,
+      "q": 0.8,
+      "type": "adaptive_presence_cut"
+    },
+    {
+      "cutoff_hz": 16000.0,
+      "type": "lowpass"
+    },
+    {
+      "fade_in_frames": 96,
+      "fade_in_ms": 2.0,
+      "fade_out_frames": 2400,
+      "fade_out_ms": 50.0,
+      "type": "cosine_squared_fade"
+    },
+    {
+      "linear_gain": 0.904911,
+      "target_dbfs": -5.0,
+      "type": "attenuation_only_peak_cap"
+    }
+  ],
+  "engine": "sfx_provider",
+  "failure_reasons": [],
+  "final_metrics": {
+    "body_ratio": 0.284333855,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 735.352,
+    "harsh_band_ratio": 0.109769471,
+    "harsh_center_hz": 2475.0,
+    "peak_dbfs": -5.0,
+    "presence_ratio": 0.426808178,
+    "rms_dbfs": -35.973,
+    "sub_bass_ratio": 7.7706e-05
+  },
+  "mastered_audio": {
+    "bytes": 864044,
+    "channels": 2,
+    "frames": 144000,
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "551c545eb646a45f022ed04d377a73ebd31deea5dbb3596ddee1851509184ad8"
+  },
+  "mastered_file_name": "batch20-trial-08.wav",
+  "mastered_sha256": "551c545eb646a45f022ed04d377a73ebd31deea5dbb3596ddee1851509184ad8",
+  "model_revision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+  "passed": true,
+  "policy_version": "timbre-sfx-mastering-v1",
+  "profile": "foley_natural",
+  "profile_fingerprint": "6512321df1bd25411a85779cd583dcc9253e38c56fab9fbcec60e941083eb1e8",
+  "raw_audio": {
+    "bytes": 864044,
+    "channels": 2,
+    "frames": 144000,
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "c68d2b5e9f3817e9bc92494ebaf9a04b23ca014a1171d1f8e904c56fa9ab5d44"
+  },
+  "raw_file_name": "batch20-trial-08.raw.wav",
+  "raw_metrics": {
+    "body_ratio": 0.209645495,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 2585.815,
+    "harsh_band_ratio": 0.125809193,
+    "harsh_center_hz": 2475.0,
+    "peak_dbfs": -3.275,
+    "presence_ratio": 0.538401604,
+    "rms_dbfs": -32.848,
+    "sub_bass_ratio": 5.974e-05
+  },
+  "raw_sha256": "c68d2b5e9f3817e9bc92494ebaf9a04b23ca014a1171d1f8e904c56fa9ab5d44",
+  "request_fingerprint": "810903779fe0fe581cf10c70fec9bfef98fb2f4c33e5048b883008d3969c60da",
+  "runtime_revision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+  "schema_version": "1.0.0"
+}

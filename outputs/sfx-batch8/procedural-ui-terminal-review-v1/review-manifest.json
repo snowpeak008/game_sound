@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-procedural-ui-terminal-review-v1",
+  "selection_rule": "middle_frozen_seed_130363_per_scenario",
+  "score_report_sha256": "ecfa6ec567de754347aa935a4a69799a11d360af435e2a23c27493655bb47158",
+  "generation_manifest_sha256": "30b7c8c24b0cf098d5b5a85d646808f55ca1d4a6e2e95448c95504432cbf050b",
+  "item_count": 2,
+  "items": [
+    {
+      "token": "ui-terminal-01",
+      "scenario_id": "ui-confirm-rising-pair",
+      "seed": 130363,
+      "title": "确认提示音",
+      "expectation": "一次温和上行的双音确认手势；清晰、柔和、不刺耳。",
+      "audio_path": "ui-terminal-01.wav",
+      "audio_sha256": "81cced0b28b846a26899a2a47f6269472e0a0c1bbefa036c991979e25545916f",
+      "source_trial_id": "procedural-ui-trial-02"
+    },
+    {
+      "token": "ui-terminal-02",
+      "scenario_id": "ui-error-soft-double",
+      "seed": 130363,
+      "title": "错误提示音",
+      "expectation": "一次克制的双脉冲下降错误手势；明确但不像警报。",
+      "audio_path": "ui-terminal-02.wav",
+      "audio_sha256": "96f532fdcc9a70af20ba0593c943b4a19ed8aeedfa997fe8080a9f04089cb449",
+      "source_trial_id": "procedural-ui-trial-05"
+    }
+  ],
+  "human_review_complete": false,
+  "qualification_granted": false
+}

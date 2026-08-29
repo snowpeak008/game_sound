@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-build-sfx-mastering-comparison-set"
+description = "Enables the build_sfx_mastering_comparison_set command without any pre-configured scope."
+commands.allow = ["build_sfx_mastering_comparison_set"]
+
+[[permission]]
+identifier = "deny-build-sfx-mastering-comparison-set"
+description = "Denies the build_sfx_mastering_comparison_set command without any pre-configured scope."
+commands.deny = ["build_sfx_mastering_comparison_set"]

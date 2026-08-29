@@ -1,0 +1,276 @@
+{
+  "a1AdjudicationRawSha256": "601814f0fd9750890b8c759174f44226e4d7e0574e977d9bbd842f9c18398d27",
+  "a2DeliveryManifestRawSha256": "1cc0438eee1f99507259843279eb50b4ea6f79ea3cf7684aeed4c5471bd3aeb6",
+  "a2ExecutionManifestRawSha256": "bde9fd8159759eaba961e6ca127df3f2968794d823909bbc6f66352e8c52c6c1",
+  "adjudicatedAtUtc": "2026-08-25T15:58:01.719Z",
+  "adjudicationId": "model_generated_sfx_round_a2_batch85_adjudication_v1",
+  "authority": {
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false,
+    "roundBGenerationLimitedToListedProviderScopes": true,
+    "trainingAuthorized": false
+  },
+  "contract": "timbre_model_generated_sfx_round_a2_adjudication_v1",
+  "reviewProtocolId": "manual_single_play_replay_unbounded_v1",
+  "roundBProviderScopes": [
+    {
+      "providerId": "sa3_medium_post_trained",
+      "scopeId": "ui_system_interaction"
+    },
+    {
+      "providerId": "sa3_medium_post_trained",
+      "scopeId": "game_magic_skill"
+    }
+  ],
+  "scopeEvidence": [
+    {
+      "humanResponseCanonicalSha256": "f54c182137fb590b7544128751da60d53069241e45c06733a1ab72f9e1b8dacd",
+      "humanResponseRawSha256": "37001a3e31b448cda48c18e14d7e07506f15de2f38effc4d703a9024788f80a8",
+      "label": "ui",
+      "outerPackageRawSha256": "c8f5930903c7cd87461e3926e3b0cac471572a5d57c1cdf9b97d492cba902c8f",
+      "postReviewRevealRawSha256": "3e9b58a7183a1e13be7de54a89102a2aedbef53b8f0e8b747f92278fe518583c",
+      "publicEnvelopeRawSha256": "9c0d236842b47fdd7eba9dbcb122295d13b37da25d1343400fcf8d3e7d507ac5",
+      "reviewSessionId": "review_a2_ui_batch85_manual_replay_v1",
+      "scopeId": "ui_system_interaction",
+      "sealedControlRawSha256": "cc1d21540228580e9b2b247481ad36ec6e7ed79524ac799e949d8cd5f7007b77"
+    },
+    {
+      "humanResponseCanonicalSha256": "66271ad789ad6dca16b32ba524aa80bd144b493999f94165b773b132b3ff5cc3",
+      "humanResponseRawSha256": "9ca26f04f7bfc8e8a56f8789566c5804d703a031d2126e95a5c7b7fd2a316d1c",
+      "label": "magic",
+      "outerPackageRawSha256": "bc88a061c9a49130b354aacb68c8a9b992e1b278e9cbbc5d59f6eebe8f942311",
+      "postReviewRevealRawSha256": "7f9782bcb6529b179d01987255d5311d1ec78176446593859d7456d51f42220f",
+      "publicEnvelopeRawSha256": "6281d3dfd0f91a0c1b9d80641b31574a336f17c4e892f8489d1a51e7c2c4a2bb",
+      "reviewSessionId": "review_a2_magic_batch85_manual_replay_v1",
+      "scopeId": "game_magic_skill",
+      "sealedControlRawSha256": "392bdd55e7a81042dd641e6a741aeeb7c3c2eec1e0213934c14312e3c67081ac"
+    }
+  ],
+  "scopedCandidates": [
+    {
+      "crossSeedConflictTasks": [
+        "select"
+      ],
+      "cutoffScore": 1,
+      "providerId": "sa3_medium_post_trained",
+      "roundAHumanHighQualityPassCount": 1,
+      "roundAItemResults": [
+        {
+          "a1DecisionConfidence": "high",
+          "a1HumanHighQualityPass": true,
+          "a1Notes": "声音太小了，音量过小",
+          "a1QualityTier": "solid",
+          "a1ServedWavSha256": "e2b750defcf5eaec734c165472c149b9aa5681877ad2e85be413ac0998121997",
+          "a1SlotId": "slot_a1_medium_select",
+          "a2DecisionConfidence": "high",
+          "a2HumanHighQualityPass": false,
+          "a2Notes": "音量太小",
+          "a2QualityTier": "solid",
+          "a2ReasonCodes": [
+            "comfort",
+            "production_usable",
+            "required_domain_fields"
+          ],
+          "a2ServedWavSha256": "103fac261236fa931aacec870e1d0c1538c94f1c01af0da20a7c5239894d937c",
+          "a2SlotId": "slot_a2_medium_select",
+          "crossSeedConflict": true,
+          "roundATaskPassCount": 1,
+          "taskId": "select"
+        },
+        {
+          "a1DecisionConfidence": "high",
+          "a1HumanHighQualityPass": false,
+          "a1Notes": "有很强烈的杂音，音量过小",
+          "a1QualityTier": "reject",
+          "a1ServedWavSha256": "93bb055228e6aec9225379d8be8af39d98ca9737baec67e2969d6c19a69f832d",
+          "a1SlotId": "slot_a1_medium_dismiss",
+          "a2DecisionConfidence": "high",
+          "a2HumanHighQualityPass": false,
+          "a2Notes": "有大量的杂音掺杂在其中",
+          "a2QualityTier": "marginal",
+          "a2ReasonCodes": [
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "a2ServedWavSha256": "f0f37a166a01de9ffdf79cb6d5f8d7e748b85aef8d2a235382393457928c5ea1",
+          "a2SlotId": "slot_a2_medium_dismiss",
+          "crossSeedConflict": false,
+          "roundATaskPassCount": 0,
+          "taskId": "dismiss"
+        },
+        {
+          "a1DecisionConfidence": "high",
+          "a1HumanHighQualityPass": false,
+          "a1Notes": "一次尖锐的音效",
+          "a1QualityTier": "reject",
+          "a1ServedWavSha256": "6542a213d733e25336d481c9accdfe5a4d94dbf34968bec3b3b32b96233f0eb8",
+          "a1SlotId": "slot_a1_medium_confirm",
+          "a2DecisionConfidence": "high",
+          "a2HumanHighQualityPass": false,
+          "a2Notes": "有尖锐的杂音在其中",
+          "a2QualityTier": "marginal",
+          "a2ReasonCodes": [
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "a2ServedWavSha256": "f1680a44cc1858ef4df4ebda8eb5c772fc14235d4326ed2b012c6c067a217a5a",
+          "a2SlotId": "slot_a2_medium_confirm",
+          "crossSeedConflict": false,
+          "roundATaskPassCount": 0,
+          "taskId": "confirm"
+        },
+        {
+          "a1DecisionConfidence": "high",
+          "a1HumanHighQualityPass": false,
+          "a1Notes": "快速的一次声音，无任何逻辑内容的表现，只是一次电子音",
+          "a1QualityTier": "reject",
+          "a1ServedWavSha256": "0bc9a34f15fadc1ecf4c3e6c032bc479920eeddf201d06101e3edbd92ecea4f5",
+          "a1SlotId": "slot_a1_medium_error",
+          "a2DecisionConfidence": "high",
+          "a2HumanHighQualityPass": false,
+          "a2Notes": "被大量杂音干扰了结果",
+          "a2QualityTier": "marginal",
+          "a2ReasonCodes": [
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "a2ServedWavSha256": "198afae71451e0c9b74ee36aa87454e79ad3089df683e101d99248c9b00f3ca3",
+          "a2SlotId": "slot_a2_medium_error",
+          "crossSeedConflict": false,
+          "roundATaskPassCount": 0,
+          "taskId": "error"
+        }
+      ],
+      "roundBDisposition": "advance_to_round_b",
+      "scopeId": "ui_system_interaction",
+      "selectionReason": "cross_seed_conflict_and_score_at_or_above_cutoff",
+      "survivorCount": 1
+    },
+    {
+      "crossSeedConflictTasks": [],
+      "cutoffScore": 0,
+      "providerId": "sa3_medium_post_trained",
+      "roundAHumanHighQualityPassCount": 0,
+      "roundAItemResults": [
+        {
+          "a1DecisionConfidence": "high",
+          "a1HumanHighQualityPass": false,
+          "a1Notes": "缺少了最后的命中的声音，蓄力到释放的过程非常舒适，",
+          "a1QualityTier": "solid",
+          "a1ServedWavSha256": "f400ff6801ce3aa83ebd44191e1056fb3e1275642fb8b16f27949f8d98978122",
+          "a1SlotId": "slot_a1_medium_charge_release_impact",
+          "a2DecisionConfidence": "high",
+          "a2HumanHighQualityPass": false,
+          "a2Notes": "缺少了命中阶段的声音",
+          "a2QualityTier": "solid",
+          "a2ReasonCodes": [
+            "production_usable",
+            "required_domain_fields"
+          ],
+          "a2ServedWavSha256": "063f60e650614cff2f20c2abce116572a360d95503f9beb70ef940546cc2f869",
+          "a2SlotId": "slot_a2_medium_charge_release_impact",
+          "crossSeedConflict": false,
+          "roundATaskPassCount": 0,
+          "taskId": "charge_release_impact"
+        },
+        {
+          "a1DecisionConfidence": "high",
+          "a1HumanHighQualityPass": false,
+          "a1Notes": "听不出来是火焰弹，更像是一个球发射，飞行的声音很小，命中的声音有的，但不清楚是什么声音",
+          "a1QualityTier": "solid",
+          "a1ServedWavSha256": "cc8151943bb4aaba4a00296d9ce238adf1c281fbce263718a0ebc61fa3d70bb8",
+          "a1SlotId": "slot_a1_medium_launch_travel_impact",
+          "a2DecisionConfidence": "high",
+          "a2HumanHighQualityPass": false,
+          "a2Notes": "只有发射，没有飞行，命中 的声音",
+          "a2QualityTier": "reject",
+          "a2ReasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "a2ServedWavSha256": "0fa8e172915ef7ce2e91ec0acd935739f503c80c91c2742ca714d10fd2d4e803",
+          "a2SlotId": "slot_a2_medium_launch_travel_impact",
+          "crossSeedConflict": false,
+          "roundATaskPassCount": 0,
+          "taskId": "launch_travel_impact"
+        },
+        {
+          "a1DecisionConfidence": "high",
+          "a1HumanHighQualityPass": false,
+          "a1Notes": "全是尖锐的杂音",
+          "a1QualityTier": "reject",
+          "a1ServedWavSha256": "73e1a5c6efa9539c8ce778a084d1a7b5c94d0cb42879ddf5ef93bb71f9a5038c",
+          "a1SlotId": "slot_a1_medium_activation_sustain_collapse",
+          "a2DecisionConfidence": "high",
+          "a2HumanHighQualityPass": false,
+          "a2Notes": "一串尖锐的噪声",
+          "a2QualityTier": "reject",
+          "a2ReasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "a2ServedWavSha256": "763c4357141d6709000cb4c8caff393840e2e86499627783fe1e10d951e4e262",
+          "a2SlotId": "slot_a2_medium_activation_sustain_collapse",
+          "crossSeedConflict": false,
+          "roundATaskPassCount": 0,
+          "taskId": "activation_sustain_collapse"
+        },
+        {
+          "a1DecisionConfidence": "high",
+          "a1HumanHighQualityPass": false,
+          "a1Notes": "只有一段疑似能量聚集的声音，并且掺杂了杂音",
+          "a1QualityTier": "reject",
+          "a1ServedWavSha256": "e29c60652f0b14a838c2d522f6b859979c2b0546f1ab779975310e7f0fa3efc5",
+          "a1SlotId": "slot_a1_medium_summon_materialize_decay",
+          "a2DecisionConfidence": "high",
+          "a2HumanHighQualityPass": false,
+          "a2Notes": "有尖锐的噪声，像是两块瓷片在刮碰，没有符文召唤的感觉，没有实体化的感觉，也没有消散的声音，这些内容太抽象了，很难实际听出来",
+          "a2QualityTier": "reject",
+          "a2ReasonCodes": [
+            "event_clarity",
+            "causal_coherence",
+            "theme_identity_clear",
+            "comfort",
+            "repetition_suitable",
+            "production_usable",
+            "required_domain_fields",
+            "quality_tier"
+          ],
+          "a2ServedWavSha256": "ae9cb9af5f723f7a151d070317175cee3c65c8eaec19d5503cb3e05d252f8f6d",
+          "a2SlotId": "slot_a2_medium_summon_materialize_decay",
+          "crossSeedConflict": false,
+          "roundATaskPassCount": 0,
+          "taskId": "summon_materialize_decay"
+        }
+      ],
+      "roundBDisposition": "advance_to_round_b",
+      "scopeId": "game_magic_skill",
+      "selectionReason": "score_at_or_above_cutoff",
+      "survivorCount": 1
+    }
+  ]
+}

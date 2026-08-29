@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/sfx/sfx-provider-request/v1.json",
+  "title": "SfxProviderRequest v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "request_id", "provider_id", "provider_profile_sha256", "sound_design_spec_sha256", "derived_from_sound_design_spec", "fidelity", "generation", "prompt", "capability_translations", "no_implicit_provider_fallback"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "request_id": { "$ref": "#/$defs/id" },
+    "provider_id": { "$ref": "#/$defs/id" },
+    "provider_profile_sha256": { "$ref": "#/$defs/sha256" },
+    "sound_design_spec_sha256": { "$ref": "#/$defs/sha256" },
+    "derived_from_sound_design_spec": { "const": true },
+    "fidelity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["brief_id", "unity_event_key", "action", "material", "target_duration_ms", "loop", "transient", "body", "tail", "rhythm", "perspective", "space", "desired_timbre", "forbidden_artifacts"],
+      "properties": {
+        "brief_id": { "$ref": "#/$defs/id" },
+        "unity_event_key": { "$ref": "#/$defs/id" },
+        "action": { "$ref": "#/$defs/safeText" },
+        "material": { "type": "array", "minItems": 1, "maxItems": 8, "uniqueItems": true, "items": { "$ref": "#/$defs/safeText" } },
+        "target_duration_ms": { "type": "integer", "minimum": 50, "maximum": 120000 },
+        "loop": { "enum": ["none", "seamless"] },
+        "transient": { "$ref": "#/$defs/safeText" },
+        "body": { "$ref": "#/$defs/safeText" },
+        "tail": { "$ref": "#/$defs/safeText" },
+        "rhythm": { "$ref": "#/$defs/safeText" },
+        "perspective": { "$ref": "#/$defs/safeText" },
+        "space": { "$ref": "#/$defs/safeText" },
+        "desired_timbre": { "type": "array", "minItems": 1, "maxItems": 12, "uniqueItems": true, "items": { "$ref": "#/$defs/safeText" } },
+        "forbidden_artifacts": { "type": "array", "minItems": 1, "maxItems": 12, "uniqueItems": true, "items": { "$ref": "#/$defs/safeText" } }
+      }
+    },
+    "generation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["category", "seed", "duration_ms", "loop", "channels"],
+      "properties": {
+        "category": { "const": "sfx" },
+        "seed": { "type": "integer", "minimum": 1, "maximum": 2147483647 },
+        "duration_ms": { "type": "integer", "minimum": 50, "maximum": 120000 },
+        "loop": { "enum": ["none", "seamless"] },
+        "channels": { "enum": [1, 2] }
+      }
+    },
+    "prompt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["adapter_id", "text", "negative_text"],
+      "properties": {
+        "adapter_id": { "$ref": "#/$defs/id" },
+        "text": { "$ref": "#/$defs/safeText" },
+        "negative_text": { "type": "array", "minItems": 1, "maxItems": 12, "uniqueItems": true, "items": { "$ref": "#/$defs/safeText" } }
+      }
+    },
+    "capability_translations": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["capability", "source_value", "provider_value", "status"],
+        "properties": {
+          "capability": { "enum": ["loop_continuity", "human_nonverbal", "spatial_delivery"] },
+          "source_value": { "$ref": "#/$defs/safeText" },
+          "provider_value": { "$ref": "#/$defs/safeText" },
+          "status": { "enum": ["preserved", "translated_explicitly", "unsupported_blocked"] }
+        }
+      }
+    },
+    "no_implicit_provider_fallback": { "const": true }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "safeText": { "type": "string", "minLength": 1, "maxLength": 180, "pattern": "^(?=.*\\S)(?![A-Za-z]:[\\\\/])(?!/)(?!\\\\\\\\)(?!.*(?:https?:\\/\\/|[;&|$<>]|(?:^|\\s)\\.\\.[\\\\/]))[^\\u0000-\\u001F\\u007F]+$" }
+  }
+}

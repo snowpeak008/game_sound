@@ -1,0 +1,36 @@
+.sfx-review-panel { margin-top: 16px; padding: 18px; display: grid; gap: 14px; }
+.sfx-review-heading { display: flex; justify-content: space-between; gap: 16px; align-items: start; }
+.sfx-review-heading h2 { margin: 3px 0; font-size: 1.12rem; }
+.sfx-review-heading p, .sfx-review-help { color: var(--text-secondary); font-size: 0.7rem; }
+.sfx-review-controls { display: grid; grid-template-columns: minmax(220px, 1fr) auto minmax(220px, 1fr); gap: 10px; align-items: end; }
+.sfx-review-controls label, .sfx-review-questions > label, .sfx-review-notes { display: grid; gap: 5px; color: var(--text-secondary); font-size: 0.7rem; }
+.sfx-review-controls input, .sfx-review-questions select, .sfx-review-notes textarea { min-width: 0; padding: 8px 9px; color: var(--text-primary); background: var(--surface-raised); border: 1px solid var(--surface-border); border-radius: 7px; }
+.sfx-review-layout { display: grid; grid-template-columns: minmax(210px, 280px) minmax(0, 1fr); gap: 12px; }
+.sfx-review-batches { display: grid; align-content: start; gap: 7px; }
+.sfx-review-batches button { padding: 9px; display: grid; gap: 3px; text-align: left; background: var(--surface-raised); border: 1px solid var(--surface-border); border-radius: 8px; }
+.sfx-review-batches button[data-active="true"] { border-color: var(--accent-primary); }
+.sfx-review-batches span { color: var(--text-secondary); font-size: 0.65rem; }
+.sfx-review-detail { min-width: 0; display: grid; gap: 12px; }
+.sfx-review-summary { margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+.sfx-review-summary div { padding: 7px 8px; background: var(--surface-raised); border: 1px solid var(--surface-border); border-radius: 7px; }
+.sfx-review-summary dt { color: var(--text-muted); font-size: 0.6rem; }
+.sfx-review-summary dd { margin: 2px 0 0; font-size: 0.75rem; }
+.sfx-review-failures { display: grid; gap: 5px; }
+.sfx-review-failures div { padding: 7px 9px; display: flex; justify-content: space-between; gap: 8px; color: var(--status-error-text); background: var(--status-error-surface); border: 1px solid var(--status-error-border); border-radius: 7px; font-size: 0.66rem; }
+.sfx-review-slot { padding: 13px; display: grid; gap: 12px; background: var(--surface-raised); border: 1px solid var(--surface-border); border-radius: 10px; }
+.sfx-review-slot > header { display: flex; justify-content: space-between; gap: 12px; }
+.sfx-review-slot h3 { margin: 2px 0; font-size: 0.86rem; }
+.sfx-review-slot > header > span { color: var(--text-secondary); font-size: 0.65rem; }
+.sfx-review-audio-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+.sfx-review-audio { padding: 9px; display: grid; gap: 7px; border: 1px solid var(--surface-border); border-radius: 8px; }
+.sfx-review-audio audio { width: 100%; }
+.sfx-review-waveform { height: 52px; padding: 5px; display: flex; align-items: center; gap: 1px; overflow: hidden; background: var(--surface-raised); border: 1px solid var(--surface-border); border-radius: 6px; }
+.sfx-review-waveform span { min-width: 1px; flex: 1; max-height: 100%; background: var(--accent-primary); border-radius: 1px; opacity: 0.78; }
+.sfx-review-audio input[type="range"] { width: 100%; }
+.sfx-review-loop { display: flex; gap: 6px; align-items: center; color: var(--text-secondary); font-size: 0.66rem; }
+.sfx-review-questions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.sfx-review-questions fieldset, .sfx-review-rejections { margin: 0; padding: 7px 9px; display: flex; flex-wrap: wrap; gap: 8px; border: 1px solid var(--surface-border); border-radius: 7px; }
+.sfx-review-questions legend, .sfx-review-rejections legend { color: var(--text-secondary); font-size: 0.65rem; }
+.sfx-review-questions fieldset label, .sfx-review-rejections label { color: var(--text-primary); font-size: 0.66rem; }
+.sfx-review-rejections { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 1080px) { .sfx-review-layout { grid-template-columns: 1fr; } .sfx-review-controls { grid-template-columns: 1fr; } }

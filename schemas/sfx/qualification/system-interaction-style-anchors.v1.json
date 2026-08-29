@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "plan_id": "sfx-system-interaction-style-anchors-v1",
+  "renderer_version": "procedural-system-interaction-renderer-v3",
+  "sample_rate_hz": 48000,
+  "channels": 2,
+  "sample_width_bits": 24,
+  "target_peak_dbfs": -8.0,
+  "expected_anchor_count": 3,
+  "allow_variants": false,
+  "common_event": {
+    "event_id": "confirm",
+    "label_zh": "确认成功",
+    "semantic_pattern": "rising_pair",
+    "target_ms": 900,
+    "pulses": [
+      {"start_ms": 70, "frequency_hz": 523.25},
+      {"start_ms": 300, "frequency_hz": 659.25}
+    ]
+  },
+  "styles": [
+    {
+      "style_id": "soft_round",
+      "label_zh": "柔和圆润",
+      "source_material": "warm_sine_mallet",
+      "transient_design": "soft_filtered_mallet",
+      "envelope_design": "slow_attack_long_round_decay",
+      "spatial_design": "subtle_asymmetric_room",
+      "tail_design": "long_air_cushion",
+      "audible_dimensions": ["source_material", "transient", "envelope", "spatial", "tail"]
+    },
+    {
+      "style_id": "neutral_clear",
+      "label_zh": "中性清晰",
+      "source_material": "clean_sine_hybrid",
+      "transient_design": "short_precise_click",
+      "envelope_design": "fast_attack_medium_dry_decay",
+      "spatial_design": "mono_center_dry",
+      "tail_design": "minimal_tail",
+      "audible_dimensions": ["source_material", "transient", "envelope", "spatial", "tail"]
+    },
+    {
+      "style_id": "crystal_tech",
+      "label_zh": "科技晶亮",
+      "source_material": "fm_digital_glass",
+      "transient_design": "rising_digital_chirp",
+      "envelope_design": "instant_attack_segmented_decay",
+      "spatial_design": "stereo_motion_cross_delay",
+      "tail_design": "short_shimmer_echo",
+      "audible_dimensions": ["source_material", "transient", "envelope", "spatial", "tail"]
+    }
+  ],
+  "human_review_complete": false,
+  "style_anchor_granted": false
+}

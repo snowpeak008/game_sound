@@ -1,0 +1,44 @@
+{
+  "contract": "timbre_system_theme_vocabulary_review_status_v1",
+  "source_response_sha256": "0d25aec7b8044530631f0d4e9f88cf29dd4a1181de71eacf4a687a0ee111fd96",
+  "qualified_theme_count": 0,
+  "solid_or_better_native_event_count": 2,
+  "themes": [
+    {
+      "theme_id": "soft_resonant",
+      "native_event_id": "quiet_message_received",
+      "native_event_quality": "reject",
+      "decision_confidence": "high",
+      "theme_cohesion": "cohesive",
+      "disposition": "reject_native_pause_material_rework",
+      "blockers": ["muddy_low_mid_overlap", "uncomfortable", "unsuitable_for_repetition", "not_usable"]
+    },
+    {
+      "theme_id": "clean_digital",
+      "native_event_id": "data_sync_completed",
+      "native_event_quality": "exceptional",
+      "decision_confidence": "high",
+      "theme_cohesion": "cohesive",
+      "disposition": "native_event_accepted_anchor_quality_blocks_theme",
+      "blockers": ["common_anchor_is_marginal_low_confidence"]
+    },
+    {
+      "theme_id": "dry_tactile",
+      "native_event_id": "item_docked",
+      "native_event_quality": "solid",
+      "decision_confidence": "high",
+      "theme_cohesion": "cohesive",
+      "disposition": "native_event_accepted_anchor_quality_unmeasured",
+      "blockers": ["common_anchor_quality_tier_unmeasured"]
+    },
+    {
+      "theme_id": "warm_analog",
+      "native_event_id": "session_ready",
+      "native_event_quality": "reject",
+      "decision_confidence": "high",
+      "theme_cohesion": "cohesive",
+      "disposition": "preserve_theme_redesign_event_score",
+      "blockers": ["causal_completion_not_expressed", "not_usable"]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch37-warning-semantic-architecture-review-v1",
+  "purpose": "single_bounded_warning_architecture_review_after_material_difference_gate",
+  "selection_rule": "exact_three_materially_distinct_architectures_no_parameter_variants",
+  "guardrail_sha256": "2f9a9ee102a5b7f203d120d582c0c4edffae0b41c081ec93d4db7cec6e3fa570",
+  "source_batch36_human_analysis_sha256": "f035c527b2031cc6f39dc5c920802509b54ae458ad153b0788a990d971eb8b1a",
+  "automatic_analysis_sha256": "9468792acb07aef2ba959740e2d61542f8fe9646b9169d88aa1ae0cb43e5f0a2",
+  "item_count": 3,
+  "items": [
+    {
+      "item_id": "warning-redesign-a",
+      "label_zh": "架构候选甲",
+      "expectation_zh": "只判断它是否明确表达系统警告，并且不是过去版本的简单降调、加速或响度变化。",
+      "audio_path": "01-warning-redesign-a.wav",
+      "audio_sha256": "ddad4b42a74822622f12bfd96218d40ad175a23d17babe9c7734d247790f3038",
+      "technical_passed": true,
+      "architecture_difference_gate_passed": true
+    },
+    {
+      "item_id": "warning-redesign-b",
+      "label_zh": "架构候选乙",
+      "expectation_zh": "只判断它是否明确表达系统警告，并且不是过去版本的简单降调、加速或响度变化。",
+      "audio_path": "02-warning-redesign-b.wav",
+      "audio_sha256": "495f00059ffd3383b911642e629ec7cc7b89121b958044480fa60312556c078e",
+      "technical_passed": true,
+      "architecture_difference_gate_passed": true
+    },
+    {
+      "item_id": "warning-redesign-c",
+      "label_zh": "架构候选丙",
+      "expectation_zh": "只判断它是否明确表达系统警告，并且不是过去版本的简单降调、加速或响度变化。",
+      "audio_path": "03-warning-redesign-c.wav",
+      "audio_sha256": "14aaadf5cb494771a46be978f62aa95f23f92544bb95d70df7fb5d8af4c6c018",
+      "technical_passed": true,
+      "architecture_difference_gate_passed": true
+    }
+  ],
+  "automatic_retry_allowed": false,
+  "human_review_complete": false,
+  "qualification_granted": false
+}

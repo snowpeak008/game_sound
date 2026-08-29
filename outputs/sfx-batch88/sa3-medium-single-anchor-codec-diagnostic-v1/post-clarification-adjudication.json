@@ -1,0 +1,49 @@
+{
+  "contract": "timbre_sa3_single_anchor_codec_post_clarification_adjudication_v1",
+  "adjudicationId": "sa3_medium_codec_anchor_batch88_post_clarification_v1",
+  "humanClarificationRawSha256": "d7715b59da7a548c9f5814eccafccdc021512b5dc4d19fb3d73b6816e8068712",
+  "sourceHumanResponseRawSha256": "dd909f8103a8eb383b7a6923504a386404830e49898461c782c262966b6bf738",
+  "sourcePostReviewAdjudicationRawSha256": "3dbf69ab2463b1ac90824a618ded92c97a794f08273fe27aee5a000bd3d08c65",
+  "reviewPackageId": "sa3_codec_review_7db7aacb6537df12",
+  "reviewPackageSha256": "7db7aacb6537df1246cc17207a3fca6cccfd136ea5642253c400c20bb06d525b",
+  "diagnosticManifestRawSha256": "6ecbffb541909f733dfb5db0bd509b5c04527324fb1659bce162c58ae09e3538",
+  "effectiveHumanMeaning": {
+    "resampleOnlyTransparent": true,
+    "sourceIdentityPreserved": true,
+    "temporalEnvelopePreserved": true,
+    "materialPreserved": "uncertain",
+    "noNewArtifact": true,
+    "comfort": true,
+    "qualityTier": "exceptional",
+    "decisionConfidence": "high",
+    "originalNotes": "几乎与原声无变化",
+    "clarificationRawText": "三条几乎没有差别 ，没有新增污染，但是材料是否保留我无法判断，我不知道更改了什么"
+  },
+  "derived": {
+    "audibleDifferenceAssessment": "almost_no_difference",
+    "materialPreservationAssessment": "uncertain",
+    "singleAnchorCodecHumanHighQualityPredicateSatisfied": false,
+    "formalCodecGatePass": false,
+    "formalCodecGatePairCount": 0,
+    "negativeCodecEvidence": false,
+    "trainingLabelAuthorized": false,
+    "adjudicationState": "inconclusive_material_preservation",
+    "clarificationRequired": false,
+    "codecCeilingDisposition": "single_anchor_no_obvious_degradation_material_preservation_unresolved"
+  },
+  "forbiddenInferences": [
+    "do_not_treat_material_uncertainty_as_material_preserved_true",
+    "do_not_treat_material_uncertainty_as_negative_codec_evidence",
+    "do_not_treat_single_anchor_as_batch82_eight_pair_codec_gate",
+    "do_not_download_base_or_start_training_from_this_clarification",
+    "do_not_generalize_ui_anchor_result_to_magic_scope"
+  ],
+  "authority": {
+    "codecGateAuthorized": false,
+    "baseCheckpointDownloadAuthorized": false,
+    "trainingAuthorized": false,
+    "qualificationGranted": false,
+    "productionReachable": false,
+    "productionReady": false
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-template-request.v1.schema.json",
+  "title": "System Interaction Template Request V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "requestId", "mode", "standard", "custom"],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "requestId": { "$ref": "#/$defs/safeId" },
+    "mode": { "enum": ["standard", "custom"] },
+    "standard": { "oneOf": [{ "$ref": "#/$defs/standard" }, { "type": "null" }] },
+    "custom": { "oneOf": [{ "$ref": "#/$defs/custom" }, { "type": "null" }] }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "mode": { "const": "standard" },
+        "standard": { "$ref": "#/$defs/standard" },
+        "custom": { "type": "null" }
+      }
+    },
+    {
+      "properties": {
+        "mode": { "const": "custom" },
+        "standard": { "type": "null" },
+        "custom": { "$ref": "#/$defs/custom" }
+      }
+    }
+  ],
+  "$defs": {
+    "safeId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "eventId": { "enum": ["confirm", "error", "warning", "notification", "toggle_on", "toggle_off", "panel_open", "hover", "select", "progress_increment", "workflow_step_advanced", "delete_commit", "panel_close", "denied", "achievement"] },
+    "styleId": {
+      "enum": [
+        "neutral_clear--balanced",
+        "soft_round--balanced",
+        "crystal_tech--balanced",
+        "mechanical_tactile--balanced",
+        "retro_pixel--balanced",
+        "playful_bubble--balanced",
+        "dark_cinematic--balanced",
+        "luxury_glass--balanced",
+        "warm_analog--balanced",
+        "minimal_zen--balanced",
+        "arcade_punch--balanced",
+        "holographic_air--balanced",
+        "industrial_rugged--balanced",
+        "fantasy_rune--balanced",
+        "bio_organic--balanced",
+        "cyber_glitch--balanced"
+      ]
+    },
+    "standard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["eventId", "styleId"],
+      "properties": {
+        "eventId": { "$ref": "#/$defs/eventId" },
+        "styleId": { "$ref": "#/$defs/styleId" }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "eventId": { "enum": ["error", "warning", "notification", "toggle_on", "toggle_off", "panel_open", "hover", "select", "progress_increment", "workflow_step_advanced", "delete_commit", "panel_close", "denied", "achievement"] } }, "required": ["eventId"] },
+          "then": { "properties": { "styleId": { "const": "neutral_clear--balanced" } } }
+        }
+      ]
+    },
+    "custom": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["description", "locale"],
+      "properties": {
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000,
+          "allOf": [
+            { "pattern": "^[^\\u0000-\\u001F\\u007F-\\u009F]+$" },
+            { "pattern": "^(?!\\s*(?:/|\\\\\\\\|[A-Za-z]:[/\\\\])).+$" },
+            { "not": { "pattern": "https?://|\\.\\.[/\\\\]|[;&|`$<>]" } }
+          ]
+        },
+        "locale": { "enum": ["zh-cn", "en-us"] }
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0.0",
+  "suite_id": "sfx-stage-a-core-v1",
+  "phase": "prompt_diagnostic",
+  "categories": [
+    {
+      "category": "ui",
+      "scenarios": [
+        {
+          "scenario_id": "ui-confirm-rising-pair",
+          "intent": {
+            "schema_version": "1.0.0", "intent_id": "stage-a-ui-confirm", "event_key": "ui.system.confirm", "locale": "en-US", "category": "ui", "use_case": "one_shot",
+            "design": { "source": "Compact interface confirmation tone", "action": "Play one gentle rising two-note gesture", "object": "Game system interface", "materials": ["soft electronic tone", "muted bell"], "energy_character": "calm and certain", "temporal": { "onset": "rounded clean onset", "body": "two separated rising notes", "tail": "short controlled decay", "target_ms": 900, "loop": false }, "perspective": "close centered interface", "space": "dry with a very short room tail", "desired_timbre": ["warm", "clear", "non-piercing"], "recognition_cues": ["low note then high note", "single confirmation gesture"] },
+            "constraints": { "forbidden_artifacts": ["speech", "music bed", "harsh whistle", "repeated rhythm"], "speech": "forbidden", "music": "forbidden" }, "layer_roles": ["transient", "body", "tail"], "mastering_profile": "ui_tonal_soft", "human_review_required": true
+          }
+        },
+        {
+          "scenario_id": "ui-error-soft-double",
+          "intent": {
+            "schema_version": "1.0.0", "intent_id": "stage-a-ui-error", "event_key": "ui.system.error", "locale": "en-US", "category": "ui", "use_case": "one_shot",
+            "design": { "source": "Compact interface error indicator", "action": "Play two restrained descending pulses once", "object": "Game system interface", "materials": ["soft synthetic tone", "damped glass"], "energy_character": "clear warning without alarm", "temporal": { "onset": "clean soft onset", "body": "two short descending pulses", "tail": "brief dry decay", "target_ms": 750, "loop": false }, "perspective": "close centered interface", "space": "nearly dry", "desired_timbre": ["soft", "distinct", "non-harsh"], "recognition_cues": ["two descending pulses", "single error gesture"] },
+            "constraints": { "forbidden_artifacts": ["speech", "music phrase", "siren", "piercing beep"], "speech": "forbidden", "music": "forbidden" }, "layer_roles": ["transient", "body"], "mastering_profile": "ui_tonal_soft", "human_review_required": true
+          }
+        }
+      ]
+    },
+    {
+      "category": "impact",
+      "scenarios": [
+        {
+          "scenario_id": "impact-wooden-crate-drop",
+          "intent": {
+            "schema_version": "1.0.0", "intent_id": "stage-a-impact-crate", "event_key": "world.crate.drop", "locale": "en-US", "category": "impact", "use_case": "one_shot",
+            "design": { "source": "Medium wooden crate", "action": "Drop once onto a hard stone floor", "object": "Wooden storage crate", "materials": ["dry wood", "stone floor"], "energy_character": "medium heavy physical impact", "temporal": { "onset": "solid contact transient", "body": "short wooden resonance and rattle", "tail": "brief natural decay", "target_ms": 1400, "loop": false }, "perspective": "two meters away at floor level", "space": "small dry stone room", "desired_timbre": ["solid", "woody", "controlled"], "recognition_cues": ["single floor contact", "wood resonance", "small hardware rattle"] },
+            "constraints": { "forbidden_artifacts": ["explosion", "music", "speech", "metal-only hit"], "speech": "forbidden", "music": "forbidden" }, "layer_roles": ["transient", "body", "debris", "tail"], "mastering_profile": "impact_heavy", "human_review_required": true
+          }
+        },
+        {
+          "scenario_id": "impact-stone-block-hit",
+          "intent": {
+            "schema_version": "1.0.0", "intent_id": "stage-a-impact-stone", "event_key": "world.stone.hit", "locale": "en-US", "category": "impact", "use_case": "one_shot",
+            "design": { "source": "Dense stone block", "action": "Strike once with a heavy wooden mallet", "object": "Masonry block", "materials": ["dense stone", "hard wood"], "energy_character": "weighty but not explosive", "temporal": { "onset": "hard blunt contact", "body": "short low stone resonance", "tail": "small grit decay", "target_ms": 1200, "loop": false }, "perspective": "close workshop perspective", "space": "dry workshop", "desired_timbre": ["dense", "blunt", "natural"], "recognition_cues": ["one mallet strike", "stone resonance", "minor grit"] },
+            "constraints": { "forbidden_artifacts": ["gunshot", "explosion", "speech", "musical pitch"], "speech": "forbidden", "music": "forbidden" }, "layer_roles": ["transient", "body", "debris"], "mastering_profile": "impact_heavy", "human_review_required": true
+          }
+        }
+      ]
+    },
+    {
+      "category": "foley",
+      "scenarios": [
+        {
+          "scenario_id": "foley-leather-boot-step",
+          "intent": {
+            "schema_version": "1.0.0", "intent_id": "stage-a-foley-boot", "event_key": "character.boot.step", "locale": "en-US", "category": "foley", "use_case": "one_shot",
+            "design": { "source": "Leather boot and compact soil", "action": "Take one grounded walking step", "object": "Human boot", "materials": ["worn leather", "compact soil", "fine grit"], "energy_character": "ordinary controlled body weight", "temporal": { "onset": "heel contact", "body": "sole compression and grit", "tail": "short soil release", "target_ms": 650, "loop": false }, "perspective": "one meter away near ground", "space": "open outdoor dry space", "desired_timbre": ["natural", "grounded", "detailed"], "recognition_cues": ["heel then sole", "small grit movement"] },
+            "constraints": { "forbidden_artifacts": ["multiple footsteps", "speech", "music", "metal impact"], "speech": "forbidden", "music": "forbidden" }, "layer_roles": ["transient", "body", "detail"], "mastering_profile": "foley_natural", "human_review_required": true
+          }
+        },
+        {
+          "scenario_id": "foley-cloth-jacket-turn",
+          "intent": {
+            "schema_version": "1.0.0", "intent_id": "stage-a-foley-cloth", "event_key": "character.jacket.turn", "locale": "en-US", "category": "foley", "use_case": "one_shot",
+            "design": { "source": "Heavy cotton jacket", "action": "Make one quick upper-body turn", "object": "Worn jacket", "materials": ["heavy cotton", "soft fabric seams"], "energy_character": "small fast human movement", "temporal": { "onset": "soft fabric catch", "body": "single cloth sweep", "tail": "brief seam settling", "target_ms": 700, "loop": false }, "perspective": "close chest-level perspective", "space": "dry interior", "desired_timbre": ["soft", "textured", "natural"], "recognition_cues": ["one cloth sweep", "short seam settle"] },
+            "constraints": { "forbidden_artifacts": ["speech", "footsteps", "music", "synthetic whoosh"], "speech": "forbidden", "music": "forbidden" }, "layer_roles": ["body", "detail", "tail"], "mastering_profile": "foley_natural", "human_review_required": true
+          }
+        }
+      ]
+    },
+    {
+      "category": "ambience",
+      "scenarios": [
+        {
+          "scenario_id": "ambience-forest-light-wind",
+          "intent": {
+            "schema_version": "1.0.0", "intent_id": "stage-a-ambience-forest", "event_key": "ambience.forest.light-wind", "locale": "en-US", "category": "ambience", "use_case": "loop",
+            "design": { "source": "Quiet temperate forest", "action": "Sustain light wind through leaves", "object": "Forest environment", "materials": ["leaves", "thin branches", "distant air"], "energy_character": "calm low activity", "temporal": { "onset": "already established ambience", "body": "gentle irregular leaf movement", "tail": "continuous loop body", "target_ms": 10000, "loop": true }, "perspective": "stationary listener inside the forest", "space": "open natural woodland", "desired_timbre": ["natural", "soft", "wide"], "recognition_cues": ["light leaf movement", "no dominant event", "continuous bed"] },
+            "constraints": { "forbidden_artifacts": ["music", "speech", "obvious birdsong", "mechanical hum"], "speech": "forbidden", "music": "forbidden" }, "layer_roles": ["bed", "detail", "motion"], "mastering_profile": "ambience_natural", "human_review_required": true
+          }
+        },
+        {
+          "scenario_id": "ambience-machine-room-steady",
+          "intent": {
+            "schema_version": "1.0.0", "intent_id": "stage-a-ambience-machine", "event_key": "ambience.machine-room.steady", "locale": "en-US", "category": "ambience", "use_case": "loop",
+            "design": { "source": "Small industrial machine room", "action": "Sustain steady ventilation and distant machinery", "object": "Indoor utility environment", "materials": ["ventilation air", "distant electric motor", "concrete room"], "energy_character": "steady low mechanical activity", "temporal": { "onset": "already established room tone", "body": "stable hum with subtle air variation", "tail": "continuous loop body", "target_ms": 10000, "loop": true }, "perspective": "stationary listener near the doorway", "space": "small concrete utility room", "desired_timbre": ["steady", "natural", "non-tonal"], "recognition_cues": ["ventilation airflow", "distant motor texture", "continuous room tone"] },
+            "constraints": { "forbidden_artifacts": ["alarm", "speech", "music", "rhythmic pulsing"], "speech": "forbidden", "music": "forbidden" }, "layer_roles": ["bed", "detail", "motion"], "mastering_profile": "ambience_natural", "human_review_required": true
+          }
+        }
+      ]
+    }
+  ],
+  "prompt_strategies": ["official_caption_short", "structured_physical_event"],
+  "frozen_seed_set_id": "sfx-stage-a-shared-seeds-v1",
+  "seed_count": 3,
+  "expected_trial_count": 48,
+  "allow_seed_extension": false,
+  "qualification_granted": false
+}

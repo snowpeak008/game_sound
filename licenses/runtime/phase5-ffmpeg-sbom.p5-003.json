@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "task": "P5-003",
+  "generated_at": "2026-07-15T23:55:00.000Z",
+  "review_id": "ffmpeg-release-review-p5-003-2026-07-15",
+  "status": "p5_003_ffmpeg_binary_license_review_internal_not_public_release",
+  "upstream": {
+    "p5_002_sbom_path": "licenses/runtime/phase5-dependency-sbom.p5-002.json",
+    "p5_002_sbom_sha256": "78700775b41cc2507848a6b6fcc021245643e1e7fc3e3b2887d9bfc39c4da6c4",
+    "p5_002_status": "p5_002_release_compliance_scan_internal_not_public_release",
+    "p5_002_can_continue_to_p5_003": true
+  },
+  "release": {
+    "public_release_candidate": false,
+    "public_release_approved": false,
+    "public_release_ready": false,
+    "reason": "P5-003 reviews FFmpeg binary/config/license material only. Final notices, packaging, legal approval, signing and publishing remain later gates."
+  },
+  "component": {
+    "component_id": "ffmpeg-btbn-win64-lgpl-shared-n8.1.2-22-g94138f6973-20260710",
+    "name": "FFmpeg BtbN win64 LGPL shared build",
+    "version": "8.1.2-22-g94138f6973-20260710",
+    "variant": "win64-lgpl-shared",
+    "license_expression": "LGPL-3.0-or-later",
+    "source": "https://github.com/BtbN/FFmpeg-Builds/releases/tag/autobuild-2026-07-10-13-44",
+    "archive_path": "offline-cache/toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1.zip",
+    "archive_sha256_expected": "cd39114d50ad2d17d892571d896f67fbe8b25333958682430f095eeffbb58598",
+    "archive_sha256_actual": "cd39114d50ad2d17d892571d896f67fbe8b25333958682430f095eeffbb58598",
+    "license_record_path": "licenses/toolchain/ffmpeg.json",
+    "license_record_status": "approved_for_development",
+    "release_review_required": true,
+    "distribution": "planned_as_replaceable_shared_binaries"
+  },
+  "install": {
+    "install_root": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1",
+    "distribution_root": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1",
+    "ffmpeg_path": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/bin/ffmpeg.exe",
+    "ffprobe_path": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/bin/ffprobe.exe",
+    "license_path": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/LICENSE.txt"
+  },
+  "version_probe": {
+    "ffmpeg": {
+      "executable": "ffmpeg.exe",
+      "version_line": "ffmpeg version n8.1.2-22-g94138f6973-20260710 Copyright (c) 2000-2026 the FFmpeg developers",
+      "configuration": "--prefix=/ffbuild/prefix --pkg-config-flags=--static --pkg-config=pkg-config --cross-prefix=x86_64-w64-mingw32- --arch=x86_64 --target-os=mingw32 --enable-version3 --disable-debug --enable-shared --disable-static --disable-w32threads --enable-pthreads --enable-iconv --enable-zlib --enable-libxml2 --enable-libvmaf --enable-fontconfig --enable-libharfbuzz --enable-libfreetype --enable-libfribidi --enable-vulkan --enable-libshaderc --enable-libvorbis --disable-libxcb --disable-xlib --disable-libpulse --enable-gmp --enable-lzma --enable-liblcevc-dec --enable-opencl --enable-amf --enable-libaom --enable-libaribb24 --disable-avisynth --enable-chromaprint --enable-libdav1d --disable-libdavs2 --disable-libdvdread --disable-libdvdnav --disable-libfdk-aac --enable-ffnvcodec --enable-cuda-llvm --disable-frei0r --enable-libgme --enable-libkvazaar --enable-libaribcaption --enable-libass --enable-libbluray --enable-libjxl --enable-libmp3lame --enable-libopus --enable-libplacebo --enable-librist --enable-libssh --enable-libtheora --enable-libvpx --enable-libwebp --enable-libzmq --enable-lv2 --enable-libvpl --enable-openal --enable-liboapv --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenh264 --enable-libopenjpeg --enable-libopenmpt --enable-librav1e --disable-librubberband --enable-schannel --enable-sdl2 --enable-libsnappy --enable-libsoxr --enable-libsrt --enable-libsvtav1 --enable-libtwolame --enable-libuavs3d --disable-libdrm --enable-vaapi --disable-libvidstab --enable-libvvenc --disable-whisper --disable-libx264 --disable-libx265 --disable-libxavs2 --disable-libxvid --enable-libzimg --enable-libzvbi --extra-cflags=-DLIBTWOLAME_STATIC --extra-cxxflags= --extra-libs=-lgomp --extra-ldflags=-pthread --extra-ldexeflags= --cc=x86_64-w64-mingw32-gcc --cxx=x86_64-w64-mingw32-g++ --ar=x86_64-w64-mingw32-gcc-ar --ranlib=x86_64-w64-mingw32-gcc-ranlib --nm=x86_64-w64-mingw32-gcc-nm --extra-version=20260710",
+      "configuration_sha256": "c327a5912ada620f45a452e08509485fa98782af7779b11ead769d9af9fe49a6",
+      "library_lines": [
+        "libavutil      60. 26.102 / 60. 26.102",
+        "libavcodec     62. 28.102 / 62. 28.102",
+        "libavformat    62. 12.102 / 62. 12.102",
+        "libavdevice    62.  3.102 / 62.  3.102",
+        "libavfilter    11. 14.102 / 11. 14.102",
+        "libswscale      9.  5.102 /  9.  5.102",
+        "libswresample   6.  3.102 /  6.  3.102"
+      ]
+    },
+    "ffprobe": {
+      "executable": "ffprobe.exe",
+      "version_line": "ffprobe version n8.1.2-22-g94138f6973-20260710 Copyright (c) 2007-2026 the FFmpeg developers",
+      "configuration": "--prefix=/ffbuild/prefix --pkg-config-flags=--static --pkg-config=pkg-config --cross-prefix=x86_64-w64-mingw32- --arch=x86_64 --target-os=mingw32 --enable-version3 --disable-debug --enable-shared --disable-static --disable-w32threads --enable-pthreads --enable-iconv --enable-zlib --enable-libxml2 --enable-libvmaf --enable-fontconfig --enable-libharfbuzz --enable-libfreetype --enable-libfribidi --enable-vulkan --enable-libshaderc --enable-libvorbis --disable-libxcb --disable-xlib --disable-libpulse --enable-gmp --enable-lzma --enable-liblcevc-dec --enable-opencl --enable-amf --enable-libaom --enable-libaribb24 --disable-avisynth --enable-chromaprint --enable-libdav1d --disable-libdavs2 --disable-libdvdread --disable-libdvdnav --disable-libfdk-aac --enable-ffnvcodec --enable-cuda-llvm --disable-frei0r --enable-libgme --enable-libkvazaar --enable-libaribcaption --enable-libass --enable-libbluray --enable-libjxl --enable-libmp3lame --enable-libopus --enable-libplacebo --enable-librist --enable-libssh --enable-libtheora --enable-libvpx --enable-libwebp --enable-libzmq --enable-lv2 --enable-libvpl --enable-openal --enable-liboapv --enable-libopencore-amrnb --enable-libopencore-amrwb --enable-libopenh264 --enable-libopenjpeg --enable-libopenmpt --enable-librav1e --disable-librubberband --enable-schannel --enable-sdl2 --enable-libsnappy --enable-libsoxr --enable-libsrt --enable-libsvtav1 --enable-libtwolame --enable-libuavs3d --disable-libdrm --enable-vaapi --disable-libvidstab --enable-libvvenc --disable-whisper --disable-libx264 --disable-libx265 --disable-libxavs2 --disable-libxvid --enable-libzimg --enable-libzvbi --extra-cflags=-DLIBTWOLAME_STATIC --extra-cxxflags= --extra-libs=-lgomp --extra-ldflags=-pthread --extra-ldexeflags= --cc=x86_64-w64-mingw32-gcc --cxx=x86_64-w64-mingw32-g++ --ar=x86_64-w64-mingw32-gcc-ar --ranlib=x86_64-w64-mingw32-gcc-ranlib --nm=x86_64-w64-mingw32-gcc-nm --extra-version=20260710",
+      "configuration_sha256": "c327a5912ada620f45a452e08509485fa98782af7779b11ead769d9af9fe49a6",
+      "library_lines": [
+        "libavutil      60. 26.102 / 60. 26.102",
+        "libavcodec     62. 28.102 / 62. 28.102",
+        "libavformat    62. 12.102 / 62. 12.102",
+        "libavdevice    62.  3.102 / 62.  3.102",
+        "libavfilter    11. 14.102 / 11. 14.102",
+        "libswscale      9.  5.102 /  9.  5.102",
+        "libswresample   6.  3.102 /  6.  3.102"
+      ]
+    }
+  },
+  "config_review": {
+    "expected_variant": "lgpl-shared",
+    "ffmpeg_configuration_sha256": "c327a5912ada620f45a452e08509485fa98782af7779b11ead769d9af9fe49a6",
+    "ffprobe_configuration_sha256": "c327a5912ada620f45a452e08509485fa98782af7779b11ead769d9af9fe49a6",
+    "configurations_match": true,
+    "required_flags": [
+      "--enable-shared",
+      "--disable-static",
+      "--disable-libx264",
+      "--disable-libx265",
+      "--disable-libfdk-aac"
+    ],
+    "required_flags_present": [
+      "--enable-shared",
+      "--disable-static",
+      "--disable-libx264",
+      "--disable-libx265",
+      "--disable-libfdk-aac"
+    ],
+    "required_flags_missing": [],
+    "forbidden_flags": [
+      "--enable-gpl",
+      "--enable-nonfree"
+    ],
+    "forbidden_flags_present": [],
+    "gpl_or_nonfree_config_detected": false
+  },
+  "binary_inventory": {
+    "runtime_binary_count": 9,
+    "excluded_binary_count": 1,
+    "file_count": 10,
+    "files": [
+      {
+        "path": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/bin/avcodec-62.dll",
+        "file_name": "avcodec-62.dll",
+        "size_bytes": 70881792,
+        "sha256": "06f15c16294f59d6ae63279443f59c32c11c682975b4c90fccc09295a37b295f",
+        "release_profile": "required_runtime"
+      },
+      {
+        "path": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/bin/avdevice-62.dll",
+        "file_name": "avdevice-62.dll",
+        "size_bytes": 3699712,
+        "sha256": "93e150e2e8e8107deb5c17e652691da65d5ab5a56740edc957485ca029ce11f0",
+        "release_profile": "required_runtime"
+      },
+      {
+        "path": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/bin/avfilter-11.dll",
+        "file_name": "avfilter-11.dll",
+        "size_bytes": 29816320,
+        "sha256": "5086c95910729913ebb0c812d63ace8060c99513e644dfaa09c46675ddf57180",
+        "release_profile": "required_runtime"
+      },
+      {
+        "path": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/bin/avformat-62.dll",
+        "file_name": "avformat-62.dll",
+        "size_bytes": 22070784,
+        "sha256": "3d61acda2f552e40cbb706e32c0d2bbf3bd4e71cd98677f1ed33a90e23c9be00",
+        "release_profile": "required_runtime"
+      },
+      {
+        "path": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/bin/avutil-60.dll",
+        "file_name": "avutil-60.dll",
+        "size_bytes": 2937856,
+        "sha256": "efe39d566fe0dcaab6edc3921efbefb582000ccb65ad32ee4ad10b07839ed3e9",
+        "release_profile": "required_runtime"
+      },
+      {
+        "path": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/bin/ffmpeg.exe",
+        "file_name": "ffmpeg.exe",
+        "size_bytes": 542208,
+        "sha256": "150a59fcec879bc7b4c084afa51657e0dec29257a81cc01fd3595b6fe917367a",
+        "release_profile": "required_runtime"
+      },
+      {
+        "path": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/bin/ffplay.exe",
+        "file_name": "ffplay.exe",
+        "size_bytes": 17902592,
+        "sha256": "15083fce8dfcf94f06132b58e617e93a5136130233e0595516767da7925639c4",
+        "release_profile": "excluded_tool"
+      },
+      {
+        "path": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/bin/ffprobe.exe",
+        "file_name": "ffprobe.exe",
+        "size_bytes": 227840,
+        "sha256": "86427747d48175c22485950dbfee4e883912df583f0986e0070ac7cff9c9f823",
+        "release_profile": "required_runtime"
+      },
+      {
+        "path": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/bin/swresample-6.dll",
+        "file_name": "swresample-6.dll",
+        "size_bytes": 723968,
+        "sha256": "8d03a589f26f038585ffc2cf3fb4f1f2aa88f024584029c5aa1f4c94d8fe250d",
+        "release_profile": "required_runtime"
+      },
+      {
+        "path": ".toolchain/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/ffmpeg-n8.1.2-22-g94138f6973-win64-lgpl-shared-8.1/bin/swscale-9.dll",
+        "file_name": "swscale-9.dll",
+        "size_bytes": 12570624,
+        "sha256": "6c3a0f0b2b7fbe5e1ac293856c03cd20dd2bbc0946542f4a53945c0aec556d16",
+        "release_profile": "required_runtime"
+      }
+    ]
+  },
+  "notice_material": {
+    "lgpl_text_path": "licenses/third-party/ffmpeg/LICENSE-LGPLv3.txt",
+    "lgpl_text_sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+    "installed_lgpl_text_sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+    "notice_path": "licenses/third-party/ffmpeg/THIRD_PARTY_NOTICES.p5-003.md",
+    "notice_sha256": "e89780db3b61aefc991412ebe8d5ecf16d445b1c7e7be460f9aa0fb229236136",
+    "source_offer_path": "licenses/third-party/ffmpeg/SOURCE-OFFER.p5-003.md",
+    "source_offer_sha256": "f9afb70c2417e2ce1666b316bfbef7f8cd266720b12faadae9893c95b3467543"
+  },
+  "replacement_obligations": {
+    "required_by_license_record": [
+      "keep shared DLLs replaceable and separate from proprietary application code",
+      "ship applicable license and notices",
+      "provide the required corresponding source or durable written/source offer for the exact build",
+      "retain exact build configuration and archive hash"
+    ],
+    "shared_dlls_replaceable": true,
+    "proprietary_static_linking_disallowed": true,
+    "ffplay_excluded_from_release_profile": true,
+    "final_packaging_must_reverify_hashes": true
+  },
+  "task_evidence": [
+    {
+      "kind": "p5_003_task_evidence",
+      "path": "docs/phase5/P5-003_FINDINGS.md",
+      "sha256": "6b26b7c925ac0b9fa981ca4ecdf4bc851d02d41fa851b7220ebfda3786c1b37d"
+    },
+    {
+      "kind": "p5_003_task_evidence",
+      "path": "tools/release/build-p5-003-ffmpeg-release-review.mjs",
+      "sha256": "7225c2450805b216de0125beaf5f308ceb8c6bf1847fdfcbce1cb350489d78b7"
+    },
+    {
+      "kind": "p5_003_task_evidence",
+      "path": "tests/js/ffmpeg-release-review-p5-003.test.mjs",
+      "sha256": "0c1c6c0e9c2cb6ecf1e309230cf738d20afb934d42e00c585feb9d3063f44bed"
+    },
+    {
+      "kind": "p5_003_task_evidence",
+      "path": "licenses/third-party/ffmpeg/THIRD_PARTY_NOTICES.p5-003.md",
+      "sha256": "e89780db3b61aefc991412ebe8d5ecf16d445b1c7e7be460f9aa0fb229236136"
+    },
+    {
+      "kind": "p5_003_task_evidence",
+      "path": "licenses/third-party/ffmpeg/SOURCE-OFFER.p5-003.md",
+      "sha256": "f9afb70c2417e2ce1666b316bfbef7f8cd266720b12faadae9893c95b3467543"
+    }
+  ],
+  "validation": {
+    "ok": true,
+    "conditions": [
+      {
+        "id": "p5-002-input-ok",
+        "status": "passed",
+        "message": "P5-002 dependency/secret/binary/SBOM scan is present and allows P5-003."
+      },
+      {
+        "id": "toolchain-lock-ffmpeg-present",
+        "status": "passed",
+        "message": "toolchain-lock.json pins the expected BtbN win64 LGPL shared build."
+      },
+      {
+        "id": "archive-hash-matches-lock",
+        "status": "passed",
+        "message": "Offline FFmpeg archive SHA-256 matches toolchain-lock.json."
+      },
+      {
+        "id": "ffmpeg-ffprobe-hashes-match-lock",
+        "status": "passed",
+        "message": "Actual ffmpeg.exe and ffprobe.exe SHA-256 hashes match toolchain-lock.json metadata."
+      },
+      {
+        "id": "required-runtime-binaries-classified",
+        "status": "passed",
+        "message": "All FFmpeg bin/*.exe and bin/*.dll files are classified as required runtime or excluded tool."
+      },
+      {
+        "id": "ffplay-excluded-from-release-profile",
+        "status": "passed",
+        "message": "ffplay.exe is present in the upstream archive but explicitly excluded from the release runtime profile."
+      },
+      {
+        "id": "lgpl-shared-config-required-flags-present",
+        "status": "passed",
+        "message": "ffmpeg/ffprobe version output includes all required shared LGPL build flags and matching configuration."
+      },
+      {
+        "id": "gpl-nonfree-config-flags-absent",
+        "status": "passed",
+        "message": "ffmpeg/ffprobe version output contains no forbidden GPL or nonfree build flags."
+      },
+      {
+        "id": "license-text-matches-installed-copy",
+        "status": "passed",
+        "message": "Repository LGPL text matches the LICENSE.txt carried in the FFmpeg distribution."
+      },
+      {
+        "id": "notice-and-source-offer-material-present",
+        "status": "passed",
+        "message": "FFmpeg notice and source/replacement material files exist for final MG-005 review."
+      }
+    ],
+    "blocking_condition_ids": []
+  },
+  "summary": {
+    "archive_hash_match": true,
+    "ffmpeg_hash_match": true,
+    "ffprobe_hash_match": true,
+    "required_runtime_binary_count": 9,
+    "excluded_tool_binary_count": 1,
+    "license_text_hash_match": true,
+    "forbidden_config_flag_count": 0,
+    "missing_required_config_flag_count": 0,
+    "notice_material_present": true,
+    "source_offer_material_present": true,
+    "can_continue_to_p5_004": true,
+    "public_release_ready": false
+  }
+}

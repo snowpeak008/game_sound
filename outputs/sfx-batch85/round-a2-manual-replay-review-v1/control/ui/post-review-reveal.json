@@ -1,0 +1,98 @@
+{
+  "authority": {
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false
+  },
+  "contract": "timbre_model_generated_sfx_review_post_reveal_v1",
+  "derivedItemOutcomes": [
+    {
+      "blindItemId": "blind_ui_01",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "comfort",
+        "production_usable",
+        "required_domain_fields"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_02",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_03",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    },
+    {
+      "blindItemId": "blind_ui_04",
+      "humanHighQualityPass": false,
+      "reasonCodes": [
+        "theme_identity_clear",
+        "comfort",
+        "repetition_suitable",
+        "production_usable",
+        "required_domain_fields",
+        "quality_tier"
+      ],
+      "serverDerivedAllRequiredDomainFields": false
+    }
+  ],
+  "generatedAfterHumanResponse": true,
+  "humanResponseCanonicalSha256": "f54c182137fb590b7544128751da60d53069241e45c06733a1ab72f9e1b8dacd",
+  "humanResponseRawSha256": "37001a3e31b448cda48c18e14d7e07506f15de2f38effc4d703a9024788f80a8",
+  "itemMappings": [
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a2_medium_select",
+      "blindItemId": "blind_ui_01",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a2_medium_dismiss",
+      "blindItemId": "blind_ui_02",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a2_medium_confirm",
+      "blindItemId": "blind_ui_03",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    },
+    {
+      "adapterSha256": null,
+      "attemptId": "attempt_a2_medium_error",
+      "blindItemId": "blind_ui_04",
+      "modelIdentitySha256": "d3c9e31868b81c087df6a5a3c265a8bc14b6967ee39da699d13da45f8408b903",
+      "role": "unpaired"
+    }
+  ],
+  "outerPackageCanonicalSha256": "0311540a2238d2b4594a372b9cf463bf5242d80efd3b084b42cd60c6429459dc",
+  "pairAdjudications": [],
+  "revealReceiptId": "post_review_reveal_batch85_ui_manual_replay_v1",
+  "revealedControlCanonicalSha256": "d75324fcad6765263ab7be0faeb929bc363c719f7544032fa16b25616450ab21",
+  "revealedControlRawSha256": "cc1d21540228580e9b2b247481ad36ec6e7ed79524ac799e949d8cd5f7007b77",
+  "reviewSessionId": "review_a2_ui_batch85_manual_replay_v1",
+  "sealedControlRawCommitmentSha256": "cc1d21540228580e9b2b247481ad36ec6e7ed79524ac799e949d8cd5f7007b77"
+}

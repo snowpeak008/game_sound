@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "authority_id": "system-interaction-sonic-family-authority-v1",
+  "scope_style_id": "neutral_clear--balanced",
+  "batch42_manifest_sha256": "837b9199a3df13e9a44c48ea825e1b6883e29d22e417ef095161c38daf005d09",
+  "batch42_human_response_sha256": "9b2bec7c32af7326777b5ed3af0d4440f6c0a4e35030d0283f9c60ab70f2469b",
+  "batch42_automatic_analysis_sha256": "e695257a56f0ba1a5531839e1221b0088481de231d982177850423dd978d1c1d",
+  "individual_event_semantics_granted": true,
+  "suite_style_standard_granted": false,
+  "machine_metrics_can_grant_suite_style": false,
+  "anchor_selection_status": "human_selection_required",
+  "required_shared_dimensions": [
+    "source_material_family",
+    "transient_surface",
+    "envelope_family",
+    "spatial_depth",
+    "tail_character"
+  ],
+  "allowed_event_specific_dimensions": [
+    "action_count",
+    "action_timing",
+    "pitch_direction",
+    "duration",
+    "intensity_hierarchy"
+  ],
+  "prohibited_shortcuts": [
+    "style_label_only",
+    "pitch_gain_eq_only",
+    "untracked_renderer_family_mixing",
+    "rewrite_frozen_event_structure",
+    "machine_promotion",
+    "unbounded_human_candidate_extension"
+  ],
+  "candidate_protocol": {
+    "family_variants_per_round": 2,
+    "same_hypothesis_extension_allowed": false,
+    "automatic_family_audit_required_before_human_review": true,
+    "human_review_required_for_suite_grant": true
+  },
+  "frozen_batch42_event_structures": [
+    "toggle_on",
+    "toggle_off",
+    "panel_open",
+    "panel_close",
+    "hover",
+    "progress_increment",
+    "workflow_step_advanced",
+    "delete_commit",
+    "denied",
+    "achievement"
+  ],
+  "current_renderer_families": [
+    { "event_id": "confirm", "renderer_family_id": "generic-v1" },
+    { "event_id": "error", "renderer_family_id": "generic-v1" },
+    { "event_id": "warning", "renderer_family_id": "reviewed-warning-neutral-v1" },
+    { "event_id": "notification", "renderer_family_id": "notification-crisp-neutral-v1" },
+    { "event_id": "toggle_on", "renderer_family_id": "material-neutral-v1" },
+    { "event_id": "toggle_off", "renderer_family_id": "material-neutral-v1" },
+    { "event_id": "panel_open", "renderer_family_id": "material-neutral-v1" },
+    { "event_id": "hover", "renderer_family_id": "non-regression-neutral-v1" },
+    { "event_id": "select", "renderer_family_id": "select-designed-earcon-dsp-v1" },
+    { "event_id": "progress_increment", "renderer_family_id": "non-regression-neutral-v1" },
+    { "event_id": "workflow_step_advanced", "renderer_family_id": "non-regression-neutral-v1" },
+    { "event_id": "delete_commit", "renderer_family_id": "system-interaction-template-v2" },
+    { "event_id": "panel_close", "renderer_family_id": "system-interaction-template-v2" },
+    { "event_id": "denied", "renderer_family_id": "generic-v1" },
+    { "event_id": "achievement", "renderer_family_id": "generic-v1" }
+  ],
+  "qualification_granted_for_unlisted_events": false
+}

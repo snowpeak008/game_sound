@@ -1,0 +1,957 @@
+{
+  "contract": "timbre_model_generated_sfx_benchmark_suite_v1",
+  "suiteId": "model_generated_sfx_round_ab_core8_v1",
+  "status": "design_facts_frozen_generation_not_authorized",
+  "sourcePlanSha256": "e92344254e544357aa4ce3cd67dd97e4b6c739f227ff967f65face7fe858cd86",
+  "catalogAuthority": {
+    "catalogId": "system_interaction_default_28",
+    "catalogVersion": "1.0.0",
+    "path": "schemas/sfx/qualification/system-interaction-slot-catalog.v1.json",
+    "rawSha256": "005a398ee850c7e34130e3ed23fd9529b053786868cdaa5aa313b95d3415c049",
+    "frozenSlotsSha256": "e3b5182c0be22a69ea032adbccb1b5474a9e99c79e265b724aef986da7167cd9"
+  },
+  "requiredProfileAuthority": {
+    "profileId": "flagship_general_system_v1",
+    "path": "schemas/sfx/qualification/system-interaction-required-profile.flagship-general.v1.json",
+    "rawSha256": "264751d6f79c31cba3351c070d7bef2e65f97fa4f4fe98eb1e6a360cac0c0117"
+  },
+  "domainPlans": [
+    {
+      "domainPlanId": "model_generated_sfx_ui_core4_v1",
+      "path": "schemas/sfx/qualification/model-generated-sfx-ui-domain-plan.v1.json",
+      "rawSha256": "5ed84e7a029f9829488041e432f17d158351738012a01a5578649feda69fbaf3"
+    },
+    {
+      "domainPlanId": "model_generated_sfx_magic_phase_primitives4_v1",
+      "path": "schemas/sfx/qualification/model-generated-sfx-magic-domain-plan.v1.json",
+      "rawSha256": "feb22a787dad9b20f570fb3f59f58cd7307f0d2fdd49cfc678f391c72e9c5a5f"
+    }
+  ],
+  "seedPolicy": {
+    "a1TrialIndices": [
+      1
+    ],
+    "a2TrialIndices": [
+      2
+    ],
+    "roundBTrialIndices": [
+      3,
+      4,
+      5
+    ],
+    "providerSpecificMappingStatus": "deferred_until_exact_closures_and_batch_b_contract",
+    "mappingAuthority": false
+  },
+  "items": [
+    {
+      "order": 1,
+      "benchmarkId": "ui_select_porcelain_v1",
+      "domainPlanId": "model_generated_sfx_ui_core4_v1",
+      "domainId": "ui_system_interaction",
+      "taskId": "select",
+      "sfxBriefIntent": {
+        "contract": "timbre_model_generated_sfx_brief_intent_v1",
+        "outcome": "A single menu item becomes the selected item without confirming or completing a larger action.",
+        "trigger": "Play once only after the selection state has actually changed.",
+        "repetitionFrequency": "frequent",
+        "prominence": "background",
+        "interruptionPolicy": "non_interrupting",
+        "legacyCompatibility": {
+          "sfxBriefIntentSchemaRawSha256": "20261097ff24ab58f106203fb88c95ee8c4ec6c706ae7db70e10edddaa9502ee",
+          "generationHintsAuthoritative": false
+        }
+      },
+      "intentSha256": "4895e2dd81023c8533bbeb7b08ee20b6fc76aee9f27045b767d7086d76648aea",
+      "soundDesignSpec": {
+        "contract": "timbre_model_generated_sfx_sound_design_spec_v1",
+        "sourceObject": "small_damped_glazed_porcelain_ui_tile",
+        "materialIds": [
+          "glazed_porcelain",
+          "internal_felt_damping"
+        ],
+        "motion": "One restrained contact seats the same small porcelain mechanism and immediately settles it.",
+        "causalPhases": [
+          {
+            "phaseId": "light_contact",
+            "startMs": 0,
+            "endMs": 40,
+            "role": "onset",
+            "stateContinuity": "same_object"
+          },
+          {
+            "phaseId": "immediate_damped_settle",
+            "startMs": 40,
+            "endMs": 220,
+            "role": "closure",
+            "stateContinuity": "same_object"
+          }
+        ],
+        "durationMs": {
+          "minimum": 140,
+          "target": 220,
+          "maximum": 320
+        },
+        "profileEnvelope": {
+          "profileId": "ui_damped_porcelain_microinteraction_v1",
+          "themeId": "damped_porcelain_ui",
+          "identityCues": [
+            "small glazed porcelain contact",
+            "immediate internal felt damping",
+            "one close centered product mechanism"
+          ],
+          "dynamics": "Light onset with a short controlled decay and no loudness swell.",
+          "perspective": "Close, centered, dry stereo UI perspective.",
+          "roomTail": "No audible room tail.",
+          "repetitionRisk": "Must remain comfortable through eight required repeats without accumulating glare."
+        },
+        "successCriteria": [
+          "One light contact is heard as one object.",
+          "The selected state reads as immediately settled.",
+          "The porcelain identity remains clear without a bell-like ring.",
+          "Eight repeats remain comfortable and non-interrupting."
+        ],
+        "forbiddenInterpretations": [
+          "confirmation",
+          "completion",
+          "reward",
+          "laser or science-fiction shot",
+          "spring mechanism"
+        ],
+        "forbiddenContent": [
+          "bell or chime",
+          "metallic hit",
+          "double click",
+          "completion flourish",
+          "spring boing",
+          "clipping",
+          "near silence",
+          "abrupt cutoff",
+          "unintended music",
+          "speech",
+          "long reverb",
+          "second independent object"
+        ],
+        "legacyCompatibility": {
+          "soundDesignSpecSchemaRawSha256": "6d943cc99019639213b36bbf612c9ea944c5b22ff6a962f9100d5330aadeb9a2",
+          "transientBodyTailAuthoritative": false
+        }
+      },
+      "soundDesignSpecSha256": "063b4e9052e4317b79b048f4b8c4849a06bbba92555d005f97043e4959745686",
+      "catalogBinding": {
+        "catalogId": "system_interaction_default_28",
+        "catalogVersion": "1.0.0",
+        "slotId": "select"
+      },
+      "catalogGapCode": null,
+      "providerNeutral": true,
+      "authority": {
+        "generationAuthorized": false,
+        "trainingAuthorized": false,
+        "qualificationGranted": false,
+        "productionReachable": false,
+        "productionReady": false
+      }
+    },
+    {
+      "order": 2,
+      "benchmarkId": "ui_dismiss_porcelain_v1",
+      "domainPlanId": "model_generated_sfx_ui_core4_v1",
+      "domainId": "ui_system_interaction",
+      "taskId": "dismiss",
+      "sfxBriefIntent": {
+        "contract": "timbre_model_generated_sfx_brief_intent_v1",
+        "outcome": "A temporary UI layer has closed and receded, revealing the prior operable layer. This is not application exit or logout.",
+        "trigger": "Play once only after the reversible layer dismissal has committed.",
+        "repetitionFrequency": "frequent",
+        "prominence": "background",
+        "interruptionPolicy": "non_interrupting",
+        "legacyCompatibility": {
+          "sfxBriefIntentSchemaRawSha256": "20261097ff24ab58f106203fb88c95ee8c4ec6c706ae7db70e10edddaa9502ee",
+          "generationHintsAuthoritative": false
+        }
+      },
+      "intentSha256": "7c819b3df7d67556c4b4694d156f4603df55eb55c04c36c1e8f0d997896b8daa",
+      "soundDesignSpec": {
+        "contract": "timbre_model_generated_sfx_sound_design_spec_v1",
+        "sourceObject": "small_damped_glazed_porcelain_ui_tile",
+        "materialIds": [
+          "glazed_porcelain",
+          "internal_felt_damping"
+        ],
+        "motion": "The same restrained porcelain mechanism releases and continuously recedes before meeting one soft terminal boundary.",
+        "causalPhases": [
+          {
+            "phaseId": "release_and_recede",
+            "startMs": 0,
+            "endMs": 300,
+            "role": "transition",
+            "stateContinuity": "same_object"
+          },
+          {
+            "phaseId": "soft_boundary_settle",
+            "startMs": 300,
+            "endMs": 480,
+            "role": "closure",
+            "stateContinuity": "same_object"
+          }
+        ],
+        "durationMs": {
+          "minimum": 320,
+          "target": 480,
+          "maximum": 650
+        },
+        "profileEnvelope": {
+          "profileId": "ui_damped_porcelain_microinteraction_v1",
+          "themeId": "damped_porcelain_ui",
+          "identityCues": [
+            "small glazed porcelain body",
+            "continuous recession of one object",
+            "soft internally damped terminal boundary"
+          ],
+          "dynamics": "Presence and energy continuously reduce toward a clean soft stop.",
+          "perspective": "Close centered onset receding slightly within a dry stereo UI field.",
+          "roomTail": "No audible room tail.",
+          "repetitionRisk": "No second knock, sharp sting, or long ring during eight repeats."
+        },
+        "successCriteria": [
+          "A temporary element audibly leaves or closes.",
+          "The loss of presence is continuous rather than a second hit.",
+          "The final boundary is soft but clearly terminal.",
+          "It is not heard as delete, logout, confirmation, or application exit."
+        ],
+        "forbiddenInterpretations": [
+          "application exit",
+          "logout or session end",
+          "delete",
+          "confirmation",
+          "success",
+          "laser or science-fiction shot"
+        ],
+        "forbiddenContent": [
+          "bell or chime",
+          "metallic hit",
+          "second knock",
+          "door slam",
+          "destructive crunch",
+          "ascending success gesture",
+          "clipping",
+          "near silence",
+          "abrupt cutoff",
+          "unintended music",
+          "speech",
+          "long reverb",
+          "second independent object"
+        ],
+        "legacyCompatibility": {
+          "soundDesignSpecSchemaRawSha256": "6d943cc99019639213b36bbf612c9ea944c5b22ff6a962f9100d5330aadeb9a2",
+          "transientBodyTailAuthoritative": false
+        }
+      },
+      "soundDesignSpecSha256": "27b499edfa377bcf7a3d2cd8ef3c42a3d7630e97aa7415037609ceeb66cda03a",
+      "catalogBinding": {
+        "catalogId": "system_interaction_default_28",
+        "catalogVersion": "1.0.0",
+        "slotId": "dismiss"
+      },
+      "catalogGapCode": null,
+      "providerNeutral": true,
+      "authority": {
+        "generationAuthorized": false,
+        "trainingAuthorized": false,
+        "qualificationGranted": false,
+        "productionReachable": false,
+        "productionReady": false
+      }
+    },
+    {
+      "order": 3,
+      "benchmarkId": "ui_confirm_light_porcelain_v1",
+      "domainPlanId": "model_generated_sfx_ui_core4_v1",
+      "domainId": "ui_system_interaction",
+      "taskId": "confirm",
+      "sfxBriefIntent": {
+        "contract": "timbre_model_generated_sfx_brief_intent_v1",
+        "outcome": "A lightweight operation has been accepted without implying save, commit, completion, or reward.",
+        "trigger": "Play once only after the lightweight acceptance is known.",
+        "repetitionFrequency": "frequent",
+        "prominence": "low",
+        "interruptionPolicy": "non_interrupting",
+        "legacyCompatibility": {
+          "sfxBriefIntentSchemaRawSha256": "20261097ff24ab58f106203fb88c95ee8c4ec6c706ae7db70e10edddaa9502ee",
+          "generationHintsAuthoritative": false
+        }
+      },
+      "intentSha256": "513a8501f6c58029a9fa9b82375837e262cc529c0f3907641943d1d07ce10b98",
+      "soundDesignSpec": {
+        "contract": "timbre_model_generated_sfx_sound_design_spec_v1",
+        "sourceObject": "small_damped_glazed_porcelain_ui_tile",
+        "materialIds": [
+          "glazed_porcelain",
+          "internal_felt_damping"
+        ],
+        "motion": "One acknowledgement contact seats the same porcelain mechanism with a firmer damped settle than selection.",
+        "causalPhases": [
+          {
+            "phaseId": "acknowledgement_contact",
+            "startMs": 0,
+            "endMs": 70,
+            "role": "onset",
+            "stateContinuity": "same_object"
+          },
+          {
+            "phaseId": "firm_damped_settle",
+            "startMs": 70,
+            "endMs": 320,
+            "role": "closure",
+            "stateContinuity": "same_object"
+          }
+        ],
+        "durationMs": {
+          "minimum": 220,
+          "target": 320,
+          "maximum": 450
+        },
+        "profileEnvelope": {
+          "profileId": "ui_damped_porcelain_microinteraction_v1",
+          "themeId": "damped_porcelain_ui",
+          "identityCues": [
+            "small glazed porcelain acknowledgement",
+            "firm internal damping",
+            "one close centered product mechanism"
+          ],
+          "dynamics": "Slightly firmer than selection but still lightweight and quickly settled.",
+          "perspective": "Close, centered, dry stereo UI perspective.",
+          "roomTail": "No audible room tail.",
+          "repetitionRisk": "No reward flourish or tonal accumulation during eight repeats."
+        },
+        "successCriteria": [
+          "Lightweight acceptance is immediately readable.",
+          "The settle is firmer than select without becoming heavy.",
+          "The same porcelain product identity remains audible.",
+          "It does not imply save, action commit, completion, or reward."
+        ],
+        "forbiddenInterpretations": [
+          "save or action commit",
+          "completion",
+          "reward",
+          "coin",
+          "laser or science-fiction shot"
+        ],
+        "forbiddenContent": [
+          "bell or chime",
+          "two-note melody",
+          "fanfare",
+          "coin sound",
+          "heavy latch",
+          "clipping",
+          "near silence",
+          "abrupt cutoff",
+          "unintended music",
+          "speech",
+          "long reverb",
+          "second independent object"
+        ],
+        "legacyCompatibility": {
+          "soundDesignSpecSchemaRawSha256": "6d943cc99019639213b36bbf612c9ea944c5b22ff6a962f9100d5330aadeb9a2",
+          "transientBodyTailAuthoritative": false
+        }
+      },
+      "soundDesignSpecSha256": "3212d3362dbb32090e0a3456d2efb95930286d7e3cbf91dbeeae9912b696eb99",
+      "catalogBinding": {
+        "catalogId": "system_interaction_default_28",
+        "catalogVersion": "1.0.0",
+        "slotId": "confirm_light"
+      },
+      "catalogGapCode": null,
+      "providerNeutral": true,
+      "authority": {
+        "generationAuthorized": false,
+        "trainingAuthorized": false,
+        "qualificationGranted": false,
+        "productionReachable": false,
+        "productionReady": false
+      }
+    },
+    {
+      "order": 4,
+      "benchmarkId": "ui_error_porcelain_v1",
+      "domainPlanId": "model_generated_sfx_ui_core4_v1",
+      "domainId": "ui_system_interaction",
+      "taskId": "error",
+      "sfxBriefIntent": {
+        "contract": "timbre_model_generated_sfx_brief_intent_v1",
+        "outcome": "The attempted operation produced an error state and did not settle normally. This does not assert refusal or system blocking.",
+        "trigger": "Play once only when a pure error is established without a denied or blocked outcome.",
+        "repetitionFrequency": "occasional",
+        "prominence": "medium",
+        "interruptionPolicy": "attention_without_blocking",
+        "legacyCompatibility": {
+          "sfxBriefIntentSchemaRawSha256": "20261097ff24ab58f106203fb88c95ee8c4ec6c706ae7db70e10edddaa9502ee",
+          "generationHintsAuthoritative": false
+        }
+      },
+      "intentSha256": "f1d2aa073aea39dd818c2f1494fcd46c37269cbcc613c1ad8d13c2cef7dcdaf8",
+      "soundDesignSpec": {
+        "contract": "timbre_model_generated_sfx_sound_design_spec_v1",
+        "sourceObject": "small_damped_glazed_porcelain_ui_tile",
+        "materialIds": [
+          "glazed_porcelain",
+          "internal_felt_damping"
+        ],
+        "motion": "One misaligned contact leaves the same porcelain mechanism briefly unstable before damping without a normal seat.",
+        "causalPhases": [
+          {
+            "phaseId": "misaligned_contact",
+            "startMs": 0,
+            "endMs": 100,
+            "role": "onset",
+            "stateContinuity": "same_object"
+          },
+          {
+            "phaseId": "short_unstable_damped_decay",
+            "startMs": 100,
+            "endMs": 520,
+            "role": "decay",
+            "stateContinuity": "same_object"
+          }
+        ],
+        "durationMs": {
+          "minimum": 350,
+          "target": 520,
+          "maximum": 750
+        },
+        "profileEnvelope": {
+          "profileId": "ui_damped_porcelain_microinteraction_v1",
+          "themeId": "damped_porcelain_ui",
+          "identityCues": [
+            "misaligned glazed porcelain contact",
+            "brief unstable same-object decay",
+            "internal damping without normal seating"
+          ],
+          "dynamics": "A clear but restrained error onset followed by a short unstable decay.",
+          "perspective": "Close, centered, dry stereo UI perspective.",
+          "roomTail": "No audible room tail.",
+          "repetitionRisk": "Attention is clear without punitive harshness across eight repeats."
+        },
+        "successCriteria": [
+          "An error and failed normal settling are audible.",
+          "Exactly one porcelain mechanism remains identifiable.",
+          "The cue does not communicate refusal, denial, or blocking.",
+          "The ending is short, stable, and repeatable without reward tonality."
+        ],
+        "forbiddenInterpretations": [
+          "refusal or denied action",
+          "system blocked",
+          "warning alarm",
+          "glass breaking",
+          "reward",
+          "laser or science-fiction shot"
+        ],
+        "forbiddenContent": [
+          "punitive buzzer",
+          "warning alarm",
+          "glass break",
+          "second impact",
+          "bell or chime",
+          "clipping",
+          "near silence",
+          "abrupt cutoff",
+          "unintended music",
+          "speech",
+          "long reverb",
+          "second independent object"
+        ],
+        "legacyCompatibility": {
+          "soundDesignSpecSchemaRawSha256": "6d943cc99019639213b36bbf612c9ea944c5b22ff6a962f9100d5330aadeb9a2",
+          "transientBodyTailAuthoritative": false
+        }
+      },
+      "soundDesignSpecSha256": "86cfaa818cee0606916ae3a0148b184b35dacf39f598c9f8433278d2bd133e8d",
+      "catalogBinding": null,
+      "catalogGapCode": "pure_error_slot_absent",
+      "providerNeutral": true,
+      "authority": {
+        "generationAuthorized": false,
+        "trainingAuthorized": false,
+        "qualificationGranted": false,
+        "productionReachable": false,
+        "productionReady": false
+      }
+    },
+    {
+      "order": 5,
+      "benchmarkId": "magic_arcane_crystal_charge_release_impact_v1",
+      "domainPlanId": "model_generated_sfx_magic_phase_primitives4_v1",
+      "domainId": "game_magic_skill",
+      "taskId": "charge_release_impact",
+      "sfxBriefIntent": {
+        "contract": "timbre_model_generated_sfx_brief_intent_v1",
+        "outcome": "One arcane crystal skill charges, releases, strikes once, and decays as one coherent action.",
+        "trigger": "Play once for the complete charge-to-impact skill action.",
+        "repetitionFrequency": "occasional",
+        "prominence": "foreground",
+        "interruptionPolicy": "foreground_action",
+        "legacyCompatibility": {
+          "sfxBriefIntentSchemaRawSha256": "20261097ff24ab58f106203fb88c95ee8c4ec6c706ae7db70e10edddaa9502ee",
+          "generationHintsAuthoritative": false
+        }
+      },
+      "intentSha256": "e5a9b1327d5aa47862b2e770f6c9f62be83f81953a69142af784e5c0ca74780f",
+      "soundDesignSpec": {
+        "contract": "timbre_model_generated_sfx_sound_design_spec_v1",
+        "sourceObject": "arcane_crystal_energy_skill",
+        "materialIds": [
+          "arcane_energy",
+          "crystalline_resonance"
+        ],
+        "motion": "Crystalline energy accumulates, releases through one boundary, produces exactly one strike, then loses energy continuously.",
+        "causalPhases": [
+          {
+            "phaseId": "charge",
+            "startMs": 0,
+            "endMs": 950,
+            "role": "sustain",
+            "stateContinuity": "same_skill"
+          },
+          {
+            "phaseId": "release",
+            "startMs": 950,
+            "endMs": 1200,
+            "role": "transition",
+            "stateContinuity": "same_skill"
+          },
+          {
+            "phaseId": "impact",
+            "startMs": 1200,
+            "endMs": 1550,
+            "role": "impact",
+            "stateContinuity": "same_skill"
+          },
+          {
+            "phaseId": "decay",
+            "startMs": 1550,
+            "endMs": 2400,
+            "role": "decay",
+            "stateContinuity": "same_skill"
+          }
+        ],
+        "durationMs": {
+          "minimum": 1900,
+          "target": 2400,
+          "maximum": 3000
+        },
+        "profileEnvelope": {
+          "profileId": "magic_arcane_crystal_burst_v1",
+          "themeId": "magic_arcane_crystal_burst_v1",
+          "identityCues": [
+            "crystalline energy accumulation",
+            "one release boundary",
+            "one crystal-energy impact",
+            "impact-derived decay"
+          ],
+          "dynamics": "Clear rising charge, decisive release, one impact peak, and controlled energy loss.",
+          "perspective": "Focused gameplay foreground with moderate dry space and no unrelated ambience.",
+          "roomTail": "Only the impact-derived skill tail is audible.",
+          "repetitionRisk": "Three repeats must not reveal hidden music, speech, or extra impacts."
+        },
+        "successCriteria": [
+          "Charge continuously intensifies.",
+          "Release is distinct from charge.",
+          "Exactly one impact occurs.",
+          "The tail audibly derives from that impact."
+        ],
+        "forbiddenInterpretations": [
+          "gun or laser cannon",
+          "music cue",
+          "ambient soundscape",
+          "explosion-only event"
+        ],
+        "forbiddenContent": [
+          "multiple impacts",
+          "music chord",
+          "arpeggio",
+          "speech or chant",
+          "unrelated ambience",
+          "clipping",
+          "near silence",
+          "abrupt cutoff",
+          "unintended music",
+          "speech"
+        ],
+        "legacyCompatibility": {
+          "soundDesignSpecSchemaRawSha256": "6d943cc99019639213b36bbf612c9ea944c5b22ff6a962f9100d5330aadeb9a2",
+          "transientBodyTailAuthoritative": false
+        }
+      },
+      "soundDesignSpecSha256": "4a3ad1512a5c30bc457e3299e851580d77f29644b2f6e18e94c5d42cbc447287",
+      "catalogBinding": null,
+      "catalogGapCode": "non_system_skill_domain",
+      "providerNeutral": true,
+      "authority": {
+        "generationAuthorized": false,
+        "trainingAuthorized": false,
+        "qualificationGranted": false,
+        "productionReachable": false,
+        "productionReady": false
+      }
+    },
+    {
+      "order": 6,
+      "benchmarkId": "magic_firebolt_launch_travel_impact_v1",
+      "domainPlanId": "model_generated_sfx_magic_phase_primitives4_v1",
+      "domainId": "game_magic_skill",
+      "taskId": "launch_travel_impact",
+      "sfxBriefIntent": {
+        "contract": "timbre_model_generated_sfx_brief_intent_v1",
+        "outcome": "One firebolt launches, travels continuously, hits once, and leaves a short impact-derived ember decay.",
+        "trigger": "Play once for the complete projectile launch-to-impact action.",
+        "repetitionFrequency": "occasional",
+        "prominence": "foreground",
+        "interruptionPolicy": "foreground_action",
+        "legacyCompatibility": {
+          "sfxBriefIntentSchemaRawSha256": "20261097ff24ab58f106203fb88c95ee8c4ec6c706ae7db70e10edddaa9502ee",
+          "generationHintsAuthoritative": false
+        }
+      },
+      "intentSha256": "0d610bef5d1de91ac09b4760407e60cccd667971d8d9f83c2a7b89ff75fb154e",
+      "soundDesignSpec": {
+        "contract": "timbre_model_generated_sfx_sound_design_spec_v1",
+        "sourceObject": "single_firebolt_projectile",
+        "materialIds": [
+          "flame",
+          "air_turbulence",
+          "embers"
+        ],
+        "motion": "One fire projectile launches immediately, crosses space as one continuous body, hits once, and cools into embers.",
+        "causalPhases": [
+          {
+            "phaseId": "launch",
+            "startMs": 0,
+            "endMs": 250,
+            "role": "onset",
+            "stateContinuity": "same_skill"
+          },
+          {
+            "phaseId": "travel",
+            "startMs": 250,
+            "endMs": 1100,
+            "role": "sustain",
+            "stateContinuity": "same_skill"
+          },
+          {
+            "phaseId": "impact",
+            "startMs": 1100,
+            "endMs": 1450,
+            "role": "impact",
+            "stateContinuity": "same_skill"
+          },
+          {
+            "phaseId": "decay",
+            "startMs": 1450,
+            "endMs": 2200,
+            "role": "decay",
+            "stateContinuity": "same_skill"
+          }
+        ],
+        "durationMs": {
+          "minimum": 1700,
+          "target": 2200,
+          "maximum": 2800
+        },
+        "profileEnvelope": {
+          "profileId": "magic_firebolt_projectile_v1",
+          "themeId": "magic_firebolt_projectile_v1",
+          "identityCues": [
+            "immediate fire launch",
+            "single continuous air-cutting travel",
+            "one fiery impact",
+            "short ember decay"
+          ],
+          "dynamics": "Fast launch, sustained directional travel, one impact peak, then rapid ember loss.",
+          "perspective": "Focused gameplay foreground with readable motion and restrained space.",
+          "roomTail": "Only a short ember tail attached to the impact.",
+          "repetitionRisk": "Three repeats must preserve one projectile and one impact without rocket or firearm character."
+        },
+        "successCriteria": [
+          "Launch is immediately readable.",
+          "Travel is one continuous moving projectile.",
+          "Exactly one impact occurs after travel.",
+          "The ember tail belongs to the impact."
+        ],
+        "forbiddenInterpretations": [
+          "rocket or firearm",
+          "repeated whooshes",
+          "impact at start",
+          "explosion-only event",
+          "multiple projectiles"
+        ],
+        "forbiddenContent": [
+          "second projectile",
+          "second impact",
+          "music",
+          "speech",
+          "rocket motor",
+          "firearm report",
+          "clipping",
+          "near silence",
+          "abrupt cutoff",
+          "unintended music"
+        ],
+        "legacyCompatibility": {
+          "soundDesignSpecSchemaRawSha256": "6d943cc99019639213b36bbf612c9ea944c5b22ff6a962f9100d5330aadeb9a2",
+          "transientBodyTailAuthoritative": false
+        }
+      },
+      "soundDesignSpecSha256": "cdcd3fd167d70138fae95e0813f01c7d2b4399360c753411d4032e071710cb71",
+      "catalogBinding": null,
+      "catalogGapCode": "non_system_skill_domain",
+      "providerNeutral": true,
+      "authority": {
+        "generationAuthorized": false,
+        "trainingAuthorized": false,
+        "qualificationGranted": false,
+        "productionReachable": false,
+        "productionReady": false
+      }
+    },
+    {
+      "order": 7,
+      "benchmarkId": "magic_glass_energy_shield_activation_sustain_collapse_v1",
+      "domainPlanId": "model_generated_sfx_magic_phase_primitives4_v1",
+      "domainId": "game_magic_skill",
+      "taskId": "activation_sustain_collapse",
+      "sfxBriefIntent": {
+        "contract": "timbre_model_generated_sfx_brief_intent_v1",
+        "outcome": "One glass-like energy shield activates, remains stable, collapses without impact, and decays.",
+        "trigger": "Play once for a complete shield activation-to-collapse lifecycle.",
+        "repetitionFrequency": "occasional",
+        "prominence": "foreground",
+        "interruptionPolicy": "foreground_action",
+        "legacyCompatibility": {
+          "sfxBriefIntentSchemaRawSha256": "20261097ff24ab58f106203fb88c95ee8c4ec6c706ae7db70e10edddaa9502ee",
+          "generationHintsAuthoritative": false
+        }
+      },
+      "intentSha256": "90ea4b9dc02eec8667997237297424f36a1e53487503e5e0df320ed976a216c3",
+      "soundDesignSpec": {
+        "contract": "timbre_model_generated_sfx_sound_design_spec_v1",
+        "sourceObject": "single_glasslike_energy_shield",
+        "materialIds": [
+          "glasslike_energy_field",
+          "soft_electrical_texture"
+        ],
+        "motion": "One field forms, holds a stable energetic surface, loses containment, and dissipates without being struck.",
+        "causalPhases": [
+          {
+            "phaseId": "activation",
+            "startMs": 0,
+            "endMs": 400,
+            "role": "onset",
+            "stateContinuity": "same_skill"
+          },
+          {
+            "phaseId": "sustain",
+            "startMs": 400,
+            "endMs": 1700,
+            "role": "sustain",
+            "stateContinuity": "same_skill"
+          },
+          {
+            "phaseId": "collapse",
+            "startMs": 1700,
+            "endMs": 2100,
+            "role": "closure",
+            "stateContinuity": "terminal_transition"
+          },
+          {
+            "phaseId": "decay",
+            "startMs": 2100,
+            "endMs": 2600,
+            "role": "decay",
+            "stateContinuity": "same_skill"
+          }
+        ],
+        "durationMs": {
+          "minimum": 2000,
+          "target": 2600,
+          "maximum": 3300
+        },
+        "profileEnvelope": {
+          "profileId": "magic_glass_energy_shield_v1",
+          "themeId": "magic_glass_energy_shield_v1",
+          "identityCues": [
+            "clear field activation",
+            "stable glass-like energy surface",
+            "non-impact energy collapse",
+            "short coherent dissipation"
+          ],
+          "dynamics": "Activation rises quickly, sustain remains stable, collapse removes energy, then a short tail ends.",
+          "perspective": "Focused gameplay field surrounding one object with restrained space.",
+          "roomTail": "Only a short energy dissipation tail after collapse.",
+          "repetitionRisk": "Three repeats must not become an alarm, appliance hum, chord, or restart."
+        },
+        "successCriteria": [
+          "Activation clearly opens the field.",
+          "Sustain is stable and non-musical.",
+          "Collapse reads as energy withdrawal rather than impact.",
+          "The short tail remains continuous with the collapse."
+        ],
+        "forbiddenInterpretations": [
+          "impact or explosion",
+          "alarm",
+          "steady appliance",
+          "music cue",
+          "restart after collapse"
+        ],
+        "forbiddenContent": [
+          "impact",
+          "explosion",
+          "alarm pattern",
+          "steady appliance hum",
+          "music chord",
+          "speech",
+          "restart",
+          "clipping",
+          "near silence",
+          "abrupt cutoff",
+          "unintended music"
+        ],
+        "legacyCompatibility": {
+          "soundDesignSpecSchemaRawSha256": "6d943cc99019639213b36bbf612c9ea944c5b22ff6a962f9100d5330aadeb9a2",
+          "transientBodyTailAuthoritative": false
+        }
+      },
+      "soundDesignSpecSha256": "4092faea6bb936393dbf3c2f28b07b0ae6f9f26a30d44a1fd98934128d93accd",
+      "catalogBinding": null,
+      "catalogGapCode": "non_system_skill_domain",
+      "providerNeutral": true,
+      "authority": {
+        "generationAuthorized": false,
+        "trainingAuthorized": false,
+        "qualificationGranted": false,
+        "productionReachable": false,
+        "productionReady": false
+      }
+    },
+    {
+      "order": 8,
+      "benchmarkId": "magic_stone_rune_summon_materialize_decay_v1",
+      "domainPlanId": "model_generated_sfx_magic_phase_primitives4_v1",
+      "domainId": "game_magic_skill",
+      "taskId": "summon_materialize_decay",
+      "sfxBriefIntent": {
+        "contract": "timbre_model_generated_sfx_brief_intent_v1",
+        "outcome": "One stone rune is summoned, gains physical material presence, completes materialization, and sheds a short dust decay.",
+        "trigger": "Play once for the complete summon-to-materialization action.",
+        "repetitionFrequency": "rare",
+        "prominence": "foreground",
+        "interruptionPolicy": "foreground_action",
+        "legacyCompatibility": {
+          "sfxBriefIntentSchemaRawSha256": "20261097ff24ab58f106203fb88c95ee8c4ec6c706ae7db70e10edddaa9502ee",
+          "generationHintsAuthoritative": false
+        }
+      },
+      "intentSha256": "c9fd876643e62eb13eb905452f41f053d941871683daee24b70831f8179f3eec",
+      "soundDesignSpec": {
+        "contract": "timbre_model_generated_sfx_sound_design_spec_v1",
+        "sourceObject": "single_summoned_stone_rune",
+        "materialIds": [
+          "stone_grit",
+          "low_arcane_energy",
+          "dust"
+        ],
+        "motion": "Arcane attraction gathers one object, its stone mass and grit become progressively present, then residual dust settles.",
+        "causalPhases": [
+          {
+            "phaseId": "summon",
+            "startMs": 0,
+            "endMs": 800,
+            "role": "onset",
+            "stateContinuity": "same_skill"
+          },
+          {
+            "phaseId": "materialize",
+            "startMs": 800,
+            "endMs": 2100,
+            "role": "transition",
+            "stateContinuity": "same_skill"
+          },
+          {
+            "phaseId": "decay",
+            "startMs": 2100,
+            "endMs": 3000,
+            "role": "decay",
+            "stateContinuity": "same_skill"
+          }
+        ],
+        "durationMs": {
+          "minimum": 2300,
+          "target": 3000,
+          "maximum": 3800
+        },
+        "profileEnvelope": {
+          "profileId": "magic_stone_rune_summon_v1",
+          "themeId": "magic_stone_rune_summon_v1",
+          "identityCues": [
+            "low arcane gathering energy",
+            "progressive stone mass and grit",
+            "readable materialization completion",
+            "natural dust decay"
+          ],
+          "dynamics": "Gathering energy rises into increasing material weight, then releases into a restrained dust tail.",
+          "perspective": "Focused gameplay foreground centered on one forming object with restrained space.",
+          "roomTail": "Only a short dust and residual energy decay.",
+          "repetitionRisk": "Three repeats must not introduce voices, rhythm, extra objects, or a teleport explosion."
+        },
+        "successCriteria": [
+          "Summoning energy precedes physical material.",
+          "Stone weight and texture grow progressively.",
+          "The materialization completion point is readable.",
+          "Residual dust decays naturally from the same object."
+        ],
+        "forbiddenInterpretations": [
+          "creature or character",
+          "teleport explosion",
+          "single impact only",
+          "music cue",
+          "multiple summoned objects"
+        ],
+        "forbiddenContent": [
+          "creature voice or roar",
+          "speech or chant",
+          "teleport explosion",
+          "music rhythm",
+          "second object",
+          "single impact only",
+          "clipping",
+          "near silence",
+          "abrupt cutoff",
+          "unintended music",
+          "speech"
+        ],
+        "legacyCompatibility": {
+          "soundDesignSpecSchemaRawSha256": "6d943cc99019639213b36bbf612c9ea944c5b22ff6a962f9100d5330aadeb9a2",
+          "transientBodyTailAuthoritative": false
+        }
+      },
+      "soundDesignSpecSha256": "02b1a38f534695cde80fdab83e6d7e197f252f7631b537c0a64695a21e353cf3",
+      "catalogBinding": null,
+      "catalogGapCode": "non_system_skill_domain",
+      "providerNeutral": true,
+      "authority": {
+        "generationAuthorized": false,
+        "trainingAuthorized": false,
+        "qualificationGranted": false,
+        "productionReachable": false,
+        "productionReady": false
+      }
+    }
+  ],
+  "authority": {
+    "generationAuthorized": false,
+    "trainingAuthorized": false,
+    "qualificationGranted": false,
+    "productionReachable": false,
+    "productionReady": false
+  }
+}

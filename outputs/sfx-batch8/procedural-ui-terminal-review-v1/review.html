@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<title>UI 音效终校准（2 条）</title><style>
+body{font:16px system-ui;max-width:780px;margin:32px auto;padding:0 20px;background:#111;color:#eee}
+section{border:1px solid #444;border-radius:12px;padding:18px;margin:18px 0}audio,textarea{display:block;width:100%;margin:12px 0}label{margin-right:22px}button{padding:10px 18px}
+</style><h1>UI 音效一次性终校准</h1><p>只需判断这两个代表场景。这里不显示模型、自动分数或其它 seed；每次正常生产不需要重复此流程。</p>
+
+<section data-token="ui-terminal-01">
+  <h2>确认提示音</h2><p>一次温和上行的双音确认手势；清晰、柔和、不刺耳。</p>
+  <audio controls preload="metadata" src="ui-terminal-01.wav"></audio>
+  <label><input type="radio" name="ui-terminal-01" value="pass"> 合格</label>
+  <label><input type="radio" name="ui-terminal-01" value="fail"> 不合格</label>
+  <textarea maxlength="500" placeholder="不合格时请简述问题（可选）"></textarea>
+</section>
+<section data-token="ui-terminal-02">
+  <h2>错误提示音</h2><p>一次克制的双脉冲下降错误手势；明确但不像警报。</p>
+  <audio controls preload="metadata" src="ui-terminal-02.wav"></audio>
+  <label><input type="radio" name="ui-terminal-02" value="pass"> 合格</label>
+  <label><input type="radio" name="ui-terminal-02" value="fail"> 不合格</label>
+  <textarea maxlength="500" placeholder="不合格时请简述问题（可选）"></textarea>
+</section><button id="export">导出审核结果</button><script>
+document.querySelector('#export').onclick=()=>{const decisions=[];for(const section of document.querySelectorAll('section')){const checked=section.querySelector('input:checked');if(!checked){alert('请完成两项判断');return}decisions.push({token:section.dataset.token,decision:checked.value,notes:section.querySelector('textarea').value.trim()})}const result={schema_version:'1.0.0',package_id:'sfx-procedural-ui-terminal-review-v1',reviewer:{kind:'human',reviewed_at_utc:new Date().toISOString()},decisions,human_review_complete:true,qualification_granted:false};const blob=new Blob([JSON.stringify(result,null,2)+'\n'],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='procedural-ui-human-review.json';a.click();URL.revokeObjectURL(a.href)};
+</script></html>

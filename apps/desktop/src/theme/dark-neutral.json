@@ -1,0 +1,30 @@
+{
+  "schema.version": 1,
+  "theme.id": "dark-neutral",
+  "theme.name": "深色中性",
+  "theme.mode": "dark",
+  "tokens": {
+    "surface.canvas": "#0b0e14",
+    "surface.panel": "#121722",
+    "surface.raised": "#1a2130",
+    "surface.border": "#2a3448",
+    "surface.ambient": "#18222d",
+    "surface.shadow-heavy": "#00000055",
+    "surface.shadow-medium": "#00000044",
+    "surface.shadow-light": "#00000033",
+    "text.primary": "#f2f5fa",
+    "text.secondary": "#a9b4c7",
+    "text.muted": "#718096",
+    "accent.primary": "#65b8ff",
+    "accent.soft": "#173a59",
+    "status.safe": "#6ed6a0",
+    "status.error-text": "#ffd7cd",
+    "status.error-surface": "#5d251f55",
+    "status.error-border": "#b85d4e",
+    "status.danger-text": "#ffb6a8",
+    "status.danger-border": "#8a443a",
+    "focus.ring": "#91ccff",
+    "waveform.primary": "#65b8ff",
+    "meter.safe": "#6ed6a0"
+  }
+}

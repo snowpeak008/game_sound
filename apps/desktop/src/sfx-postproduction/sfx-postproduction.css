@@ -1,0 +1,16 @@
+.sfx-postproduction-panel { margin-top: 16px; padding: 18px; display: grid; gap: 14px; }
+.sfx-postproduction-heading { display: flex; justify-content: space-between; gap: 16px; align-items: start; }
+.sfx-postproduction-heading h2 { margin: 3px 0; font-size: 1.12rem; }
+.sfx-postproduction-heading p, .sfx-postproduction-panel small { color: var(--text-secondary); font-size: .68rem; }
+.sfx-postproduction-summary { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.sfx-postproduction-summary span { padding: 8px; background: var(--surface-raised); border: 1px solid var(--surface-border); border-radius: 7px; font-size: .7rem; }
+.sfx-postproduction-variants { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.sfx-postproduction-variants article { min-width: 0; padding: 11px; display: grid; gap: 7px; background: var(--surface-raised); border: 1px solid var(--surface-border); border-radius: 9px; }
+.sfx-postproduction-variants article[data-selected="true"] { border-color: var(--accent-primary); }
+.sfx-postproduction-select, .sfx-postproduction-winner, .sfx-postproduction-audio label { display: flex; gap: 7px; align-items: center; font-size: .7rem; }
+.sfx-postproduction-actions { display: grid; gap: 8px; }
+.sfx-postproduction-actions label { display: grid; gap: 5px; color: var(--text-secondary); font-size: .7rem; }
+.sfx-postproduction-actions input, .sfx-postproduction-actions textarea { padding: 8px 9px; color: var(--text-primary); background: var(--surface-raised); border: 1px solid var(--surface-border); border-radius: 7px; }
+.sfx-postproduction-audio { display: grid; gap: 7px; }
+.sfx-postproduction-audio audio, .sfx-postproduction-audio input[type="range"] { width: 100%; }
+@media (max-width: 900px) { .sfx-postproduction-summary, .sfx-postproduction-variants { grid-template-columns: 1fr; } }

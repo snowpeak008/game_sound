@@ -1,0 +1,77 @@
+{
+  "contract": "timbre_system_interaction_theme_derivation_graph_v1",
+  "graphId": "fixture_flagship_graph",
+  "themeId": "fixture_theme",
+  "themeSpecSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "catalogVersion": "1.0.0",
+  "profileId": "flagship_general_system_v1",
+  "nodes": [
+    {
+      "slotId": "confirm_light",
+      "nodeKind": "root",
+      "eventScoreId": "fixture_confirm_score",
+      "scoreSha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "scoreFamilyId": "fixture_acceptance_family",
+      "realizationId": "fixture_confirm_realization",
+      "evidenceRefs": { "wavSha256": null, "machinePreflightReceiptSha256": null, "humanReviewReceiptSha256": null },
+      "lifecycleContractSha256": null
+    },
+    {
+      "slotId": "notify",
+      "nodeKind": "root",
+      "eventScoreId": "fixture_notify_score",
+      "scoreSha256": "2222222222222222222222222222222222222222222222222222222222222222",
+      "scoreFamilyId": "fixture_notify_family",
+      "realizationId": "fixture_notify_realization",
+      "evidenceRefs": { "wavSha256": null, "machinePreflightReceiptSha256": null, "humanReviewReceiptSha256": null },
+      "lifecycleContractSha256": null
+    },
+    {
+      "slotId": "warning",
+      "nodeKind": "root",
+      "eventScoreId": "fixture_warning_score",
+      "scoreSha256": "3333333333333333333333333333333333333333333333333333333333333333",
+      "scoreFamilyId": "fixture_warning_family",
+      "realizationId": "fixture_warning_realization",
+      "evidenceRefs": { "wavSha256": null, "machinePreflightReceiptSha256": null, "humanReviewReceiptSha256": null },
+      "lifecycleContractSha256": null
+    },
+    {
+      "slotId": "error_blocked",
+      "nodeKind": "root",
+      "eventScoreId": "fixture_error_score",
+      "scoreSha256": "4444444444444444444444444444444444444444444444444444444444444444",
+      "scoreFamilyId": "fixture_error_family",
+      "realizationId": "fixture_error_realization",
+      "evidenceRefs": { "wavSha256": null, "machinePreflightReceiptSha256": null, "humanReviewReceiptSha256": null },
+      "lifecycleContractSha256": null
+    }
+  ],
+  "primaryEdges": [],
+  "secondaryRelations": [],
+  "reuseClosures": [
+    {
+      "slotId": "complete",
+      "targetSlotId": "confirm_light",
+      "justification": "fixture product semantics intentionally treat completion as the same accepted outcome"
+    }
+  ],
+  "silentClosures": [],
+  "unsupportedClosures": [
+    { "slotId": "action_commit", "justification": "fixture scope does not implement this optional interaction result" },
+    { "slotId": "toggle_on", "justification": "fixture scope does not implement this optional interaction result" },
+    { "slotId": "toggle_off", "justification": "fixture scope does not implement this optional interaction result" },
+    { "slotId": "select", "justification": "fixture scope does not implement this optional interaction result" },
+    { "slotId": "deselect", "justification": "fixture scope does not implement this optional interaction result" },
+    { "slotId": "drag_pickup", "justification": "fixture scope does not implement this optional interaction result" },
+    { "slotId": "drag_drop", "justification": "fixture scope does not implement this optional interaction result" },
+    { "slotId": "dismiss", "justification": "fixture scope does not implement this optional interaction result" },
+    { "slotId": "delete_commit", "justification": "fixture scope does not implement this optional interaction result" },
+    { "slotId": "cancel_abort", "justification": "fixture scope does not implement this optional interaction result" },
+    { "slotId": "notify_priority", "justification": "fixture scope does not implement this optional interaction result" },
+    { "slotId": "message_sent", "justification": "fixture scope does not implement this optional interaction result" },
+    { "slotId": "message_received", "justification": "fixture scope does not implement this optional interaction result" },
+    { "slotId": "connect", "justification": "fixture scope does not implement this optional interaction result" },
+    { "slotId": "disconnect", "justification": "fixture scope does not implement this optional interaction result" }
+  ]
+}

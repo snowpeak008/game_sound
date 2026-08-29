@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch29-notification-crispness-repair-v1",
+  "purpose": "single_bounded_notification_crispness_review",
+  "protocol_sha256": "5a8dd36b640aef8f550278ebfae1136e898f600b82f751f23cebc2319cf4d66b",
+  "run_a_index_sha256": "8fbe490640123ace39454c58875258ab2d35d0e1224f70659f15353522ed050f",
+  "run_b_index_sha256": "8fbe490640123ace39454c58875258ab2d35d0e1224f70659f15353522ed050f",
+  "pair_count": 1,
+  "item_count": 2,
+  "items": [
+    {
+      "architecture": "batch28_production_revalidation_blocked_baseline",
+      "event_id": "notification",
+      "relative_path": "01-notification-A.wav",
+      "side": "A",
+      "source_identity": "04-notification.wav",
+      "audio_sha256": "b74784058fa64a6f63e91342e068460075efc9c46cc1498bc2e7d204be01095b",
+      "metrics": {
+        "frames": 38400,
+        "duration_ms": 800.0,
+        "peak_dbfs": -8.0,
+        "whole_file_rms_dbfs": -23.533967,
+        "active_rms_dbfs": -18.634689,
+        "active_sample_count": 24854,
+        "dc_offset_max": 6.28642737865448e-09,
+        "clip_sample_count": 0
+      },
+      "timing": {
+        "onset_ms": 75.0,
+        "energy_95_ms": 174.8125,
+        "spectral_centroid_hz": 791.204404,
+        "onset_count": 1
+      },
+      "byte_stable": true,
+      "technical_passed": true
+    },
+    {
+      "architecture": "immediate_short_single_tonal_gesture_v1",
+      "event_id": "notification",
+      "relative_path": "02-notification-B.wav",
+      "side": "B",
+      "source_identity": "notification-crisp-dsp-v1:notification",
+      "audio_sha256": "7d9fb7cab0038c4bd246636adea028393e5c1c2ed90fc6d417ff5d6869250d4b",
+      "metrics": {
+        "frames": 13440,
+        "duration_ms": 280.0,
+        "peak_dbfs": -9.500002,
+        "whole_file_rms_dbfs": -24.816704,
+        "active_rms_dbfs": -21.165685,
+        "active_sample_count": 11595,
+        "dc_offset_max": 5.739607981273106e-08,
+        "clip_sample_count": 0
+      },
+      "timing": {
+        "onset_ms": 14.25,
+        "energy_95_ms": 61.1875,
+        "spectral_centroid_hz": 661.590709,
+        "onset_count": 1
+      },
+      "byte_stable": true,
+      "technical_passed": true
+    }
+  ],
+  "comparison": {
+    "onset_advance_ms": 60.75,
+    "energy_95_advance_ms": 113.625,
+    "spectral_centroid_ratio": 0.836182,
+    "single_gesture_preserved": true,
+    "candidate_not_brighter": true,
+    "automatic_gate_passed": true
+  },
+  "human_review_complete": false,
+  "qualification_granted": false
+}

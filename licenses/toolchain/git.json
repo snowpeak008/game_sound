@@ -1,0 +1,9 @@
+{
+  "component": "Git for Windows 2.54.0.windows.1",
+  "use": "development source control",
+  "distribution": false,
+  "license_summary": ["GPL-2.0-only development tool; not linked or distributed"],
+  "evidence_url": "https://gitforwindows.org/",
+  "status": "approved_for_development",
+  "release_review_required": false
+}

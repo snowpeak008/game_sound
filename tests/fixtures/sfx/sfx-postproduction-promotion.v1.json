@@ -1,0 +1,12 @@
+{
+  "schemaVersion": "1.0.0",
+  "promotionId": "promotion-01",
+  "revision": 1,
+  "reviewerKind": "human",
+  "reviewerId": "reviewer-01",
+  "comparisonVariantIds": ["sfx-mastering-111111111111111111111111", "sfx-mastering-222222222222222222222222"],
+  "comparisonSetSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+  "selectedVariantId": "sfx-mastering-111111111111111111111111",
+  "notes": "explicit human source-development selection",
+  "supersedesPromotionSha256": null
+}

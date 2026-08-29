@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "system-interaction-reviewed-anchor-expansion-v1",
+  "cells": [
+    {
+      "event_id": "hover",
+      "style_id": "neutral_clear--balanced",
+      "status": "production_ready",
+      "renderer_version": "system-interaction-non-regression-dsp-v3",
+      "reviewed_candidate_sha256": "7fa68ef164a8d74bb4c323824a43c06b2075ea6d4a28f77186d13d8035223080",
+      "human_response_sha256": "5ca4be1230766bc7b0c30f78ff329d180504be3c39304f35fbe0b8137975d864"
+    },
+    {
+      "event_id": "progress_increment",
+      "style_id": "neutral_clear--balanced",
+      "status": "production_ready",
+      "renderer_version": "system-interaction-non-regression-dsp-v3",
+      "reviewed_candidate_sha256": "778cefb3d4efb6e95b254bda9b5c9d8ebced3afa49fe6bffea73b32868ad9d88",
+      "human_response_sha256": "5ca4be1230766bc7b0c30f78ff329d180504be3c39304f35fbe0b8137975d864"
+    },
+    {
+      "event_id": "workflow_step_advanced",
+      "style_id": "neutral_clear--balanced",
+      "status": "production_ready",
+      "renderer_version": "system-interaction-non-regression-dsp-v3",
+      "reviewed_candidate_sha256": "72e3a374202c662660051b36dcd0c036d4a9df6a10ec4a1fbce4a2165a35fddb",
+      "human_response_sha256": "5ca4be1230766bc7b0c30f78ff329d180504be3c39304f35fbe0b8137975d864"
+    },
+    {
+      "event_id": "delete_commit",
+      "style_id": "neutral_clear--balanced",
+      "status": "production_ready",
+      "renderer_version": "system-interaction-renderer-v2",
+      "reviewed_candidate_sha256": "4c9db776954138a893d9d3a7dbc13c8f75641bb5dd516f9d2541b43dd950fcae",
+      "human_response_sha256": "e1d73c6622ddd300cb2679eaab3f09e404b731d88ddf639d16c00cb714001a17"
+    },
+    {
+      "event_id": "panel_close",
+      "style_id": "neutral_clear--balanced",
+      "status": "production_ready",
+      "renderer_version": "system-interaction-renderer-v2",
+      "reviewed_candidate_sha256": "61132a5f03a0264a4fa57ca8e76c906e4ea4b5273cdb55cb0c01cf3043fed1eb",
+      "human_response_sha256": "e1d73c6622ddd300cb2679eaab3f09e404b731d88ddf639d16c00cb714001a17"
+    },
+    {
+      "event_id": "denied",
+      "style_id": "neutral_clear--balanced",
+      "status": "production_ready",
+      "renderer_version": "system-interaction-event-grammar-renderer-v1",
+      "reviewed_candidate_sha256": "1378ad230182849112b264dabf3a98eff9c530efd41843f908fcb242e4719c20",
+      "human_response_sha256": "31a9884d5cbd9c5eeb72faacd239d51e28f0dd9477b170c4bfa709c1c82e7234"
+    },
+    {
+      "event_id": "achievement",
+      "style_id": "neutral_clear--balanced",
+      "status": "production_ready",
+      "renderer_version": "system-interaction-event-grammar-renderer-v1",
+      "reviewed_candidate_sha256": "448f1e3334ee2c6ca837b633ee93d418e089c6f197e89ca97fb7d59fef43b047",
+      "human_response_sha256": "31a9884d5cbd9c5eeb72faacd239d51e28f0dd9477b170c4bfa709c1c82e7234"
+    }
+  ],
+  "machine_scores_can_promote": false,
+  "qualification_granted_for_unlisted_cells": false
+}

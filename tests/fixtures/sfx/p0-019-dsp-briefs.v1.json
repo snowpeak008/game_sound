@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "sample_rate_hz": 48000,
+  "candidates": [
+    {
+      "id": "ui-confirm",
+      "event_key": "ui.confirm",
+      "description": "bright two-stage confirmation chime",
+      "duration_ms": 180,
+      "channels": 2,
+      "seed": 19001,
+      "layers": [
+        {"id": "transient", "kind": "noise", "start": 0.00, "end": 0.20, "amplitude": 0.16, "color": "bright"},
+        {"id": "body", "kind": "tone", "start": 0.00, "end": 0.82, "amplitude": 0.20, "frequency_start": 880, "frequency_end": 1320},
+        {"id": "detail", "kind": "tone", "start": 0.30, "end": 0.95, "amplitude": 0.12, "frequency_start": 1320, "frequency_end": 1760},
+        {"id": "tail", "kind": "noise", "start": 0.45, "end": 1.00, "amplitude": 0.05, "color": "dark"}
+      ]
+    },
+    {
+      "id": "footstep-stone-wet",
+      "event_key": "player.footstep.stone_wet",
+      "description": "wet boot impact on stone",
+      "duration_ms": 650,
+      "channels": 1,
+      "seed": 19002,
+      "layers": [
+        {"id": "transient", "kind": "noise", "start": 0.00, "end": 0.12, "amplitude": 0.32, "color": "bright"},
+        {"id": "body", "kind": "tone", "start": 0.00, "end": 0.45, "amplitude": 0.28, "frequency_start": 150, "frequency_end": 70},
+        {"id": "detail", "kind": "clicks", "start": 0.08, "end": 0.48, "amplitude": 0.13, "count": 7},
+        {"id": "tail", "kind": "noise", "start": 0.18, "end": 1.00, "amplitude": 0.09, "color": "dark"}
+      ]
+    },
+    {
+      "id": "alarm-denied",
+      "event_key": "security.alarm.denied",
+      "description": "three urgent denied pulses",
+      "duration_ms": 1200,
+      "channels": 1,
+      "seed": 19003,
+      "layers": [
+        {"id": "transient", "kind": "clicks", "start": 0.00, "end": 0.82, "amplitude": 0.20, "count": 3},
+        {"id": "body", "kind": "tone", "start": 0.00, "end": 0.88, "amplitude": 0.24, "frequency_start": 520, "frequency_end": 440, "pulse_count": 3},
+        {"id": "detail", "kind": "tone", "start": 0.00, "end": 0.88, "amplitude": 0.10, "frequency_start": 1040, "frequency_end": 880, "pulse_count": 3},
+        {"id": "tail", "kind": "noise", "start": 0.58, "end": 1.00, "amplitude": 0.05, "color": "dark"}
+      ]
+    },
+    {
+      "id": "button-hard",
+      "event_key": "machine.button.hard",
+      "description": "mechanical hard button press",
+      "duration_ms": 500,
+      "channels": 1,
+      "seed": 19004,
+      "layers": [
+        {"id": "transient", "kind": "clicks", "start": 0.00, "end": 0.18, "amplitude": 0.38, "count": 2},
+        {"id": "body", "kind": "tone", "start": 0.00, "end": 0.38, "amplitude": 0.24, "frequency_start": 210, "frequency_end": 95},
+        {"id": "detail", "kind": "noise", "start": 0.04, "end": 0.30, "amplitude": 0.10, "color": "bright"},
+        {"id": "tail", "kind": "noise", "start": 0.20, "end": 1.00, "amplitude": 0.04, "color": "dark"}
+      ]
+    },
+    {
+      "id": "energy-bow-fire",
+      "event_key": "weapon.energy_bow.fire",
+      "description": "charged energy bow release",
+      "duration_ms": 900,
+      "channels": 1,
+      "seed": 19005,
+      "layers": [
+        {"id": "transient", "kind": "noise", "start": 0.00, "end": 0.10, "amplitude": 0.30, "color": "bright"},
+        {"id": "body", "kind": "tone", "start": 0.00, "end": 0.72, "amplitude": 0.26, "frequency_start": 1500, "frequency_end": 180},
+        {"id": "detail", "kind": "tone", "start": 0.02, "end": 0.58, "amplitude": 0.10, "frequency_start": 2600, "frequency_end": 620},
+        {"id": "tail", "kind": "noise", "start": 0.22, "end": 1.00, "amplitude": 0.07, "color": "bright"}
+      ]
+    },
+    {
+      "id": "ui-error-soft",
+      "event_key": "ui.error.soft",
+      "description": "soft descending UI error",
+      "duration_ms": 240,
+      "channels": 2,
+      "seed": 19006,
+      "layers": [
+        {"id": "transient", "kind": "noise", "start": 0.00, "end": 0.14, "amplitude": 0.10, "color": "dark"},
+        {"id": "body", "kind": "tone", "start": 0.00, "end": 0.92, "amplitude": 0.22, "frequency_start": 660, "frequency_end": 420},
+        {"id": "detail", "kind": "tone", "start": 0.16, "end": 0.96, "amplitude": 0.08, "frequency_start": 330, "frequency_end": 210},
+        {"id": "tail", "kind": "noise", "start": 0.50, "end": 1.00, "amplitude": 0.03, "color": "dark"}
+      ]
+    },
+    {
+      "id": "crate-impact-heavy",
+      "event_key": "prop.crate.impact_heavy",
+      "description": "heavy wooden crate impact",
+      "duration_ms": 700,
+      "channels": 1,
+      "seed": 19007,
+      "layers": [
+        {"id": "transient", "kind": "noise", "start": 0.00, "end": 0.16, "amplitude": 0.34, "color": "bright"},
+        {"id": "body", "kind": "tone", "start": 0.00, "end": 0.58, "amplitude": 0.32, "frequency_start": 115, "frequency_end": 48},
+        {"id": "detail", "kind": "clicks", "start": 0.04, "end": 0.55, "amplitude": 0.13, "count": 9},
+        {"id": "tail", "kind": "noise", "start": 0.18, "end": 1.00, "amplitude": 0.08, "color": "dark"}
+      ]
+    },
+    {
+      "id": "shield-recharge",
+      "event_key": "ability.shield.recharge",
+      "description": "rising shield recharge with lock-in",
+      "duration_ms": 1300,
+      "channels": 1,
+      "seed": 19008,
+      "layers": [
+        {"id": "transient", "kind": "noise", "start": 0.00, "end": 0.12, "amplitude": 0.12, "color": "bright"},
+        {"id": "body", "kind": "tone", "start": 0.00, "end": 0.90, "amplitude": 0.22, "frequency_start": 180, "frequency_end": 880},
+        {"id": "detail", "kind": "clicks", "start": 0.12, "end": 0.88, "amplitude": 0.08, "count": 12},
+        {"id": "tail", "kind": "tone", "start": 0.72, "end": 1.00, "amplitude": 0.14, "frequency_start": 880, "frequency_end": 880}
+      ]
+    },
+    {
+      "id": "scanner-beep",
+      "event_key": "device.scanner.beep",
+      "description": "compact scanner acknowledgement",
+      "duration_ms": 400,
+      "channels": 1,
+      "seed": 19009,
+      "layers": [
+        {"id": "transient", "kind": "clicks", "start": 0.00, "end": 0.12, "amplitude": 0.18, "count": 1},
+        {"id": "body", "kind": "tone", "start": 0.00, "end": 0.78, "amplitude": 0.24, "frequency_start": 980, "frequency_end": 980},
+        {"id": "detail", "kind": "tone", "start": 0.24, "end": 0.82, "amplitude": 0.09, "frequency_start": 1470, "frequency_end": 1470},
+        {"id": "tail", "kind": "noise", "start": 0.45, "end": 1.00, "amplitude": 0.03, "color": "dark"}
+      ]
+    },
+    {
+      "id": "ice-shatter",
+      "event_key": "spell.ice.shatter",
+      "description": "brittle ice crack with sparkling tail",
+      "duration_ms": 950,
+      "channels": 1,
+      "seed": 19010,
+      "layers": [
+        {"id": "transient", "kind": "noise", "start": 0.00, "end": 0.13, "amplitude": 0.34, "color": "bright"},
+        {"id": "body", "kind": "clicks", "start": 0.00, "end": 0.52, "amplitude": 0.20, "count": 16},
+        {"id": "detail", "kind": "tone", "start": 0.04, "end": 0.72, "amplitude": 0.10, "frequency_start": 3100, "frequency_end": 1200},
+        {"id": "tail", "kind": "noise", "start": 0.22, "end": 1.00, "amplitude": 0.08, "color": "bright"}
+      ]
+    }
+  ]
+}

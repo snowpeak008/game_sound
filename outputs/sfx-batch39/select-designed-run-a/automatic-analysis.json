@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch39-select-designed-earcon-reopening-v1",
+  "purpose": "single_bounded_select_designed_earcon_review",
+  "run_a_index_sha256": "fca9eb60df33d7b89bc2163225bd814ce21c29505f778d6a61567bc192985ee1",
+  "run_b_index_sha256": "fca9eb60df33d7b89bc2163225bd814ce21c29505f778d6a61567bc192985ee1",
+  "historical_select_count": 5,
+  "candidate_count": 3,
+  "items": [
+    {
+      "architecture": "rounded_upward_focus",
+      "architecture_signature": {
+        "ending_behavior": "short_dry_dissolve",
+        "envelope_topology": "slow_soft_attack_single_rounded_lobe",
+        "pitch_topology": "narrow_upward_focus_glide",
+        "source_layer_topology": "single_phase_continuous_carrier_with_quiet_octave_bloom"
+      },
+      "candidate_id": "select-candidate-a",
+      "relative_path": "01-select-candidate-a.wav",
+      "semantic_event_grammar": "one_lightweight_selection_focus_action",
+      "target_ms": 260,
+      "audio_sha256": "81d185083ca248848a74e1d7412e5e822a2882ddef9418de721f551a4d635d1f",
+      "audio_contract": {
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24,
+        "frames": 12480,
+        "duration_ms": 260.0
+      },
+      "peak_dbfs": -11.0,
+      "whole_file_rms_dbfs": -18.524317,
+      "dc_offset_max": 4e-09,
+      "historical_zero_lag_correlations": {
+        "02-select-A-tone-first.wav": 0.007202,
+        "02-select-B-material-first.wav": 0.007774,
+        "03-select-A.wav": 0.007202,
+        "04-select-B.wav": 0.000331,
+        "02-select-B.wav": 0.00075
+      },
+      "technical_passed": true,
+      "byte_stable": true
+    },
+    {
+      "architecture": "converging_soft_focus",
+      "architecture_signature": {
+        "ending_behavior": "unison_focus_then_soft_stop",
+        "envelope_topology": "overlapped_asymmetric_focus_window",
+        "pitch_topology": "opposed_inward_glides",
+        "source_layer_topology": "two_phase_continuous_carriers_converging_to_unison"
+      },
+      "candidate_id": "select-candidate-b",
+      "relative_path": "02-select-candidate-b.wav",
+      "semantic_event_grammar": "one_lightweight_selection_focus_action",
+      "target_ms": 300,
+      "audio_sha256": "b942aa54da28c2238a10b5de30c5c0320935b1f3946e67a92bf92aebbbb10dbe",
+      "audio_contract": {
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24,
+        "frames": 14400,
+        "duration_ms": 300.0
+      },
+      "peak_dbfs": -11.0,
+      "whole_file_rms_dbfs": -20.194996,
+      "dc_offset_max": 1e-09,
+      "historical_zero_lag_correlations": {
+        "02-select-A-tone-first.wav": 0.012182,
+        "02-select-B-material-first.wav": 0.004086,
+        "03-select-A.wav": 0.012182,
+        "04-select-B.wav": 0.000321,
+        "02-select-B.wav": 0.000959
+      },
+      "technical_passed": true,
+      "byte_stable": true
+    },
+    {
+      "architecture": "pressed_release_curve",
+      "architecture_signature": {
+        "ending_behavior": "gentle_return_without_second_onset",
+        "envelope_topology": "soft_press_hold_release_contour",
+        "pitch_topology": "short_downward_press_then_partial_return",
+        "source_layer_topology": "single_folded_triangle_carrier_with_subtle_airless_shimmer"
+      },
+      "candidate_id": "select-candidate-c",
+      "relative_path": "03-select-candidate-c.wav",
+      "semantic_event_grammar": "one_lightweight_selection_focus_action",
+      "target_ms": 320,
+      "audio_sha256": "bc10f8e08c67303c0d445d07cf9e9ef3ffe201ce876e3e3042c61aff68277464",
+      "audio_contract": {
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "sample_width_bits": 24,
+        "frames": 15360,
+        "duration_ms": 320.0
+      },
+      "peak_dbfs": -11.0,
+      "whole_file_rms_dbfs": -16.871428,
+      "dc_offset_max": 2e-09,
+      "historical_zero_lag_correlations": {
+        "02-select-A-tone-first.wav": 0.001175,
+        "02-select-B-material-first.wav": 0.006322,
+        "03-select-A.wav": 0.001175,
+        "04-select-B.wav": 0.000364,
+        "02-select-B.wav": 0.005415
+      },
+      "technical_passed": true,
+      "byte_stable": true
+    }
+  ],
+  "pairwise_differences": [
+    {
+      "left": "select-candidate-a",
+      "right": "select-candidate-b",
+      "architecture_dimension_differences": 4,
+      "zero_lag_correlation": 0.123971
+    },
+    {
+      "left": "select-candidate-a",
+      "right": "select-candidate-c",
+      "architecture_dimension_differences": 4,
+      "zero_lag_correlation": 0.159167
+    },
+    {
+      "left": "select-candidate-b",
+      "right": "select-candidate-c",
+      "architecture_dimension_differences": 4,
+      "zero_lag_correlation": 0.078985
+    }
+  ],
+  "summary": {
+    "byte_stable_count": 3,
+    "unique_audio_count": 3,
+    "historical_non_duplicate_count": 3,
+    "architecture_distinct_count": 3,
+    "technical_pass_count": 3,
+    "automatic_gate_passed": true,
+    "semantic_identity_machine_proven": false,
+    "timbre_quality_machine_proven": false
+  },
+  "machine_scores_can_promote": false,
+  "human_review_complete": false,
+  "qualification_granted": false
+}

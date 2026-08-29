@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch35-warning-semantic-anchor-repair-v1",
+  "purpose": "single_bounded_neutral_warning_semantic_anchor_review",
+  "reviewer": {
+    "kind": "human",
+    "reviewed_at_utc": "2026-08-22T08:36:24.584Z"
+  },
+  "decisions": [
+    {
+      "item_id": "warning-candidate-a",
+      "semantic_identity": "fail",
+      "event_structure": "pass",
+      "timbre_comfort": 2,
+      "production_usable": false,
+      "notes": "更像是，一个三格快速的消息提示音，适合于消息提示，但是这个消息，就应该是电话短信，QQ消息，微信消息，甚至是一个广告推送，"
+    },
+    {
+      "item_id": "warning-candidate-b",
+      "semantic_identity": "fail",
+      "event_structure": "pass",
+      "timbre_comfort": 3,
+      "production_usable": false,
+      "notes": "如果没有最后一个音，也就是，第五个音，前面的四个我会认为，有那么一点点的风险警告，但是仍然不够强烈，带上最后一个音，就完全的不准确了，"
+    },
+    {
+      "item_id": "warning-candidate-c",
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "timbre_comfort": 2,
+      "production_usable": true,
+      "notes": "质量不高，听起来比较难受，但是代表的逻辑正确"
+    }
+  ],
+  "human_review_complete": true,
+  "qualification_granted": false
+}

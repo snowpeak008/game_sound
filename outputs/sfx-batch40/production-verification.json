@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "status": "passed",
+  "event_id": "select",
+  "style_id": "neutral_clear--balanced",
+  "audio_sha256": "81d185083ca248848a74e1d7412e5e822a2882ddef9418de721f551a4d635d1f",
+  "sound_expression_authority_payload_sha256": "d2e9fbfa3b65b46622c7690ff9b21c70e2bd1ce091ccaf5fa52d4c115158e3fb",
+  "byte_stable": true,
+  "reviewed_candidate_exact": true,
+  "qualified_style_count": 1,
+  "unlisted_select_styles_qualified": false,
+  "ai_role": "classification_only",
+  "machine_scores_can_promote": false,
+  "qualification_granted": true
+}

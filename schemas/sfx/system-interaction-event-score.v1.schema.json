@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-event-score.v1.schema.json",
+  "title": "System Interaction Event Score V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract", "theme_id", "event_id", "anchor_event_id", "engine_render_function",
+    "engine_source_sha256", "phase_topology", "phases", "transitions",
+    "declared_topology_change_dimensions", "frozen_noise_seed"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_system_sound_event_score_v1" },
+    "theme_id": { "$ref": "#/$defs/token" },
+    "event_id": { "$ref": "#/$defs/token" },
+    "anchor_event_id": { "$ref": "#/$defs/token" },
+    "engine_render_function": { "$ref": "#/$defs/functionToken" },
+    "engine_source_sha256": { "$ref": "#/$defs/sha256" },
+    "phase_topology": {
+      "enum": [
+        "single_continuous_action", "separated_mark_then_settle", "contact_then_latch",
+        "continuous_state_transition", "request_then_acknowledgement"
+      ]
+    },
+    "phases": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": { "$ref": "#/$defs/phase" }
+    },
+    "transitions": {
+      "type": "array",
+      "minItems": 0,
+      "maxItems": 2,
+      "items": { "$ref": "#/$defs/transition" }
+    },
+    "declared_topology_change_dimensions": {
+      "type": "array",
+      "maxItems": 5,
+      "uniqueItems": true,
+      "items": {
+        "enum": ["phase_count", "phase_topology", "source_mechanism", "energy_transfer", "material_motion"]
+      }
+    },
+    "frozen_noise_seed": {
+      "oneOf": [
+        { "type": "integer", "minimum": 0, "maximum": 4294967295 },
+        { "type": "null" }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "phases": { "type": "array", "maxItems": 1 } }, "required": ["phases"] },
+      "then": { "properties": { "transitions": { "type": "array", "maxItems": 0 } } }
+    },
+    {
+      "if": { "properties": { "phases": { "type": "array", "minItems": 2, "maxItems": 2 } }, "required": ["phases"] },
+      "then": { "properties": { "transitions": { "type": "array", "minItems": 1, "maxItems": 1 } } }
+    },
+    {
+      "if": { "properties": { "phases": { "type": "array", "minItems": 3 } }, "required": ["phases"] },
+      "then": { "properties": { "transitions": { "type": "array", "minItems": 2, "maxItems": 2 } } }
+    },
+    {
+      "if": {
+        "properties": {
+          "phases": {
+            "type": "array",
+            "contains": {
+              "type": "object",
+              "required": ["noise_weight_milli"],
+              "properties": { "noise_weight_milli": { "type": "integer", "minimum": 1 } }
+            }
+          }
+        },
+        "required": ["phases"]
+      },
+      "then": { "properties": { "frozen_noise_seed": { "type": "integer" } } },
+      "else": { "properties": { "frozen_noise_seed": { "type": "null" } } }
+    }
+  ],
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}$" },
+    "functionToken": { "type": "string", "pattern": "^_?[a-z][a-z0-9_]{1,63}$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "phase": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "phase_id", "causal_role", "source_kind", "source_role", "entry_behavior", "material_motion",
+        "state_model_id", "start_ms", "duration_ms", "noise_weight_milli", "render_functions"
+      ],
+      "properties": {
+        "phase_id": { "$ref": "#/$defs/token" },
+        "causal_role": { "$ref": "#/$defs/token" },
+        "source_kind": {
+          "enum": [
+            "fm_operator_graph", "modal_resonator", "mass_spring_state", "filtered_noise_body",
+            "impulse_excitation", "band_limited_harmonic", "switched_circuit_state"
+          ]
+        },
+        "source_role": { "enum": ["primary_causal_body", "subordinate_texture", "closure"] },
+        "entry_behavior": { "enum": ["onset", "continuous_transfer", "subordinate_texture"] },
+        "material_motion": { "$ref": "#/$defs/token" },
+        "state_model_id": { "oneOf": [{ "$ref": "#/$defs/token" }, { "type": "null" }] },
+        "start_ms": { "type": "integer", "minimum": 0, "maximum": 5000 },
+        "duration_ms": { "type": "integer", "minimum": 1, "maximum": 5000 },
+        "noise_weight_milli": { "type": "integer", "minimum": 0, "maximum": 1000 },
+        "render_functions": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/functionToken" }
+        }
+      }
+    },
+    "transition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["from", "to", "energy_relation"],
+      "properties": {
+        "from": { "$ref": "#/$defs/token" },
+        "to": { "$ref": "#/$defs/token" },
+        "energy_relation": {
+          "enum": ["continuous_transfer", "independent_reexcitation", "settled_then_new_action"]
+        }
+      }
+    }
+  }
+}

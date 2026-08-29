@@ -1,0 +1,77 @@
+{
+  "contract": "timbre_system_sound_native_expansion_preflight_v1",
+  "theme_id": "clean_digital",
+  "anchor_event_id": "data_sync_completed",
+  "candidate_event_id": "credential_verified",
+  "passed": false,
+  "errors": [
+    {
+      "code": "declared_topology_change_not_real",
+      "dimensions": [
+        "source_mechanism"
+      ]
+    },
+    {
+      "code": "candidate_reuses_anchor_audible_topology"
+    }
+  ],
+  "diagnostics": {
+    "actual_topology_changes": {
+      "energy_transfer": false,
+      "material_motion": false,
+      "phase_count": false,
+      "phase_topology": false,
+      "source_mechanism": false
+    },
+    "engine_source": {
+      "engine_source_sha256": "f950c6db2f1a80c2a7291db25f352a4e0ee4c253c99bdbebcd19479b7af5bfe1",
+      "reachable_local_helpers": [
+        "_fm_action",
+        "_stable_seal"
+      ],
+      "declared_phase_helpers": [
+        "_fm_action",
+        "_stable_seal"
+      ],
+      "observed_noise_weight_milli_by_helper": {
+        "_fm_action": 0,
+        "_stable_seal": 0
+      }
+    },
+    "anchor_audio": {
+      "sha256": "9cd341d9cbb4a56a679c5fe7cef6749299b26e27fe272bfe9fac66f190f062a2",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "sample_width_bits": 24,
+      "duration_ms": 700,
+      "detected_onset_times_ms": [
+        50,
+        205
+      ]
+    },
+    "candidate_audio": {
+      "sha256": "a88a96d10fa14a035c13d1dc0f6fd0b0bb73acccfb1ee5bac392d70d492e52c7",
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "sample_width_bits": 24,
+      "duration_ms": 580,
+      "detected_onset_times_ms": [
+        45,
+        190
+      ]
+    },
+    "audio_topology": {
+      "anchor_normalized_onsets": [
+        0.071429,
+        0.292857
+      ],
+      "candidate_normalized_onsets": [
+        0.077586,
+        0.327586
+      ],
+      "same_onset_count": true,
+      "maximum_normalized_onset_delta": 0.034729,
+      "near_same_onset_topology": true
+    }
+  }
+}

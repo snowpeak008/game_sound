@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "task": "P0-020",
+  "provider": "ace-step-1.5-turbo",
+  "source": {
+    "code_repository": "ace-step/ACE-Step-1.5",
+    "code_revision": "dce621408bee8c31b4fcf4811682eb9359e1bc94",
+    "local_source": "offline-cache/ACE-Step-1.5-v0.1.8",
+    "license": "MIT",
+    "license_file": {
+      "path": "offline-cache/ACE-Step-1.5-v0.1.8/LICENSE",
+      "bytes": 1085,
+      "sha256": "4bd5442a24866511d97157b946cf16ca3370dac25632cedee94ed30b13bc404d"
+    },
+    "official_license_sources": [
+      "https://huggingface.co/ACE-Step/Ace-Step1.5",
+      "https://github.com/ace-step/ACE-Step-1.5/blob/main/LICENSE"
+    ]
+  },
+  "model": {
+    "repository": "ACE-Step/Ace-Step1.5",
+    "revision": "19671f406d603126926c1b7e2adc169acbcade22",
+    "license": "MIT",
+    "artifacts": [
+      {
+        "name": "acestep-v15-turbo/model.safetensors",
+        "bytes": 4787825604,
+        "sha256": "3f6e0797fad420a39bd33979eb6e840e30989e34a3794e843d23b60ec6e422d7"
+      },
+      {
+        "name": "Qwen3-Embedding-0.6B/model.safetensors",
+        "bytes": 1191586416,
+        "sha256": "0437e45c94563b09e13cb7a64478fc406947a93cb34a7e05870fc8dcd48e23fd"
+      },
+      {
+        "name": "vae/diffusion_pytorch_model.safetensors",
+        "bytes": 337431388,
+        "sha256": "da17edb604c40deaf09e9b24974e590d1ca83a374070e5d0884cfa4bed9a99b0"
+      }
+    ]
+  },
+  "runtime": {
+    "python": "3.11.15",
+    "torch": "2.7.1+cu128",
+    "cuda_device": "NVIDIA GeForce RTX 3060 Ti",
+    "driver_version": "595.79",
+    "offline_environment": {
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1",
+      "HF_HUB_DISABLE_TELEMETRY": "1",
+      "DO_NOT_TRACK": "1",
+      "TOKENIZERS_PARALLELISM": "false"
+    },
+    "generation_profile": {
+      "duration_seconds": 60,
+      "seed": 20260712,
+      "inference_steps": 8,
+      "thinking": false,
+      "lm_loaded": false,
+      "quantization": null,
+      "offload_to_cpu": true,
+      "offload_dit_to_cpu": false,
+      "vae_device": "gpu"
+    },
+    "performance": {
+      "init_seconds": 9.215487200000098,
+      "generation_seconds": 7.495595900000353,
+      "total_seconds": 16.805672200000117,
+      "rtf": 0.12492659833333922,
+      "max_cuda_allocated_bytes": 7176611840,
+      "max_cuda_reserved_bytes": 7279214592
+    },
+    "known_runtime_notes": [
+      "torchao 0.16.0 reports incompatible torch 2.7.1+cu128 C++ extensions; P0-020 used quantization disabled.",
+      "CPU VAE decode was measured as too slow for this profile; accepted P0-020 evidence uses GPU VAE decode."
+    ]
+  },
+  "release_status": "technical_candidate_not_human_approved",
+  "manual_gates_remaining": ["MG-003", "P0-027 provider decision", "P0-029 Phase 0 review"]
+}

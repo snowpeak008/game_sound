@@ -1,0 +1,73 @@
+{
+  "algorithmId": "task_order_nonce_trial_order_v1",
+  "contract": "timbre_model_generated_sfx_round_b_balance_plan_v1",
+  "entries": [
+    {
+      "blindItemId": "blind_ui_01",
+      "order": 1,
+      "slotId": "slot_round_b_medium_select_t4",
+      "taskId": "select"
+    },
+    {
+      "blindItemId": "blind_ui_02",
+      "order": 2,
+      "slotId": "slot_round_b_medium_select_t3",
+      "taskId": "select"
+    },
+    {
+      "blindItemId": "blind_ui_03",
+      "order": 3,
+      "slotId": "slot_round_b_medium_select_t5",
+      "taskId": "select"
+    },
+    {
+      "blindItemId": "blind_ui_04",
+      "order": 4,
+      "slotId": "slot_round_b_medium_dismiss_t3",
+      "taskId": "dismiss"
+    },
+    {
+      "blindItemId": "blind_ui_05",
+      "order": 5,
+      "slotId": "slot_round_b_medium_dismiss_t5",
+      "taskId": "dismiss"
+    },
+    {
+      "blindItemId": "blind_ui_06",
+      "order": 6,
+      "slotId": "slot_round_b_medium_confirm_t3",
+      "taskId": "confirm"
+    },
+    {
+      "blindItemId": "blind_ui_07",
+      "order": 7,
+      "slotId": "slot_round_b_medium_confirm_t5",
+      "taskId": "confirm"
+    },
+    {
+      "blindItemId": "blind_ui_08",
+      "order": 8,
+      "slotId": "slot_round_b_medium_confirm_t4",
+      "taskId": "confirm"
+    },
+    {
+      "blindItemId": "blind_ui_09",
+      "order": 9,
+      "slotId": "slot_round_b_medium_error_t5",
+      "taskId": "error"
+    },
+    {
+      "blindItemId": "blind_ui_10",
+      "order": 10,
+      "slotId": "slot_round_b_medium_error_t3",
+      "taskId": "error"
+    },
+    {
+      "blindItemId": "blind_ui_11",
+      "order": 11,
+      "slotId": "slot_round_b_medium_error_t4",
+      "taskId": "error"
+    }
+  ],
+  "reviewSessionId": "review_round_b_ui_batch86_manual_replay_v1"
+}

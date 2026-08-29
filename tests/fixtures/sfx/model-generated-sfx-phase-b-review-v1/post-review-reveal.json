@@ -1,0 +1,57 @@
+{
+  "contract": "timbre_model_generated_sfx_review_post_reveal_v1",
+  "revealReceiptId": "post_review_reveal_batch81_fixture",
+  "reviewSessionId": "review_session_batch81_fixture",
+  "outerPackageCanonicalSha256": "825229a2287155b8ca117996f0f8401af42c3f1279f80f7261f3941f700c169d",
+  "humanResponseRawSha256": "9cfe8f20e68274a3b068924815fddfd5231fabaf4a55b28fe2402bed672b2121",
+  "humanResponseCanonicalSha256": "7bb4fd18eaf60dff113193a7a125dc5ddaa92d3731bbfa8dc2acdbb14588ed6a",
+  "revealedControlRawSha256": "fe52846dd861b5a09fc083cd6aca68a5b7c35fcb15a1e7b28ded5081b1af8733",
+  "revealedControlCanonicalSha256": "15cbe29286e59e90445129f728ebb657812317c0ab67e59a0ac805301e6903e4",
+  "sealedControlRawCommitmentSha256": "fe52846dd861b5a09fc083cd6aca68a5b7c35fcb15a1e7b28ded5081b1af8733",
+  "generatedAfterHumanResponse": true,
+  "itemMappings": [
+    {
+      "blindItemId": "blind_item_left",
+      "role": "plain",
+      "attemptId": "attempt_plain_01",
+      "modelIdentitySha256": "5555555555555555555555555555555555555555555555555555555555555555",
+      "adapterSha256": null
+    },
+    {
+      "blindItemId": "blind_item_right",
+      "role": "adapter",
+      "attemptId": "attempt_adapter_01",
+      "modelIdentitySha256": "5555555555555555555555555555555555555555555555555555555555555555",
+      "adapterSha256": "8888888888888888888888888888888888888888888888888888888888888888"
+    }
+  ],
+  "derivedItemOutcomes": [
+    {
+      "blindItemId": "blind_item_left",
+      "serverDerivedAllRequiredDomainFields": true,
+      "humanHighQualityPass": true,
+      "reasonCodes": []
+    },
+    {
+      "blindItemId": "blind_item_right",
+      "serverDerivedAllRequiredDomainFields": true,
+      "humanHighQualityPass": true,
+      "reasonCodes": []
+    }
+  ],
+  "pairAdjudications": [
+    {
+      "blindPairId": "blind_pair_01",
+      "blindDecision": "blind_right",
+      "adapterRole": "right",
+      "plainRole": "left",
+      "derivedWinner": "adapter",
+      "levelMatchStatus": "resolved"
+    }
+  ],
+  "authority": {
+    "qualificationGranted": false,
+    "productionReachable": false,
+    "productionReady": false
+  }
+}

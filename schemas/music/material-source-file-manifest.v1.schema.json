@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/material-source-file-manifest/v1.json",
+  "title": "Timbre Material Source File Manifest v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "source_id", "registry_entry_sha256", "archive_sha256", "files", "status"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "source_id": { "$ref": "#/$defs/identifier" },
+    "registry_entry_sha256": { "$ref": "#/$defs/sha256" },
+    "archive_sha256": { "$ref": "#/$defs/sha256" },
+    "files": { "type": "array", "minItems": 2, "maxItems": 100001, "items": { "$ref": "#/$defs/file" } },
+    "status": { "const": "inspection_only" }
+  },
+  "$defs": {
+    "identifier": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,95}$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "relativePath": { "type": "string", "minLength": 1, "maxLength": 1024, "pattern": "^(?!/)(?![A-Za-z]:)(?!.*(?:^|/)\\.{1,2}(?:/|$))(?!.*[\\\\:\\u0000-\\u001F\\u007F-\\u009F]).+$" },
+    "file": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["relative_path", "bytes", "sha256", "file_type", "origin"],
+      "properties": {
+        "relative_path": { "$ref": "#/$defs/relativePath" },
+        "bytes": { "type": "integer", "minimum": 0, "maximum": 2147483647 },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "file_type": { "enum": ["license", "sfz", "sample", "document", "metadata", "notice"] },
+        "origin": { "enum": ["archive", "generated_notice"] }
+      }
+    }
+  }
+}

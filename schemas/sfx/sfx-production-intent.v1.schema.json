@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/sfx/sfx-production-intent/v1.json",
+  "title": "SfxProductionIntent v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "intent_id",
+    "event_key",
+    "locale",
+    "category",
+    "use_case",
+    "design",
+    "constraints",
+    "layer_roles",
+    "mastering_profile",
+    "human_review_required"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "intent_id": { "$ref": "#/$defs/id" },
+    "event_key": { "$ref": "#/$defs/id" },
+    "locale": { "enum": ["zh-CN", "en-US"] },
+    "category": { "$ref": "#/$defs/category" },
+    "use_case": { "enum": ["one_shot", "sequence", "loop", "isolated_layer"] },
+    "design": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source",
+        "action",
+        "object",
+        "materials",
+        "energy_character",
+        "temporal",
+        "perspective",
+        "space",
+        "desired_timbre",
+        "recognition_cues"
+      ],
+      "properties": {
+        "source": { "$ref": "#/$defs/safeText" },
+        "action": { "$ref": "#/$defs/safeText" },
+        "object": { "$ref": "#/$defs/safeText" },
+        "materials": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/safeText" }
+        },
+        "energy_character": {
+          "anyOf": [
+            { "$ref": "#/$defs/safeText" },
+            { "type": "null" }
+          ]
+        },
+        "temporal": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["onset", "body", "tail", "target_ms", "loop"],
+          "properties": {
+            "onset": { "$ref": "#/$defs/safeText" },
+            "body": { "$ref": "#/$defs/safeText" },
+            "tail": { "$ref": "#/$defs/safeText" },
+            "target_ms": { "type": "integer", "minimum": 50, "maximum": 120000 },
+            "loop": { "type": "boolean" }
+          }
+        },
+        "perspective": { "$ref": "#/$defs/safeText" },
+        "space": { "$ref": "#/$defs/safeText" },
+        "desired_timbre": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 12,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/safeText" }
+        },
+        "recognition_cues": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/safeText" }
+        }
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["forbidden_artifacts", "speech", "music"],
+      "properties": {
+        "forbidden_artifacts": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/safeText" }
+        },
+        "speech": { "enum": ["forbidden", "nonverbal_only", "allowed"] },
+        "music": { "enum": ["forbidden", "allowed"] }
+      }
+    },
+    "layer_roles": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "uniqueItems": true,
+      "items": {
+        "enum": ["transient", "body", "detail", "tail", "bed", "motion", "mechanism", "debris"]
+      }
+    },
+    "mastering_profile": {
+      "enum": [
+        "general_transparent",
+        "ui_tonal_soft",
+        "magic_energy",
+        "projectile_whoosh",
+        "impact_heavy",
+        "material_bright",
+        "ambience_natural",
+        "foley_natural",
+        "low_frequency_cinematic"
+      ]
+    },
+    "human_review_required": { "const": true }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "use_case": { "const": "loop" } },
+        "required": ["use_case"]
+      },
+      "then": {
+        "properties": {
+          "design": {
+            "type": "object",
+            "properties": {
+              "temporal": {
+                "type": "object",
+                "properties": { "loop": { "const": true } },
+                "required": ["loop"]
+              }
+            },
+            "required": ["temporal"]
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "design": {
+            "type": "object",
+            "properties": {
+              "temporal": {
+                "type": "object",
+                "properties": { "loop": { "const": false } },
+                "required": ["loop"]
+              }
+            },
+            "required": ["temporal"]
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "category": { "enum": ["ui", "action", "skill", "weapon", "impact", "foley", "ambience"] },
+    "safeText": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 240,
+      "pattern": "^(?=.*\\S)(?![A-Za-z]:[\\\\/])(?!/)(?!\\\\\\\\)(?!.*(?:https?:\\/\\/|[;&|`$<>]|(?:^|\\s)\\.\\.[\\\\/]))[^\\u0000-\\u001F\\u007F]+$"
+    }
+  }
+}

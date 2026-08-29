@@ -1,0 +1,51 @@
+{
+  "contract": "timbre_system_sound_event_score_v1",
+  "theme_id": "dry_tactile",
+  "event_id": "toggle_engaged",
+  "anchor_event_id": "item_docked",
+  "engine_render_function": "render_toggle_bistable_snap",
+  "engine_source_sha256": "aeecd57f3f2dcfdc66a93b976bd2fced7c51f530e0508ab31017acf26517bbd8",
+  "phase_topology": "continuous_state_transition",
+  "phases": [
+    {
+      "phase_id": "control_press",
+      "causal_role": "press",
+      "source_kind": "mass_spring_state",
+      "source_role": "primary_causal_body",
+      "entry_behavior": "onset",
+      "material_motion": "lever_flexes_toward_detent",
+      "state_model_id": "bistable_toggle_lever",
+      "start_ms": 35,
+      "duration_ms": 55,
+      "noise_weight_milli": 0,
+      "render_functions": ["_bistable_lever"]
+    },
+    {
+      "phase_id": "detent_engage",
+      "causal_role": "latch",
+      "source_kind": "mass_spring_state",
+      "source_role": "closure",
+      "entry_behavior": "continuous_transfer",
+      "material_motion": "lever_crosses_center_and_seats",
+      "state_model_id": "bistable_toggle_lever",
+      "start_ms": 90,
+      "duration_ms": 110,
+      "noise_weight_milli": 0,
+      "render_functions": ["_bistable_lever"]
+    }
+  ],
+  "transitions": [
+    {
+      "from": "control_press",
+      "to": "detent_engage",
+      "energy_relation": "continuous_transfer"
+    }
+  ],
+  "declared_topology_change_dimensions": [
+    "phase_topology",
+    "source_mechanism",
+    "energy_transfer",
+    "material_motion"
+  ],
+  "frozen_noise_seed": null
+}

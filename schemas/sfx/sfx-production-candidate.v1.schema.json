@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/sfx/sfx-production-candidate/v1.json",
+  "title": "SfxProductionCandidate durable v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "parentRequestId",
+    "parentRequestFingerprintSha256",
+    "workflowId",
+    "candidateIndex",
+    "candidateCount",
+    "intent",
+    "intentSha256",
+    "capability",
+    "capabilitySha256",
+    "promptPlan",
+    "promptPlanSha256",
+    "runtimeSettings"
+  ],
+  "properties": {
+    "schemaVersion": { "const": "1.0.0" },
+    "parentRequestId": { "$ref": "#/$defs/id" },
+    "parentRequestFingerprintSha256": { "$ref": "#/$defs/sha256" },
+    "workflowId": {
+      "anyOf": [
+        { "$ref": "#/$defs/id" },
+        { "type": "null" }
+      ]
+    },
+    "candidateIndex": { "type": "integer", "minimum": 1, "maximum": 8 },
+    "candidateCount": { "type": "integer", "minimum": 2, "maximum": 8 },
+    "intent": {
+      "$ref": "https://schemas.local.timbre.dev/sfx/sfx-production-intent/v1.json"
+    },
+    "intentSha256": { "$ref": "#/$defs/sha256" },
+    "capability": {
+      "$ref": "https://schemas.local.timbre.dev/sfx/sfx-provider-capability/v1.json"
+    },
+    "capabilitySha256": { "$ref": "#/$defs/sha256" },
+    "promptPlan": {
+      "$ref": "https://schemas.local.timbre.dev/sfx/sfx-prompt-plan/v1.json"
+    },
+    "promptPlanSha256": { "$ref": "#/$defs/sha256" },
+    "runtimeSettings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["steps", "cfg_milli"],
+      "properties": {
+        "steps": { "type": "integer", "minimum": 1, "maximum": 200 },
+        "cfg_milli": { "type": "integer", "minimum": 0, "maximum": 30000 }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": { "candidateCount": { "type": "integer" } },
+        "required": ["candidateCount"]
+      },
+      "then": {
+        "properties": {
+          "candidateIndex": { "type": "integer", "minimum": 1 }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+  }
+}

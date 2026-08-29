@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "wave_id": "pop-arrangement-wave01b-safe-archive-subset-v1",
+  "purpose": "read_only_safe_archive_subset_proposal",
+  "inspector_version": "wave01b-safe-archive-inspector-repair03-v4",
+  "limits_version": "wave01b-archive-limits-repair03-v4",
+  "sources": [
+    {
+      "source_id": "virtuosity-drums",
+      "archive_sha256": "c6c5d0fe11a394e94be3146a950c3377ec102cb57d189d5a23cec26183d1963a",
+      "archive_bytes": 1227151376,
+      "wave01a_proposal_file": "virtuosity-drums--c6c5d0fe11a394e9--3a88edaa85a944ac.v1.json",
+      "wave01a_proposal_sha256": "decec26c70ce7765355d1f929706cfdd70f2eb72bcbd360a9391e13e017130f3"
+    },
+    {
+      "source_id": "swirly-drums",
+      "archive_sha256": "dbeb1ad04052da1bada490ced8cc7d9fdd3b21ea90f7c6020269968b70f836c3",
+      "archive_bytes": 868594745,
+      "wave01a_proposal_file": "swirly-drums--dbeb1ad04052da1b--2eac94138dcde268.v1.json",
+      "wave01a_proposal_sha256": "72f4daf8198c73d2806cc98fbbe882163e1b24b05d521884b0af8c7b21343a90"
+    },
+    {
+      "source_id": "growlybass",
+      "archive_sha256": "b92dca75494fa39d6e8d8b8addaabfe70c5aaa59b5f9a0f624be6de51a2374bc",
+      "archive_bytes": 167454256,
+      "wave01a_proposal_file": "growlybass--b92dca75494fa39d--71dd52f8432cbf0d.v1.json",
+      "wave01a_proposal_sha256": "3a960a59d7f18426f5f9805eee1ad5e3339e448b828ef0bb644ca05a24538bf6"
+    },
+    {
+      "source_id": "swagbass",
+      "archive_sha256": "4b4db964413be99a597da246651961e1c4dbb0004db49daccd11387c5f9a535a",
+      "archive_bytes": 144579232,
+      "wave01a_proposal_file": "swagbass--4b4db964413be99a--3a14cdb90640a750.v1.json",
+      "wave01a_proposal_sha256": "a421a141aa2c5cff9cd732d613c7a01203841688dab15df63269eafc0ba5dfbc"
+    },
+    {
+      "source_id": "dsmolken-double-bass",
+      "archive_sha256": "380986bb52ee6b6469d28e9089792a3ed37cbd163fe5a19160bf4f98785e7ccb",
+      "archive_bytes": 265232156,
+      "wave01a_proposal_file": "dsmolken-double-bass--380986bb52ee6b64--673b0d682bec2c69.v1.json",
+      "wave01a_proposal_sha256": "1ef58c0bcde6c75baae9e99781bb1fac81092fb7b78fa5e8dfed54b2c2837ebf"
+    },
+    {
+      "source_id": "emilyguitar",
+      "archive_sha256": "ffef3b28972763820bee73660a25cf47ea6e13b184342fd5d325a5631598cacb",
+      "archive_bytes": 103484350,
+      "wave01a_proposal_file": "emilyguitar--ffef3b2897276382--a42a85825c405556.v1.json",
+      "wave01a_proposal_sha256": "72882ca86669b110cf5b9170c2aa3cded01cf020b3548262c2e05123c6fb8862"
+    }
+  ]
+}

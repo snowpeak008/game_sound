@@ -1,0 +1,106 @@
+# Node / frontend
+node_modules/
+.npm/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Rust / Tauri
+target/
+**/target/
+apps/desktop/src-tauri/gen/
+/Timbre.exe
+
+# Python
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# .NET generated files
+**/[Bb]in/
+**/[Oo]bj/
+
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+sound_unity_editor/sound/Assets/GameAudioGenerated/
+
+# Models, local runtimes, caches and generated audio
+/modelpacks/
+runtime-cache/
+offline-cache/
+.toolchain/
+.cache/
+*.ckpt
+*.safetensors
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.bin
+*.wav
+*.flac
+*.aiff
+*.aif
+*.ogg
+*.mp3
+
+# Instrument-render spikes: keep reproducible scripts and approved subsets only
+/spike/**/downloads/*.zip
+/spike/**/vendor/Virtual-Playing-Orchestra3/
+/workers/instrument-render/vendor/
+/workers/vocal-demos/target/
+
+# User projects and generated bundles
+projects/
+staging/
+exports/
+
+# Local evidence may contain machine paths or large logs
+.project-evidence/
+/baselines/
+/.ccpanes/
+/_trash/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pfx
+*.p12
+*.pem
+secrets/
+
+# Editors / OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.user
+*.suo
+*.userprefs
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# 运行时数据(生成音频/项目台账/AI配置/波形缓存),不入库
+/app-data/

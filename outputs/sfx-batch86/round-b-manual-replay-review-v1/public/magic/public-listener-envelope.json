@@ -1,0 +1,337 @@
+{
+  "authority": {
+    "generationAuthorized": false,
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false,
+    "trainingAuthorized": false
+  },
+  "benchmarkManifestSha256": "eb496c31dffcb290b1e6803eb990abb2306bc825bf1c930a37384103152b6ffb",
+  "contract": "timbre_model_generated_sfx_review_public_envelope_v3",
+  "humanReviewComplete": false,
+  "items": [
+    {
+      "audioDurationMs": 2400,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_arcane_crystal_charge_release_impact_v1",
+      "blindItemId": "blind_magic_01",
+      "order": 1,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "7553a28c853d1db0d04e070ddad73491c4301f3e9a0f0d954f1123c27a1e59d8",
+      "successCriteria": [
+        "Charge continuously intensifies.",
+        "Release is distinct from charge.",
+        "Exactly one impact occurs.",
+        "The tail audibly derives from that impact."
+      ],
+      "targetMaterialIds": [
+        "arcane_energy",
+        "crystalline_resonance"
+      ],
+      "taskId": "charge_release_impact"
+    },
+    {
+      "audioDurationMs": 2400,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_arcane_crystal_charge_release_impact_v1",
+      "blindItemId": "blind_magic_02",
+      "order": 2,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "a6ac153a0d02a5d093fca8083d11ab71b993b03d9e454683190233c15e5e99ef",
+      "successCriteria": [
+        "Charge continuously intensifies.",
+        "Release is distinct from charge.",
+        "Exactly one impact occurs.",
+        "The tail audibly derives from that impact."
+      ],
+      "targetMaterialIds": [
+        "arcane_energy",
+        "crystalline_resonance"
+      ],
+      "taskId": "charge_release_impact"
+    },
+    {
+      "audioDurationMs": 2400,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_arcane_crystal_charge_release_impact_v1",
+      "blindItemId": "blind_magic_03",
+      "order": 3,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "b4efbb8d11ace69ef7cef58fcb89fd28357f84b3bc1e469206eee917862008c6",
+      "successCriteria": [
+        "Charge continuously intensifies.",
+        "Release is distinct from charge.",
+        "Exactly one impact occurs.",
+        "The tail audibly derives from that impact."
+      ],
+      "targetMaterialIds": [
+        "arcane_energy",
+        "crystalline_resonance"
+      ],
+      "taskId": "charge_release_impact"
+    },
+    {
+      "audioDurationMs": 2200,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_firebolt_launch_travel_impact_v1",
+      "blindItemId": "blind_magic_04",
+      "order": 4,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "b3f040a9c71933478632265891e9f07b66575dc069366e7bb4dd09eebe63c5fd",
+      "successCriteria": [
+        "Launch is immediately readable.",
+        "Travel is one continuous moving projectile.",
+        "Exactly one impact occurs after travel.",
+        "The ember tail belongs to the impact."
+      ],
+      "targetMaterialIds": [
+        "flame",
+        "air_turbulence",
+        "embers"
+      ],
+      "taskId": "launch_travel_impact"
+    },
+    {
+      "audioDurationMs": 2200,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_firebolt_launch_travel_impact_v1",
+      "blindItemId": "blind_magic_05",
+      "order": 5,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "4f5b726fe8113f12c4a832b457194acfe37244edd85f69594c44460c4825d4d8",
+      "successCriteria": [
+        "Launch is immediately readable.",
+        "Travel is one continuous moving projectile.",
+        "Exactly one impact occurs after travel.",
+        "The ember tail belongs to the impact."
+      ],
+      "targetMaterialIds": [
+        "flame",
+        "air_turbulence",
+        "embers"
+      ],
+      "taskId": "launch_travel_impact"
+    },
+    {
+      "audioDurationMs": 2200,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_firebolt_launch_travel_impact_v1",
+      "blindItemId": "blind_magic_06",
+      "order": 6,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "0ee59813868a1d050afa3a664ecf5c7985de517cb98c31b60e5d7a7029b58ccc",
+      "successCriteria": [
+        "Launch is immediately readable.",
+        "Travel is one continuous moving projectile.",
+        "Exactly one impact occurs after travel.",
+        "The ember tail belongs to the impact."
+      ],
+      "targetMaterialIds": [
+        "flame",
+        "air_turbulence",
+        "embers"
+      ],
+      "taskId": "launch_travel_impact"
+    },
+    {
+      "audioDurationMs": 2600,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_glass_energy_shield_activation_sustain_collapse_v1",
+      "blindItemId": "blind_magic_07",
+      "order": 7,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "a3bf61238b9e3ed7a4ff4be0de44c00b6183a8678c0ebff648e938691afd3182",
+      "successCriteria": [
+        "Activation clearly opens the field.",
+        "Sustain is stable and non-musical.",
+        "Collapse reads as energy withdrawal rather than impact.",
+        "The short tail remains continuous with the collapse."
+      ],
+      "targetMaterialIds": [
+        "glasslike_energy_field",
+        "soft_electrical_texture"
+      ],
+      "taskId": "activation_sustain_collapse"
+    },
+    {
+      "audioDurationMs": 2600,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_glass_energy_shield_activation_sustain_collapse_v1",
+      "blindItemId": "blind_magic_08",
+      "order": 8,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "daa97925d7ac8d672903abf5c8acfb8f15a8c8209e34a82e06788298a6087411",
+      "successCriteria": [
+        "Activation clearly opens the field.",
+        "Sustain is stable and non-musical.",
+        "Collapse reads as energy withdrawal rather than impact.",
+        "The short tail remains continuous with the collapse."
+      ],
+      "targetMaterialIds": [
+        "glasslike_energy_field",
+        "soft_electrical_texture"
+      ],
+      "taskId": "activation_sustain_collapse"
+    },
+    {
+      "audioDurationMs": 2600,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_glass_energy_shield_activation_sustain_collapse_v1",
+      "blindItemId": "blind_magic_09",
+      "order": 9,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "a9d6cb3363b9b3734ea16b4b83ab056176441355c340ab500f33f23ec8883874",
+      "successCriteria": [
+        "Activation clearly opens the field.",
+        "Sustain is stable and non-musical.",
+        "Collapse reads as energy withdrawal rather than impact.",
+        "The short tail remains continuous with the collapse."
+      ],
+      "targetMaterialIds": [
+        "glasslike_energy_field",
+        "soft_electrical_texture"
+      ],
+      "taskId": "activation_sustain_collapse"
+    },
+    {
+      "audioDurationMs": 3000,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_stone_rune_summon_materialize_decay_v1",
+      "blindItemId": "blind_magic_10",
+      "order": 10,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "b4b601113949a40647c603b0bf3dac876c8abb1c16585a291802c9a6fdc56d71",
+      "successCriteria": [
+        "Summoning energy precedes physical material.",
+        "Stone weight and texture grow progressively.",
+        "The materialization completion point is readable.",
+        "Residual dust decays naturally from the same object."
+      ],
+      "targetMaterialIds": [
+        "stone_grit",
+        "low_arcane_energy",
+        "dust"
+      ],
+      "taskId": "summon_materialize_decay"
+    },
+    {
+      "audioDurationMs": 3000,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_stone_rune_summon_materialize_decay_v1",
+      "blindItemId": "blind_magic_11",
+      "order": 11,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "17f134b0dd9f8e5733937fd035ffc755e0643923e445510b75adcbe776f2ea5a",
+      "successCriteria": [
+        "Summoning energy precedes physical material.",
+        "Stone weight and texture grow progressively.",
+        "The materialization completion point is readable.",
+        "Residual dust decays naturally from the same object."
+      ],
+      "targetMaterialIds": [
+        "stone_grit",
+        "low_arcane_energy",
+        "dust"
+      ],
+      "taskId": "summon_materialize_decay"
+    },
+    {
+      "audioDurationMs": 3000,
+      "auditionArtifactStage": "delivery_final",
+      "benchmarkId": "magic_stone_rune_summon_materialize_decay_v1",
+      "blindItemId": "blind_magic_12",
+      "order": 12,
+      "playbackProtocol": {
+        "digitalGain": 1,
+        "manualReplayAllowed": true,
+        "minimumCompletedPlayCount": 1,
+        "protocolId": "manual_single_play_replay_unbounded_v1",
+        "scheduledRepeatRequirement": false
+      },
+      "servedWavSha256": "660b95c21fac9d8a219f6c8f4e455e349c078f0f42b1be50364cca409a530d12",
+      "successCriteria": [
+        "Summoning energy precedes physical material.",
+        "Stone weight and texture grow progressively.",
+        "The materialization completion point is readable.",
+        "Residual dust decays naturally from the same object."
+      ],
+      "targetMaterialIds": [
+        "stone_grit",
+        "low_arcane_energy",
+        "dust"
+      ],
+      "taskId": "summon_materialize_decay"
+    }
+  ],
+  "orderPlanCommitmentSha256": "66ce5551c28a970c95833ebf3ed4accaa7f773ce684ed6b8e31299969db238d6",
+  "pairs": [],
+  "publicEnvelopeId": "public_round_b_magic_batch86_manual_replay_v1",
+  "reviewSessionId": "review_round_b_magic_batch86_manual_replay_v1",
+  "scopeId": "game_magic_skill"
+}

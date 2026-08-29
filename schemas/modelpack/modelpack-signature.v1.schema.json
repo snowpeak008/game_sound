@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/modelpack-signature/v1.json",
+  "title": "ModelPack Offline Catalog Pin v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "algorithm", "key_id", "signed_manifest_sha256"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "algorithm": { "const": "catalog-pinned-sha256-v1" },
+    "key_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,63}$" },
+    "signed_manifest_sha256": { "type": "string", "pattern": "^[A-Fa-f0-9]{64}$" }
+  }
+}

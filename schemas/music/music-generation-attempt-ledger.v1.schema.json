@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/music-generation-attempt-ledger/v1.json",
+  "title": "MusicGenerationAttemptLedger v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "ledger_id", "attempts"],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "ledger_id": { "type": "string", "pattern": "^music-ledger-[a-f0-9]{16}$" },
+    "attempts": { "type": "array", "maxItems": 48, "items": { "type": "object", "additionalProperties": false, "required": ["attempt_id", "event", "occurred_at", "input", "output", "disposition"], "properties": { "attempt_id": { "type": "string", "pattern": "^music-attempt-[a-f0-9]{16}$" }, "event": { "enum": ["planned", "failed", "timeout", "oom", "cancelled", "quarantined", "superseded"] }, "occurred_at": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T" }, "input": { "type": "object", "additionalProperties": false, "required": ["lyric_candidate_sha256", "generation_plan_sha256", "modelpack_revision", "runner_version", "seed", "argv"], "properties": { "lyric_candidate_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }, "generation_plan_sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" }, "modelpack_revision": { "type": "string", "minLength": 1, "maxLength": 160 }, "runner_version": { "type": "string", "minLength": 1, "maxLength": 160 }, "seed": { "type": "integer", "minimum": 0 }, "argv": { "type": "array", "minItems": 1, "maxItems": 80, "items": { "type": "string", "minLength": 1, "maxLength": 300 } } } }, "output": { "type": "object", "additionalProperties": false, "required": ["kind", "path", "sha256", "bytes", "duration_frames", "parent_sha256s"], "properties": { "kind": { "enum": ["none", "raw_provider_output", "derived_audio"] }, "path": { "anyOf": [{ "type": "string", "pattern": "^\\.project-evidence/staging/music/[a-z0-9._/-]+$" }, { "type": "null" }] }, "sha256": { "anyOf": [{ "type": "string", "pattern": "^[a-f0-9]{64}$" }, { "type": "null" }] }, "bytes": { "type": "integer", "minimum": 0 }, "duration_frames": { "type": "integer", "minimum": 0 }, "parent_sha256s": { "type": "array", "maxItems": 12, "items": { "type": "string", "pattern": "^[a-f0-9]{64}$" } } } }, "disposition": { "enum": ["blocked", "failed", "cancelled", "quarantined", "superseded", "pending_human_review"] } } } }
+  }
+}

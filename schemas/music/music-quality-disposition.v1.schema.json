@@ -1,0 +1,656 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/music-quality-disposition/v1.json",
+  "title": "MusicQualityDisposition v1",
+  "description": "A quality disposition is independent from render transport status. Human approval is explicit and source-quality-90 remains bound to the existing aggregate-review boundary.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "disposition_id",
+    "candidate_id",
+    "candidate_sha256",
+    "arrangement_intent_sha256",
+    "status",
+    "candidate_lineage",
+    "proxy",
+    "reviewer",
+    "listened_complete",
+    "source_quality_review"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "disposition_id": {
+      "type": "string",
+      "pattern": "^music-disposition-[a-f0-9]{16}$"
+    },
+    "candidate_id": {
+      "type": "string",
+      "pattern": "^music-candidate-[a-f0-9]{16}$"
+    },
+    "candidate_sha256": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/sha256"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "arrangement_intent_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "status": {
+      "enum": [
+        "planned",
+        "rendered_pending_proxy",
+        "proxy_rejected_needs_remediation",
+        "proxy_inconclusive_pending_human_review",
+        "proxy_passed_pending_human_review",
+        "user_skipped_candidate",
+        "human_accepted_for_project",
+        "human_accepted_with_proxy_warning",
+        "source_quality_90_candidate"
+      ]
+    },
+    "candidate_lineage": {
+      "$ref": "#/$defs/candidate_lineage"
+    },
+    "proxy": {
+      "$ref": "#/$defs/proxy"
+    },
+    "reviewer": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/human_reviewer"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "listened_complete": {
+      "type": "boolean"
+    },
+    "source_quality_review": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/source_quality_review"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "const": "planned"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "candidate_sha256": {
+            "type": "null"
+          }
+        },
+        "required": [
+          "candidate_sha256"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "enum": [
+              "rendered_pending_proxy",
+              "proxy_rejected_needs_remediation",
+              "proxy_inconclusive_pending_human_review",
+              "proxy_passed_pending_human_review",
+              "user_skipped_candidate",
+              "human_accepted_for_project",
+              "human_accepted_with_proxy_warning",
+              "source_quality_90_candidate"
+            ]
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "candidate_sha256": {
+            "$ref": "#/$defs/sha256"
+          }
+        },
+        "required": [
+          "candidate_sha256"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "enum": [
+              "planned",
+              "rendered_pending_proxy"
+            ]
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "proxy": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "const": "not_run"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "reviewer": {
+            "type": "null"
+          },
+          "listened_complete": {
+            "const": false
+          }
+        },
+        "required": [
+          "proxy",
+          "reviewer",
+          "listened_complete"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "const": "proxy_rejected_needs_remediation"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "proxy": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "const": "rejected"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "reviewer": {
+            "type": "null"
+          },
+          "listened_complete": {
+            "const": false
+          }
+        },
+        "required": [
+          "proxy",
+          "reviewer",
+          "listened_complete"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "const": "proxy_inconclusive_pending_human_review"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "proxy": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "const": "inconclusive"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "reviewer": {
+            "type": "null"
+          },
+          "listened_complete": {
+            "const": false
+          }
+        },
+        "required": [
+          "proxy",
+          "reviewer",
+          "listened_complete"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "const": "proxy_passed_pending_human_review"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "proxy": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "const": "passed"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "reviewer": {
+            "type": "null"
+          },
+          "listened_complete": {
+            "const": false
+          }
+        },
+        "required": [
+          "proxy",
+          "reviewer",
+          "listened_complete"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "const": "user_skipped_candidate"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "reviewer": {
+            "$ref": "#/$defs/human_reviewer"
+          }
+        },
+        "required": [
+          "reviewer"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "const": "human_accepted_for_project"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "proxy": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "const": "passed"
+              },
+              "warning_codes": {
+                "type": "array",
+                "maxItems": 0
+              }
+            },
+            "required": [
+              "status",
+              "warning_codes"
+            ]
+          },
+          "reviewer": {
+            "$ref": "#/$defs/human_reviewer"
+          },
+          "listened_complete": {
+            "const": true
+          }
+        },
+        "required": [
+          "proxy",
+          "reviewer",
+          "listened_complete"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "const": "human_accepted_with_proxy_warning"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "proxy": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "rejected",
+                  "inconclusive",
+                  "passed"
+                ]
+              },
+              "warning_codes": {
+                "type": "array",
+                "minItems": 1
+              }
+            },
+            "required": [
+              "status",
+              "warning_codes"
+            ]
+          },
+          "reviewer": {
+            "$ref": "#/$defs/human_reviewer"
+          },
+          "listened_complete": {
+            "const": true
+          }
+        },
+        "required": [
+          "proxy",
+          "reviewer",
+          "listened_complete"
+        ]
+      }
+    },
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "const": "source_quality_90_candidate"
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "proxy": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "const": "passed"
+              },
+              "warning_codes": {
+                "type": "array",
+                "maxItems": 0
+              }
+            },
+            "required": [
+              "status",
+              "warning_codes"
+            ]
+          },
+          "reviewer": {
+            "$ref": "#/$defs/human_reviewer"
+          },
+          "listened_complete": {
+            "const": true
+          },
+          "source_quality_review": {
+            "$ref": "#/$defs/source_quality_review"
+          }
+        },
+        "required": [
+          "proxy",
+          "reviewer",
+          "listened_complete",
+          "source_quality_review"
+        ]
+      },
+      "else": {
+        "type": "object",
+        "properties": {
+          "source_quality_review": {
+            "type": "null"
+          }
+        },
+        "required": [
+          "source_quality_review"
+        ]
+      }
+    }
+  ],
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "candidate_lineage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "attempt_id",
+        "attempt_number",
+        "seed",
+        "parent_candidate_sha256",
+        "supersedes_candidate_sha256",
+        "prior_candidates_retained"
+      ],
+      "properties": {
+        "attempt_id": {
+          "type": "string",
+          "pattern": "^music-attempt-[a-f0-9]{16}$"
+        },
+        "attempt_number": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "seed": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "parent_candidate_sha256": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "supersedes_candidate_sha256": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "prior_candidates_retained": {
+          "const": true
+        }
+      }
+    },
+    "proxy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "analyzer_version",
+        "warning_codes"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "not_run",
+            "rejected",
+            "inconclusive",
+            "passed"
+          ]
+        },
+        "analyzer_version": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "warning_codes": {
+          "type": "array",
+          "maxItems": 16,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_:-]{1,79}$"
+          }
+        }
+      }
+    },
+    "human_reviewer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "reviewer_id",
+        "display_name"
+      ],
+      "properties": {
+        "kind": {
+          "const": "human"
+        },
+        "reviewer_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "display_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        }
+      }
+    },
+    "source_quality_review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "review_aggregate_schema_id",
+        "review_aggregate_schema_version",
+        "review_pack_sha256",
+        "review_aggregate_sha256",
+        "candidate_blind_label",
+        "review_record_schema_id",
+        "review_record_schema_version",
+        "review_record_sha256s"
+      ],
+      "properties": {
+        "review_aggregate_schema_id": {
+          "const": "https://schemas.local.timbre.dev/music/music-quality-review-aggregate/v1.json"
+        },
+        "review_aggregate_schema_version": {
+          "const": "1.0.0"
+        },
+        "review_pack_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "review_aggregate_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "candidate_blind_label": {
+          "type": "string",
+          "pattern": "^MQ-[0-9]{2}$"
+        },
+        "review_record_schema_id": {
+          "const": "https://schemas.local.timbre.dev/music/music-quality-review-record/v1.json"
+        },
+        "review_record_schema_version": {
+          "const": "1.0.0"
+        },
+        "review_record_sha256s": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/sha256"
+          }
+        }
+      }
+    }
+  }
+}

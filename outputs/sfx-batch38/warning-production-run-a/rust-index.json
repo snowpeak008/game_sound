@@ -1,0 +1,17 @@
+{
+  "cross_style_semantic_scope_payload_sha256": "3b78529f36dcf0ff20de7f305d20d8d6e81958c870891c8e2dbc622111f49661",
+  "event_id": "warning",
+  "human_analysis_sha256": "6fd2e6cb2d3adca020657ba569ae7d2ebe89c3f3feb2a6f2b59276df28d349c1",
+  "human_response_sha256": "36261fb7483b03db8c533ef57f4bdb8ee35cd2bdffa49fe7deea7f56b0960d0e",
+  "machine_scores_can_promote": false,
+  "package_id": "sfx-batch38-warning-neutral-cell-promotion-v1",
+  "purpose": "exact_batch37_human_reviewed_warning_production_verification",
+  "qualification_granted": true,
+  "qualified_style_count": 1,
+  "relative_path": "01-warning-neutral.wav",
+  "renderer_version": "warning-semantic-architecture-redesign-dsp-v1",
+  "reviewed_candidate_sha256": "ddad4b42a74822622f12bfd96218d40ad175a23d17babe9c7734d247790f3038",
+  "schema_version": "1.0.0",
+  "style_id": "neutral_clear--balanced",
+  "unlisted_warning_styles_qualified": false
+}

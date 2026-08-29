@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-save-system-interaction-template-asset"
+description = "Enables the save_system_interaction_template_asset command without any pre-configured scope."
+commands.allow = ["save_system_interaction_template_asset"]
+
+[[permission]]
+identifier = "deny-save-system-interaction-template-asset"
+description = "Denies the save_system_interaction_template_asset command without any pre-configured scope."
+commands.deny = ["save_system_interaction_template_asset"]

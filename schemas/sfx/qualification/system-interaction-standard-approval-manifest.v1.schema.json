@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/qualification/system-interaction-standard-approval-manifest.v1.schema.json",
+  "title": "System Interaction Standard Approval Manifest V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "approval_manifest_id",
+    "snapshot_git_commit",
+    "recorded_on",
+    "approval_basis",
+    "approved_documents",
+    "approved_decisions",
+    "authorized_execution_scope",
+    "automatic_audio_qualification_granted"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_system_interaction_standard_approval_manifest_v1" },
+    "approval_manifest_id": { "const": "system-interaction-standard-stage0-approval-2026-08-23" },
+    "snapshot_git_commit": { "const": "5c8db37b13a7b02374a498e6cb3e8d5d6fee57c3" },
+    "recorded_on": { "const": "2026-08-23" },
+    "approval_basis": { "const": "explicit_user_approval_in_current_codex_goal" },
+    "approved_documents": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "prefixItems": [
+        { "$ref": "#/$defs/slotSemantics" },
+        { "$ref": "#/$defs/designStandard" },
+        { "$ref": "#/$defs/rulebook" },
+        { "$ref": "#/$defs/contractAmendment" }
+      ],
+      "items": false
+    },
+    "approved_decisions": {
+      "const": [
+        "commercial_a_grade_and_old_evidence_regrade",
+        "slot_catalog_required_profile_and_theme_dag",
+        "family_derivation_controlled_exception",
+        "hybrid_source_default_with_digital_exceptions",
+        "four_layer_gate_dataset_isolation",
+        "flagship_five_slot_minimum_audible_core",
+        "bounded_human_review_sessions",
+        "cosmetic_transform_as_negative_gate_only"
+      ]
+    },
+    "authorized_execution_scope": {
+      "const": [
+        "approval_manifest",
+        "strict_json_schemas",
+        "rust_and_ajv_validation",
+        "theme_vocabulary_and_review_status_sync",
+        "layered_gate_scaffolding",
+        "offline_regression_tests"
+      ]
+    },
+    "automatic_audio_qualification_granted": { "const": false }
+  },
+  "$defs": {
+    "document": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["document_id", "document_version", "relative_path", "sha256"],
+      "properties": {
+        "document_id": { "type": "string" },
+        "document_version": { "type": "string" },
+        "relative_path": { "type": "string" },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+      }
+    },
+    "slotSemantics": {
+      "allOf": [
+        { "$ref": "#/$defs/document" },
+        { "type": "object", "properties": {
+          "document_id": { "const": "timbre-sfx-slot-catalog-derivation-semantics" },
+          "document_version": { "const": "1.3" },
+          "relative_path": { "const": "plan/sfx-production-platform/SLOT-CATALOG-AND-DERIVATION-GRAPH-SEMANTICS-v1.md" },
+          "sha256": { "const": "345ed12f430e71f9bc06d3a34ce1c6e40e56158a525f9114c200e30315237ffd" }
+        } }
+      ]
+    },
+    "designStandard": {
+      "allOf": [
+        { "$ref": "#/$defs/document" },
+        { "type": "object", "properties": {
+          "document_id": { "const": "timbre-sfx-design-standard" },
+          "document_version": { "const": "2.3" },
+          "relative_path": { "const": "plan/sfx-production-platform/SYSTEM-SOUND-DESIGN-STANDARD-v2.md" },
+          "sha256": { "const": "07b3623ee3553044759e33cbe495f84fb0ed4507e0feece233350e36afe4bfec" }
+        } }
+      ]
+    },
+    "rulebook": {
+      "allOf": [
+        { "$ref": "#/$defs/document" },
+        { "type": "object", "properties": {
+          "document_id": { "const": "timbre-sfx-scale-design-style-rulebook" },
+          "document_version": { "const": "1.3" },
+          "relative_path": { "const": "plan/sfx-production-platform/SYSTEM-SOUND-SCALE-DESIGN-AND-STYLE-RULEBOOK-v1.md" },
+          "sha256": { "const": "c6a0c12b688453641261b010131ed6fc6018d60eeac0430db035b0b54762cc96" }
+        } }
+      ]
+    },
+    "contractAmendment": {
+      "allOf": [
+        { "$ref": "#/$defs/document" },
+        { "type": "object", "properties": {
+          "document_id": { "const": "timbre-sfx-theme-vocabulary-contract-amendment" },
+          "document_version": { "const": "1.1" },
+          "relative_path": { "const": "plan/sfx-production-platform/THEME-VOCABULARY-CONTRACT-AMENDMENT-v1.md" },
+          "sha256": { "const": "ac8a4d76beae5e1afc15619527be308f2c13508780b865f1eafa0315d6e913bd" }
+        } }
+      ]
+    }
+  }
+}

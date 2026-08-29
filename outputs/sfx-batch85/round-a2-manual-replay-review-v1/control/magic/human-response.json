@@ -1,0 +1,130 @@
+{
+  "contract": "timbre_model_generated_sfx_review_human_response_v3",
+  "humanAttestation": true,
+  "humanReviewComplete": true,
+  "itemReviews": [
+    {
+      "blindItemId": "blind_magic_01",
+      "causalCoherence": true,
+      "comfort": true,
+      "decisionConfidence": "high",
+      "domainFields": {
+        "energyArcClear": true,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": true,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": true,
+      "notes": "缺少了命中阶段的声音",
+      "order": 1,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 4753.699999988079,
+        "observedCompletedPlayCount": 5
+      },
+      "productionUsable": false,
+      "qualityTier": "solid",
+      "repetitionSuitable": true,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "063f60e650614cff2f20c2abce116572a360d95503f9beb70ef940546cc2f869",
+      "themeIdentityClear": true
+    },
+    {
+      "blindItemId": "blind_magic_02",
+      "causalCoherence": false,
+      "comfort": false,
+      "decisionConfidence": "high",
+      "domainFields": {
+        "energyArcClear": false,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": false,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": false,
+      "notes": "只有发射，没有飞行，命中 的声音",
+      "order": 2,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 54130.5,
+        "observedCompletedPlayCount": 3
+      },
+      "productionUsable": false,
+      "qualityTier": "reject",
+      "repetitionSuitable": false,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "0fa8e172915ef7ce2e91ec0acd935739f503c80c91c2742ca714d10fd2d4e803",
+      "themeIdentityClear": false
+    },
+    {
+      "blindItemId": "blind_magic_03",
+      "causalCoherence": false,
+      "comfort": false,
+      "decisionConfidence": "high",
+      "domainFields": {
+        "energyArcClear": false,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": false,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": false,
+      "notes": "一串尖锐的噪声",
+      "order": 3,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 88172.19999998808,
+        "observedCompletedPlayCount": 1
+      },
+      "productionUsable": false,
+      "qualityTier": "reject",
+      "repetitionSuitable": false,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "763c4357141d6709000cb4c8caff393840e2e86499627783fe1e10d951e4e262",
+      "themeIdentityClear": false
+    },
+    {
+      "blindItemId": "blind_magic_04",
+      "causalCoherence": false,
+      "comfort": false,
+      "decisionConfidence": "high",
+      "domainFields": {
+        "energyArcClear": false,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": false,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": false,
+      "notes": "有尖锐的噪声，像是两块瓷片在刮碰，没有符文召唤的感觉，没有实体化的感觉，也没有消散的声音，这些内容太抽象了，很难实际听出来",
+      "order": 4,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 107405,
+        "observedCompletedPlayCount": 2
+      },
+      "productionUsable": false,
+      "qualityTier": "reject",
+      "repetitionSuitable": false,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "ae9cb9af5f723f7a151d070317175cee3c65c8eaec19d5503cb3e05d252f8f6d",
+      "themeIdentityClear": false
+    }
+  ],
+  "outerPackageCanonicalSha256": "0c2a1426b75f952d6f8a780e0cee230241dc137ca78196a7402aac2bccd30ec3",
+  "pairDecisions": [],
+  "productionQualificationGranted": false,
+  "publicEnvelopeCanonicalSha256": "b2b761db41892ea1307955fa5fe495f8e504f153140f4d14c06fa688a79dbc17",
+  "reviewId": "human_a2_magic_batch85_manual_replay_v1",
+  "reviewSessionId": "review_a2_magic_batch85_manual_replay_v1",
+  "reviewSessionNonce": "Q_oqhtWXTBckR1obpG0imcPzgLbq60U15XcVl1PE_Zk",
+  "reviewer": {
+    "kind": "human",
+    "reviewedAtUtc": "2026-08-25T15:54:06.792Z",
+    "reviewerId": "human_reviewer"
+  },
+  "sealedControlRawCommitmentSha256": "392bdd55e7a81042dd641e6a741aeeb7c3c2eec1e0213934c14312e3c67081ac",
+  "submittedVia": "local_human_review_page",
+  "writeOnce": true
+}

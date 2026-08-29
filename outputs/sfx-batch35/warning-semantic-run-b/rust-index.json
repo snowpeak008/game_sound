@@ -1,0 +1,53 @@
+{
+  "candidate_count": 3,
+  "external_asset_used": false,
+  "generation_backend": "deterministic_rust_dsp",
+  "human_review_complete": false,
+  "items": [
+    {
+      "architecture": "rapid_triple_attention_with_firm_stop",
+      "candidate_id": "warning-candidate-a",
+      "expected_onset_count": 3,
+      "onsets_ms": [
+        35,
+        175,
+        315
+      ],
+      "relative_path": "01-warning-candidate-a.wav",
+      "target_ms": 720
+    },
+    {
+      "architecture": "alternating_high_low_alarm_with_low_stop",
+      "candidate_id": "warning-candidate-b",
+      "expected_onset_count": 5,
+      "onsets_ms": [
+        30,
+        135,
+        270,
+        375,
+        525
+      ],
+      "relative_path": "02-warning-candidate-b.wav",
+      "target_ms": 820
+    },
+    {
+      "architecture": "short_short_long_attention_rhythm",
+      "candidate_id": "warning-candidate-c",
+      "expected_onset_count": 3,
+      "onsets_ms": [
+        35,
+        155,
+        290
+      ],
+      "relative_path": "03-warning-candidate-c.wav",
+      "target_ms": 760
+    }
+  ],
+  "machine_scores_can_promote": false,
+  "model_generation_used": false,
+  "package_id": "sfx-batch35-warning-semantic-anchor-repair-v1",
+  "purpose": "single_bounded_neutral_warning_semantic_anchor_review",
+  "qualification_granted": false,
+  "renderer_version": "warning-semantic-anchor-dsp-v1",
+  "schema_version": "1.0.0"
+}

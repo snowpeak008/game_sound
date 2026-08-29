@@ -1,0 +1,33 @@
+{
+  "attemptId": "attempt_round_b_medium_launch_travel_impact_t3",
+  "attemptOrdinal": 1,
+  "benchmarkId": "magic_firebolt_launch_travel_impact_v1",
+  "benchmarkRunId": "model_generated_sfx_round_b_continuation_batch86_v1",
+  "contract": "timbre_model_generated_sfx_round_b_request_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_medium_post_trained",
+    "roundId": "round_b",
+    "taskId": "launch_travel_impact",
+    "trialIndex": 3
+  },
+  "modelRevision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+  "modelSha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+  "parameters": {
+    "cfg_scale": 1.0,
+    "duration_seconds": 2.2,
+    "mastering_profile": "general_transparent",
+    "negative_prompt": "",
+    "prompt": "TrackType: SFX, single firebolt projectile. One fire projectile launches immediately, crosses space as one continuous body, hits once, and cools into embers. Focused gameplay foreground with readable motion and restrained space. Fast launch, sustained directional travel, one impact peak, then rapid ember loss.",
+    "seed": 1611337769,
+    "steps": 8
+  },
+  "providerId": "sa3_medium_post_trained",
+  "requestFingerprint": "a8e3671bc7915d43f52f1cc4bf5270dbfa1d07447dfd7ad64b2b2c9aada00488",
+  "retryAllowed": false,
+  "runtimeClosureSha256": "4ff514fc3cbc921927c8834313dbf30f9431b75dbe1fe0c7934913ae7d5f7815",
+  "scopeId": "game_magic_skill",
+  "semanticAndQualityNotMachineProven": true,
+  "slotId": "slot_round_b_medium_launch_travel_impact_t3",
+  "soundDesignSpecSha256": "cdcd3fd167d70138fae95e0813f01c7d2b4399360c753411d4032e071710cb71",
+  "textEncoderSha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3"
+}

@@ -1,0 +1,51 @@
+{
+  "contract": "timbre_theme_blocker_closure_review_v1",
+  "responses": [
+    {
+      "item_id": "soft_resonant--quiet_message_received--material_v2",
+      "review_kind": "full_repair",
+      "event_clarity": "clear",
+      "causal_coherence": "coherent",
+      "comfort": "uncomfortable",
+      "repetition": "suitable",
+      "production_usability": "uncertain",
+      "theme_cohesion": "cohesive",
+      "quality_tier": "marginal",
+      "decision_confidence": "high",
+      "notes": "有杂音，像是一个钢铁的音，但是，有奇怪的杂音跟随着，"
+    },
+    {
+      "item_id": "clean_digital--setting_applied--anchor_v4",
+      "review_kind": "full_replacement",
+      "event_clarity": "clear",
+      "causal_coherence": "incoherent",
+      "comfort": "comfortable",
+      "repetition": "suitable",
+      "production_usability": "not_usable",
+      "theme_cohesion": "cohesive",
+      "quality_tier": "marginal",
+      "decision_confidence": "high",
+      "notes": "声音的逻辑有问题，"
+    },
+    {
+      "item_id": "dry_tactile--setting_applied--quality_only",
+      "review_kind": "quality_only_existing_anchor",
+      "quality_tier": "reject",
+      "decision_confidence": "high",
+      "notes": "声音很快，就简单的蹬一声，逻辑听不清，声音质量又差，还有点轻微的电子杂音，"
+    },
+    {
+      "item_id": "warm_analog--session_ready--causal_v2",
+      "review_kind": "full_repair",
+      "event_clarity": "clear",
+      "causal_coherence": "incoherent",
+      "comfort": "uncomfortable",
+      "repetition": "unsuitable",
+      "production_usability": "not_usable",
+      "theme_cohesion": "cohesive",
+      "quality_tier": "reject",
+      "decision_confidence": "high",
+      "notes": "声音毫无逻辑，在结束的时候还有点电子杂音"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "attemptId": "attempt_a1_medium_summon_materialize_decay",
+  "audioBytesObserved": true,
+  "authority": {
+    "generationAuthorized": false,
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false,
+    "trainingAuthorized": false
+  },
+  "benchmarkRunId": "model_generated_sfx_round_a1_batch84_v1",
+  "contract": "timbre_model_generated_sfx_attempt_ledger_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_medium_post_trained",
+    "roundId": "a1",
+    "taskId": "summon_materialize_decay",
+    "trialIndex": 1
+  },
+  "failure": null,
+  "fsyncReceipt": {
+    "directoryFsyncComplete": true,
+    "persistedAtUtc": "2026-08-25T05:09:58.439Z",
+    "receiptId": "fsync_receipt_a1_medium_summon_materialize_decay",
+    "writeAheadRecordRawSha256": "7806cf1c17dea686108385849cf8bf63fb8b1f94be668067adac6bcf79c6a29c"
+  },
+  "inferenceStartedDurable": true,
+  "outputDirectoryId": "output_a1_medium_summon_materialize_decay",
+  "overwriteAllowed": false,
+  "predecessorAttemptId": null,
+  "requestClosureSha256": "d6ec58b4f954e0f316b132e402005fc06e085c2f45a8cd2ff655e25abbd86695",
+  "requestFingerprint": "a1cace210a9ad4d2dcab981e1d2f87ca6e90f06654cb72b22e7975ae3f99717b",
+  "runtimeClosureSha256": "a7d5637bd074f0651e435de6d497ce96263a74e6530aa7092f7a3c6a437bf084",
+  "scopeId": "game_magic_skill",
+  "seed": 1975742507,
+  "state": "succeeded",
+  "writeOnce": true
+}

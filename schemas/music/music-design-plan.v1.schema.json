@@ -1,0 +1,231 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/music-design-plan/v1.json",
+  "title": "MusicDesignPlan v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "plan_id",
+    "title",
+    "source",
+    "intent",
+    "musical_form",
+    "sections",
+    "tracks",
+    "generation_strategy",
+    "acceptance_focus"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "plan_id": { "type": "string", "pattern": "^music-design-[a-f0-9]{16}$" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["user_prompt", "rough_duration_seconds", "strict_duration", "instrumental", "lyrics_language", "design_pack_refs"],
+      "properties": {
+        "user_prompt": { "type": "string", "minLength": 1, "maxLength": 2000 },
+        "rough_duration_seconds": { "type": "number", "minimum": 10, "maximum": 600 },
+        "strict_duration": { "type": "boolean" },
+        "instrumental": { "type": "boolean" },
+        "lyrics_language": {
+          "anyOf": [
+            { "type": "string", "minLength": 2, "maxLength": 32 },
+            { "type": "null" }
+          ]
+        },
+        "design_pack_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1, "maxLength": 180 }
+        }
+      }
+    },
+    "intent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["use_case", "summary", "mood_arc", "negative_constraints"],
+      "properties": {
+        "use_case": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "summary": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "mood_arc": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 12,
+          "items": { "type": "string", "minLength": 1, "maxLength": 120 }
+        },
+        "negative_constraints": {
+          "type": "array",
+          "minItems": 3,
+          "items": { "type": "string", "minLength": 1, "maxLength": 160 }
+        }
+      }
+    },
+    "musical_form": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["natural_duration_seconds", "duration_reason", "bpm_start", "bpm_end", "key_center", "time_signature", "section_count"],
+      "properties": {
+        "natural_duration_seconds": { "type": "number", "minimum": 10, "maximum": 600 },
+        "duration_reason": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "bpm_start": { "type": "number", "minimum": 30, "maximum": 300 },
+        "bpm_end": { "type": "number", "minimum": 30, "maximum": 300 },
+        "key_center": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "time_signature": { "type": "string", "pattern": "^[1-9][0-9]?/[1248]$" },
+        "section_count": { "type": "integer", "minimum": 2, "maximum": 24 }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 24,
+      "items": { "$ref": "#/$defs/section" }
+    },
+    "tracks": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 24,
+      "items": { "$ref": "#/$defs/track" }
+    },
+    "generation_strategy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "primary_route",
+        "ace_step_model",
+        "lm_required",
+        "lm_model",
+        "allow_model_duration_override",
+        "candidates_per_section",
+        "seed_base",
+        "assembly",
+        "repair_pass"
+      ],
+      "properties": {
+        "primary_route": { "enum": ["segmented_text2music", "segmented_text2music_then_repaint"] },
+        "ace_step_model": { "enum": ["acestep-v15-turbo", "acestep-v15-base", "acestep-v15-xl-turbo", "acestep-v15-xl-base"] },
+        "lm_required": { "type": "boolean" },
+        "lm_model": {
+          "anyOf": [
+            { "enum": ["acestep-5Hz-lm-0.6B", "acestep-5Hz-lm-1.7B", "acestep-5Hz-lm-4B"] },
+            { "type": "null" }
+          ]
+        },
+        "allow_model_duration_override": { "type": "boolean" },
+        "candidates_per_section": { "type": "integer", "minimum": 1, "maximum": 4 },
+        "seed_base": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+        "assembly": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["route", "handle_seconds", "crossfade_seconds", "target_loudness_lufs", "preserve_section_markers"],
+          "properties": {
+            "route": { "const": "bar_aligned_section_assembly" },
+            "handle_seconds": { "type": "number", "minimum": 0, "maximum": 12 },
+            "crossfade_seconds": { "type": "number", "minimum": 0, "maximum": 12 },
+            "target_loudness_lufs": { "type": "number", "minimum": -30, "maximum": -8 },
+            "preserve_section_markers": { "type": "boolean" }
+          }
+        },
+        "repair_pass": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["enabled", "task_type", "repair_windows_from_quality_report", "max_window_seconds"],
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "task_type": { "enum": ["repaint", "none"] },
+            "repair_windows_from_quality_report": { "type": "boolean" },
+            "max_window_seconds": { "type": "number", "minimum": 1, "maximum": 120 }
+          }
+        }
+      }
+    },
+    "acceptance_focus": {
+      "type": "array",
+      "minItems": 3,
+      "items": { "type": "string", "minLength": 1, "maxLength": 160 }
+    }
+  },
+  "$defs": {
+    "section": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "section_id",
+        "role",
+        "start_seconds",
+        "end_seconds",
+        "intensity",
+        "tension",
+        "emotion",
+        "arrangement_goal",
+        "lead_motifs",
+        "required_layers",
+        "ace_caption",
+        "lyrics_text"
+      ],
+      "properties": {
+        "section_id": { "type": "string", "pattern": "^[a-z][a-z0-9_-]{1,63}$" },
+        "role": {
+          "enum": [
+            "intro",
+            "statement",
+            "buildup",
+            "release",
+            "relapse",
+            "climax",
+            "aftermath",
+            "outro",
+            "verse",
+            "pre_chorus",
+            "chorus",
+            "bridge",
+            "breakdown",
+            "transition"
+          ]
+        },
+        "start_seconds": { "type": "number", "minimum": 0 },
+        "end_seconds": { "type": "number", "minimum": 0 },
+        "intensity": { "type": "number", "minimum": 0, "maximum": 1 },
+        "tension": { "type": "number", "minimum": 0, "maximum": 1 },
+        "emotion": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "arrangement_goal": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "lead_motifs": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "minLength": 1, "maxLength": 120 }
+        },
+        "required_layers": {
+          "type": "array",
+          "minItems": 2,
+          "items": { "type": "string", "minLength": 1, "maxLength": 120 }
+        },
+        "ace_caption": { "type": "string", "minLength": 1, "maxLength": 1200 },
+        "lyrics_text": {
+          "anyOf": [
+            { "type": "string", "maxLength": 1200 },
+            { "type": "null" }
+          ]
+        }
+      }
+    },
+    "track": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["track_id", "role", "timbre", "register", "stereo_position", "appears_in_sections", "function"],
+      "properties": {
+        "track_id": { "type": "string", "pattern": "^[a-z][a-z0-9_-]{1,63}$" },
+        "role": { "enum": ["drums", "percussion", "bass", "harmony", "melody", "pad", "texture", "transition", "voice", "choir", "fx"] },
+        "timbre": { "type": "string", "minLength": 1, "maxLength": 160 },
+        "register": { "enum": ["sub", "low", "mid", "high", "full"] },
+        "stereo_position": { "enum": ["center", "left", "right", "wide", "moving"] },
+        "appears_in_sections": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string", "pattern": "^[a-z][a-z0-9_-]{1,63}$" }
+        },
+        "function": { "type": "string", "minLength": 1, "maxLength": 240 }
+      }
+    }
+  }
+}

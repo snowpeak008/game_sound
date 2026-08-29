@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch26-select-timbre-family-repair-v1",
+  "purpose": "single_bounded_select_timbre_non_regression_review",
+  "reviewer": {
+    "kind": "human",
+    "reviewed_at_utc": "2026-08-22T04:41:04.407Z"
+  },
+  "decisions": [
+    {
+      "pair_id": "select-timbre-repair",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 1,
+          "production_usable": true
+        },
+        "B": {
+          "semantic_identity": "fail",
+          "event_structure": "pass",
+          "timbre_comfort": 2,
+          "production_usable": true
+        }
+      },
+      "preference": "neither",
+      "notes": "音色不合格，内容可在适合的环境当中出现，但是这种适配需要在特殊环境当中，按照你写的，清晰柔和，有质感，他满足了清晰，有质感，但是没有柔和，像是一个敲击了一个什么乐器，像是一个鼓，但是又不太像，B的声音清晰，不柔和，有质感，听起来没有A好，像是一整个刷子的面，落在了鼓上面，敲击的很快，听得不是鼓声，是刷子落在鼓身上的那一声，类似歘的声音，"
+    }
+  ],
+  "human_review_complete": true,
+  "qualification_granted": false
+}

@@ -1,0 +1,29 @@
+{
+  "contract": "timbre_system_sound_event_score_v1",
+  "theme_id": "polymer_dimple",
+  "event_id": "menu_item_selected",
+  "anchor_event_id": "menu_item_selected",
+  "engine_render_function": "render_polymer_dimple_menu_item_selected",
+  "engine_source_sha256": "a1206b9535e4a377c1be7b84dce5fe9121ea6faf38943e8c7e6040886bd57bcd",
+  "phase_topology": "single_continuous_action",
+  "phases": [
+    {
+      "phase_id": "membrane_dimple_seat",
+      "causal_role": "seat",
+      "source_kind": "mass_spring_state",
+      "source_role": "primary_causal_body",
+      "entry_behavior": "onset",
+      "material_motion": "bistable_membrane_crosses_and_settles",
+      "state_model_id": "polymer_selection_membrane_state",
+      "start_ms": 2,
+      "duration_ms": 64,
+      "noise_weight_milli": 0,
+      "render_functions": [
+        "_integrate_bistable_membrane_seat"
+      ]
+    }
+  ],
+  "transitions": [],
+  "declared_topology_change_dimensions": [],
+  "frozen_noise_seed": null
+}

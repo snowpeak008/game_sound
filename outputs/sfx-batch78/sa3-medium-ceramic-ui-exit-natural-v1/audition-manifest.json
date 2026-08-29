@@ -1,0 +1,62 @@
+{
+  "artifacts": {
+    "finalAuditionPcm16": {
+      "derivedFromSha256": "653f12d84d47df3f3dd6094d03ad82466946cd66faeb649a1a3ac28c5aeec8c2",
+      "file": "ceramic_ui_exit_natural-seed-2026082301.audition-pcm16.wav",
+      "sha256": "f48ed4100248c84a2d425ec188aa2e1025ca0d02b97c79d91c37e36d20a699a8"
+    },
+    "finalPcm24": {
+      "file": "ceramic_ui_exit_natural-seed-2026082301.wav",
+      "sha256": "653f12d84d47df3f3dd6094d03ad82466946cd66faeb649a1a3ac28c5aeec8c2"
+    },
+    "masteringAudit": {
+      "file": "ceramic_ui_exit_natural-seed-2026082301.mastering.json",
+      "sha256": "8c608dae3c4585daecc421be0e903f5755c4f5677309cb420097e60ecd896ccd"
+    },
+    "rawAuditionPcm16": {
+      "derivedFromSha256": "8deb14b84d1a1104b456ea786d02cb0c1f9ac6ff8d63fd71f8ca9f878e06b281",
+      "file": "ceramic_ui_exit_natural-seed-2026082301.raw.audition-pcm16.wav",
+      "sha256": "bdefcae0f7b14f3cd6701c3e179089c1bfeeade34eaa76f008f9351b8a1020c0"
+    },
+    "rawPcm24": {
+      "file": "ceramic_ui_exit_natural-seed-2026082301.raw.wav",
+      "sha256": "8deb14b84d1a1104b456ea786d02cb0c1f9ac6ff8d63fd71f8ca9f878e06b281"
+    },
+    "request": {
+      "file": "ceramic_ui_exit_natural-seed-2026082301.request.json",
+      "sha256": "b958fe0c44075348bcd3eb4d678458d93330e9b2780c0b1f48dac371627a0363"
+    },
+    "result": {
+      "file": "ceramic_ui_exit_natural-seed-2026082301.result.json",
+      "sha256": "19ce531d07654aabf62861c21baa98162871487e48885be33c480bed1ccf9ffb"
+    }
+  },
+  "candidateCount": 1,
+  "contract": "timbre_model_generated_sfx_audition_v1",
+  "generation": {
+    "cfgScale": 1.0,
+    "durationSeconds": 0.4,
+    "frames": 19200,
+    "masteringProfile": "general_transparent",
+    "negativePrompt": "",
+    "requestFingerprint": "35e1e2d05e198df351ea4bdb92a7ca730f928e4d29a34938920078e49436fbea",
+    "seed": 2026082301,
+    "steps": 8
+  },
+  "humanReviewTarget": "finalAuditionPcm16",
+  "modelIdentity": {
+    "engine": "sfx_provider",
+    "modelRevision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+    "modelSha256": "48d9c65e290e7bcd5194e0633bfc2424a59ee9683f5c2d58762d997b7d8ce0b5",
+    "modelVariant": "medium",
+    "runtimeRevision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+    "textEncoderSha256": "9b05ea5a4f211d023832f706fb2c0e83e4fc721b6da35ab69ceb0b55eb7800d3"
+  },
+  "observedInvocationCount": 1,
+  "productionReachable": false,
+  "prompt": "A short UI sound for closing the current screen. It begins with a crisp, gentle porcelain tap, followed by a brief, smooth descending tail that quickly fades and ends cleanly. Refined, dry, and restrained, with no chime, melody, second hit, or long reverb. About 0.4 seconds.",
+  "qualificationGranted": false,
+  "scenario": "ceramic_ui_exit_natural",
+  "technicalStatus": "eligible_for_bounded_human_review",
+  "transcode": "signed_pcm24le_arithmetic_shift_right_8_to_pcm16le_v1"
+}

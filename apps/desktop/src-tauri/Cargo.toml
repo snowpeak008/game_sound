@@ -1,0 +1,29 @@
+[package]
+name = "timbre-desktop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "timbre_desktop_lib"
+crate-type = ["lib", "cdylib", "staticlib"]
+
+[features]
+# Release builds must embed frontendDist instead of loading the Vite devUrl.
+# Tauri CLI disables default features for `tauri dev` when it needs the server.
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[build-dependencies]
+tauri-build = { version = "=2.6.3", features = [] }
+
+[dependencies]
+tauri = { version = "=2.11.5", features = ["protocol-asset"] }
+timbre-application = { path = "../../../crates/application" }
+timbre-domain = { path = "../../../crates/domain" }
+timbre-infrastructure = { path = "../../../crates/infrastructure" }
+timbre-ipc = { path = "../../../crates/ipc" }
+
+[lints]
+workspace = true

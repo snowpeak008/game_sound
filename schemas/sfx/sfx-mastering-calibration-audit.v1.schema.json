@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/sfx/sfx-mastering-calibration-audit/v1.json",
+  "title": "SfxMasteringCalibrationAudit v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "audit_type",
+    "policy_version",
+    "profile",
+    "profile_fingerprint",
+    "engine",
+    "runtime_revision",
+    "model_revision",
+    "request_fingerprint",
+    "raw_file_name",
+    "raw_sha256",
+    "raw_audio",
+    "mastered_file_name",
+    "mastered_sha256",
+    "mastered_audio",
+    "raw_metrics",
+    "final_metrics",
+    "actions",
+    "passed",
+    "failure_reasons"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "audit_type": { "const": "calibration_only" },
+    "policy_version": { "const": "timbre-sfx-mastering-v1" },
+    "profile": { "$ref": "#/$defs/profile" },
+    "profile_fingerprint": { "$ref": "#/$defs/sha256" },
+    "engine": { "const": "stable_audio_3" },
+    "runtime_revision": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "model_revision": { "type": "string", "minLength": 1, "maxLength": 128 },
+    "request_fingerprint": { "$ref": "#/$defs/sha256" },
+    "raw_file_name": { "$ref": "#/$defs/wavName" },
+    "raw_sha256": { "$ref": "#/$defs/sha256" },
+    "raw_audio": { "$ref": "#/$defs/audio" },
+    "mastered_file_name": { "$ref": "#/$defs/wavName" },
+    "mastered_sha256": { "$ref": "#/$defs/sha256" },
+    "mastered_audio": { "$ref": "#/$defs/audio" },
+    "raw_metrics": { "$ref": "#/$defs/metrics" },
+    "final_metrics": { "$ref": "#/$defs/metrics" },
+    "actions": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 64,
+      "items": {
+        "type": "object",
+        "minProperties": 2,
+        "maxProperties": 8,
+        "required": ["type"],
+        "properties": {
+          "type": { "enum": ["dc_remove_and_highpass", "adaptive_sub_bass_control", "adaptive_resonance_cut", "adaptive_presence_cut", "lowpass", "cosine_squared_fade", "attenuation_only_peak_cap"] },
+          "cutoff_hz": { "$ref": "#/$defs/nonnegative" },
+          "center_hz": { "$ref": "#/$defs/nonnegative" },
+          "gain_db": { "type": "number", "minimum": -12, "maximum": 0 },
+          "q": { "type": "number", "exclusiveMinimum": 0, "maximum": 20 },
+          "target_dbfs": { "type": "number", "minimum": -12, "maximum": -1 },
+          "linear_gain": { "type": "number", "exclusiveMinimum": 0, "maximum": 1 },
+          "fade_in_frames": { "type": "integer", "minimum": 0 },
+          "fade_out_frames": { "type": "integer", "minimum": 0 },
+          "fade_in_ms": { "$ref": "#/$defs/nonnegative" },
+          "fade_out_ms": { "$ref": "#/$defs/nonnegative" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "passed": { "type": "boolean" },
+    "failure_reasons": {
+      "type": "array",
+      "maxItems": 8,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/failure" }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "passed": { "const": true } }, "required": ["passed"] },
+      "then": { "properties": { "failure_reasons": { "type": "array", "maxItems": 0 } } },
+      "else": { "properties": { "failure_reasons": { "type": "array", "minItems": 1 } } }
+    }
+  ],
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "wavName": { "type": "string", "pattern": "^[A-Za-z0-9._-]{1,200}\\.wav$" },
+    "profile": { "enum": ["general_transparent", "ui_tonal_soft", "magic_energy", "projectile_whoosh", "impact_heavy", "material_bright", "ambience_natural", "foley_natural", "low_frequency_cinematic"] },
+    "failure": { "enum": ["clip_samples", "peak_ceiling", "minimum_rms", "sub_bass_ratio", "body_ratio", "presence_ratio", "harsh_band_ratio", "dominant_frequency"] },
+    "nonnegative": { "type": "number", "minimum": 0, "maximum": 24000 },
+    "audio": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sample_rate_hz", "channels", "sample_width_bits", "frames", "bytes", "sha256"],
+      "properties": {
+        "sample_rate_hz": { "const": 48000 },
+        "channels": { "const": 2 },
+        "sample_width_bits": { "const": 24 },
+        "frames": { "type": "integer", "minimum": 1 },
+        "bytes": { "type": "integer", "minimum": 45 },
+        "sha256": { "$ref": "#/$defs/sha256" }
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["peak_dbfs", "rms_dbfs", "clip_sample_count", "sub_bass_ratio", "body_ratio", "presence_ratio", "harsh_band_ratio", "harsh_center_hz", "dominant_frequency_hz"],
+      "properties": {
+        "peak_dbfs": { "type": "number", "minimum": -120, "maximum": 12 },
+        "rms_dbfs": { "type": "number", "minimum": -120, "maximum": 12 },
+        "clip_sample_count": { "type": "integer", "minimum": 0 },
+        "sub_bass_ratio": { "type": "number", "minimum": 0, "maximum": 1 },
+        "body_ratio": { "type": "number", "minimum": 0, "maximum": 1 },
+        "presence_ratio": { "type": "number", "minimum": 0, "maximum": 1 },
+        "harsh_band_ratio": { "type": "number", "minimum": 0, "maximum": 1 },
+        "harsh_center_hz": { "$ref": "#/$defs/nonnegative" },
+        "dominant_frequency_hz": { "$ref": "#/$defs/nonnegative" }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "contract": "timbre_system_interaction_root_anchor_binding_v1",
+  "bindingId": "polymer_dimple_menu_item_selected_root_to_select_v1",
+  "approvalManifestId": "system-interaction-standard-stage0-approval-2026-08-23",
+  "catalogId": "system_interaction_default_28",
+  "catalogVersion": "1.0.0",
+  "requiredProfileId": "flagship_general_system_v1",
+  "slotId": "select",
+  "themeId": "polymer_dimple",
+  "eventId": "menu_item_selected",
+  "scoreSha256": "205f54f0c1207b81928867386a7df6dddaf54e8049551e1636139e2ae956ae0d",
+  "briefId": "polymer_dimple_menu_item_selected_root_v1",
+  "briefSha256": "aa036849685e410f91e958e139b177bc0c2cf2d1f29f85376a7d6232bfa3d4a9",
+  "styleId": "soft_round--balanced"
+}

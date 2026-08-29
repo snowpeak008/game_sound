@@ -1,0 +1,35 @@
+{
+  "contract": "timbre_system_sound_event_score_v1",
+  "theme_id": "clean_digital",
+  "event_id": "data_register",
+  "anchor_event_id": "data_sync_completed",
+  "engine_render_function": "render_data_register_action",
+  "engine_source_sha256": "e4f35a7155f37407d6747b4136d11dd4c2d3bec3c786cf30773ea9f1c923de0a",
+  "phase_topology": "single_continuous_action",
+  "phases": [
+    {
+      "phase_id": "data_register",
+      "causal_role": "action",
+      "source_kind": "fm_operator_graph",
+      "source_role": "primary_causal_body",
+      "entry_behavior": "onset",
+      "material_motion": "brief_registration",
+      "state_model_id": null,
+      "start_ms": 35,
+      "duration_ms": 155,
+      "noise_weight_milli": 0,
+      "render_functions": [
+        "_render_data_register_action"
+      ]
+    }
+  ],
+  "transitions": [],
+  "declared_topology_change_dimensions": [
+    "phase_count",
+    "phase_topology",
+    "source_mechanism",
+    "energy_transfer",
+    "material_motion"
+  ],
+  "frozen_noise_seed": null
+}

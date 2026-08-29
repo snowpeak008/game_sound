@@ -1,0 +1,73 @@
+{
+  "contract": "timbre_model_generated_sfx_review_sealed_control_v1",
+  "reviewSessionId": "review_session_batch81_fixture",
+  "benchmarkManifestSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "sealedControlId": "sealed_control_batch81_fixture",
+  "balancePlan": {
+    "algorithmId": "balanced_blind_pair_order_v1",
+    "planSha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+    "fixedBeforeReview": true
+  },
+  "fixedDenominator": {
+    "roundId": "round_c",
+    "expectedSlotCount": 2,
+    "slotIds": ["slot_plain_01", "slot_adapter_01"]
+  },
+  "items": [
+    {
+      "blindItemId": "blind_item_left",
+      "slotId": "slot_plain_01",
+      "attemptId": "attempt_plain_01",
+      "resultSha256": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "modelIdentitySha256": "5555555555555555555555555555555555555555555555555555555555555555",
+      "trainingParentSha256": null,
+      "inferenceHostSha256": "7777777777777777777777777777777777777777777777777777777777777777",
+      "adapterSha256": null,
+      "runtimeSha256": "6666666666666666666666666666666666666666666666666666666666666666",
+      "datasetSha256": null,
+      "trainingRunSha256": null,
+      "promptSha256": "9999999999999999999999999999999999999999999999999999999999999999",
+      "seed": 2026082501,
+      "machineReceiptSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "rawWavSha256": "4444444444444444444444444444444444444444444444444444444444444444",
+      "finalWavSha256": "1111111111111111111111111111111111111111111111111111111111111111",
+      "denominatorPositionSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    {
+      "blindItemId": "blind_item_right",
+      "slotId": "slot_adapter_01",
+      "attemptId": "attempt_adapter_01",
+      "resultSha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "modelIdentitySha256": "5555555555555555555555555555555555555555555555555555555555555555",
+      "trainingParentSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "inferenceHostSha256": "7777777777777777777777777777777777777777777777777777777777777777",
+      "adapterSha256": "8888888888888888888888888888888888888888888888888888888888888888",
+      "runtimeSha256": "6666666666666666666666666666666666666666666666666666666666666666",
+      "datasetSha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "trainingRunSha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "promptSha256": "9999999999999999999999999999999999999999999999999999999999999999",
+      "seed": 2026082501,
+      "machineReceiptSha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "rawWavSha256": "5555555555555555555555555555555555555555555555555555555555555555",
+      "finalWavSha256": "2222222222222222222222222222222222222222222222222222222222222222",
+      "denominatorPositionSha256": "1111111111111111111111111111111111111111111111111111111111111111"
+    }
+  ],
+  "pairs": [
+    {
+      "blindPairId": "blind_pair_01",
+      "leftBlindItemId": "blind_item_left",
+      "rightBlindItemId": "blind_item_right",
+      "levelMatchTransformReceiptSha256": "43b4e51005e7765ea6260c0f62f5a972df7f7763b68ce452768a050339af5178",
+      "leftRole": "plain",
+      "rightRole": "adapter"
+    }
+  ],
+  "containsHumanFields": false,
+  "containsOuterPackageBinding": false,
+  "authority": {
+    "qualificationGranted": false,
+    "productionReachable": false,
+    "productionReady": false
+  }
+}

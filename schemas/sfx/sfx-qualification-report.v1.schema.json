@@ -1,0 +1,258 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/sfx/sfx-qualification-report/v1.json",
+  "title": "SfxQualificationReport v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "report_id",
+    "phase",
+    "provider_id",
+    "capability_sha256",
+    "model_sha256",
+    "runtime_sha256",
+    "category",
+    "prompt_strategies",
+    "budget",
+    "thresholds",
+    "trials",
+    "summary",
+    "quality_status",
+    "automatic_approval"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "report_id": { "$ref": "#/$defs/id" },
+    "phase": { "enum": ["prompt_diagnostic", "category_qualification"] },
+    "provider_id": { "$ref": "#/$defs/id" },
+    "capability_sha256": { "$ref": "#/$defs/sha256" },
+    "model_sha256": { "$ref": "#/$defs/sha256" },
+    "runtime_sha256": { "$ref": "#/$defs/sha256" },
+    "category": { "$ref": "#/$defs/category" },
+    "prompt_strategies": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 2,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/strategy" }
+    },
+    "budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scenario_count", "seed_count_per_cell", "prompt_strategy_count", "expected_trial_count", "allow_seed_extension"],
+      "properties": {
+        "scenario_count": { "type": "integer", "minimum": 1, "maximum": 32 },
+        "seed_count_per_cell": { "type": "integer", "minimum": 1, "maximum": 8 },
+        "prompt_strategy_count": { "type": "integer", "minimum": 1, "maximum": 2 },
+        "expected_trial_count": { "type": "integer", "minimum": 1, "maximum": 256 },
+        "allow_seed_extension": { "const": false }
+      }
+    },
+    "thresholds": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["minimum_human_pass_numerator", "minimum_human_pass_denominator", "minimum_passes_per_scenario", "maximum_severe_failures"],
+      "properties": {
+        "minimum_human_pass_numerator": { "type": "integer", "minimum": 0, "maximum": 256 },
+        "minimum_human_pass_denominator": { "type": "integer", "minimum": 1, "maximum": 256 },
+        "minimum_passes_per_scenario": { "type": "integer", "minimum": 0, "maximum": 8 },
+        "maximum_severe_failures": { "const": 0 }
+      }
+    },
+    "trials": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 256,
+      "items": { "$ref": "#/$defs/trial" }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "expected_trial_count",
+        "observed_trial_count",
+        "generated_count",
+        "runtime_failure_count",
+        "technical_pass_count",
+        "technical_rejection_count",
+        "human_reviewed_count",
+        "human_pass_count",
+        "human_fail_count",
+        "severe_failure_count",
+        "machine_false_reassurance_count",
+        "scenario_floor_met"
+      ],
+      "properties": {
+        "expected_trial_count": { "type": "integer", "minimum": 1, "maximum": 256 },
+        "observed_trial_count": { "type": "integer", "minimum": 0, "maximum": 256 },
+        "generated_count": { "type": "integer", "minimum": 0, "maximum": 256 },
+        "runtime_failure_count": { "type": "integer", "minimum": 0, "maximum": 256 },
+        "technical_pass_count": { "type": "integer", "minimum": 0, "maximum": 256 },
+        "technical_rejection_count": { "type": "integer", "minimum": 0, "maximum": 256 },
+        "human_reviewed_count": { "type": "integer", "minimum": 0, "maximum": 256 },
+        "human_pass_count": { "type": "integer", "minimum": 0, "maximum": 256 },
+        "human_fail_count": { "type": "integer", "minimum": 0, "maximum": 256 },
+        "severe_failure_count": { "type": "integer", "minimum": 0, "maximum": 256 },
+        "machine_false_reassurance_count": { "type": "integer", "minimum": 0, "maximum": 256 },
+        "scenario_floor_met": { "type": "boolean" }
+      }
+    },
+    "quality_status": { "enum": ["awaiting_human_review", "diagnostic_complete", "unqualified_for_category", "source_development_qualified"] },
+    "automatic_approval": { "const": false }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "phase": { "const": "prompt_diagnostic" } }, "required": ["phase"] },
+      "then": {
+        "properties": {
+          "prompt_strategies": { "type": "array", "minItems": 2, "maxItems": 2 },
+          "budget": {
+            "type": "object",
+            "properties": {
+              "scenario_count": { "const": 2 },
+              "seed_count_per_cell": { "const": 3 },
+              "prompt_strategy_count": { "const": 2 },
+              "expected_trial_count": { "const": 12 }
+            }
+          },
+          "quality_status": { "enum": ["awaiting_human_review", "diagnostic_complete"] }
+        }
+      },
+      "else": {
+        "properties": {
+          "prompt_strategies": { "type": "array", "minItems": 1, "maxItems": 1 },
+          "budget": {
+            "type": "object",
+            "properties": {
+              "scenario_count": { "const": 8 },
+              "seed_count_per_cell": { "const": 4 },
+              "prompt_strategy_count": { "const": 1 },
+              "expected_trial_count": { "const": 32 }
+            }
+          },
+          "thresholds": {
+            "type": "object",
+            "properties": {
+              "minimum_human_pass_numerator": { "const": 24 },
+              "minimum_human_pass_denominator": { "const": 32 },
+              "minimum_passes_per_scenario": { "const": 2 }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "category": { "enum": ["ui", "action", "skill", "weapon", "impact", "foley", "ambience"] },
+    "strategy": { "enum": ["official_caption_short", "structured_physical_event", "isolated_layer"] },
+    "relativeWav": { "type": "string", "pattern": "^(?![A-Za-z]:[\\\\/])(?!/)(?!\\\\\\\\)(?!.*(?:^|[\\\\/])\\.\\.(?:[\\\\/]|$))[A-Za-z0-9][A-Za-z0-9._/-]{0,239}\\.wav$" },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "sha256", "bytes"],
+      "properties": {
+        "path": { "$ref": "#/$defs/relativeWav" },
+        "sha256": { "$ref": "#/$defs/sha256" },
+        "bytes": { "type": "integer", "minimum": 45 }
+      }
+    },
+    "nullableArtifact": {
+      "anyOf": [
+        { "$ref": "#/$defs/artifact" },
+        { "type": "null" }
+      ]
+    },
+    "rejectionCode": {
+      "enum": [
+        "noise_without_event",
+        "piercing_or_harsh",
+        "wrong_event",
+        "wrong_temporal_shape",
+        "wrong_material_or_scale",
+        "unwanted_impact",
+        "unwanted_music_or_rhythm",
+        "repetition_or_loop_artifact",
+        "muddy_or_indistinct",
+        "mastering_degraded_source",
+        "other_described"
+      ]
+    },
+    "trial": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "trial_id",
+        "scenario_id",
+        "prompt_strategy",
+        "seed",
+        "state",
+        "raw",
+        "mastered",
+        "technical",
+        "human_review"
+      ],
+      "properties": {
+        "trial_id": { "$ref": "#/$defs/id" },
+        "scenario_id": { "$ref": "#/$defs/id" },
+        "prompt_strategy": { "$ref": "#/$defs/strategy" },
+        "seed": { "type": "integer", "minimum": 1, "maximum": 2147483647 },
+        "state": { "enum": ["runtime_failed", "generated_awaiting_review", "reviewed"] },
+        "raw": { "$ref": "#/$defs/nullableArtifact" },
+        "mastered": { "$ref": "#/$defs/nullableArtifact" },
+        "technical": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["passed", "failure_codes"],
+          "properties": {
+            "passed": { "type": "boolean" },
+            "failure_codes": {
+              "type": "array",
+              "maxItems": 16,
+              "uniqueItems": true,
+              "items": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$" }
+            }
+          }
+        },
+        "human_review": {
+          "anyOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "reviewer_kind",
+                "recognizable_event",
+                "matches_design_spec",
+                "pleasant_and_safe",
+                "usable_as_layer",
+                "usable_as_finished_effect",
+                "commercial_readiness",
+                "rejection_codes",
+                "notes"
+              ],
+              "properties": {
+                "reviewer_kind": { "const": "human" },
+                "recognizable_event": { "type": "boolean" },
+                "matches_design_spec": { "type": "boolean" },
+                "pleasant_and_safe": { "type": "boolean" },
+                "usable_as_layer": { "type": "boolean" },
+                "usable_as_finished_effect": { "type": "boolean" },
+                "commercial_readiness": { "enum": ["not_ready", "source_development_usable", "commercial_candidate"] },
+                "rejection_codes": {
+                  "type": "array",
+                  "maxItems": 11,
+                  "uniqueItems": true,
+                  "items": { "$ref": "#/$defs/rejectionCode" }
+                },
+                "notes": { "type": "string", "minLength": 1, "maxLength": 1000 }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

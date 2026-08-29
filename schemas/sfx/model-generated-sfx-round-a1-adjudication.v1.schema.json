@@ -1,0 +1,207 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/model-generated-sfx-round-a1-adjudication.v1.schema.json",
+  "title": "Model-generated SFX Round A1 Adjudication V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "adjudicationId",
+    "adjudicatedAtUtc",
+    "executionManifest",
+    "deliveryManifest",
+    "reviewProtocolId",
+    "scopeEvidence",
+    "scopedCandidates",
+    "globalDisposition",
+    "a2ProviderScopes",
+    "stoppedProviderScopes",
+    "authority"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_model_generated_sfx_round_a1_adjudication_v1" },
+    "adjudicationId": { "$ref": "#/$defs/token" },
+    "adjudicatedAtUtc": { "$ref": "#/$defs/timestamp" },
+    "executionManifest": { "$ref": "#/$defs/fileEvidence" },
+    "deliveryManifest": { "$ref": "#/$defs/fileEvidence" },
+    "reviewProtocolId": { "const": "manual_single_play_replay_unbounded_v1" },
+    "scopeEvidence": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "$ref": "#/$defs/scopeEvidence" }
+    },
+    "scopedCandidates": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": { "$ref": "#/$defs/scopedCandidate" }
+    },
+    "globalDisposition": { "const": "advance_medium_to_a2_stop_small_sfx_both_scopes" },
+    "a2ProviderScopes": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "$ref": "#/$defs/providerScope" }
+    },
+    "stoppedProviderScopes": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "$ref": "#/$defs/providerScope" }
+    },
+    "authority": { "$ref": "#/$defs/authority" }
+  },
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{2,95}$" },
+    "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+    "timestamp": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12][0-9]|3[01])T(?:[01][0-9]|2[0-3]):[0-5][0-9]:[0-5][0-9]\\.[0-9]{3}Z$"
+    },
+    "fileEvidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "rawSha256"],
+      "properties": {
+        "path": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "rawSha256": { "$ref": "#/$defs/sha256" }
+      }
+    },
+    "scopeEvidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "scopeId",
+        "reviewSessionId",
+        "publicEnvelopeRawSha256",
+        "outerPackageRawSha256",
+        "sealedControlRawSha256",
+        "humanResponseRawSha256",
+        "humanResponseCanonicalSha256",
+        "postReviewRevealRawSha256"
+      ],
+      "properties": {
+        "label": { "enum": ["ui", "magic"] },
+        "scopeId": { "enum": ["ui_system_interaction", "game_magic_skill"] },
+        "reviewSessionId": { "$ref": "#/$defs/token" },
+        "publicEnvelopeRawSha256": { "$ref": "#/$defs/sha256" },
+        "outerPackageRawSha256": { "$ref": "#/$defs/sha256" },
+        "sealedControlRawSha256": { "$ref": "#/$defs/sha256" },
+        "humanResponseRawSha256": { "$ref": "#/$defs/sha256" },
+        "humanResponseCanonicalSha256": { "$ref": "#/$defs/sha256" },
+        "postReviewRevealRawSha256": { "$ref": "#/$defs/sha256" }
+      }
+    },
+    "providerScope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["providerId", "scopeId"],
+      "properties": {
+        "providerId": { "enum": ["sa3_medium_post_trained", "sa3_small_sfx_post_trained"] },
+        "scopeId": { "enum": ["ui_system_interaction", "game_magic_skill"] }
+      }
+    },
+    "itemResult": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "taskId",
+        "blindItemId",
+        "slotId",
+        "servedWavSha256",
+        "humanHighQualityPass",
+        "reasonCodes",
+        "systematicWrongClass",
+        "unresolvedRuntimeOrNoSignal",
+        "qualityTier",
+        "decisionConfidence",
+        "notes"
+      ],
+      "properties": {
+        "taskId": { "$ref": "#/$defs/token" },
+        "blindItemId": { "$ref": "#/$defs/token" },
+        "slotId": { "$ref": "#/$defs/token" },
+        "servedWavSha256": { "$ref": "#/$defs/sha256" },
+        "humanHighQualityPass": { "type": "boolean" },
+        "reasonCodes": {
+          "type": "array",
+          "maxItems": 16,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/token" }
+        },
+        "systematicWrongClass": { "type": "boolean" },
+        "unresolvedRuntimeOrNoSignal": { "type": "boolean" },
+        "qualityTier": { "enum": ["reject", "marginal", "solid", "exceptional"] },
+        "decisionConfidence": { "enum": ["low", "medium", "high"] },
+        "notes": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000,
+          "pattern": "^[^\\u0000-\\u0008\\u000B\\u000C\\u000E-\\u001F\\u007F]*$"
+        }
+      }
+    },
+    "scopedCandidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "providerId",
+        "modelIdentitySha256",
+        "scopeId",
+        "itemResults",
+        "humanHighQualityPassCount",
+        "systematicWrongClassCount",
+        "unresolvedRuntimeOrNoSignalCount",
+        "a1Disposition",
+        "stopReason"
+      ],
+      "properties": {
+        "providerId": { "enum": ["sa3_medium_post_trained", "sa3_small_sfx_post_trained"] },
+        "modelIdentitySha256": { "$ref": "#/$defs/sha256" },
+        "scopeId": { "enum": ["ui_system_interaction", "game_magic_skill"] },
+        "itemResults": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "items": { "$ref": "#/$defs/itemResult" }
+        },
+        "humanHighQualityPassCount": { "type": "integer", "minimum": 0, "maximum": 4 },
+        "systematicWrongClassCount": { "type": "integer", "minimum": 0, "maximum": 4 },
+        "unresolvedRuntimeOrNoSignalCount": { "type": "integer", "minimum": 0, "maximum": 4 },
+        "a1Disposition": { "enum": ["advance_to_a2", "stop_scope_after_a1"] },
+        "stopReason": {
+          "oneOf": [
+            { "type": "null" },
+            {
+              "enum": [
+                "systematic_wrong_class_3_of_4",
+                "unresolved_runtime_or_no_signal_3_of_4",
+                "unresolved_and_systematic_wrong_class"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "authority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "a2GenerationLimitedToListedProviderScopes",
+        "trainingAuthorized",
+        "qualificationGranted",
+        "productionReachable",
+        "productionReady"
+      ],
+      "properties": {
+        "a2GenerationLimitedToListedProviderScopes": { "const": true },
+        "trainingAuthorized": { "const": false },
+        "qualificationGranted": { "const": false },
+        "productionReachable": { "const": false },
+        "productionReady": { "const": false }
+      }
+    }
+  }
+}

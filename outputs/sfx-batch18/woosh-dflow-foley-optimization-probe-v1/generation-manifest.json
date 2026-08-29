@@ -1,0 +1,296 @@
+{
+  "created_at_utc": "2026-08-16T10:29:17Z",
+  "expected_trial_count": 6,
+  "human_review_item_count": 6,
+  "items": [
+    {
+      "cfg_milli": 7000,
+      "generation_seconds": 4.224,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/cargo-case-opening-a.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "75a57c4086d8775fca48be56b5d19fbdc81242ae509e772dba46253faf0abb0a"
+      },
+      "ordinal": 1,
+      "pair_id": "cargo-case-opening",
+      "prompt_sha256": "b89db766682d177bf6976d47dc7b737b7728aeb34db1cf7ad103697af27f13d2",
+      "prompt_text": "Close-miked heavy military aluminum cargo case opening: two thick metal latches snap open, followed by a short pneumatic hiss, a motorized metal lid sliding upward, and one deep mechanical stop. Dry isolated game Foley, no music, no voices, no gunfire, no vehicle, no background ambience.",
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/cargo-case-opening-a.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "cbe5d6d406c62bd10571ca0a9e0b3e47348e765a371dd4459cc1ee8bc5886234"
+      },
+      "renoise_milli": [
+        0,
+        500,
+        500,
+        300
+      ],
+      "seed": 510007,
+      "side": "A",
+      "steps": 4,
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "cargo-case-opening-a"
+    },
+    {
+      "cfg_milli": 7000,
+      "generation_seconds": 2.402,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/cargo-case-opening-b.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "a1cc9c946d76acdd7392b6be370ef2cf44f439dc1a58b68ada5192b7a809ed30"
+      },
+      "ordinal": 2,
+      "pair_id": "cargo-case-opening",
+      "prompt_sha256": "b89db766682d177bf6976d47dc7b737b7728aeb34db1cf7ad103697af27f13d2",
+      "prompt_text": "Close-miked heavy military aluminum cargo case opening: two thick metal latches snap open, followed by a short pneumatic hiss, a motorized metal lid sliding upward, and one deep mechanical stop. Dry isolated game Foley, no music, no voices, no gunfire, no vehicle, no background ambience.",
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/cargo-case-opening-b.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "b13aa5b36ac2a55adf2fe9124c0ee9518d014084291f835b1315e90355d0ff51"
+      },
+      "renoise_milli": [
+        0,
+        500,
+        500,
+        300
+      ],
+      "seed": 510031,
+      "side": "B",
+      "steps": 4,
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "cargo-case-opening-b"
+    },
+    {
+      "cfg_milli": 7000,
+      "generation_seconds": 2.265,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/snow-footsteps-a.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "352921a831f29e9a09dcd3f59cb5378809a8af6ad8a88b5c0f69f5d8c93bdd6f"
+      },
+      "ordinal": 3,
+      "pair_id": "snow-footsteps",
+      "prompt_sha256": "97730684b50ab0069493dc5469247fe7d6df81b8690919b57266f918f9c622ae",
+      "prompt_text": "Four slow heavy tactical boot footsteps compressing deep dry powder snow, with a crisp granular crunch and soft packed-snow squeeze on every separate step. Close-miked isolated Foley, steady natural walking rhythm, no wind, no rain, no voices, no music, no background ambience.",
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/snow-footsteps-a.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "cf806a09e38e7767aaa750557d33df1ecb904b8a94315225cc329930eeb60600"
+      },
+      "renoise_milli": [
+        0,
+        500,
+        500,
+        300
+      ],
+      "seed": 510047,
+      "side": "A",
+      "steps": 4,
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "snow-footsteps-a"
+    },
+    {
+      "cfg_milli": 7000,
+      "generation_seconds": 2.313,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/snow-footsteps-b.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "311a7e2612931325545c30acd05f1eeb49a3c7a12f2e950a6573f96ce22b6012"
+      },
+      "ordinal": 4,
+      "pair_id": "snow-footsteps",
+      "prompt_sha256": "97730684b50ab0069493dc5469247fe7d6df81b8690919b57266f918f9c622ae",
+      "prompt_text": "Four slow heavy tactical boot footsteps compressing deep dry powder snow, with a crisp granular crunch and soft packed-snow squeeze on every separate step. Close-miked isolated Foley, steady natural walking rhythm, no wind, no rain, no voices, no music, no background ambience.",
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/snow-footsteps-b.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "0e65eb3bd597199f4f452398db618b002defd0dfebb3fa7a509124352060d748"
+      },
+      "renoise_milli": [
+        0,
+        500,
+        500,
+        300
+      ],
+      "seed": 510059,
+      "side": "B",
+      "steps": 4,
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "snow-footsteps-b"
+    },
+    {
+      "cfg_milli": 7000,
+      "generation_seconds": 2.399,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/steel-plate-footsteps-a.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "fcd5137f330b5d3652b4b5ed27ddd51d2d96d7cc85b7631082d6fd9ad4c4cc88"
+      },
+      "ordinal": 5,
+      "pair_id": "steel-plate-footsteps",
+      "prompt_sha256": "850026cec9508e2454e36332d3a814fc971ec0a387a5561a8d53bcd9af63909a",
+      "prompt_text": "Four heavy tactical boot footsteps walking on a hollow steel floor plate, each separate step producing a sharp solid metal impact followed by a short low resonant ring. Close-miked isolated Foley, steady natural walking rhythm, no machinery, no gunfire, no voices, no music, no background ambience.",
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/steel-plate-footsteps-a.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "69d5b0d3cdea1c943c50c201adcfbbb81c160b86b38b8e442897ae4ba5adc127"
+      },
+      "renoise_milli": [
+        0,
+        500,
+        500,
+        300
+      ],
+      "seed": 510071,
+      "side": "A",
+      "steps": 4,
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "steel-plate-footsteps-a"
+    },
+    {
+      "cfg_milli": 7000,
+      "generation_seconds": 2.316,
+      "gpu_peak_allocated_bytes": 1475276288,
+      "gpu_peak_reserved_bytes": 1499463680,
+      "mastered": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "mastered/steel-plate-footsteps-b.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "1ca046b4e02ae040b826ce9e7024fc653b0affbde4f53d4d44472fc646ab24e2"
+      },
+      "ordinal": 6,
+      "pair_id": "steel-plate-footsteps",
+      "prompt_sha256": "850026cec9508e2454e36332d3a814fc971ec0a387a5561a8d53bcd9af63909a",
+      "prompt_text": "Four heavy tactical boot footsteps walking on a hollow steel floor plate, each separate step producing a sharp solid metal impact followed by a short low resonant ring. Close-miked isolated Foley, steady natural walking rhythm, no machinery, no gunfire, no voices, no music, no background ambience.",
+      "qualification_granted": false,
+      "raw": {
+        "bytes": 1440044,
+        "channels": 2,
+        "frames": 240000,
+        "path": "raw/steel-plate-footsteps-b.wav",
+        "sample_rate_hz": 48000,
+        "sample_width_bits": 24,
+        "sha256": "1a3a19285596fba921c9f92126ac3d17cc0ee45fe61be3e32db776d20bb76ef0"
+      },
+      "renoise_milli": [
+        0,
+        500,
+        500,
+        300
+      ],
+      "seed": 510089,
+      "side": "B",
+      "steps": 4,
+      "technical_failure_reasons": [],
+      "technical_passed": true,
+      "trial_id": "steel-plate-footsteps-b"
+    }
+  ],
+  "manifest_payload_sha256": "4f5ab2b6e670709e6a40ef3d1684f9c513b16abb006427869a335cd1b020a616",
+  "model_release": "v1.0.0",
+  "package_id": "sfx-woosh-dflow-foley-optimization-probe-v1",
+  "profile_registry_sha256": "691641fd3f68c8ba10ab13d3a4cc8c832e3c11ed7fbc03076bb8d4bdd5b9153d",
+  "provider": "sony-woosh-dflow-public",
+  "purpose": "bounded_noncommercial_woosh_dflow_foley_optimization_probe_not_qualification",
+  "qualification_granted": false,
+  "runtime_artifacts": [
+    {
+      "bytes": 1223,
+      "path": "checkpoints/Woosh-DFlow/config.yaml",
+      "sha256": "23bdcfb39fd6912ad39211343f2ad6bb30486c2db71532e19cb40623bef5bad5"
+    },
+    {
+      "bytes": 1378890620,
+      "path": "checkpoints/Woosh-DFlow/weights.safetensors",
+      "sha256": "c9fc4a2220fa4ba54e01611afe58e061854a58ad559eb56de2cca39112f7c8ef"
+    },
+    {
+      "bytes": 518,
+      "path": "checkpoints/TextConditionerA/config.yaml",
+      "sha256": "dc20d364243f0cb77e4493c1a44b07af3324ca13718ff5d0ec376455c14c9792"
+    },
+    {
+      "bytes": 1425689504,
+      "path": "checkpoints/TextConditionerA/weights.safetensors",
+      "sha256": "9f66e1877efd49e3198068ffac74d00a84df18e53189643373e2e777224856bb"
+    },
+    {
+      "bytes": 577,
+      "path": "checkpoints/Woosh-AE/config.yaml",
+      "sha256": "c859f5765f44dfe15c9af6798123afcd68e80dbb58420c6113ceccfd10867157"
+    },
+    {
+      "bytes": 884664420,
+      "path": "checkpoints/Woosh-AE/weights.safetensors",
+      "sha256": "48e0d864beee90b17d232c74b16e9878dadc73b4ae55e4f6939df3f559c5d88a"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "source_revision": "f6ff658efc6d63dee9959964cd75c63415910a19",
+  "terminal_trial_count": 6,
+  "weight_license": "CC-BY-NC-4.0"
+}

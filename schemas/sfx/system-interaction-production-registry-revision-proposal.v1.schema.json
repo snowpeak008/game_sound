@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-production-registry-revision-proposal.v1.schema.json",
+  "title": "System Interaction Production Registry Revision Proposal V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract", "proposalId", "proposalSha256", "baseRegistrySha256", "operation",
+    "target", "currentCell", "reviewedAssetId", "reviewedLineage",
+    "automaticApplyAllowed", "sourceControlCheckInRequired", "themeQualificationGranted"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_system_interaction_production_registry_revision_v1" },
+    "proposalId": { "type": "string", "pattern": "^system_registry_revision_[0-9a-f]{16}$" },
+    "proposalSha256": { "$ref": "#/$defs/sha256" },
+    "baseRegistrySha256": { "$ref": "#/$defs/sha256" },
+    "operation": { "const": "replace_exact_cell" },
+    "target": { "$ref": "https://timbre.local/schemas/sfx/system-interaction-production-cell-target.v1.schema.json" },
+    "currentCell": { "$ref": "#/$defs/currentCell" },
+    "reviewedAssetId": { "$ref": "#/$defs/uuid" },
+    "reviewedLineage": { "$ref": "https://timbre.local/schemas/project/system-interaction-reviewed-candidate-lineage.v1.schema.json" },
+    "automaticApplyAllowed": { "const": false },
+    "sourceControlCheckInRequired": { "const": true },
+    "themeQualificationGranted": { "const": false }
+  },
+  "$defs": {
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "uuid": { "type": "string", "pattern": "^[0-9a-f]{8}-[0-9a-f]{4}-5[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$" },
+    "currentCell": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "eventId", "styleId", "rendererFamilyId", "productionWavSha256",
+        "humanEvidenceSha256", "bindingKind", "eventScoreSha256"
+      ],
+      "properties": {
+        "eventId": {
+          "enum": [
+            "confirm", "error", "warning", "notification", "toggle_on", "toggle_off",
+            "panel_open", "hover", "select", "progress_increment", "workflow_step_advanced",
+            "delete_commit", "panel_close", "denied", "achievement"
+          ]
+        },
+        "styleId": { "type": "string", "minLength": 2, "maxLength": 96 },
+        "rendererFamilyId": { "type": "string", "pattern": "^[a-z][a-z0-9-]{1,95}$" },
+        "productionWavSha256": { "$ref": "#/$defs/sha256" },
+        "humanEvidenceSha256": { "$ref": "#/$defs/sha256" },
+        "bindingKind": { "enum": ["legacy_exact_human_audio", "event_score_v1"] },
+        "eventScoreSha256": { "oneOf": [{ "$ref": "#/$defs/sha256" }, { "type": "null" }] }
+      }
+    }
+  }
+}

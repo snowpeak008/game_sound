@@ -1,0 +1,32 @@
+{
+  "attemptId": "attempt_a1_small_sfx_dismiss",
+  "audioBytesObserved": false,
+  "authority": {
+    "generationAuthorized": false,
+    "productionReachable": false,
+    "productionReady": false,
+    "qualificationGranted": false,
+    "trainingAuthorized": false
+  },
+  "benchmarkRunId": "model_generated_sfx_round_a1_batch84_v1",
+  "contract": "timbre_model_generated_sfx_attempt_ledger_v1",
+  "denominatorPosition": {
+    "modelSlotId": "sa3_small_sfx_post_trained",
+    "roundId": "a1",
+    "taskId": "dismiss",
+    "trialIndex": 1
+  },
+  "failure": null,
+  "fsyncReceipt": null,
+  "inferenceStartedDurable": false,
+  "outputDirectoryId": "output_a1_small_sfx_dismiss",
+  "overwriteAllowed": false,
+  "predecessorAttemptId": null,
+  "requestClosureSha256": "72ea6c8394c715e58a236d1ad725749344f6ef6fbaf1503be1ad4b011c58849e",
+  "requestFingerprint": "a9b5cf8cf2ea1b4f8bf8ebcafcb0cd667aa97ca3d6f619b10b31ec5f8fd6ac1a",
+  "runtimeClosureSha256": "e2dfeffd4c35ea336a5c6b72e2ddcd90bace6b231847e099335baf6205ff4669",
+  "scopeId": "ui_system_interaction",
+  "seed": 2002180822,
+  "state": "prepared",
+  "writeOnce": true
+}

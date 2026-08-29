@@ -1,0 +1,264 @@
+{
+  "contract": "timbre_theme_vocabulary_representative_review_v1",
+  "status": "bounded_four_item_pack_pending_human",
+  "vocabulary_contract": "timbre_system_theme_vocabularies_v1",
+  "vocabulary_sha256": "99b069447b89ce4ce204c180ec518004d6e949b0e4fc3a5021d2f8a09c92f8d5",
+  "candidate_count": 4,
+  "new_candidate_count_per_theme": 1,
+  "existing_anchors_rejudged": false,
+  "production_reachable": false,
+  "automatic_quality_qualification_granted": false,
+  "pairwise_diagnostics_not_qualification": [
+    {
+      "first_theme_id": "soft_resonant",
+      "second_theme_id": "clean_digital",
+      "absolute_waveform_correlation": 2.6e-05
+    },
+    {
+      "first_theme_id": "soft_resonant",
+      "second_theme_id": "dry_tactile",
+      "absolute_waveform_correlation": 0.005442
+    },
+    {
+      "first_theme_id": "soft_resonant",
+      "second_theme_id": "warm_analog",
+      "absolute_waveform_correlation": 0.000595
+    },
+    {
+      "first_theme_id": "clean_digital",
+      "second_theme_id": "dry_tactile",
+      "absolute_waveform_correlation": 0.001194
+    },
+    {
+      "first_theme_id": "clean_digital",
+      "second_theme_id": "warm_analog",
+      "absolute_waveform_correlation": 0.00102
+    },
+    {
+      "first_theme_id": "dry_tactile",
+      "second_theme_id": "warm_analog",
+      "absolute_waveform_correlation": 0.033916
+    }
+  ],
+  "items": [
+    {
+      "order": 1,
+      "item_id": "soft_resonant--quiet_message_received",
+      "theme_id": "soft_resonant",
+      "theme_label": "柔和共鸣",
+      "event_id": "quiet_message_received",
+      "event_outcome": "一条不要求立即处理的新消息已经到达。",
+      "causal_score": [
+        "soft_arrival",
+        "rounded_settle"
+      ],
+      "why_theme_native": "低打扰到达与柔和阻尼材质天然一致。",
+      "material_palette": [
+        "绒面短触发",
+        "圆润阻尼模态",
+        "极轻空气释放"
+      ],
+      "pollution_boundaries": [
+        "玻璃",
+        "弹珠",
+        "提示铃旋律",
+        "长混响",
+        "连续三段展开"
+      ],
+      "anchor": {
+        "event_id": "setting_applied",
+        "wav": "anchor-soft-resonant-setting-applied.wav",
+        "wav_sha256": "4bc9a542b6c967a98cf5f1179a8aaf167adb4c77e4ebd1b302c8adeb7a655783",
+        "quality_tier": "unmeasured",
+        "decision_confidence": "unmeasured"
+      },
+      "engine_id": "soft_resonant_theme_v1",
+      "graph_id": "paired_felt_arrival__overlapping_rounded_modal_settle",
+      "engine_implementation_sha256": "c75748a90429bbd6307e34abd3904a3fe3d89e84a8702655a97a3d47b68c7286",
+      "wav": "01-soft_resonant-quiet_message_received.wav",
+      "wav_sha256": "a9929c45749941c3722430bd8f0fe2730895991700ea7d525c1cb5102108b20d",
+      "duration_ms": 640,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "sample_width_bits": 24,
+      "byte_stable_source": true,
+      "technical_metrics": {
+        "sample_peak_dbfs": -6.59974767,
+        "rms_dbfs": -21.214440133,
+        "dc_offset": -2.308e-06,
+        "active_duration_ms": 375,
+        "onset_count": 1,
+        "onset_times_ms": [
+          35
+        ]
+      },
+      "technical_passed": true,
+      "production_qualified": false
+    },
+    {
+      "order": 2,
+      "item_id": "clean_digital--data_sync_completed",
+      "theme_id": "clean_digital",
+      "theme_label": "清晰数字",
+      "event_id": "data_sync_completed",
+      "event_outcome": "本地内容已经与目标端同步一致。",
+      "causal_score": [
+        "data_register",
+        "checksum_settle"
+      ],
+      "why_theme_native": "同步完成需要可辨的数据登记与稳定校验，而不是普通成功铃。",
+      "material_palette": [
+        "低调制 FM 核心",
+        "短数字纹理",
+        "稳定校验尾部"
+      ],
+      "pollution_boundaries": [
+        "激光",
+        "魔法",
+        "警报",
+        "高频刺痛",
+        "连续扫描",
+        "电子游戏技能"
+      ],
+      "anchor": {
+        "event_id": "setting_applied",
+        "wav": "anchor-clean-digital-setting-applied.wav",
+        "wav_sha256": "d5a9475c00d37c38d9a5a4002d5ad68d5186b14a367327eb709e0416fb2ee5d2",
+        "quality_tier": "marginal",
+        "decision_confidence": "low"
+      },
+      "engine_id": "clean_digital_theme_v1",
+      "graph_id": "precise_fm_register__low_index_checksum_settle",
+      "engine_implementation_sha256": "99545d30571fe6dc936ca8673df3d14f75eb5be9707bb66fb2d7950c6eb4b360",
+      "wav": "02-clean_digital-data_sync_completed.wav",
+      "wav_sha256": "9cd341d9cbb4a56a679c5fe7cef6749299b26e27fe272bfe9fac66f190f062a2",
+      "duration_ms": 700,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "sample_width_bits": 24,
+      "byte_stable_source": true,
+      "technical_metrics": {
+        "sample_peak_dbfs": -6.368513491,
+        "rms_dbfs": -21.284612372,
+        "dc_offset": -1.9577e-05,
+        "active_duration_ms": 500,
+        "onset_count": 2,
+        "onset_times_ms": [
+          35,
+          195
+        ]
+      },
+      "technical_passed": true,
+      "production_qualified": false
+    },
+    {
+      "order": 3,
+      "item_id": "dry_tactile--item_docked",
+      "theme_id": "dry_tactile",
+      "theme_label": "干爽触感",
+      "event_id": "item_docked",
+      "event_outcome": "被拖动的对象已经准确停靠在目标槽位。",
+      "causal_score": [
+        "muted_contact",
+        "latch_commit"
+      ],
+      "why_theme_native": "停靠事件具有真实接触与锁定因果，适合干爽触感但不需要滑轨。",
+      "material_palette": [
+        "阻尼聚合物触点",
+        "短质量体共振",
+        "单次轻闩锁"
+      ],
+      "pollution_boundaries": [
+        "翅膀",
+        "陶瓷",
+        "抽屉摩擦",
+        "枪械",
+        "散落物",
+        "鼓点节奏"
+      ],
+      "anchor": {
+        "event_id": "setting_applied",
+        "wav": "anchor-dry-tactile-setting-applied.wav",
+        "wav_sha256": "4f5e8a580cb8ab6cdfef4478e3d3be561ed907b825e8634a5d3260c6942dd85d",
+        "quality_tier": "unmeasured",
+        "decision_confidence": "unmeasured"
+      },
+      "engine_id": "dry_tactile_theme_v1",
+      "graph_id": "muted_mass_contact__single_polymer_latch_commit",
+      "engine_implementation_sha256": "df1009645c22cb2c105a4993d75481ae037d79a8e25ac69256ea7e301f917d33",
+      "wav": "03-dry_tactile-item_docked.wav",
+      "wav_sha256": "cf780365b3b37917165556fb9eb75367b261a0202fcf609de053e3917cada44b",
+      "duration_ms": 460,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "sample_width_bits": 24,
+      "byte_stable_source": true,
+      "technical_metrics": {
+        "sample_peak_dbfs": -5.893678011,
+        "rms_dbfs": -23.551707172,
+        "dc_offset": -9.2791e-05,
+        "active_duration_ms": 245,
+        "onset_count": 2,
+        "onset_times_ms": [
+          35,
+          165
+        ]
+      },
+      "technical_passed": true,
+      "production_qualified": false
+    },
+    {
+      "order": 4,
+      "item_id": "warm_analog--session_ready",
+      "theme_id": "warm_analog",
+      "theme_label": "温暖模拟",
+      "event_id": "session_ready",
+      "event_outcome": "应用会话已经完成准备，可以开始操作。",
+      "causal_score": [
+        "warm_wake",
+        "ready_rest"
+      ],
+      "why_theme_native": "从静止到温和就绪需要连续但不音乐化的模拟能量变化。",
+      "material_palette": [
+        "带限谐波呼吸",
+        "缓慢滤波开合",
+        "柔和饱和尾部"
+      ],
+      "pollution_boundaries": [
+        "钢琴演奏",
+        "合成器旋律",
+        "科幻扫频",
+        "嗡声",
+        "浑浊长尾"
+      ],
+      "anchor": {
+        "event_id": "setting_applied",
+        "wav": "anchor-warm-analog-setting-applied.wav",
+        "wav_sha256": "ae1e0daa6986ec7954952bbf49af50b19c9f5757c1aa2a4a9fac760396f404a5",
+        "quality_tier": "unmeasured",
+        "decision_confidence": "unmeasured"
+      },
+      "engine_id": "warm_analog_theme_v1",
+      "graph_id": "slow_harmonic_wake__stable_saturated_ready_rest",
+      "engine_implementation_sha256": "f1cddf07e642afa18b1636f0d1cdc50f8df832668bc67908b299e9226d44d6f4",
+      "wav": "04-warm_analog-session_ready.wav",
+      "wav_sha256": "c7faa489704b4ea21bc285ed7e65dc6b4479bcfb827ccb71bcb9510917d0843f",
+      "duration_ms": 900,
+      "sample_rate_hz": 48000,
+      "channels": 2,
+      "sample_width_bits": 24,
+      "byte_stable_source": true,
+      "technical_metrics": {
+        "sample_peak_dbfs": -10.356834084,
+        "rms_dbfs": -21.126598589,
+        "dc_offset": 7.028e-06,
+        "active_duration_ms": 725,
+        "onset_count": 0,
+        "onset_times_ms": []
+      },
+      "technical_passed": true,
+      "production_qualified": false
+    }
+  ],
+  "content_sha256": "922f6828e4d66c9510be2c3deab7fc4567c656a95983922d2175b84dc391a06b"
+}

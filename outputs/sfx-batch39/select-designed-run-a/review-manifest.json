@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch39-select-designed-earcon-reopening-v1",
+  "purpose": "single_bounded_select_designed_earcon_review",
+  "selection_rule": "exact_three_new_designed_earcon_architectures_no_extension",
+  "automatic_analysis_sha256": "5c1f30d6a39d62d61b31cc9e33c8bea286a5218e8cd21249e21ffdb850cea5a1",
+  "item_count": 3,
+  "items": [
+    {
+      "item_id": "select-candidate-a",
+      "label_zh": "候选甲",
+      "audio_path": "01-select-candidate-a.wav",
+      "audio_sha256": "81d185083ca248848a74e1d7412e5e822a2882ddef9418de721f551a4d635d1f",
+      "technical_passed": true
+    },
+    {
+      "item_id": "select-candidate-b",
+      "label_zh": "候选乙",
+      "audio_path": "02-select-candidate-b.wav",
+      "audio_sha256": "b942aa54da28c2238a10b5de30c5c0320935b1f3946e67a92bf92aebbbb10dbe",
+      "technical_passed": true
+    },
+    {
+      "item_id": "select-candidate-c",
+      "label_zh": "候选丙",
+      "audio_path": "03-select-candidate-c.wav",
+      "audio_sha256": "bc10f8e08c67303c0d445d07cf9e9ef3ffe201ce876e3e3042c61aff68277464",
+      "technical_passed": true
+    }
+  ],
+  "human_review_complete": false,
+  "qualification_granted": false
+}

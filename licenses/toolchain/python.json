@@ -1,0 +1,9 @@
+{
+  "component": "CPython 3.11.15 uv-managed standalone build",
+  "use": "development and local worker runtime",
+  "distribution": false,
+  "license_summary": ["Python-2.0", "standalone build notices require separate review"],
+  "evidence_url": "https://www.python.org/downloads/release/python-31115/",
+  "status": "approved_for_development",
+  "release_review_required": true
+}

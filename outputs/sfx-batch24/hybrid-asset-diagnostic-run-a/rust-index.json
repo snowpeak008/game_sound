@@ -1,0 +1,85 @@
+{
+  "human_review_complete": false,
+  "item_count": 8,
+  "items": [
+    {
+      "architecture": "tone_first_v2_baseline",
+      "event_id": "hover",
+      "label_zh": "悬停提示",
+      "pair_id": "hover-hybrid",
+      "relative_path": "01-hover-A.wav",
+      "side": "A",
+      "source_identity": "batch22:hover:neutral_clear"
+    },
+    {
+      "architecture": "asset_backed_hybrid_v1",
+      "event_id": "hover",
+      "label_zh": "悬停提示",
+      "pair_id": "hover-hybrid",
+      "relative_path": "02-hover-B.wav",
+      "side": "B",
+      "source_identity": "kenney:Audio/click_002.ogg"
+    },
+    {
+      "architecture": "tone_first_v2_baseline",
+      "event_id": "select",
+      "label_zh": "按下选择",
+      "pair_id": "select-hybrid",
+      "relative_path": "03-select-A.wav",
+      "side": "A",
+      "source_identity": "batch22:select:neutral_clear"
+    },
+    {
+      "architecture": "asset_backed_hybrid_v1",
+      "event_id": "select",
+      "label_zh": "按下选择",
+      "pair_id": "select-hybrid",
+      "relative_path": "04-select-B.wav",
+      "side": "B",
+      "source_identity": "kenney:Audio/select_002.ogg"
+    },
+    {
+      "architecture": "asset_backed_hybrid_v1",
+      "event_id": "progress_increment",
+      "label_zh": "进度增加一格",
+      "pair_id": "progress-increment-source",
+      "relative_path": "05-progress_increment-A.wav",
+      "side": "A",
+      "source_identity": "kenney:Audio/tick_004.ogg"
+    },
+    {
+      "architecture": "asset_backed_hybrid_v1",
+      "event_id": "progress_increment",
+      "label_zh": "进度增加一格",
+      "pair_id": "progress-increment-source",
+      "relative_path": "06-progress_increment-B.wav",
+      "side": "B",
+      "source_identity": "kenney:Audio/click_001.ogg"
+    },
+    {
+      "architecture": "asset_backed_hybrid_v1",
+      "event_id": "workflow_step_advanced",
+      "label_zh": "流程进入下一步骤",
+      "pair_id": "workflow-step-source",
+      "relative_path": "07-workflow_step_advanced-A.wav",
+      "side": "A",
+      "source_identity": "kenney:Audio/scroll_002.ogg"
+    },
+    {
+      "architecture": "asset_backed_hybrid_v1",
+      "event_id": "workflow_step_advanced",
+      "label_zh": "流程进入下一步骤",
+      "pair_id": "workflow-step-source",
+      "relative_path": "08-workflow_step_advanced-B.wav",
+      "side": "B",
+      "source_identity": "kenney:Audio/scroll_003.ogg"
+    }
+  ],
+  "package_id": "sfx-batch24-system-interaction-hybrid-asset-diagnostic-v1",
+  "pair_count": 4,
+  "purpose": "bounded_hybrid_asset_backed_system_interaction_diagnostic",
+  "qualification_granted": false,
+  "renderer_version": "system-interaction-hybrid-asset-diagnostic-v1",
+  "schema_version": "1.0.0",
+  "source_registry_version": "system-interaction-hybrid-source-registry-v1"
+}

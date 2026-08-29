@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/model-generated-sfx-codec-human-review.v1.schema.json",
+  "title": "Timbre model-generated SFX codec human review v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "reviewId",
+    "codecGatePlanSha256",
+    "providerId",
+    "scopeId",
+    "reviewerId",
+    "reviewedAtUtc",
+    "pairs",
+    "humanReviewComplete",
+    "trainingQualificationGranted",
+    "productionQualificationGranted"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_model_generated_sfx_codec_human_review_v1" },
+    "reviewId": { "$ref": "#/$defs/token" },
+    "codecGatePlanSha256": { "$ref": "#/$defs/sha256" },
+    "providerId": { "enum": ["sa3_medium_post_trained", "sa3_small_sfx_post_trained"] },
+    "scopeId": { "enum": ["ui_core4_v1", "magic_phase_primitives4_v1"] },
+    "reviewerId": { "$ref": "#/$defs/token" },
+    "reviewedAtUtc": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\\.[0-9]{1,9})?Z$"
+    },
+    "pairs": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "pairId",
+          "sourceWavSha256",
+          "reconstructionWavSha256",
+          "sourceIdentityPreserved",
+          "temporalEnvelopePreserved",
+          "materialOrPhasePreserved",
+          "noNewArtifact",
+          "comfort",
+          "qualityTier",
+          "decisionConfidence",
+          "notes"
+        ],
+        "properties": {
+          "pairId": { "$ref": "#/$defs/token" },
+          "sourceWavSha256": { "$ref": "#/$defs/sha256" },
+          "reconstructionWavSha256": { "$ref": "#/$defs/sha256" },
+          "sourceIdentityPreserved": { "type": "boolean" },
+          "temporalEnvelopePreserved": { "type": "boolean" },
+          "materialOrPhasePreserved": { "type": "boolean" },
+          "noNewArtifact": { "type": "boolean" },
+          "comfort": { "type": "boolean" },
+          "qualityTier": { "enum": ["reject", "marginal", "solid", "exceptional"] },
+          "decisionConfidence": { "enum": ["low", "medium", "high"] },
+          "notes": { "type": "string", "minLength": 1, "maxLength": 4000 }
+        }
+      }
+    },
+    "humanReviewComplete": { "const": true },
+    "trainingQualificationGranted": { "const": false },
+    "productionQualificationGranted": { "const": false }
+  },
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_.-]{0,127}$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+  }
+}

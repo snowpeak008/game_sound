@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/component-license-matrix/v1.json",
+  "title": "Component and Model Commercial License Matrix v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "generated_at", "policy", "model_bytes_downloaded", "candidates"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "policy": { "type": "string", "minLength": 1 },
+    "model_bytes_downloaded": { "const": 0 },
+    "candidates": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/candidate" }
+    }
+  },
+  "$defs": {
+    "lane": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "commercial_use", "license_expression", "rationale", "evidence_sources"],
+      "properties": {
+        "status": { "enum": ["approved", "blocked", "rejected", "not_applicable"] },
+        "commercial_use": { "enum": ["permitted", "conditional", "not_permitted", "not_applicable"] },
+        "license_expression": { "type": "string", "minLength": 1, "not": { "enum": ["NOASSERTION", "UNKNOWN"] } },
+        "rationale": { "type": "string", "minLength": 1 },
+        "evidence_sources": { "type": "array", "minItems": 1, "items": { "type": "string", "format": "uri" } }
+      }
+    },
+    "candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["candidate_id", "capability", "artifact", "version", "revision", "source", "gated", "download_authorized", "lanes", "decision", "blockers", "next_task"],
+      "properties": {
+        "candidate_id": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]+$" },
+        "capability": { "enum": ["planner-runtime", "planner-model", "tts-en", "tts-zh", "music", "sfx", "tts-fallback"] },
+        "artifact": { "type": "string", "minLength": 1 },
+        "version": { "type": "string", "minLength": 1 },
+        "revision": { "type": "string", "minLength": 1 },
+        "source": { "type": "string", "format": "uri" },
+        "gated": { "type": "boolean" },
+        "manual_gate": { "enum": ["MG-002", "MG-003"] },
+        "download_authorized": { "type": "boolean" },
+        "lanes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["code", "weights", "voices", "dependencies", "outputs"],
+          "properties": {
+            "code": { "$ref": "#/$defs/lane" },
+            "weights": { "$ref": "#/$defs/lane" },
+            "voices": { "$ref": "#/$defs/lane" },
+            "dependencies": { "$ref": "#/$defs/lane" },
+            "outputs": { "$ref": "#/$defs/lane" }
+          }
+        },
+        "decision": { "enum": ["approved_for_spike", "blocked", "rejected"] },
+        "blockers": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "next_task": { "type": "string", "pattern": "^P0-[0-9]{3}$" }
+      }
+    }
+  }
+}

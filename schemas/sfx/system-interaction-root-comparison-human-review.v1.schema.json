@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-root-comparison-human-review.v1.schema.json",
+  "title": "System Interaction Root Comparison Human Review V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract", "reviewId", "reviewerId", "reviewedAtUtc", "packageId", "packageSha256",
+    "reviews", "sameFamilyPairs", "humanReviewComplete", "productionQualificationGranted"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_system_interaction_root_comparison_human_review_v1" },
+    "reviewId": { "$ref": "#/$defs/token" },
+    "reviewerId": { "const": "human_reviewer" },
+    "reviewedAtUtc": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(?:\\.[0-9]{1,9})?Z$"
+    },
+    "packageId": { "type": "string", "pattern": "^system_root_comparison_[0-9a-f]{16}$" },
+    "packageSha256": { "$ref": "#/$defs/sha256" },
+    "reviews": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": { "$ref": "#/$defs/review" }
+    },
+    "sameFamilyPairs": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": { "$ref": "#/$defs/sameFamilyPair" }
+    },
+    "humanReviewComplete": { "const": true },
+    "productionQualificationGranted": { "const": false }
+  },
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,95}$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "notes": {
+      "type": "string",
+      "maxLength": 1000,
+      "pattern": "^[^\\u0000-\\u001f\\u007f-\\u009f]*$"
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reviewItemId", "rootReview"],
+      "properties": {
+        "reviewItemId": { "$ref": "#/$defs/token" },
+        "rootReview": {
+          "$ref": "https://timbre.local/schemas/sfx/system-interaction-root-anchor-human-review.v1.schema.json"
+        }
+      }
+    },
+    "sameFamilyPair": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["left", "right", "relationship", "notes"],
+      "properties": {
+        "left": { "$ref": "#/$defs/token" },
+        "right": { "$ref": "#/$defs/token" },
+        "relationship": { "enum": ["independent", "same_family_minor_variant", "uncertain"] },
+        "notes": { "$ref": "#/$defs/notes" }
+      }
+    }
+  }
+}

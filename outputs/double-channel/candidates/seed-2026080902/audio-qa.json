@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "source": {
+    "path": "D:\\WorkWork\\Assist\\music_and_sound\\outputs\\double-channel\\candidates\\seed-2026080902\\normalized-24bit.wav",
+    "codec_name": "pcm_s24le",
+    "sample_fmt": "s32",
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "duration_seconds": 60.0,
+    "frame_count": 2880000,
+    "peak": 0.7080427408218384,
+    "peak_dbfs": -2.9988105088369132,
+    "rms": 0.13660746135130244,
+    "rms_dbfs": -17.290511586266536,
+    "bytes": 17280102
+  },
+  "assertions": {
+    "source_is_48khz": true,
+    "source_duration_at_least_60s": true,
+    "source_peak_below_full_scale": true,
+    "loop_repeat_decode_ok": null
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/system-interaction-candidate-review-pack.v1.schema.json",
+  "title": "System Interaction Candidate Review Pack V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract", "packageId", "packageSha256", "themeId", "anchorEventId",
+    "productionTarget", "productionReachable", "items"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_system_interaction_candidate_review_pack_v1" },
+    "packageId": { "$ref": "#/$defs/token96" },
+    "packageSha256": { "$ref": "#/$defs/sha256" },
+    "themeId": { "$ref": "#/$defs/token64" },
+    "anchorEventId": { "$ref": "#/$defs/token64" },
+    "productionTarget": {
+      "$ref": "https://timbre.local/schemas/sfx/system-interaction-production-cell-target.v1.schema.json"
+    },
+    "productionReachable": { "const": false },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": { "$ref": "#/$defs/item" }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "themeId": { "const": "clean_digital" } }, "required": ["themeId"] },
+      "then": { "properties": { "productionTarget": { "type": "object", "properties": { "styleId": { "const": "crystal_tech--balanced" } } } } }
+    },
+    {
+      "if": { "properties": { "themeId": { "const": "dry_tactile" } }, "required": ["themeId"] },
+      "then": { "properties": { "productionTarget": { "type": "object", "properties": { "styleId": { "const": "mechanical_tactile--balanced" } } } } }
+    }
+  ],
+  "$defs": {
+    "token64": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,63}$" },
+    "token96": { "type": "string", "pattern": "^[a-z][a-z0-9_]{1,95}$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "slotId", "candidateEventId", "candidateScoreSha256",
+        "candidateWavSha256", "preflightReceiptSha256"
+      ],
+      "properties": {
+        "slotId": { "$ref": "#/$defs/token96" },
+        "candidateEventId": { "$ref": "#/$defs/token64" },
+        "candidateScoreSha256": { "$ref": "#/$defs/sha256" },
+        "candidateWavSha256": { "$ref": "#/$defs/sha256" },
+        "preflightReceiptSha256": { "$ref": "#/$defs/sha256" }
+      }
+    }
+  }
+}

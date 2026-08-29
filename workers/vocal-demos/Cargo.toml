@@ -1,0 +1,12 @@
+[package]
+name = "timbre-vocal-demo-runner"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+serde_json = "=1.0.150"
+timbre-application = { path = "../../crates/application" }
+timbre-infrastructure = { path = "../../crates/infrastructure" }

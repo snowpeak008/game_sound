@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://timbre.local/schemas/sfx/model-generated-sfx-codec-gate-plan.v1.schema.json",
+  "title": "Timbre model-generated SFX codec gate plan v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contract",
+    "planId",
+    "status",
+    "sourcePlanSha256",
+    "selectionAlgorithm",
+    "reviewPredicate",
+    "candidateScopes",
+    "authority"
+  ],
+  "properties": {
+    "contract": { "const": "timbre_model_generated_sfx_codec_gate_plan_v1" },
+    "planId": { "$ref": "#/$defs/token" },
+    "status": { "const": "algorithm_frozen_pairs_blocked_missing_validation_dataset" },
+    "sourcePlanSha256": { "$ref": "#/$defs/sha256" },
+    "selectionAlgorithm": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "algorithmId",
+        "sourceSplit",
+        "sealedHoldoutAllowed",
+        "taskCount",
+        "familiesPerTask",
+        "pairCount",
+        "familyReuseAllowed",
+        "selectionBeforeListening",
+        "sourceAndReconstructionOrder"
+      ],
+      "properties": {
+        "algorithmId": { "const": "codec_validation_family_round_robin_v1" },
+        "sourceSplit": { "const": "validation" },
+        "sealedHoldoutAllowed": { "const": false },
+        "taskCount": { "const": 4 },
+        "familiesPerTask": { "const": 2 },
+        "pairCount": { "const": 8 },
+        "familyReuseAllowed": { "const": false },
+        "selectionBeforeListening": { "const": true },
+        "sourceAndReconstructionOrder": { "const": "deterministic_balanced_blind_order_from_plan_sha" }
+      }
+    },
+    "reviewPredicate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requiredBooleanFields", "qualityTiers", "requiredConfidence", "requiredPassCount"],
+      "properties": {
+        "requiredBooleanFields": {
+          "const": [
+            "sourceIdentityPreserved",
+            "temporalEnvelopePreserved",
+            "materialOrPhasePreserved",
+            "noNewArtifact",
+            "comfort"
+          ]
+        },
+        "qualityTiers": { "const": ["solid", "exceptional"] },
+        "requiredConfidence": { "const": "high" },
+        "requiredPassCount": { "const": 8 }
+      }
+    },
+    "candidateScopes": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["providerId", "scopeId", "taskIds", "selectedPairs", "disposition"],
+        "properties": {
+          "providerId": { "enum": ["sa3_medium_post_trained", "sa3_small_sfx_post_trained"] },
+          "scopeId": { "enum": ["ui_core4_v1", "magic_phase_primitives4_v1"] },
+          "taskIds": {
+            "type": "array",
+            "minItems": 4,
+            "maxItems": 4,
+            "uniqueItems": true,
+            "items": { "$ref": "#/$defs/token" }
+          },
+          "selectedPairs": { "const": [] },
+          "disposition": { "const": "blocked_missing_validation_dataset_and_frozen_codec_projection" }
+        }
+      }
+    },
+    "authority": { "$ref": "#/$defs/noAuthority" }
+  },
+  "$defs": {
+    "token": { "type": "string", "pattern": "^[a-z0-9][a-z0-9_.-]{0,127}$" },
+    "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "noAuthority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["trainingAuthorized", "qualificationGranted", "productionReachable"],
+      "properties": {
+        "trainingAuthorized": { "const": false },
+        "qualificationGranted": { "const": false },
+        "productionReachable": { "const": false }
+      }
+    }
+  }
+}

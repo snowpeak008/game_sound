@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/music/music-design-plan/v2.json",
+  "title": "MusicDesignPlan v2",
+  "description": "The v2 aggregate plan composes design information with the normalized intent, section arrangement contract, request contract and initial quality disposition. It does not alter v1 semantics.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "plan_id",
+    "project_id",
+    "title",
+    "summary",
+    "musical_form",
+    "plan_sha256",
+    "arrangement_intent",
+    "section_arrangement_plan",
+    "generation_request",
+    "initial_quality_disposition"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0.0"
+    },
+    "plan_id": {
+      "type": "string",
+      "pattern": "^music-design-v2-[a-f0-9]{16}$"
+    },
+    "project_id": {
+      "$ref": "#/$defs/uuid"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "musical_form": {
+      "$ref": "#/$defs/musical_form"
+    },
+    "plan_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "arrangement_intent": {
+      "$ref": "https://schemas.local.timbre.dev/music/arrangement-intent/v1.json"
+    },
+    "section_arrangement_plan": {
+      "$ref": "https://schemas.local.timbre.dev/music/section-arrangement-plan/v1.json"
+    },
+    "generation_request": {
+      "$ref": "https://schemas.local.timbre.dev/music/music-generation-request/v2.json"
+    },
+    "initial_quality_disposition": {
+      "$ref": "https://schemas.local.timbre.dev/music/music-quality-disposition/v1.json"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "type": "object",
+        "properties": {
+          "initial_quality_disposition": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "initial_quality_disposition"
+        ]
+      },
+      "then": {
+        "type": "object",
+        "properties": {
+          "initial_quality_disposition": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "const": "planned"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          }
+        },
+        "required": [
+          "initial_quality_disposition"
+        ]
+      }
+    }
+  ],
+  "$defs": {
+    "safe_positive_integer": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "uuid": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89aAbB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+    },
+    "musical_form": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "bpm_start",
+        "bpm_end",
+        "key_center",
+        "time_signature",
+        "target_duration_frames",
+        "instrumental"
+      ],
+      "properties": {
+        "bpm_start": {
+          "type": "integer",
+          "minimum": 30,
+          "maximum": 300
+        },
+        "bpm_end": {
+          "type": "integer",
+          "minimum": 30,
+          "maximum": 300
+        },
+        "key_center": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "time_signature": {
+          "type": "string",
+          "pattern": "^(?:[1-9]|1[0-6])/(?:2|4|8|16)$"
+        },
+        "target_duration_frames": {
+          "$ref": "#/$defs/safe_positive_integer"
+        },
+        "instrumental": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "algorithmId": "preserve_superseded_blind_order_single_play_v1",
+  "contract": "timbre_model_generated_sfx_round_a1_balance_plan_v2",
+  "entries": [
+    {
+      "blindItemId": "blind_magic_01",
+      "order": 1,
+      "slotId": "slot_a1_small_sfx_charge_release_impact",
+      "taskId": "charge_release_impact"
+    },
+    {
+      "blindItemId": "blind_magic_02",
+      "order": 2,
+      "slotId": "slot_a1_medium_charge_release_impact",
+      "taskId": "charge_release_impact"
+    },
+    {
+      "blindItemId": "blind_magic_03",
+      "order": 3,
+      "slotId": "slot_a1_medium_launch_travel_impact",
+      "taskId": "launch_travel_impact"
+    },
+    {
+      "blindItemId": "blind_magic_04",
+      "order": 4,
+      "slotId": "slot_a1_small_sfx_launch_travel_impact",
+      "taskId": "launch_travel_impact"
+    },
+    {
+      "blindItemId": "blind_magic_05",
+      "order": 5,
+      "slotId": "slot_a1_small_sfx_activation_sustain_collapse",
+      "taskId": "activation_sustain_collapse"
+    },
+    {
+      "blindItemId": "blind_magic_06",
+      "order": 6,
+      "slotId": "slot_a1_medium_activation_sustain_collapse",
+      "taskId": "activation_sustain_collapse"
+    },
+    {
+      "blindItemId": "blind_magic_07",
+      "order": 7,
+      "slotId": "slot_a1_small_sfx_summon_materialize_decay",
+      "taskId": "summon_materialize_decay"
+    },
+    {
+      "blindItemId": "blind_magic_08",
+      "order": 8,
+      "slotId": "slot_a1_medium_summon_materialize_decay",
+      "taskId": "summon_materialize_decay"
+    }
+  ],
+  "reviewSessionId": "review_a1_magic_batch84_single_play_v2"
+}

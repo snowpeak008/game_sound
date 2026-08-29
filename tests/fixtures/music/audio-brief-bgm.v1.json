@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "brief_id": "22222222-2222-4222-8222-222222222222",
+  "kind": "bgm",
+  "locale": "en-US",
+  "user_intent": {
+    "prompt_text": "A clean mid-tempo electronic loop with a distinct pulse, soft bass, and separated percussion layers for a sci-fi crafting screen.",
+    "purpose": "Looping background music for an in-game crafting menu",
+    "negative_prompt": ["muddy mix", "crowded lead melody", "living artist imitation"]
+  },
+  "duration": {
+    "target_ms": 45000,
+    "hard_min_ms": 30000,
+    "hard_max_ms": 60000
+  },
+  "loop": "intro_loop_outro",
+  "spatial_intent": "stereo_music",
+  "content": {
+    "sfx": null,
+    "bgm": {
+      "mood_tags": ["focused", "mechanical", "clear rhythm"],
+      "bpm": {
+        "target": 120,
+        "min": 110,
+        "max": 130
+      },
+      "key": "D minor",
+      "time_signature": "4/4",
+      "structure": "intro_loop_outro"
+    },
+    "dialogue": null
+  },
+  "constraints": {
+    "offline_required": true,
+    "commercial_release": true,
+    "no_cloud_fallback": true,
+    "disallow_voice_cloning": true,
+    "disallow_living_artist_imitation": true,
+    "requires_human_approval": true
+  },
+  "delivery": {
+    "sample_rate_hz": 48000,
+    "format": "wav_pcm24",
+    "channels": "stereo",
+    "unity_event_key": "music.crafting_loop.01"
+  },
+  "extensions": {
+    "planner_note": "Keep rhythm readable and instrument groups separated."
+  }
+}

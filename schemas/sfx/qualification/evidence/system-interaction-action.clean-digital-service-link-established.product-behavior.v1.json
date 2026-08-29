@@ -1,0 +1,42 @@
+{
+  "contract": "timbre_system_interaction_action_evidence_v1",
+  "evidenceId": "action_evidence_clean_digital_service_link_established_product_behavior_reference_v1",
+  "evidenceVersion": 1,
+  "kind": "product_behavior_reference",
+  "themeId": "clean_digital",
+  "actionId": "service_link_established",
+  "capturedDate": "2026-08-23",
+  "sources": [
+    {
+      "sourceType": "project_source",
+      "locator": "apps/desktop/src/components/ProviderSettings.tsx",
+      "sourceContentSha256": "358a5a610a4f56ca113fa0a3d7345678d9c745bdc55b82a37355e5f79de2ad72",
+      "symbol": "ProviderSettings.testProvider success branch",
+      "observations": [
+        "A user explicitly tests one configured Prompt Provider from the settings interface.",
+        "Success is shown as connection and text-contract verification without generating audio.",
+        "Failure follows a separate visible error branch and must never play the positive action."
+      ]
+    },
+    {
+      "sourceType": "official_design_guidance",
+      "locator": "https://learn.microsoft.com/en-us/windows/win32/uxguide/vis-sound",
+      "sourceContentSha256": null,
+      "symbol": null,
+      "observations": [
+        "Interface sound should provide a clear user benefit and supplement visible or textual feedback.",
+        "Frequent or feedback sounds should remain short, moderate, meaningful, and non-jarring.",
+        "A consecutive sequence of related events should not trigger a collision of multiple sounds."
+      ]
+    }
+  ],
+  "conclusions": [
+    "The product owns a standalone positive connectivity outcome after an explicit user-requested service test.",
+    "The audible action may reinforce the existing visible success message but may not replace it.",
+    "The event expresses service presence and compatibility, not data transfer progress or task completion."
+  ],
+  "limitations": [
+    "This evidence defines behavior and delivery restraint; it does not prescribe notes, renderer parameters, or perceptual quality.",
+    "The Windows guidance is an older platform guide and is used only for durable restraint and supplemental-feedback principles."
+  ]
+}

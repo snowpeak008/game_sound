@@ -1,0 +1,66 @@
+{
+  "contract": "timbre_system_interaction_action_ontology_record_v1",
+  "ontologyId": "action_ontology_clean_digital_fixture_session_acknowledgement_v1",
+  "ontologyVersion": 1,
+  "themeId": "clean_digital",
+  "actionId": "fixture_session_acknowledgement",
+  "definitionSource": "independent_product_outcome",
+  "observableTrigger": "The application has independently established a new interactive session.",
+  "precondition": "No interactive session is available to receive the user's next command.",
+  "causalStateTransition": "The session state changes once from unavailable to ready for interaction.",
+  "completedOutcome": "The user can issue a command because the interactive session is now ready.",
+  "standaloneMeaning": "A complete acknowledgement that a newly established session can now be used.",
+  "scheduling": {
+    "schedulerOwner": "interaction_state_machine",
+    "coherentWithoutParentEvent": true,
+    "useCases": [
+      {
+        "eventId": "fixture_session_started",
+        "triggerMoment": "Schedule once when the state machine commits the unavailable-to-ready transition.",
+        "expectedResult": "The listener receives one self-contained acknowledgement of session readiness."
+      }
+    ]
+  },
+  "audibleStructure": {
+    "onsetRole": "A restrained onset marks the exact instant at which the state transition commits.",
+    "bodyRole": "A brief coherent body carries the acknowledgement without implying scanning or transfer.",
+    "closureRole": "A resolved closure confirms readiness and leaves no expectation of a following phase.",
+    "completeArcWithoutParentContext": true
+  },
+  "reuseScope": {
+    "allowedEventIds": ["fixture_session_started"],
+    "forbiddenEventIds": ["data_sync_completed", "credential_verified"]
+  },
+  "anchorContrasts": [
+    {
+      "anchorEventId": "data_sync_completed",
+      "anchorScoreSha256": "7a83ac3bc6f0c2bdac66e1fb42fa60b395ad9b18715b1db8e812ab29be536ff1",
+      "forbiddenPhaseIds": ["data_register", "checksum_settle"],
+      "distinctionRationale": "This fixture owns a session-readiness result and must not reuse either data-synchronization phase."
+    }
+  ],
+  "lineage": {
+    "derivedFromEventPhase": false,
+    "copiedPhaseParameters": false,
+    "requiresParentContext": false,
+    "sourceEventId": null,
+    "sourcePhaseId": null,
+    "sourceRendererFunction": null,
+    "sourceWavSha256": null
+  },
+  "evidenceRequirements": {
+    "requiredKinds": ["product_behavior_reference", "scheduling_integration_reference"],
+    "evidenceRefs": [
+      {
+        "kind": "product_behavior_reference",
+        "evidenceSha256": "1111111111111111111111111111111111111111111111111111111111111111",
+        "description": "Fixture-only evidence binding for a product state transition definition."
+      },
+      {
+        "kind": "scheduling_integration_reference",
+        "evidenceSha256": "2222222222222222222222222222222222222222222222222222222222222222",
+        "description": "Fixture-only evidence binding for the independent scheduling point."
+      }
+    ]
+  }
+}

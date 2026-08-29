@@ -1,0 +1,27 @@
+[
+  {
+    "name": "floating sample frame is rejected",
+    "path": ["timelines", 0, "clips", 0, "timeline_start_frame"],
+    "value": 0.5
+  },
+  {
+    "name": "Windows absolute asset path is rejected",
+    "path": ["assets", "2ecfcb1a-cd64-4474-b38d-aee76a5689c4", "relative_path"],
+    "value": "C:/Users/example/confirm.wav"
+  },
+  {
+    "name": "parent directory escape is rejected",
+    "path": ["assets", "2ecfcb1a-cd64-4474-b38d-aee76a5689c4", "relative_path"],
+    "value": "../confirm.wav"
+  },
+  {
+    "name": "unknown major schema version is rejected",
+    "path": ["schema_version"],
+    "value": "2.0.0"
+  },
+  {
+    "name": "empty half-open clip range is rejected",
+    "path": ["timelines", 0, "clips", 0, "source_end_frame"],
+    "value": 0
+  }
+]

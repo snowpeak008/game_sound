@@ -1,0 +1,21 @@
+{
+  "contract": "timbre_system_interaction_candidate_review_pack_v1",
+  "packageId": "system_review_62b964ac50158c94",
+  "packageSha256": "62b964ac50158c94343474981065ff0846e79368e43899eebe526225f429f3cd",
+  "themeId": "dry_tactile",
+  "anchorEventId": "item_docked",
+  "productionTarget": {
+    "eventId": "toggle_on",
+    "styleId": "mechanical_tactile--balanced"
+  },
+  "productionReachable": false,
+  "items": [
+    {
+      "slotId": "candidate_01",
+      "candidateEventId": "toggle_engaged",
+      "candidateScoreSha256": "4622db55b3a676047698d1bc62c93eeb7b8d6fc7824e54fe39522377c5bf1b6e",
+      "candidateWavSha256": "a44854d14ab1c2aab42c7beada9658592c9907401738cbba81fd0912c92a6884",
+      "preflightReceiptSha256": "c9ba48ebdbd0c4e70a7f9554b0c3947366d122705fefdbd97d41e47a51d3810a"
+    }
+  ]
+}

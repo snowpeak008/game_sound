@@ -1,0 +1,9 @@
+{
+  "component": "CMake 4.3.4 portable Windows x86_64",
+  "use": "reproducible native dependency builds",
+  "distribution": false,
+  "license_summary": ["BSD-3-Clause development tool; upstream bundle contains compatible third-party components"],
+  "evidence_url": "https://cmake.org/licensing/",
+  "status": "approved_for_development",
+  "release_review_required": false
+}

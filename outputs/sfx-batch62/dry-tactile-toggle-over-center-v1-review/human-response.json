@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "system_review_62b964ac50158c94",
+  "purpose": "system_interaction_candidate_human_review",
+  "reviewer": {
+    "kind": "human",
+    "reviewed_at_utc": "2026-08-23T03:32:50.472Z"
+  },
+  "decisions": [
+    {
+      "slot_id": "candidate_01",
+      "event_clarity": true,
+      "causal_coherence": true,
+      "comfort": true,
+      "repetition_suitable": true,
+      "production_usable": false,
+      "theme_cohesive": false,
+      "quality_tier": "marginal",
+      "decision_confidence": "high",
+      "notes": "声音质量很闷，像是闷在一处，无法听到完整的声音，我似乎在隔着什么东西在听这个音效，"
+    }
+  ],
+  "human_review_complete": true,
+  "internal_stable_quality_granted": false
+}

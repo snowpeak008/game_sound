@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "protocol_id": "system-interaction-non-regression-protocol-v1",
+  "renderer_version": "system-interaction-non-regression-dsp-v3",
+  "generation_backend": "deterministic_rust_dsp",
+  "model_generation_allowed": false,
+  "external_asset_allowed": false,
+  "candidate_count_per_event": 1,
+  "human_review_pair_count": 4,
+  "allow_human_review_extension": false,
+  "events": [
+    {
+      "event_id": "hover",
+      "target_ms": 180,
+      "target_peak_dbfs": -15.0,
+      "active_rms_min_dbfs": -28.0,
+      "active_rms_max_dbfs": -20.0,
+      "expected_stage_count": 1,
+      "baseline_sha256": "db4fc3bd5705978c427a36a69804395f3dacefd7f9ac221db82e325e99855817"
+    },
+    {
+      "event_id": "select",
+      "target_ms": 280,
+      "target_peak_dbfs": -10.0,
+      "active_rms_min_dbfs": -25.0,
+      "active_rms_max_dbfs": -17.0,
+      "expected_stage_count": 1,
+      "baseline_sha256": "7184304addfc82a571ec7ce4609be97ca012908b2cf573a80e2206c8f5d837f2"
+    },
+    {
+      "event_id": "progress_increment",
+      "target_ms": 360,
+      "target_peak_dbfs": -12.0,
+      "active_rms_min_dbfs": -27.0,
+      "active_rms_max_dbfs": -18.0,
+      "expected_stage_count": 2,
+      "baseline_sha256": "ec904bd8ed7c70441d7de35c794f437e12ac2a282fb43b593f42e13d143775bf"
+    },
+    {
+      "event_id": "workflow_step_advanced",
+      "target_ms": 720,
+      "target_peak_dbfs": -11.0,
+      "active_rms_min_dbfs": -27.0,
+      "active_rms_max_dbfs": -18.0,
+      "expected_stage_count": 2,
+      "baseline_sha256": "518e8da3654d57a0fb10ca4a605819e07252586a233d31c363e167478db3cf12"
+    }
+  ],
+  "qualification_granted": false
+}

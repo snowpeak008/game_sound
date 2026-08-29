@@ -1,0 +1,29 @@
+{
+  "contract": "timbre_system_sound_event_score_v1",
+  "theme_id": "clean_digital",
+  "event_id": "verified_state_lock",
+  "anchor_event_id": "data_sync_completed",
+  "engine_render_function": "render_verified_state_lock",
+  "engine_source_sha256": "1991f5f352429a25360ea453e8c85ccb03fe55448cc511b8d0654fb8b141ba48",
+  "phase_topology": "single_continuous_action",
+  "phases": [
+    {
+      "phase_id": "state_lock",
+      "causal_role": "lock",
+      "source_kind": "mass_spring_state",
+      "source_role": "primary_causal_body",
+      "entry_behavior": "onset",
+      "material_motion": "continuous_locking_motion",
+      "state_model_id": "digital_lock_state",
+      "start_ms": 0,
+      "duration_ms": 500,
+      "noise_weight_milli": 0,
+      "render_functions": ["_state_body"]
+    }
+  ],
+  "transitions": [],
+  "declared_topology_change_dimensions": [
+    "phase_count", "phase_topology", "source_mechanism", "energy_transfer", "material_motion"
+  ],
+  "frozen_noise_seed": null
+}

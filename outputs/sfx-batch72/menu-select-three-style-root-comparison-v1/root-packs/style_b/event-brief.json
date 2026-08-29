@@ -1,0 +1,38 @@
+{
+  "contract": "timbre_system_interaction_root_anchor_brief_v1",
+  "briefId": "porcelain_point_menu_item_selected_root_v1",
+  "themeId": "porcelain_point",
+  "eventId": "menu_item_selected",
+  "slotId": "select",
+  "trigger": "用户在菜单、列表或工具面板中把当前选择移动到一个新条目",
+  "userVisibleOutcome": "该条目已经成为当前选中项，但尚未执行、打开或提交",
+  "causalPhases": [
+    "一个柔化的触点轻触薄瓷片，留下清楚但克制的选择标记",
+    "同一次接触传入板面的能量原地衰减，没有第二次激励"
+  ],
+  "prominence": "background",
+  "repetitionFrequency": "frequent",
+  "durationMs": {
+    "minimum": 60,
+    "target": 82,
+    "maximum": 96
+  },
+  "forbiddenInterpretations": [
+    "按钮执行、打开或提交",
+    "任务完成、成功庆祝或消息通知",
+    "警告、错误或拒绝",
+    "玻璃杯、铃铛、风铃或金属针",
+    "有固定音高的提示音、和弦或旋律",
+    "第二次敲击、独立 closure hit 或回声",
+    "尖锐 ping、长时间高频驻留或拖尾叠加",
+    "游戏硬币、奖励、跳跃、射击或激光"
+  ],
+  "materialMechanism": "一个带限接触力驱动非整数比例的薄瓷圆板模态；触点和板面衰减共享同一状态，第二相只延续第一次接触储存的能量，高阶模态更快阻尼，不使用独立再激励或装饰铃音",
+  "eyesClosedSuccessCriteria": [
+    "听成一次轻而明确的导航点触，不像通知、奖励或执行确认",
+    "能听到接触自然进入极短板面衰减，前后因果连续",
+    "瓷质身份清楚但没有铃声、固定音符或尖锐金属感",
+    "快速重复时每次都能结束，不形成持续高频或尾音云"
+  ],
+  "referencePolicy": "new_root_no_audio_anchor_no_rejected_reference"
+}

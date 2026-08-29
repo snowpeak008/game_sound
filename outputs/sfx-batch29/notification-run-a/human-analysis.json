@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-batch29-notification-crispness-repair-v1",
+  "purpose": "single_bounded_notification_crispness_review",
+  "manifest_sha256": "5167f046bac1c98b281beb749d2607847af7a71ee60e454f4e16acd822a461bc",
+  "human_response_sha256": "7fcb6a5f658dcab89b3a5eaf4db948979e6e11cb104f443bce48de082ea74e95",
+  "variants": {
+    "A": {
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "timbre_comfort": 2,
+      "production_usable": true
+    },
+    "B": {
+      "semantic_identity": "pass",
+      "event_structure": "pass",
+      "timbre_comfort": 3,
+      "production_usable": true
+    }
+  },
+  "preference": "both",
+  "notes": "都合格但是不代表质量好，A的音调像是一个滑音说，嗯↗，B是在是嗯，声音小，但是干脆利落，容易被忽略，只要放大音量，就是比较正常的音效，所以，响度均衡，也是以后要注意的事项",
+  "strict_pass": {
+    "A": false,
+    "B": true
+  },
+  "preference_strictness_conflict": true,
+  "candidate_crispness_confirmed": true,
+  "gain_balance_required": true,
+  "decision": "candidate_passed_gain_balance_required",
+  "qualification_granted": false
+}

@@ -1,0 +1,71 @@
+{
+  "actions": [
+    {
+      "cutoff_hz": 25.0,
+      "type": "dc_remove_and_highpass"
+    },
+    {
+      "cutoff_hz": 19000.0,
+      "type": "lowpass"
+    },
+    {
+      "fade_in_frames": 96,
+      "fade_in_ms": 2.0,
+      "fade_out_frames": 3840,
+      "fade_out_ms": 80.0,
+      "type": "cosine_squared_fade"
+    }
+  ],
+  "engine": "sfx_provider",
+  "failure_reasons": [],
+  "final_metrics": {
+    "body_ratio": 0.391089588,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 1062.744,
+    "harsh_band_ratio": 0.053885419,
+    "harsh_center_hz": 3020.0,
+    "peak_dbfs": -8.499,
+    "presence_ratio": 0.439597934,
+    "rms_dbfs": -27.79,
+    "sub_bass_ratio": 0.000194477
+  },
+  "mastered_audio": {
+    "bytes": 864044,
+    "channels": 2,
+    "frames": 144000,
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "94cdaa4165123b61db971634c6aebd0defa484603e4f5de72e362382ca258f6e"
+  },
+  "mastered_file_name": "batch20-trial-03.wav",
+  "mastered_sha256": "94cdaa4165123b61db971634c6aebd0defa484603e4f5de72e362382ca258f6e",
+  "model_revision": "27b5a21b791b1b033d193a9e1e3ce78493f102f9",
+  "passed": true,
+  "policy_version": "timbre-sfx-mastering-v1",
+  "profile": "general_transparent",
+  "profile_fingerprint": "0bf0d02e67fdb5b37777199f26f0fa28f371761c71e7972801d3d50a9ee76af3",
+  "raw_audio": {
+    "bytes": 864044,
+    "channels": 2,
+    "frames": 144000,
+    "sample_rate_hz": 48000,
+    "sample_width_bits": 24,
+    "sha256": "5adfc0108db74331e7f14bf5e226d84474eb2550d5381a7b7ec6c28110b0a104"
+  },
+  "raw_file_name": "batch20-trial-03.raw.wav",
+  "raw_metrics": {
+    "body_ratio": 0.385724485,
+    "clip_sample_count": 0,
+    "dominant_frequency_hz": 1062.744,
+    "harsh_band_ratio": 0.053145543,
+    "harsh_center_hz": 3020.0,
+    "peak_dbfs": -8.642,
+    "presence_ratio": 0.43411231,
+    "rms_dbfs": -27.598,
+    "sub_bass_ratio": 0.002107043
+  },
+  "raw_sha256": "5adfc0108db74331e7f14bf5e226d84474eb2550d5381a7b7ec6c28110b0a104",
+  "request_fingerprint": "1d816cf8ce51f90f1e4864aa67450783aacd94e1ddf5b4996faae9794ff03a58",
+  "runtime_revision": "9ae61a0ae72fb22c80caf00378c61882fff25921",
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "package_id": "sfx-tangoflux-category-strength-probe-v1",
+  "purpose": "bounded_noncommercial_tangoflux_category_strength_probe_not_qualification",
+  "reviewer": {
+    "kind": "human",
+    "reviewed_at_utc": "2026-08-16T12:32:07.647Z"
+  },
+  "decisions": [
+    {
+      "pair_id": "concrete-footsteps",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 3,
+          "production_usable": false,
+          "off_target_reusable": true,
+          "reuse_description": "不是四次普通鞋底，只有两次，可以复制音效做多轮，这样就可以做无限轮次了，"
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 1,
+          "production_usable": false,
+          "off_target_reusable": false,
+          "reuse_description": "有人声，有杂音"
+        }
+      },
+      "preference": "A",
+      "notes": "A虽然好，但是和目标不符合，B是直接无法使用，脚步声很小，还有环境音，有婴儿声，"
+    },
+    {
+      "pair_id": "wood-fire-continuous",
+      "variants": {
+        "A": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 3,
+          "production_usable": false,
+          "off_target_reusable": false,
+          "reuse_description": ""
+        },
+        "B": {
+          "semantic_identity": "pass",
+          "event_structure": "pass",
+          "timbre_comfort": 3,
+          "production_usable": false,
+          "off_target_reusable": false,
+          "reuse_description": ""
+        }
+      },
+      "preference": "neither",
+      "notes": "都有人声混杂在其中，需要剥离人声，虽然人声很小，但是燃烧的声音也很小，噼啪声也很小，"
+    },
+    {
+      "pair_id": "arcane-energy-field",
+      "variants": {
+        "A": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 1,
+          "production_usable": false,
+          "off_target_reusable": false,
+          "reuse_description": ""
+        },
+        "B": {
+          "semantic_identity": "fail",
+          "event_structure": "fail",
+          "timbre_comfort": 1,
+          "production_usable": false,
+          "off_target_reusable": false,
+          "reuse_description": ""
+        }
+      },
+      "preference": "neither",
+      "notes": ""
+    }
+  ],
+  "human_review_complete": true,
+  "qualification_granted": false
+}

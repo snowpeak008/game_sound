@@ -1,0 +1,346 @@
+{
+  "contract": "timbre_model_generated_sfx_review_human_response_v3",
+  "humanAttestation": true,
+  "humanReviewComplete": true,
+  "itemReviews": [
+    {
+      "blindItemId": "blind_magic_01",
+      "causalCoherence": true,
+      "comfort": true,
+      "decisionConfidence": "high",
+      "domainFields": {
+        "energyArcClear": true,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": true,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": true,
+      "notes": "缺少了命中阶段",
+      "order": 1,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 1756.5999999940395,
+        "observedCompletedPlayCount": 1
+      },
+      "productionUsable": false,
+      "qualityTier": "solid",
+      "repetitionSuitable": true,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "7553a28c853d1db0d04e070ddad73491c4301f3e9a0f0d954f1123c27a1e59d8",
+      "themeIdentityClear": true
+    },
+    {
+      "blindItemId": "blind_magic_02",
+      "causalCoherence": false,
+      "comfort": true,
+      "decisionConfidence": "high",
+      "domainFields": {
+        "energyArcClear": false,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": false,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": false,
+      "notes": "有释放，无蓄力，无命中",
+      "order": 2,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 28157.19999998808,
+        "observedCompletedPlayCount": 2
+      },
+      "productionUsable": false,
+      "qualityTier": "reject",
+      "repetitionSuitable": false,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "a6ac153a0d02a5d093fca8083d11ab71b993b03d9e454683190233c15e5e99ef",
+      "themeIdentityClear": false
+    },
+    {
+      "blindItemId": "blind_magic_03",
+      "causalCoherence": true,
+      "comfort": true,
+      "decisionConfidence": "high",
+      "domainFields": {
+        "energyArcClear": true,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": true,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": true,
+      "notes": "缺少了命中阶段",
+      "order": 3,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 60905.69999998808,
+        "observedCompletedPlayCount": 1
+      },
+      "productionUsable": false,
+      "qualityTier": "solid",
+      "repetitionSuitable": true,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "b4efbb8d11ace69ef7cef58fcb89fd28357f84b3bc1e469206eee917862008c6",
+      "themeIdentityClear": true
+    },
+    {
+      "blindItemId": "blind_magic_04",
+      "causalCoherence": false,
+      "comfort": true,
+      "decisionConfidence": "high",
+      "domainFields": {
+        "energyArcClear": false,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": false,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": false,
+      "notes": "似乎是只有发射声音，但也可能是其他的声音，后续的声音都没有了，",
+      "order": 4,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 94118.79999998212,
+        "observedCompletedPlayCount": 1
+      },
+      "productionUsable": false,
+      "qualityTier": "reject",
+      "repetitionSuitable": false,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "b3f040a9c71933478632265891e9f07b66575dc069366e7bb4dd09eebe63c5fd",
+      "themeIdentityClear": false
+    },
+    {
+      "blindItemId": "blind_magic_05",
+      "causalCoherence": true,
+      "comfort": true,
+      "decisionConfidence": "high",
+      "domainFields": {
+        "energyArcClear": false,
+        "kind": "magic",
+        "phaseOrderClear": true,
+        "skillIdentityClear": false,
+        "terminalTransitionCoherent": true
+      },
+      "eventClarity": true,
+      "notes": "缺少了火焰弹飞行的声音，火焰的声音也不清楚是火焰弹，扔个实心球和这个差不多的效果似乎",
+      "order": 5,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 133053,
+        "observedCompletedPlayCount": 2
+      },
+      "productionUsable": false,
+      "qualityTier": "marginal",
+      "repetitionSuitable": false,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "4f5b726fe8113f12c4a832b457194acfe37244edd85f69594c44460c4825d4d8",
+      "themeIdentityClear": false
+    },
+    {
+      "blindItemId": "blind_magic_06",
+      "causalCoherence": false,
+      "comfort": false,
+      "decisionConfidence": "high",
+      "domainFields": {
+        "energyArcClear": false,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": false,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": false,
+      "notes": "逻辑混乱，内容不清晰，",
+      "order": 6,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 196052.59999999404,
+        "observedCompletedPlayCount": 2
+      },
+      "productionUsable": false,
+      "qualityTier": "reject",
+      "repetitionSuitable": false,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "0ee59813868a1d050afa3a664ecf5c7985de517cb98c31b60e5d7a7029b58ccc",
+      "themeIdentityClear": false
+    },
+    {
+      "blindItemId": "blind_magic_07",
+      "causalCoherence": false,
+      "comfort": false,
+      "decisionConfidence": "high",
+      "domainFields": {
+        "energyArcClear": false,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": false,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": false,
+      "notes": "杂音，尖锐噪声",
+      "order": 7,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 217187.69999998808,
+        "observedCompletedPlayCount": 1
+      },
+      "productionUsable": false,
+      "qualityTier": "reject",
+      "repetitionSuitable": false,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "a3bf61238b9e3ed7a4ff4be0de44c00b6183a8678c0ebff648e938691afd3182",
+      "themeIdentityClear": false
+    },
+    {
+      "blindItemId": "blind_magic_08",
+      "causalCoherence": false,
+      "comfort": false,
+      "decisionConfidence": "high",
+      "domainFields": {
+        "energyArcClear": false,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": false,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": false,
+      "notes": "杂音，尖锐噪声",
+      "order": 8,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 234226.39999997616,
+        "observedCompletedPlayCount": 1
+      },
+      "productionUsable": false,
+      "qualityTier": "reject",
+      "repetitionSuitable": false,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "daa97925d7ac8d672903abf5c8acfb8f15a8c8209e34a82e06788298a6087411",
+      "themeIdentityClear": false
+    },
+    {
+      "blindItemId": "blind_magic_09",
+      "causalCoherence": false,
+      "comfort": false,
+      "decisionConfidence": "high",
+      "domainFields": {
+        "energyArcClear": false,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": false,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": false,
+      "notes": "杂音，尖锐噪声",
+      "order": 9,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 244396.59999999404,
+        "observedCompletedPlayCount": 1
+      },
+      "productionUsable": false,
+      "qualityTier": "reject",
+      "repetitionSuitable": false,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "a9d6cb3363b9b3734ea16b4b83ab056176441355c340ab500f33f23ec8883874",
+      "themeIdentityClear": false
+    },
+    {
+      "blindItemId": "blind_magic_10",
+      "causalCoherence": false,
+      "comfort": false,
+      "decisionConfidence": "medium",
+      "domainFields": {
+        "energyArcClear": false,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": false,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": false,
+      "notes": "杂音，尖锐噪声",
+      "order": 10,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 255163.79999998212,
+        "observedCompletedPlayCount": 1
+      },
+      "productionUsable": false,
+      "qualityTier": "reject",
+      "repetitionSuitable": false,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "b4b601113949a40647c603b0bf3dac876c8abb1c16585a291802c9a6fdc56d71",
+      "themeIdentityClear": false
+    },
+    {
+      "blindItemId": "blind_magic_11",
+      "causalCoherence": false,
+      "comfort": false,
+      "decisionConfidence": "medium",
+      "domainFields": {
+        "energyArcClear": false,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": false,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": false,
+      "notes": "杂音，尖锐噪声",
+      "order": 11,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 268271.7999999821,
+        "observedCompletedPlayCount": 1
+      },
+      "productionUsable": false,
+      "qualityTier": "reject",
+      "repetitionSuitable": false,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "17f134b0dd9f8e5733937fd035ffc755e0643923e445510b75adcbe776f2ea5a",
+      "themeIdentityClear": false
+    },
+    {
+      "blindItemId": "blind_magic_12",
+      "causalCoherence": false,
+      "comfort": false,
+      "decisionConfidence": "medium",
+      "domainFields": {
+        "energyArcClear": false,
+        "kind": "magic",
+        "phaseOrderClear": false,
+        "skillIdentityClear": false,
+        "terminalTransitionCoherent": false
+      },
+      "eventClarity": false,
+      "notes": "杂音，尖锐噪声",
+      "order": 12,
+      "playbackEvidence": {
+        "atLeastOnePlayCompleted": true,
+        "firstOnsetMs": 278506.6999999881,
+        "observedCompletedPlayCount": 1
+      },
+      "productionUsable": false,
+      "qualityTier": "reject",
+      "repetitionSuitable": false,
+      "scopeId": "game_magic_skill",
+      "servedWavSha256": "660b95c21fac9d8a219f6c8f4e455e349c078f0f42b1be50364cca409a530d12",
+      "themeIdentityClear": false
+    }
+  ],
+  "outerPackageCanonicalSha256": "ea96171103f0d6535261a3a54fd5e9d45f3040406086638fa556739f264f3a59",
+  "pairDecisions": [],
+  "productionQualificationGranted": false,
+  "publicEnvelopeCanonicalSha256": "35835aa87d9237ce034a2cc09443a3d66b298bfa84c991c5346979a6d10811a6",
+  "reviewId": "human_round_b_magic_batch86_manual_replay_v1",
+  "reviewSessionId": "review_round_b_magic_batch86_manual_replay_v1",
+  "reviewSessionNonce": "tJKaXgChgrw39aiOdEP1Da0SfgbYrCycgXL3yfwk91c",
+  "reviewer": {
+    "kind": "human",
+    "reviewedAtUtc": "2026-08-25T16:30:40.420Z",
+    "reviewerId": "human_reviewer"
+  },
+  "sealedControlRawCommitmentSha256": "fd08023a4ca38b5c5543120c9db9a9faf852b1c5c3d9f6d8e39f725cdfa992b1",
+  "submittedVia": "local_human_review_page",
+  "writeOnce": true
+}

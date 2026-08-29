@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.local.timbre.dev/planner/audio-brief/v1.json",
+  "title": "AudioBrief v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "brief_id",
+    "kind",
+    "locale",
+    "user_intent",
+    "duration",
+    "loop",
+    "spatial_intent",
+    "content",
+    "constraints",
+    "delivery",
+    "extensions"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0.0" },
+    "brief_id": { "$ref": "#/$defs/uuid" },
+    "kind": { "enum": ["sfx", "bgm", "dialogue"] },
+    "locale": { "enum": ["zh-CN", "en-US"] },
+    "user_intent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["prompt_text", "purpose", "negative_prompt"],
+      "properties": {
+        "prompt_text": { "type": "string", "minLength": 1, "maxLength": 1200 },
+        "purpose": { "type": "string", "minLength": 1, "maxLength": 500 },
+        "negative_prompt": {
+          "type": "array",
+          "maxItems": 24,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1, "maxLength": 160 }
+        }
+      }
+    },
+    "duration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["target_ms", "hard_min_ms", "hard_max_ms"],
+      "properties": {
+        "target_ms": { "type": "integer", "minimum": 50, "maximum": 600000 },
+        "hard_min_ms": { "type": "integer", "minimum": 0, "maximum": 600000 },
+        "hard_max_ms": { "type": "integer", "minimum": 50, "maximum": 600000 }
+      }
+    },
+    "loop": { "enum": ["none", "seamless", "intro_loop_outro"] },
+    "spatial_intent": {
+      "enum": ["mono_positional", "stereo_ui", "stereo_ambience", "stereo_music", "mono_dialogue"]
+    },
+    "content": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sfx", "bgm", "dialogue"],
+      "properties": {
+        "sfx": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "required": ["action", "object", "materials", "style_tags", "intensity"],
+          "properties": {
+            "action": { "type": "string", "minLength": 1, "maxLength": 120 },
+            "object": { "type": "string", "minLength": 1, "maxLength": 120 },
+            "materials": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 16,
+              "uniqueItems": true,
+              "items": { "type": "string", "minLength": 1, "maxLength": 80 }
+            },
+            "style_tags": {
+              "type": "array",
+              "maxItems": 16,
+              "uniqueItems": true,
+              "items": { "type": "string", "minLength": 1, "maxLength": 80 }
+            },
+            "intensity": { "type": "number", "minimum": 0, "maximum": 1 }
+          }
+        },
+        "bgm": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "required": ["mood_tags", "bpm", "key", "time_signature", "structure"],
+          "properties": {
+            "mood_tags": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 16,
+              "uniqueItems": true,
+              "items": { "type": "string", "minLength": 1, "maxLength": 80 }
+            },
+            "bpm": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["target", "min", "max"],
+              "properties": {
+                "target": { "type": "integer", "minimum": 30, "maximum": 240 },
+                "min": { "type": "integer", "minimum": 30, "maximum": 240 },
+                "max": { "type": "integer", "minimum": 30, "maximum": 240 }
+              }
+            },
+            "key": { "type": ["string", "null"], "maxLength": 24 },
+            "time_signature": { "type": "string", "pattern": "^[1-9][0-9]?/[1248]$" },
+            "structure": { "enum": ["one_shot", "loop", "intro_loop_outro"] }
+          }
+        },
+        "dialogue": {
+          "type": ["object", "null"],
+          "additionalProperties": false,
+          "required": ["line_id", "character_hint", "text"],
+          "properties": {
+            "line_id": { "type": ["string", "null"], "maxLength": 120 },
+            "character_hint": { "type": ["string", "null"], "maxLength": 120 },
+            "text": { "type": "string", "minLength": 1, "maxLength": 2000 }
+          }
+        }
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "offline_required",
+        "commercial_release",
+        "no_cloud_fallback",
+        "disallow_voice_cloning",
+        "disallow_living_artist_imitation",
+        "requires_human_approval"
+      ],
+      "properties": {
+        "offline_required": { "const": true },
+        "commercial_release": { "const": true },
+        "no_cloud_fallback": { "const": true },
+        "disallow_voice_cloning": { "const": true },
+        "disallow_living_artist_imitation": { "const": true },
+        "requires_human_approval": { "const": true }
+      }
+    },
+    "delivery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sample_rate_hz", "format", "channels", "unity_event_key"],
+      "properties": {
+        "sample_rate_hz": { "const": 48000 },
+        "format": { "const": "wav_pcm24" },
+        "channels": { "enum": ["mono", "stereo", "source"] },
+        "unity_event_key": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{1,127}$" }
+      }
+    },
+    "extensions": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "$defs": {
+    "uuid": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-5][0-9a-fA-F]{3}-[89aAbB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$"
+    }
+  }
+}
