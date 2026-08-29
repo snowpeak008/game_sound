@@ -11,15 +11,15 @@ members = [
 
 [[package]]
 name = "timbre-music-worker"
-version = "0.1.1"
+version = "0.2.0"
 source = { virtual = "workers/music" }
 
 [[package]]
 name = "timbre-sfx-worker"
-version = "0.1.1"
+version = "0.2.0"
 source = { virtual = "workers/sfx" }
 
 [[package]]
 name = "timbre-workers"
-version = "0.1.1"
+version = "0.2.0"
 source = { virtual = "." }

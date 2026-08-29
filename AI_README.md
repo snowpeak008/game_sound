@@ -1,4 +1,4 @@
-# Timbre 0.1 AI 项目导读
+# Timbre 0.2.0 AI 项目导读
 
 > 本文件是 AI 助手进入 Timbre 仓库后的通用入口。
 
@@ -11,7 +11,7 @@
 ## 项目说明
 
 - 项目名称：Timbre。
-- 当前身份版本：`0.1.1`（源码开发阶段，不做安装包）。
+- 当前身份版本：`0.2.0`（源码开发阶段，不做安装包）。
 - 项目用途：Windows 本地音乐与音效生成工具，也可作为总控制软件下属的 stdio MCP 音乐生成节点。简单模式使用内置模板，专家模式可调用用户配置的 Prompt Writer；AceStep、Stable Audio 3、SFZ 支撑层和全部音频生成始终在本地运行。
 - 技术入口：`apps/desktop`、`crates/`、`schemas/`、`workers/` 和 `tools/`。
 - 法务区域为 `licenses/`；测试若生成 `.project-evidence/`，该目录只保存临时证据且不进入 Git。

@@ -1,4 +1,4 @@
-# Timbre 0.1.1 项目结构
+# Timbre 0.2.0 项目结构
 
 Timbre 是 Windows 本地音乐与音效生成工作台。桌面端与 stdio MCP 共享同一套 Rust application authority；Python worker 只负责本地推理和确定性后处理，不形成第二事实源。
 
@@ -66,4 +66,4 @@ cargo build --release --locked --offline -p timbre-mcp-server
 
 ## 发布边界
 
-当前版本为 `0.1.1` 源码开发版。`tauri.conf.json` 保持 `bundle.active = false`，不生成安装器或签名发布包。0.1.0 是清理前恢复点；0.1.1 只保留当前可达实现和必要回归。
+当前版本为 `0.2.0` 源码开发版。`tauri.conf.json` 保持 `bundle.active = false`，不生成安装器或签名发布包。0.1.0 是清理前恢复点，0.1.1 是去重后的工程基线；0.2.0 发布当前工作区内容与统一后的版本身份。

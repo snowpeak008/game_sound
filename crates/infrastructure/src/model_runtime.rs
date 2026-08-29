@@ -2025,7 +2025,7 @@ mod tests {
             "runtime_version": "fixture-runtime-1",
             "application_version": {
                 "minimum_inclusive": "0.1.0",
-                "maximum_exclusive": "0.2.0"
+                "maximum_exclusive": "0.3.0"
             },
             "python_executable": "runtime/python.exe",
             "worker_entrypoint": worker_entrypoint,
@@ -2058,7 +2058,7 @@ mod tests {
   "runtime_version": "fixture-runtime-1",
   "application_version": {{
     "minimum_inclusive": "0.1.0",
-    "maximum_exclusive": "0.2.0"
+    "maximum_exclusive": "0.3.0"
   }},
   "python_executable": "runtime/python.exe",
   "worker_entrypoint": "workers/music_worker.py",

@@ -1,12 +1,12 @@
 # Timbre
 
-Timbre 0.1 是 Windows 本地音乐与音效生成工作台。音乐支持简单模板和专家描述两种入口；专家模式联网只写 Prompt，AceStep、Stable Audio 3、SFZ 支撑层和全部音频生成始终在本机执行。
+Timbre 0.2.0 是 Windows 本地音乐与音效生成工作台。音乐支持简单模板和专家描述两种入口；专家模式联网只写 Prompt，AceStep、Stable Audio 3、SFZ 支撑层和全部音频生成始终在本机执行。
 
 它也可以作为总控制软件下属的音乐生成节点运行：控制器通过 stdio MCP 提交带幂等键的音乐任务、轮询进度，并让 Timbre 把最终 WAV 安全交付到进程启动时注册的输出根目录。
 
 ## 技术基线
 
-- 产品与包版本统一为 `0.1.1`。
+- 产品与包版本统一为 `0.2.0`。
 - 桌面端采用 Tauri、React 与 TypeScript；核心边界由 Rust workspace 承载。
 - schema、worker 与工具链均在仓库内维护；音频生成链路以本地、可复现执行为约束。
 

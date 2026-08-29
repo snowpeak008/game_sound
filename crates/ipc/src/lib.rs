@@ -2677,7 +2677,7 @@ mod tests {
             value,
             json!({
                 "name": "Timbre",
-                "version": "0.1.1",
+                "version": "0.2.0",
                 "sampleRateHz": 48_000
             })
         );
@@ -2705,7 +2705,7 @@ mod tests {
             response,
             AppInfoDto {
                 name: "Timbre".to_owned(),
-                version: "0.1.1".to_owned(),
+                version: "0.2.0".to_owned(),
                 sample_rate_hz: 48_000,
             }
         );
