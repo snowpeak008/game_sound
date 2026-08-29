@@ -220,14 +220,6 @@ pub enum SfxProviderSettings {
         steps: u32,
         cfg_milli: u32,
     },
-    #[serde(rename = "moss-soundeffect-v2")]
-    MossSoundEffectV2 {
-        steps: u32,
-        cfg_milli: u32,
-        sigma_shift_milli: u32,
-        cpu_offload: bool,
-        max_inference_ms: u32,
-    },
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
@@ -1719,49 +1711,6 @@ mod tests {
         unknown_runtime["runtime"]["command"] = serde_json::json!("not-allowed");
         let error = serde_json::from_value::<EngineWorkerJob>(unknown_runtime)
             .expect_err("unknown layer runtime keys must be rejected");
-        assert!(error.to_string().contains("unknown field"));
-    }
-
-    #[test]
-    fn provider_neutral_sfx_job_freezes_moss_settings_and_rejects_future_fields() {
-        let job = EngineWorkerJob::SfxProvider {
-            schema_version: ENGINE_WORKER_JOB_SCHEMA_VERSION.to_owned(),
-            job_id: "moss-contract".to_owned(),
-            output_path: PathBuf::from("C:/output/moss.wav"),
-            runtime: SfxProviderRuntime {
-                model_root: PathBuf::from("C:/model/moss"),
-                verify_model_hashes: true,
-                verified_pack_manifest_sha256: "a".repeat(64),
-            },
-            parameters: SfxProviderParameters {
-                prompt: "one dry wooden impact".to_owned(),
-                negative_prompt: "music, voice".to_owned(),
-                duration_seconds: 2.2,
-                seed: 2_026_081_501,
-                mastering_profile: timbre_application::SfxMasteringProfile::ImpactHeavy,
-            },
-            settings: SfxProviderSettings::MossSoundEffectV2 {
-                steps: 30,
-                cfg_milli: 4_000,
-                sigma_shift_milli: 5_000,
-                cpu_offload: true,
-                max_inference_ms: 3_000,
-            },
-        };
-
-        let value = serde_json::to_value(&job).expect("serialize provider job");
-        assert_eq!(value["engine"], "sfx_provider");
-        assert_eq!(value["settings"]["provider_engine"], "moss-soundeffect-v2");
-        assert_eq!(value["settings"]["cfg_milli"], 4_000);
-        assert_eq!(
-            value["runtime"]["verified_pack_manifest_sha256"],
-            "a".repeat(64)
-        );
-
-        let mut future = value;
-        future["settings"]["future"] = serde_json::json!(true);
-        let error = serde_json::from_value::<EngineWorkerJob>(future)
-            .expect_err("unknown provider settings must be rejected");
         assert!(error.to_string().contains("unknown field"));
     }
 

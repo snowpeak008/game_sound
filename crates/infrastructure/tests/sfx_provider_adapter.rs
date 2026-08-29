@@ -75,48 +75,6 @@ fn production_profile_does_not_relabel_the_model_artifact_hash_as_a_manifest_has
 }
 
 #[test]
-fn verified_selector_projects_moss_as_unapproved_without_changing_the_public_port() {
-    let resolution = ModelRuntimeResolution {
-        pack_id: "stable-audio-3-small-sfx".to_owned(),
-        version: "2.0.0".to_owned(),
-        engine: "moss-soundeffect-v2".to_owned(),
-        model_variant: None,
-        verified_pack_manifest_sha256: Some("a".repeat(64)),
-        capability: ModelRuntimeCapability::SoundEffects,
-        mode: ModelRuntimeMode::Portable,
-        source: ModelRuntimeResolutionSource::ExternalModelPack,
-        python_executable: PathBuf::from(r"C:\private\moss\python.exe"),
-        worker_entrypoint: PathBuf::from(r"C:\private\moss\worker.py"),
-        source_root: None,
-        model_root: PathBuf::from(r"C:\private\moss\models"),
-    };
-    let adapter = VerifiedSfxProviderPlanningAdapter::new(Arc::new(StaticResolver {
-        resolution: Ok(resolution),
-    }))
-    .expect("verified selector");
-
-    let overview = adapter.route_overview().expect("provider-neutral overview");
-    assert_eq!(
-        overview.availability,
-        SfxProductionProviderAvailabilityV1::AvailableUnapproved
-    );
-    assert_eq!(overview.categories.len(), 7);
-    assert!(
-        overview
-            .categories
-            .iter()
-            .all(|route| !route.qualification_granted)
-    );
-    assert_eq!(
-        adapter
-            .plan_candidates(&valid_intent(), 3)
-            .expect_err("unapproved MOSS provider must not plan production")
-            .code,
-        "SFX_PROVIDER_MANIFEST_UNAPPROVED"
-    );
-}
-
-#[test]
 fn verified_selector_recognizes_medium_but_keeps_it_out_of_production() {
     let resolution = ModelRuntimeResolution {
         pack_id: "stable-audio-3-small-sfx".to_owned(),

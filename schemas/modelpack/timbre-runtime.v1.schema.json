@@ -32,7 +32,7 @@
       ]
     },
     "engine": {
-      "enum": ["acestep-1.5", "stable-audio-3", "moss-soundeffect-v2"]
+      "enum": ["acestep-1.5", "stable-audio-3"]
     },
     "model_variant": { "enum": ["small-sfx", "medium"] },
     "worker_protocol_version": { "const": 1 },
@@ -74,10 +74,6 @@
         }
       },
       "else": { "properties": { "model_variant": false } }
-    },
-    {
-      "if": { "properties": { "engine": { "const": "moss-soundeffect-v2" } } },
-      "then": { "properties": { "source_root": false } }
     }
   ],
   "$defs": {

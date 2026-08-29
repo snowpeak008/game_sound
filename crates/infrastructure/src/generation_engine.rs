@@ -500,57 +500,6 @@ impl PythonGenerationEngineAdapter {
                             self.config.sfx_timeout,
                         ))
                     }
-                    "moss-soundeffect-v2" => {
-                        if params.seed > i64::MAX as u64 {
-                            return Err(GenerationEngineError::new(
-                                GenerationEngineErrorKind::InvalidRequest,
-                                "sound-effect seed exceeds the MOSS v2 contract",
-                            ));
-                        }
-                        if params.duration_seconds > 30.0 {
-                            return Err(GenerationEngineError::new(
-                                GenerationEngineErrorKind::InvalidRequest,
-                                "MOSS v2 sound-effect duration exceeds 30 seconds",
-                            ));
-                        }
-                        let cfg_milli = fixed_milli(params.cfg, "MOSS v2 cfg")?;
-                        let max_inference_ms = (params.duration_seconds.ceil() * 1_000.0) as u32;
-                        let verified_pack_manifest_sha256 =
-                            resolution.verified_pack_manifest_sha256.ok_or_else(|| {
-                                GenerationEngineError::new(
-                                    GenerationEngineErrorKind::ModelPackIncompatible,
-                                    "MOSS v2 requires a verified external ModelPack manifest",
-                                )
-                            })?;
-                        Ok((
-                            launch,
-                            EngineWorkerJob::SfxProvider {
-                                schema_version: ENGINE_WORKER_JOB_SCHEMA_VERSION.to_owned(),
-                                job_id,
-                                output_path: request.output_path,
-                                runtime: SfxProviderRuntime {
-                                    model_root: resolution.model_root,
-                                    verify_model_hashes: true,
-                                    verified_pack_manifest_sha256,
-                                },
-                                parameters: SfxProviderParameters {
-                                    prompt: params.prompt,
-                                    negative_prompt: params.negative,
-                                    duration_seconds: params.duration_seconds,
-                                    seed: params.seed,
-                                    mastering_profile: params.mastering_profile,
-                                },
-                                settings: SfxProviderSettings::MossSoundEffectV2 {
-                                    steps: params.steps,
-                                    cfg_milli,
-                                    sigma_shift_milli: 5_000,
-                                    cpu_offload: true,
-                                    max_inference_ms,
-                                },
-                            },
-                            self.config.sfx_timeout,
-                        ))
-                    }
                     engine => Err(GenerationEngineError::new(
                         GenerationEngineErrorKind::ModelPackIncompatible,
                         format!(
@@ -663,17 +612,6 @@ mod tests {
                 root: root.into(),
                 sound_effects_engine: "stable-audio-3".to_owned(),
                 sound_effects_variant: Some("small-sfx".to_owned()),
-                music_error: None,
-                sound_effects_error: None,
-                calls: Mutex::new(Vec::new()),
-            }
-        }
-
-        fn ready_moss(root: impl Into<PathBuf>) -> Self {
-            Self {
-                root: root.into(),
-                sound_effects_engine: "moss-soundeffect-v2".to_owned(),
-                sound_effects_variant: None,
                 music_error: None,
                 sound_effects_error: None,
                 calls: Mutex::new(Vec::new()),
@@ -1021,56 +959,6 @@ mod tests {
         assert_eq!(
             parameters.mastering_profile,
             timbre_application::SfxMasteringProfile::MaterialBright
-        );
-    }
-
-    #[test]
-    fn sfx_mapping_selects_moss_from_the_same_verified_resolution_as_the_worker() {
-        let root = PathBuf::from("C:/timbre");
-        let adapter = PythonGenerationEngineAdapter::new(
-            PythonGenerationEngineConfig::from_runtime_directory(&root),
-            Arc::new(TestModelRuntimeResolver::ready_moss(&root)),
-        );
-        let request = GenerationEngineRequest {
-            job_id: JobId::parse("moss-sfx-job").expect("job id"),
-            output_path: PathBuf::from("C:/output/sfx.wav"),
-            input: EngineGenerationInput::Sfx(SfxGenerationParams {
-                prompt: "one dry wooden impact".to_owned(),
-                negative: "music, voice".to_owned(),
-                duration_seconds: 2.2,
-                seed: 2_026_081_501,
-                steps: 30,
-                cfg: 4.0,
-                mastering_profile: timbre_application::SfxMasteringProfile::ImpactHeavy,
-            }),
-        };
-
-        let (launch, job, _) = adapter
-            .worker_request(request)
-            .expect("MOSS worker request");
-        assert_eq!(launch.worker_script, root.join("models/sfx/worker.py"));
-        let EngineWorkerJob::SfxProvider {
-            runtime,
-            parameters,
-            settings,
-            ..
-        } = job
-        else {
-            panic!("expected provider-neutral SFX job");
-        };
-        assert_eq!(runtime.verified_pack_manifest_sha256, "b".repeat(64));
-        assert_eq!(runtime.model_root, root.join("models/sfx/weights"));
-        assert_eq!(parameters.seed, 2_026_081_501);
-        assert_eq!(parameters.duration_seconds, 2.2);
-        assert_eq!(
-            settings,
-            SfxProviderSettings::MossSoundEffectV2 {
-                steps: 30,
-                cfg_milli: 4_000,
-                sigma_shift_milli: 5_000,
-                cpu_offload: true,
-                max_inference_ms: 3_000,
-            }
         );
     }
 

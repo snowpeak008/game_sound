@@ -93,25 +93,10 @@ test("Timbre runtime schema distinguishes source_root omission from explicit nul
     false,
     "SFX source_root must be absent, not null",
   );
-  assert.equal(
-    validate(binding({ engine: "moss-soundeffect-v2", includeSourceRoot: false })),
-    true,
-    JSON.stringify(validate.errors),
-  );
-  assert.equal(
-    validate(binding({ engine: "moss-soundeffect-v2", includeSourceRoot: true })),
-    false,
-    "MOSS SFX source_root must be absent",
-  );
 });
 
-test("Timbre runtime schema freezes the MOSS v2 engine discriminator", () => {
-  assert.equal(
-    validate(binding({ engine: "moss-soundeffect-v2", includeSourceRoot: false })),
-    true,
-    JSON.stringify(validate.errors),
-  );
-  for (const engine of ["MOSS-SoundEffect-v2", "moss_soundeffect_v2", "moss-soundeffect-v3", null]) {
+test("Timbre runtime schema rejects retired and unknown engine discriminators", () => {
+  for (const engine of ["moss-soundeffect-v2", "MOSS-SoundEffect-v2", "moss_soundeffect_v2", null]) {
     assert.equal(validate(binding({ engine, includeSourceRoot: false })), false, String(engine));
   }
 });
@@ -130,7 +115,7 @@ test("Timbre runtime schema requires a strict Stable Audio 3 model variant", () 
     assert.equal(validate(value), false, String(modelVariant));
   }
 
-  for (const engine of ["acestep-1.5", "moss-soundeffect-v2"]) {
+  for (const engine of ["acestep-1.5"]) {
     const value = binding({ engine, includeSourceRoot: engine === "acestep-1.5" });
     value.model_variant = "medium";
     assert.equal(validate(value), false, `${engine} must reject Stable Audio model_variant`);

@@ -52,7 +52,7 @@ const SOUND_EFFECTS_PACK: ProductModelPackSpec = ProductModelPackSpec {
     pack_id: SOUND_EFFECTS_MODEL_PACK_ID,
     display_name: "Timbre sound-effect provider",
     capability: ModelRuntimeCapability::SoundEffects,
-    allowed_engines: &["stable-audio-3", "moss-soundeffect-v2"],
+    allowed_engines: &["stable-audio-3"],
     task: "sfx",
     requires_source_root: false,
 };
@@ -686,10 +686,7 @@ fn parse_runtime_binding(
             ));
         }
     }
-    let expected_runtime_kind = match binding.engine.as_str() {
-        "moss-soundeffect-v2" => "python-3.12-worker",
-        _ => "python-3.11-worker",
-    };
+    let expected_runtime_kind = "python-3.11-worker";
     if pack.runtime_kind != expected_runtime_kind {
         return Err(BindingFailure::Incompatible(format!(
             "ModelPack runtime kind {} does not match engine {}",
@@ -1593,26 +1590,6 @@ mod tests {
     }
 
     #[test]
-    fn sound_effect_slot_accepts_a_verified_moss_v2_python_312_pack() {
-        let fixture = FixtureRoot::new("moss-v2-engine");
-        let catalog = fixture.write_pack(
-            SOUND_EFFECTS_MODEL_PACK_ID,
-            "2.0.0",
-            "moss-soundeffect-v2",
-            None,
-        );
-        let inspector = ModelRuntimeInspector::new(fixture.portable_paths(), catalog);
-
-        let resolution = inspector
-            .resolve_sound_effects()
-            .expect("verified MOSS v2 pack");
-        assert_eq!(resolution.engine, "moss-soundeffect-v2");
-        assert_eq!(resolution.pack_id, SOUND_EFFECTS_MODEL_PACK_ID);
-        assert_eq!(resolution.version, "2.0.0");
-        assert!(resolution.source_root.is_none());
-    }
-
-    #[test]
     fn stable_audio_runtime_requires_and_projects_an_exact_model_variant() {
         let medium_fixture = FixtureRoot::new("stable-audio-medium-variant");
         let mut medium_binding = standard_binding(
@@ -1638,7 +1615,6 @@ mod tests {
             ("missing", "stable-audio-3", None),
             ("wrong-case", "stable-audio-3", Some("Medium")),
             ("unknown", "stable-audio-3", Some("large")),
-            ("moss-leak", "moss-soundeffect-v2", Some("medium")),
         ] {
             let fixture = FixtureRoot::new(name);
             let mut binding = standard_binding(SOUND_EFFECTS_MODEL_PACK_ID, "1.0.0", engine, false);
@@ -1941,11 +1917,7 @@ mod tests {
                 "languages": ["en"],
                 "source": "fixture",
                 "runtime": {
-                    "kind": if engine == "moss-soundeffect-v2" {
-                        "python-3.12-worker"
-                    } else {
-                        "python-3.11-worker"
-                    },
+                    "kind": "python-3.11-worker",
                     "version": "fixture-runtime-1",
                     "entrypoint": worker_entrypoint,
                     "protocol_version": 1
@@ -2052,8 +2024,8 @@ mod tests {
             "worker_protocol_version": 1,
             "runtime_version": "fixture-runtime-1",
             "application_version": {
-                "minimum_inclusive": "1.0.0",
-                "maximum_exclusive": "2.0.0"
+                "minimum_inclusive": "0.1.0",
+                "maximum_exclusive": "0.2.0"
             },
             "python_executable": "runtime/python.exe",
             "worker_entrypoint": worker_entrypoint,
@@ -2085,8 +2057,8 @@ mod tests {
   "worker_protocol_version": {worker_protocol_version},
   "runtime_version": "fixture-runtime-1",
   "application_version": {{
-    "minimum_inclusive": "1.0.0",
-    "maximum_exclusive": "2.0.0"
+    "minimum_inclusive": "0.1.0",
+    "maximum_exclusive": "0.2.0"
   }},
   "python_executable": "runtime/python.exe",
   "worker_entrypoint": "workers/music_worker.py",

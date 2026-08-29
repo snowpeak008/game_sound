@@ -104,7 +104,7 @@ mod tests {
         let info = AppService::new().get_app_info().expect("valid app info");
 
         assert_eq!(info.name(), "Timbre");
-        assert_eq!(info.version(), "0.1.0");
+        assert_eq!(info.version(), "0.1.1");
         assert_eq!(info.sample_rate_hz(), 48_000);
     }
 

@@ -127,9 +127,8 @@ impl SfxProviderPlanningPort for VerifiedSfxProviderPlanningAdapter {
                 self.stable_audio_3.route_overview()
             }
             Ok(resolution)
-                if resolution.engine == "moss-soundeffect-v2"
-                    || (resolution.engine == "stable-audio-3"
-                        && resolution.model_variant.as_deref() == Some("medium")) =>
+                if resolution.engine == "stable-audio-3"
+                    && resolution.model_variant.as_deref() == Some("medium") =>
             {
                 Ok(Self::unapproved_overview())
             }
@@ -161,10 +160,6 @@ impl SfxProviderPlanningPort for VerifiedSfxProviderPlanningAdapter {
                     "Stable Audio 3 Medium is installed for bounded qualification only and has no approved production profile",
                 ))
             }
-            "moss-soundeffect-v2" => Err(SfxProviderPlanningFailure::new(
-                "SFX_PROVIDER_MANIFEST_UNAPPROVED",
-                "MOSS-SoundEffect v2 is installed for bounded qualification only and has no approved production profile",
-            )),
             _ => Err(SfxProviderPlanningFailure::new(
                 "SFX_PROVIDER_UNAVAILABLE",
                 "verified SFX ModelPack selected an unsupported provider engine",
@@ -776,62 +771,6 @@ pub fn compile_sfx_stage_a_diagnostic_prompt(
     compile_positive_text(intent, &segments, strategy)
 }
 
-/// Frozen provider-private caption projection for the MOSS-SoundEffect v2 intake.
-///
-/// The projection is deterministic and derives every acoustic claim from the validated intent;
-/// it does not tune prompts after observing generated audio and does not grant qualification.
-///
-/// # Errors
-///
-/// Returns a stable planning failure when the intent is invalid, an isolated-layer request does
-/// not contain exactly one layer role, or the provider caption exceeds the frozen text budget.
-pub fn compile_moss_v2_diagnostic_prompt(
-    intent: &SfxProductionIntentV1,
-) -> Result<String, SfxProviderPlanningFailure> {
-    intent
-        .validate()
-        .map_err(|_| plan_failure("invalid intent for MOSS v2 diagnostic prompt compilation"))?;
-    let segments = compile_segments(intent)?;
-    let continuity = if intent.design.temporal.r#loop {
-        "The texture continues as a stable seamless loop."
-    } else {
-        "It is one bounded event that happens once."
-    };
-    let acoustic_event = format!(
-        "A {} sound-effect recording of {}. The event is: {}, involving {} and using {}. It begins with {}, develops as {}, and ends with {}. Heard from {}, in {}. Recognizable by {}. {} No music or speech is audible.",
-        intent.design.desired_timbre.join(", "),
-        segments.core_source,
-        sentence_fragment(&intent.design.action),
-        sentence_fragment(&intent.design.object),
-        segments.material_or_energy,
-        sentence_fragment(&intent.design.temporal.onset),
-        sentence_fragment(&intent.design.temporal.body),
-        sentence_fragment(&intent.design.temporal.tail),
-        segments.perspective,
-        segments.space,
-        intent.design.recognition_cues.join(" and "),
-        continuity,
-    );
-    let text = if matches!(intent.use_case, SfxUseCase::IsolatedLayer) {
-        let role = intent.layer_roles.first().ok_or_else(|| {
-            plan_failure("MOSS isolated layer planning requires exactly one explicit layer role")
-        })?;
-        format!(
-            "An isolated {} sound layer, not a finished composite effect. {}",
-            layer_role(*role),
-            acoustic_event
-        )
-    } else {
-        acoustic_event
-    };
-    if !safe_text(&text, 1_200) {
-        return Err(plan_failure(
-            "validated intent cannot be represented within the MOSS v2 prompt budget",
-        ));
-    }
-    Ok(text)
-}
-
 /// Compiles the three frozen Batch 6C model-native diagnostic captions. This function is private
 /// qualification infrastructure: it does not resolve a model, expose provider controls, start a
 /// worker, write evidence, or grant route/qualification authority.
@@ -1356,47 +1295,6 @@ mod tests {
     }
 
     #[test]
-    fn moss_v2_compiler_is_deterministic_and_preserves_the_structured_acoustic_intent() {
-        let service = timbre_application::SfxQualificationPreparationService::from_embedded_suite()
-            .expect("embedded Stage A suite");
-        for scenario in service
-            .suite()
-            .categories
-            .iter()
-            .flat_map(|group| &group.scenarios)
-        {
-            let first = compile_moss_v2_diagnostic_prompt(&scenario.intent)
-                .expect("MOSS diagnostic prompt");
-            let second = compile_moss_v2_diagnostic_prompt(&scenario.intent)
-                .expect("deterministic MOSS diagnostic prompt");
-            assert_eq!(first, second);
-            for required in [
-                &scenario.intent.design.source,
-                &scenario.intent.design.action,
-                &scenario.intent.design.object,
-                &scenario.intent.design.temporal.onset,
-                &scenario.intent.design.temporal.body,
-                &scenario.intent.design.temporal.tail,
-                &scenario.intent.design.perspective,
-                &scenario.intent.design.space,
-            ] {
-                assert!(first.contains(required), "MOSS caption lost {required}");
-            }
-            assert!(first.contains("No music or speech is audible."));
-            assert!(first.chars().count() <= 1_200);
-        }
-
-        let mut isolated: SfxProductionIntentV1 =
-            serde_json::from_str(VALID_INTENT).expect("valid SFX intent");
-        isolated.use_case = SfxUseCase::IsolatedLayer;
-        isolated.layer_roles = vec![SfxLayerRole::Transient];
-        let prompt =
-            compile_moss_v2_diagnostic_prompt(&isolated).expect("isolated MOSS diagnostic prompt");
-        assert!(prompt.starts_with("An isolated transient sound layer"));
-        assert!(prompt.contains("not a finished composite effect"));
-    }
-
-    #[test]
     fn native_caption_compiler_freezes_three_safe_hash_bound_profiles_for_all_stage_a_intents() {
         let service = timbre_application::SfxQualificationPreparationService::from_embedded_suite()
             .expect("embedded Stage A suite");
@@ -1565,8 +1463,8 @@ mod tests {
                 "worker_protocol_version": 1,
                 "runtime_version": RUNTIME_REVISION,
                 "application_version": {
-                    "minimum_inclusive": "1.0.0",
-                    "maximum_exclusive": "2.0.0"
+                    "minimum_inclusive": "0.1.0",
+                    "maximum_exclusive": "0.2.0"
                 },
                 "python_executable": "runtime/python.exe",
                 "worker_entrypoint": "workers/sfx_worker.py",

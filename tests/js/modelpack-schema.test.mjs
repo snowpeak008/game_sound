@@ -47,7 +47,7 @@ test("ModelPack v1 schema accepts an offline, script-free declaration", () => {
   assert.equal(validate(manifest()), true, JSON.stringify(validate.errors));
 });
 
-test("ModelPack v1 schema accepts the isolated Python 3.12 MOSS runtime kind", () => {
+test("ModelPack v1 schema accepts a generic isolated Python 3.12 runtime kind", () => {
   const candidate = manifest();
   candidate.runtime.kind = "python-3.12-worker";
   candidate.runtime.version = "3.12.10";

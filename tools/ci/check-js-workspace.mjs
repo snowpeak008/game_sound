@@ -4,7 +4,6 @@ import { resolve } from "node:path";
 const root = resolve(import.meta.dirname, "..", "..");
 const expected = new Map([
   ["apps/desktop/package.json", "@timbre/desktop"],
-  ["packages/schema/package.json", "@timbre/schema"],
 ]);
 
 for (const [relativePath, expectedName] of expected) {

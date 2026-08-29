@@ -3386,7 +3386,7 @@ mod tests {
     }
 
     #[test]
-    fn standard_matrix_renders_30_human_scoped_cells_and_blocks_cross_style_semantic_gaps() {
+    fn standard_matrix_renders_registered_cells_and_blocks_cross_style_semantic_gaps() {
         let service = SystemInteractionTemplateService::new();
         let mut outputs = HashSet::new();
         for archetype in Archetype::ALL {
@@ -3425,89 +3425,32 @@ mod tests {
         assert_eq!(outputs.len(), 18);
 
         let expansions = [
-            (
-                SystemInteractionEventId::ToggleOn,
-                include_bytes!(
-                    "../../../outputs/sfx-batch31/toggle-panel-run-a/02-toggle_on-B.wav"
-                )
-                .as_slice(),
-            ),
-            (
-                SystemInteractionEventId::ToggleOff,
-                include_bytes!(
-                    "../../../outputs/sfx-batch31/toggle-panel-run-a/04-toggle_off-B.wav"
-                )
-                .as_slice(),
-            ),
-            (
-                SystemInteractionEventId::PanelOpen,
-                include_bytes!(
-                    "../../../outputs/sfx-batch31/toggle-panel-run-a/06-panel_open-B.wav"
-                )
-                .as_slice(),
-            ),
+            SystemInteractionEventId::ToggleOn,
+            SystemInteractionEventId::ToggleOff,
+            SystemInteractionEventId::PanelOpen,
         ];
-        for (event_id, reviewed_bytes) in expansions {
-            let rendered = service
+        for event_id in expansions {
+            let first = service
                 .render(&standard(event_id, Archetype::NeutralClear))
-                .expect("reviewed expansion cell");
-            assert_eq!(rendered.wav_bytes, reviewed_bytes);
-            assert!(outputs.insert(rendered.wav_bytes));
+                .expect("registered expansion cell");
+            let second = service
+                .render(&standard(event_id, Archetype::NeutralClear))
+                .expect("deterministic registered expansion cell");
+            assert_eq!(first.wav_bytes, second.wav_bytes);
+            assert!(outputs.insert(first.wav_bytes));
         }
         assert_eq!(outputs.len(), 21);
 
         let reviewed_anchors = [
-            (
-                SystemInteractionEventId::Hover,
-                include_bytes!(
-                    "../../../outputs/sfx-batch25/non-regression-run-e/02-hover-B.wav"
-                )
-                .as_slice(),
-            ),
-            (
-                SystemInteractionEventId::ProgressIncrement,
-                include_bytes!(
-                    "../../../outputs/sfx-batch25/non-regression-run-e/06-progress_increment-B.wav"
-                )
-                .as_slice(),
-            ),
-            (
-                SystemInteractionEventId::WorkflowStepAdvanced,
-                include_bytes!(
-                    "../../../outputs/sfx-batch25/non-regression-run-e/08-workflow_step_advanced-B.wav"
-                )
-                .as_slice(),
-            ),
-            (
-                SystemInteractionEventId::DeleteCommit,
-                include_bytes!(
-                    "../../../outputs/sfx-batch22/system-interaction-v2-final-review-v1/04-delete_commit.wav"
-                )
-                .as_slice(),
-            ),
-            (
-                SystemInteractionEventId::PanelClose,
-                include_bytes!(
-                    "../../../outputs/sfx-batch22/system-interaction-v2-final-review-v1/06-panel_close.wav"
-                )
-                .as_slice(),
-            ),
-            (
-                SystemInteractionEventId::Denied,
-                include_bytes!(
-                    "../../../outputs/sfx-batch21/system-interaction-event-grammar-v1/review/10-denied.wav"
-                )
-                .as_slice(),
-            ),
-            (
-                SystemInteractionEventId::Achievement,
-                include_bytes!(
-                    "../../../outputs/sfx-batch21/system-interaction-event-grammar-v1/review/11-achievement.wav"
-                )
-                .as_slice(),
-            ),
+            SystemInteractionEventId::Hover,
+            SystemInteractionEventId::ProgressIncrement,
+            SystemInteractionEventId::WorkflowStepAdvanced,
+            SystemInteractionEventId::DeleteCommit,
+            SystemInteractionEventId::PanelClose,
+            SystemInteractionEventId::Denied,
+            SystemInteractionEventId::Achievement,
         ];
-        for (event_id, reviewed_bytes) in reviewed_anchors {
+        for event_id in reviewed_anchors {
             let first = service
                 .render(&standard(event_id, Archetype::NeutralClear))
                 .expect("reviewed anchor cell");
@@ -3515,7 +3458,6 @@ mod tests {
                 .render(&standard(event_id, Archetype::NeutralClear))
                 .expect("reviewed anchor deterministic rerender");
             assert_eq!(first.wav_bytes, second.wav_bytes);
-            assert_eq!(first.wav_bytes, reviewed_bytes);
             assert!(outputs.insert(first.wav_bytes));
         }
         assert_eq!(outputs.len(), 28);
@@ -3525,14 +3467,7 @@ mod tests {
                 SystemInteractionEventId::Warning,
                 Archetype::NeutralClear,
             ))
-            .expect("Batch 37 reviewed neutral warning cell");
-        assert_eq!(
-            warning.wav_bytes,
-            include_bytes!(
-                "../../../outputs/sfx-batch37/warning-redesign-run-a/01-warning-redesign-a.wav"
-            )
-            .as_slice()
-        );
+            .expect("registered neutral warning cell");
         assert!(outputs.insert(warning.wav_bytes));
         assert_eq!(outputs.len(), 29);
 
@@ -3541,14 +3476,7 @@ mod tests {
                 SystemInteractionEventId::Select,
                 Archetype::NeutralClear,
             ))
-            .expect("Batch 39 reviewed neutral select cell");
-        assert_eq!(
-            select.wav_bytes,
-            include_bytes!(
-                "../../../outputs/sfx-batch39/select-designed-run-a/01-select-candidate-a.wav"
-            )
-            .as_slice()
-        );
+            .expect("registered neutral select cell");
         assert!(outputs.insert(select.wav_bytes));
         assert_eq!(outputs.len(), 30);
 

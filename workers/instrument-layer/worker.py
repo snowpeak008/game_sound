@@ -62,7 +62,7 @@ ENGINE = "instrument_layer"
 SAMPLE_RATE = 48_000
 PPQ = 480
 BAR_TICKS = 4 * PPQ
-RUNTIME_REVISION = "instrument-layer-worker-0.1.0"
+RUNTIME_REVISION = "instrument-layer-worker-0.1.1"
 MODEL_REVISION = "sfizz-catalog-instrument-layer-v2"
 PRODUCT_RESULT_FIELDS = frozenset(
     {

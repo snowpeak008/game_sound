@@ -6,7 +6,7 @@ Timbre 0.1 是 Windows 本地音乐与音效生成工作台。音乐支持简单
 
 ## 技术基线
 
-- 产品与包版本统一为 `0.1.0`。
+- 产品与包版本统一为 `0.1.1`。
 - 桌面端采用 Tauri、React 与 TypeScript；核心边界由 Rust workspace 承载。
 - schema、worker 与工具链均在仓库内维护；音频生成链路以本地、可复现执行为约束。
 
@@ -40,7 +40,7 @@ cargo build --release --offline -p timbre-mcp-server
 - `TIMBRE_CONTROLLER_OUTPUT_ROOT`：总控允许 Timbre 写入的绝对目录。
 - `TIMBRE_DATA_DIRECTORY`：可选的 Timbre 数据绝对目录；默认是仓库根目录 `app-data`。
 
-新增的外部编排工具为 `submit_music_job`、`submit_expert_music_job` 和 `get_capabilities`。提交后用 `get_job` 轮询；成功时读取 `result.deliveredArtifact.path`、`sha256` 和 `bytes`。完整合同和示例见 [控制器接入说明](plan/external-orchestration-v1/01-controller-integration.md)，可运行客户端见 `tools/mcp/timbre_stdio_client.py`。
+当前音乐入口为 `preview_music_arrangement_v2`、`submit_music_v2`、`submit_expert_music_v2` 和 `list_music_candidates_v2`；音效入口为 provider-neutral 的 `submit_sfx_production` 及其只读 review/route 查询。`get_capabilities` 返回当前能力边界，`tools/list` 返回精确输入输出 schema。旧 `submit_music_job`、`submit_expert_music_job`、`generate_music` 与 `generate_sfx` 已删除，不再提供兼容旁路。
 
 同一数据目录同一时刻只能由一个 Timbre 进程持有。因此源码阶段运行 MCP server 时，应先退出占用相同数据目录的桌面端；未来常驻服务与 GUI/MCP 双客户端架构不在本轮范围内。
 

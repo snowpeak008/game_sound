@@ -5,33 +5,21 @@ requires-python = "==3.11.15"
 [manifest]
 members = [
     "timbre-music-worker",
-    "timbre-planner-worker",
     "timbre-sfx-worker",
-    "timbre-tts-worker",
     "timbre-workers",
 ]
 
 [[package]]
 name = "timbre-music-worker"
-version = "0.1.0"
+version = "0.1.1"
 source = { virtual = "workers/music" }
 
 [[package]]
-name = "timbre-planner-worker"
-version = "0.1.0"
-source = { virtual = "workers/planner" }
-
-[[package]]
 name = "timbre-sfx-worker"
-version = "0.1.0"
+version = "0.1.1"
 source = { virtual = "workers/sfx" }
 
 [[package]]
-name = "timbre-tts-worker"
-version = "0.1.0"
-source = { virtual = "workers/tts" }
-
-[[package]]
 name = "timbre-workers"
-version = "0.1.0"
+version = "0.1.1"
 source = { virtual = "." }

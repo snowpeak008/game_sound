@@ -6,16 +6,14 @@ use crate::{
     SystemInteractionActionEvidenceV1, SystemInteractionActionOntologyPolicyV1,
     SystemInteractionActionOntologyRecordV1, SystemInteractionEventScoreV1,
     SystemInteractionPhaseEntryBehavior, audit_causal_audibility,
-    audit_system_interaction_score_architecture, causal_audibility_contract_for_score,
-    compare_system_interaction_event_scores, system_interaction_action_ontology_identity_required,
+    causal_audibility_contract_for_score, compare_system_interaction_event_scores,
+    system_interaction_action_ontology_identity_required,
     system_interaction_standalone_action_identity_forbidden,
     validate_action_ontology_candidate_score, validate_action_ontology_evidence_closure,
 };
 
 pub const SYSTEM_INTERACTION_CANDIDATE_PREFLIGHT_CONTRACT: &str =
     "timbre_system_interaction_candidate_preflight_v1";
-pub const SYSTEM_INTERACTION_ROOT_ANCHOR_PREFLIGHT_CONTRACT: &str =
-    "timbre_system_interaction_root_anchor_preflight_v1";
 const SAMPLE_RATE_HZ: u32 = 48_000;
 const CHANNELS: u16 = 2;
 const SAMPLE_WIDTH_BITS: u16 = 24;
@@ -65,24 +63,6 @@ pub struct SystemInteractionCandidatePreflightReceiptV1 {
     pub error_codes: Vec<String>,
 }
 
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
-#[serde(deny_unknown_fields)]
-pub struct SystemInteractionRootAnchorPreflightReceiptV1 {
-    pub contract: String,
-    pub theme_id: String,
-    pub event_id: String,
-    pub score_sha256: String,
-    pub engine_source_sha256: Option<String>,
-    pub wav_sha256: Option<String>,
-    pub causal_audibility_registry_sha256: Option<String>,
-    pub causal_phase_legibility_passed: bool,
-    pub causal_radiation_passed: bool,
-    pub detected_onset_times_ms: Vec<u32>,
-    pub passed: bool,
-    pub review_pack_allowed: bool,
-    pub error_codes: Vec<String>,
-}
-
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct SystemInteractionCandidatePipelineError {
     message: String,
@@ -117,119 +97,6 @@ where
     #[must_use]
     pub const fn new(renderer: R) -> Self {
         Self { renderer }
-    }
-
-    /// Executes machine preflight for the first root anchor of a new theme.
-    ///
-    /// Unlike an expansion, a root anchor has no accepted audio comparator. Its score binds to
-    /// itself and declares no topology-change dimensions. This path proves only technical and
-    /// causal-audibility facts; it cannot declare semantic or commercial quality.
-    pub fn execute_root_anchor(
-        &self,
-        candidate: &SystemInteractionEventScoreV1,
-    ) -> Result<SystemInteractionRootAnchorOutcomeV1, SystemInteractionCandidatePipelineError> {
-        candidate
-            .validate()
-            .map_err(|error| SystemInteractionCandidatePipelineError::new(error.to_string()))?;
-        let score_sha256 = crate::canonical_sha256(candidate).map_err(|error| {
-            SystemInteractionCandidatePipelineError::new(format!(
-                "canonicalize root anchor event score: {error}"
-            ))
-        })?;
-        let mut root_errors = Vec::new();
-        if candidate.anchor_event_id != candidate.event_id {
-            root_errors.push("root_anchor_self_binding_required".to_owned());
-        }
-        if !candidate.declared_topology_change_dimensions.is_empty() {
-            root_errors.push("root_anchor_declares_comparator_change".to_owned());
-        }
-        if system_interaction_standalone_action_identity_forbidden(
-            &candidate.theme_id,
-            &candidate.event_id,
-        ) {
-            root_errors.push("action_ontology_forbidden_internal_phase".to_owned());
-        }
-        root_errors.extend(
-            audit_system_interaction_score_architecture(candidate)
-                .map_err(|error| SystemInteractionCandidatePipelineError::new(error.to_string()))?
-                .into_iter()
-                .map(str::to_owned),
-        );
-        if !root_errors.is_empty() {
-            return Ok(blocked_root_anchor_outcome(
-                candidate,
-                score_sha256,
-                root_errors,
-            ));
-        }
-        let causal_audibility_contract = match causal_audibility_contract_for_score(candidate) {
-            Ok(contract) => contract,
-            Err(code) => {
-                return Ok(blocked_root_anchor_outcome(
-                    candidate,
-                    score_sha256,
-                    vec![code.to_owned()],
-                ));
-            }
-        };
-        let rendered = match self.renderer.render_score(candidate) {
-            Ok(rendered) => rendered,
-            Err(_) => {
-                return Ok(blocked_root_anchor_outcome(
-                    candidate,
-                    score_sha256,
-                    vec!["score_driven_renderer_failed".to_owned()],
-                ));
-            }
-        };
-        let mut errors = validate_phase_audits(candidate, &rendered.phase_audits);
-        let actual_engine_source_sha256 =
-            crate::music_arrangement::sha256_hex(&rendered.engine_source_bytes);
-        if actual_engine_source_sha256 != candidate.engine_source_sha256 {
-            errors.push("engine_source_sha256_mismatch".to_owned());
-        }
-        let audio_audit = audit_pcm24_score_audio(candidate, &rendered.wav_bytes);
-        errors.extend(audio_audit.error_codes.clone());
-        let (causal_errors, radiation_errors) = decode_pcm24_stereo(&rendered.wav_bytes)
-            .map_or_else(
-                |_| {
-                    (
-                        vec!["causal_phase_legibility_unavailable".to_owned()],
-                        vec!["causal_radiation_unavailable".to_owned()],
-                    )
-                },
-                |samples| {
-                    let audit =
-                        audit_causal_audibility(candidate, &samples, &causal_audibility_contract);
-                    (audit.phase_errors, audit.radiation_errors)
-                },
-            );
-        let causal_phase_legibility_passed = causal_errors.is_empty();
-        let causal_radiation_passed = radiation_errors.is_empty();
-        errors.extend(causal_errors);
-        errors.extend(radiation_errors);
-        errors.sort();
-        errors.dedup();
-        let passed = errors.is_empty();
-        Ok(SystemInteractionRootAnchorOutcomeV1 {
-            receipt: SystemInteractionRootAnchorPreflightReceiptV1 {
-                contract: SYSTEM_INTERACTION_ROOT_ANCHOR_PREFLIGHT_CONTRACT.to_owned(),
-                theme_id: candidate.theme_id.clone(),
-                event_id: candidate.event_id.clone(),
-                score_sha256,
-                engine_source_sha256: Some(actual_engine_source_sha256),
-                wav_sha256: Some(crate::music_arrangement::sha256_hex(&rendered.wav_bytes)),
-                causal_audibility_registry_sha256: Some(causal_audibility_contract.registry_sha256),
-                causal_phase_legibility_passed,
-                causal_radiation_passed,
-                detected_onset_times_ms: audio_audit.detected_onset_times_ms,
-                passed,
-                review_pack_allowed: passed,
-                error_codes: errors,
-            },
-            review_wav_bytes: passed.then_some(rendered.wav_bytes),
-            review_score: passed.then(|| candidate.clone()),
-        })
     }
 
     pub fn execute(
@@ -413,63 +280,6 @@ pub struct SystemInteractionCandidateOutcomeV1 {
     review_candidate_score: Option<SystemInteractionEventScoreV1>,
 }
 
-#[derive(Debug, Clone, PartialEq, Eq)]
-pub struct SystemInteractionRootAnchorOutcomeV1 {
-    receipt: SystemInteractionRootAnchorPreflightReceiptV1,
-    review_wav_bytes: Option<Vec<u8>>,
-    review_score: Option<SystemInteractionEventScoreV1>,
-}
-
-impl SystemInteractionRootAnchorOutcomeV1 {
-    #[must_use]
-    pub const fn receipt(&self) -> &SystemInteractionRootAnchorPreflightReceiptV1 {
-        &self.receipt
-    }
-
-    pub fn into_review_candidate(
-        self,
-    ) -> Result<SystemInteractionMachineApprovedRootAnchorV1, SystemInteractionCandidatePipelineError>
-    {
-        if !self.receipt.passed || !self.receipt.review_pack_allowed {
-            return Err(SystemInteractionCandidatePipelineError::new(
-                "machine-blocked root anchor cannot enter a listening pack",
-            ));
-        }
-        Ok(SystemInteractionMachineApprovedRootAnchorV1 {
-            receipt: self.receipt,
-            wav_bytes: self.review_wav_bytes.ok_or_else(|| {
-                SystemInteractionCandidatePipelineError::new(
-                    "approved root anchor has no bound review WAV",
-                )
-            })?,
-            score: self.review_score.ok_or_else(|| {
-                SystemInteractionCandidatePipelineError::new(
-                    "approved root anchor has no bound event score",
-                )
-            })?,
-        })
-    }
-}
-
-#[derive(Debug, Clone, PartialEq, Eq)]
-pub struct SystemInteractionMachineApprovedRootAnchorV1 {
-    receipt: SystemInteractionRootAnchorPreflightReceiptV1,
-    wav_bytes: Vec<u8>,
-    score: SystemInteractionEventScoreV1,
-}
-
-impl SystemInteractionMachineApprovedRootAnchorV1 {
-    pub(crate) fn into_parts(
-        self,
-    ) -> (
-        SystemInteractionRootAnchorPreflightReceiptV1,
-        Vec<u8>,
-        SystemInteractionEventScoreV1,
-    ) {
-        (self.receipt, self.wav_bytes, self.score)
-    }
-}
-
 impl SystemInteractionCandidateOutcomeV1 {
     #[must_use]
     pub const fn receipt(&self) -> &SystemInteractionCandidatePreflightReceiptV1 {
@@ -576,34 +386,6 @@ fn blocked_outcome(
         review_wav_bytes: None,
         review_anchor_score: None,
         review_candidate_score: None,
-    }
-}
-
-fn blocked_root_anchor_outcome(
-    candidate: &SystemInteractionEventScoreV1,
-    score_sha256: String,
-    mut error_codes: Vec<String>,
-) -> SystemInteractionRootAnchorOutcomeV1 {
-    error_codes.sort();
-    error_codes.dedup();
-    SystemInteractionRootAnchorOutcomeV1 {
-        receipt: SystemInteractionRootAnchorPreflightReceiptV1 {
-            contract: SYSTEM_INTERACTION_ROOT_ANCHOR_PREFLIGHT_CONTRACT.to_owned(),
-            theme_id: candidate.theme_id.clone(),
-            event_id: candidate.event_id.clone(),
-            score_sha256,
-            engine_source_sha256: None,
-            wav_sha256: None,
-            causal_audibility_registry_sha256: None,
-            causal_phase_legibility_passed: false,
-            causal_radiation_passed: false,
-            detected_onset_times_ms: Vec::new(),
-            passed: false,
-            review_pack_allowed: false,
-            error_codes,
-        },
-        review_wav_bytes: None,
-        review_score: None,
     }
 }
 

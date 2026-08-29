@@ -9,9 +9,6 @@ pub const SYSTEM_INTERACTION_CAUSAL_AUDIBILITY_REGISTRY_CONTRACT: &str =
 const REGISTRY_JSON: &str = include_str!(
     "../../../schemas/sfx/qualification/system-interaction-causal-audibility-registry.v1.json"
 );
-const BATCH72_REGISTRY_JSON: &str = include_str!(
-    "../../../schemas/sfx/qualification/system-interaction-causal-audibility-registry.batch72.v1.json"
-);
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -81,16 +78,11 @@ pub fn system_interaction_causal_audibility_registry_sha256() -> String {
     crate::music_arrangement::sha256_hex(REGISTRY_JSON.as_bytes())
 }
 
-#[must_use]
-pub fn system_interaction_batch72_causal_audibility_registry_sha256() -> String {
-    crate::music_arrangement::sha256_hex(BATCH72_REGISTRY_JSON.as_bytes())
-}
-
 pub(crate) fn causal_audibility_contract_for_score(
     score: &SystemInteractionEventScoreV1,
 ) -> Result<BoundCausalAudibilityContractV1, &'static str> {
     let mut matches = Vec::new();
-    for registry_json in [REGISTRY_JSON, BATCH72_REGISTRY_JSON] {
+    for registry_json in [REGISTRY_JSON] {
         let registry: CausalAudibilityRegistryV1 = serde_json::from_str(registry_json)
             .map_err(|_| "causal_audibility_registry_invalid")?;
         validate_registry(&registry)?;
@@ -391,33 +383,11 @@ mod tests {
         let registry: CausalAudibilityRegistryV1 =
             serde_json::from_str(REGISTRY_JSON).expect("checked-in registry must decode");
         validate_registry(&registry).expect("checked-in registry must be semantically valid");
-        assert_eq!(registry.records.len(), 12);
+        assert_eq!(registry.records.len(), 1);
         assert_eq!(
             system_interaction_causal_audibility_registry_sha256(),
-            "bf65d1aa86b272314c919c6daf1564294c5ea8c8be2a0238905d775e2d096a8d"
+            "f430c87c963371916f640a7dc10f26f82115b9f266e53a51c917a8e735042673"
         );
-    }
-
-    #[test]
-    fn batch72_registry_is_separate_from_frozen_historical_receipts() {
-        let registry: CausalAudibilityRegistryV1 =
-            serde_json::from_str(BATCH72_REGISTRY_JSON).expect("Batch 72 registry must decode");
-        validate_registry(&registry).expect("Batch 72 registry must be semantically valid");
-        assert_eq!(registry.records.len(), 3);
-        assert_eq!(
-            system_interaction_batch72_causal_audibility_registry_sha256(),
-            "7940bcb33ff58fa3aa9079ab25d6e3ecc42f689722ded1085476b09d851cd134"
-        );
-        let historical: CausalAudibilityRegistryV1 =
-            serde_json::from_str(REGISTRY_JSON).expect("historical registry must decode");
-        let mut identities = std::collections::HashSet::new();
-        for record in historical.records.iter().chain(&registry.records) {
-            assert!(identities.insert((
-                record.theme_id.clone(),
-                record.event_id.clone(),
-                record.engine_render_function.clone(),
-            )));
-        }
     }
 
     #[test]
@@ -435,7 +405,21 @@ mod tests {
     fn registry_rejects_non_adjacent_transition_binding() {
         let mut registry: CausalAudibilityRegistryV1 =
             serde_json::from_str(REGISTRY_JSON).expect("checked-in registry must decode");
-        registry.records[1].transitions[0].to = "control_press".to_owned();
+        let mut middle = registry.records[0].phases[0].clone();
+        middle.phase_id = "middle_phase".to_owned();
+        let mut final_phase = registry.records[0].phases[0].clone();
+        final_phase.phase_id = "final_phase".to_owned();
+        registry.records[0].phases.extend([middle, final_phase]);
+        registry.records[0]
+            .transitions
+            .push(CausalAudibilityTransitionV1 {
+                from: "state_lock".to_owned(),
+                to: "final_phase".to_owned(),
+                rms_contrast_millidb: InclusiveRangeU32 {
+                    minimum: 0,
+                    maximum: 10_000,
+                },
+            });
         assert_eq!(
             validate_registry(&registry),
             Err("causal_audibility_registry_invalid")
@@ -447,15 +431,6 @@ mod tests {
         let mut registry: CausalAudibilityRegistryV1 =
             serde_json::from_str(REGISTRY_JSON).expect("checked-in registry must decode");
         registry.records[0].active_duration_ms.minimum = 0;
-        registry.records[0].phases[0].minimum_active_duration_ms = 5_001;
-        registry.records[1].transitions[0]
-            .rms_contrast_millidb
-            .maximum = 120_001;
-        registry.records[4]
-            .radiation
-            .as_mut()
-            .expect("over-center radiation contract")
-            .minimum_highpass_300_energy_share_milli = 0;
         assert_eq!(
             validate_registry(&registry),
             Err("causal_audibility_registry_invalid")

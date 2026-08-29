@@ -1,9 +1,0 @@
-{
-  "schemaVersion": "1.0.0",
-  "operationId": "layer-operation-01",
-  "parentRequestId": "request-01",
-  "candidateFingerprintSha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
-  "sourceArtifactKind": "raw",
-  "layerRole": "transient",
-  "candidateCount": 2
-}
